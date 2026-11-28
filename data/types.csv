@@ -1170,6 +1170,7 @@ type_id,name,volume,group_id
 20159,High-grade Crystal Delta,1,300
 20160,High-grade Crystal Epsilon,1,300
 20161,High-grade Crystal Omega,,
+20171,,0.1,333
 20172,,0.1,
 20183,,1300000,
 20185,Charon,1300000,
@@ -1298,7 +1299,7 @@ type_id,name,volume,group_id
 22444,Sleipnir,15000,540
 22446,Vulture,15000,540
 22448,Absolution,15000,540
-22456,,5000,
+22456,,5000,541
 22464,Flycatcher,5000,541
 22466,Astarte,15000,540
 22468,Claymore,15000,540
@@ -1354,7 +1355,7 @@ type_id,name,volume,group_id
 23117,,1,86
 23119,Imperial Navy Radio L,1,86
 23128,,0.1,528
-23134,Takmahl Dynamic Gauge,,
+23134,Takmahl Dynamic Gauge,0.1,528
 23137,Takmahl Quantum Sphere,0.1,528
 23149,,0.1,528
 23152,,0.1,528
@@ -1721,7 +1722,7 @@ type_id,name,volume,group_id
 30752,Intact Hull Section,,
 30836,Salvager II,5,1122
 30987,Small Trimark Armor Pump I,5,773
-30993,,40,773
+30993,Capital Trimark Armor Pump I,40,773
 31001,Capital EM Armor Reinforcer I,,
 31003,Small EM Armor Reinforcer II,5,
 31005,Medium EM Armor Reinforcer II,10,773
@@ -1774,6 +1775,7 @@ type_id,name,volume,group_id
 31370,Small Capacitor Control Circuit I,5,
 31372,,10,781
 31374,Capital Capacitor Control Circuit I,,
+31376,,5,781
 31378,Medium Capacitor Control Circuit II,10,781
 31380,Capital Capacitor Control Circuit II,40,781
 31410,Capital Semiconductor Memory Cell I,40,
@@ -2101,7 +2103,7 @@ type_id,name,volume,group_id
 40560,Ametat II,2000,1653
 40561,Malleus II,1800,1653
 40568,,3000,1537
-40569,,3000,1537
+40569,Scarab II,3000,1537
 40570,Siren II,3000,1537
 40661,Capital Infectious Scoped Energy Neutralizer,1000,71
 40690,Sentient Burst Jammer,5,80
@@ -2374,7 +2376,7 @@ type_id,name,volume,group_id
 47914,Light Entropic Disintegrator II,5,1986
 47915,Veles Light Entropic Disintegrator,5,1986
 47916,Heavy Compact Entropic Disintegrator,10,1986
-47917,,10,1986
+47917,Heavy Scoped Entropic Disintegrator,10,1986
 47918,Heavy Entropic Disintegrator II,10,1986
 47919,Veles Heavy Entropic Disintegrator,10,1986
 47923,,20,1986
@@ -2456,7 +2458,7 @@ type_id,name,volume,group_id
 53301,Tetryon Exotic Plasma XL,,
 53302,Meson Exotic Plasma XL,0.01,1987
 53374,,0.01,
-53704,Mid-grade Nirvana Alpha,1,
+53704,Mid-grade Nirvana Alpha,1,300
 53706,Mid-grade Nirvana Delta,1,
 53707,Mid-grade Nirvana Epsilon,,
 53708,Mid-grade Nirvana Gamma,1,300

@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0306,
- "buy_orders": 5850,
- "buy_orders_reaching_jita": 5789,
+ "ask_ratio_median": 1.0352,
+ "buy_orders": 5851,
+ "buy_orders_reaching_jita": 5791,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6249,
- "sell_orders": 399,
- "share_ask_below_jita": 0.3382,
+ "orders": 6247,
+ "sell_orders": 396,
+ "share_ask_below_jita": 0.3265,
  "structure_id": 1042508032148,
- "t": 1795888861.2348995,
+ "t": 1795896050.1697378,
  "top_ask_below_jita": [
   {
    "best_ask": 150000.0,
@@ -24,7 +24,7 @@
    "type_id": 84404
   },
   {
-   "best_ask": 17400.0,
+   "best_ask": 17390.0,
    "gap": 0.9239,
    "name": "",
    "s_ask": 1324.0,
@@ -36,20 +36,6 @@
    "name": "",
    "s_ask": 999.9,
    "type_id": 84402
-  },
-  {
-   "best_ask": 8885.0,
-   "gap": 0.8071,
-   "name": "",
-   "s_ask": 1714.0,
-   "type_id": 90526
-  },
-  {
-   "best_ask": 39000.0,
-   "gap": 0.8,
-   "name": "",
-   "s_ask": 7800.0,
-   "type_id": 3297
   },
   {
    "best_ask": 4600.0,
@@ -66,18 +52,18 @@
    "type_id": 47809
   },
   {
-   "best_ask": 976.0,
-   "gap": 0.631,
-   "name": "",
-   "s_ask": 360.1,
-   "type_id": 3446
-  },
-  {
    "best_ask": 90000000.0,
    "gap": 0.5556,
    "name": "",
    "s_ask": 40000000.0,
    "type_id": 44945
+  },
+  {
+   "best_ask": 49.2,
+   "gap": 0.5368,
+   "name": "",
+   "s_ask": 22.79,
+   "type_id": 21593
   },
   {
    "best_ask": 150000000.0,
@@ -101,6 +87,13 @@
    "type_id": 22576
   },
   {
+   "best_ask": 510.4,
+   "gap": 0.4994,
+   "name": "",
+   "s_ask": 255.5,
+   "type_id": 238
+  },
+  {
    "best_ask": 49760000.0,
    "gap": 0.4976,
    "name": "",
@@ -113,18 +106,25 @@
    "name": "",
    "s_ask": 35000000.0,
    "type_id": 48220
+  },
+  {
+   "best_ask": 55.78,
+   "gap": 0.4943,
+   "name": "",
+   "s_ask": 28.21,
+   "type_id": 23158
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 87030.0,
+   "best_bid": 68640000.0,
    "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 87040.0,
-   "type_id": 28699
+   "name": "Corpii A-Type Small Energy Neutralizer",
+   "s_bid_reach": 68650000.0,
+   "type_id": 37624
   }
  ],
- "types": 3792,
- "types_also_in_jita": 3792,
+ "types": 3794,
+ "types_also_in_jita": 3794,
  "types_bid_over_jita_reaching": 1
 }
