@@ -568,7 +568,7 @@ type_id,name,volume,group_id
 13824,,10,
 13825,True Sansha Focused Medium Pulse Laser,,
 13827,True Sansha Heavy Beam Laser,10,53
-13828,True Sansha Heavy Pulse Laser,,
+13828,True Sansha Heavy Pulse Laser,10,53
 13829,,5,53
 13830,,5,53
 13832,True Sansha Mega Pulse Laser,20,53
@@ -739,6 +739,7 @@ type_id,name,volume,group_id
 15703,Republic Fleet Multispectrum Coating,5,98
 15705,Imperial Navy Thermal Armor Hardener,5,328
 15707,Imperial Navy Kinetic Armor Hardener,5,328
+15713,,5,328
 15729,Imperial Navy Multispectrum Energized Membrane,5,326
 15739,Federation Navy Multispectrum Energized Membrane,5,326
 15743,Ammatar Navy Large Armor Repairer,,
@@ -803,6 +804,7 @@ type_id,name,volume,group_id
 16065,Caldari Navy Rocket Launcher,5,507
 16067,Caldari Navy Torpedo Launcher,20,508
 16068,Caldari Navy Light Missile Launcher,5,509
+16213,Caldari Control Tower,8000,365
 16229,Brutix,15000,419
 16231,,15000,419
 16233,Prophecy,15000,419
@@ -1051,6 +1053,7 @@ type_id,name,volume,group_id
 19109,Corpum B-Type Medium Energy Nosferatu,5,68
 19111,Corpum A-Type Medium Energy Nosferatu,5,68
 19113,Corpus C-Type Heavy Energy Nosferatu,5,68
+19115,,5,68
 19119,Corpus X-Type Heavy Energy Nosferatu,5,68
 19133,,5,41
 19139,Pithi A-Type Small Remote Shield Booster,5,41
@@ -1540,6 +1543,7 @@ type_id,name,volume,group_id
 27363,,0.05,89
 27365,,0.015,384
 27369,Dread Guristas Inferno Light Missile,0.015,384
+27375,,0.015,384
 27377,Caldari Navy Mjolnir Cruise Missile,0.05,386
 27381,Caldari Navy Nova Light Missile,0.015,384
 27389,,0.05,386
@@ -1779,7 +1783,7 @@ type_id,name,volume,group_id
 31544,,5,
 31564,Medium Hybrid Locus Coordinator I,,
 31568,Small Hybrid Locus Coordinator II,5,776
-31594,,10,779
+31594,Medium Bay Loading Accelerator II,10,779
 31598,,5,779
 31604,Small Hydraulic Bay Thrusters II,5,779
 31606,Medium Hydraulic Bay Thrusters II,10,779
@@ -2293,7 +2297,7 @@ type_id,name,volume,group_id
 47139,,2000,4777
 47141,,2000,4777
 47258,Shadow Serpentis Assault Damage Control,5,60
-47269,,2500,25
+47269,Damavik,2500,25
 47270,Vedmak,10000,26
 47271,Leshak,50000,27
 47272,,5,1986
@@ -2912,6 +2916,7 @@ type_id,name,volume,group_id
 93663,Drake Navy Issue Penumbral Shadows SKIN,0.01,1950
 93745,Tempest Fleet Issue Capsuleer Day XXIII SKIN,0.01,
 93840,,25,325
+93841,Federation Navy Large Remote Armor Repairer,25,325
 93908,Caldari Navy Missile Guidance Enhancer,5,1395
 93909,Republic Fleet Missile Guidance Enhancer,5,
 93912,Revelli’s Modified Integrated Analyzer,5,538
