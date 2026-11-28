@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0352,
- "buy_orders": 5851,
- "buy_orders_reaching_jita": 5791,
+ "ask_ratio_median": 1.0388,
+ "buy_orders": 5769,
+ "buy_orders_reaching_jita": 5707,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6247,
+ "orders": 6165,
  "sell_orders": 396,
- "share_ask_below_jita": 0.3265,
+ "share_ask_below_jita": 0.3236,
  "structure_id": 1042508032148,
- "t": 1795896050.1697378,
+ "t": 1795901045.1306078,
  "top_ask_below_jita": [
   {
    "best_ask": 150000.0,
@@ -36,6 +36,13 @@
    "name": "",
    "s_ask": 999.9,
    "type_id": 84402
+  },
+  {
+   "best_ask": 8884.0,
+   "gap": 0.8071,
+   "name": "",
+   "s_ask": 1714.0,
+   "type_id": 90526
   },
   {
    "best_ask": 4600.0,
@@ -80,20 +87,6 @@
    "type_id": 46906
   },
   {
-   "best_ask": 49990.0,
-   "gap": 0.5001,
-   "name": "",
-   "s_ask": 24990.0,
-   "type_id": 22576
-  },
-  {
-   "best_ask": 510.4,
-   "gap": 0.4994,
-   "name": "",
-   "s_ask": 255.5,
-   "type_id": 238
-  },
-  {
    "best_ask": 49760000.0,
    "gap": 0.4976,
    "name": "",
@@ -113,18 +106,32 @@
    "name": "",
    "s_ask": 28.21,
    "type_id": 23158
+  },
+  {
+   "best_ask": 49000.0,
+   "gap": 0.49,
+   "name": "",
+   "s_ask": 24990.0,
+   "type_id": 22576
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 68640000.0,
-   "gap": 0.0001,
-   "name": "Corpii A-Type Small Energy Neutralizer",
-   "s_bid_reach": 68650000.0,
-   "type_id": 37624
+   "best_bid": 12610000.0,
+   "gap": 0.0008,
+   "name": "Medium Capacitor Control Circuit II",
+   "s_bid_reach": 12620000.0,
+   "type_id": 31378
+  },
+  {
+   "best_bid": 20960000.0,
+   "gap": 0.0005,
+   "name": "Shadow Serpentis Thermal Armor Hardener",
+   "s_bid_reach": 20970000.0,
+   "type_id": 14065
   }
  ],
- "types": 3794,
- "types_also_in_jita": 3794,
- "types_bid_over_jita_reaching": 1
+ "types": 3761,
+ "types_also_in_jita": 3761,
+ "types_bid_over_jita_reaching": 2
 }

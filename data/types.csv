@@ -1291,7 +1291,7 @@ type_id,name,volume,group_id
 22128,Mid-grade Snake Epsilon,1,300
 22229,Ice Harvester II,5,464
 22291,Ballistic Control System II,5,367
-22428,,50000,898
+22428,Redeemer,50000,898
 22430,Sin,,
 22436,Widow,50000,898
 22440,,50000,
@@ -1558,7 +1558,7 @@ type_id,name,volume,group_id
 27405,,0.015,772
 27409,Guristas Inferno Cruise Missile,,
 27413,Caldari Navy Scourge Heavy Assault Missile,0.015,772
-27415,,0.015,772
+27415,Dread Guristas Scourge Heavy Assault Missile,0.015,772
 27419,Caldari Navy Mjolnir Heavy Assault Missile,0.015,772
 27421,,0.015,
 27423,Caldari Navy Inferno Cruise Missile,0.05,386
@@ -1870,6 +1870,7 @@ type_id,name,volume,group_id
 32309,Scorpion Navy Issue,50000,27
 32311,Typhoon Fleet Issue,50000,27
 32414,Domination Target Painter,5,379
+32772,,10,1156
 32780,,50,1156
 32881,Venture Blueprint,0.01,105
 32947,Unit P-343554's Modified Drone Navigation Computer,,
@@ -1904,7 +1905,7 @@ type_id,name,volume,group_id
 33468,Astero,2500,25
 33470,Stratios,10000,26
 33472,Nestor,50000,27
-33474,,50,1246
+33474,Mobile Depot,50,1246
 33475,,100,1250
 33476,Mobile Cynosural Inhibitor,50,1249
 33513,Leopard,500,31
@@ -1956,6 +1957,7 @@ type_id,name,volume,group_id
 33944,Low-grade Harvest Epsilon,1,300
 33948,Low-grade Nomad Beta,1,300
 33949,Low-grade Nomad Delta,1,300
+33950,,1,300
 33951,Low-grade Nomad Gamma,1,300
 33952,Low-grade Nomad Omega,1,300
 33955,Low-grade Amulet Delta,1,300
@@ -2476,7 +2478,7 @@ type_id,name,volume,group_id
 53893,High-grade Savior Delta,,
 53894,High-grade Savior Epsilon,,
 53983,Signal-25 'Needlejack' Filament,0.1,4041
-53984,,0.1,4041
+53984,Signal-5 'Needlejack' Filament,0.1,4041
 54162,Bouquet of Flowers,1,1194
 54394,,1,300
 54398,Mid-grade Hydra Alpha,,
