@@ -150,6 +150,7 @@ type_id,name,volume,group_id
 2629,,0.03,655
 2637,,0.05,656
 2655,,0.03,655
+2679,,0.015,654
 2801,Nova Javelin Torpedo,0.05,
 2811,,0.05,657
 2867,Broadcast Node,50,1041
@@ -397,6 +398,7 @@ type_id,name,volume,group_id
 11452,Mechanical Engineering,0.01,270
 11453,Electronic Engineering,0.01,270
 11529,Molecular Engineering,0.01,270
+11530,,1,334
 11531,Ion Thruster,1,334
 11532,,1,334
 11534,Gravimetric Sensor Cluster,1,334
@@ -2385,6 +2387,7 @@ type_id,name,volume,group_id
 47931,Mystic M,0.01,1989
 47932,,0.01,
 47934,Occult L,0.01,1989
+47935,,0.01,1989
 47975,Crystalline Isogen-10,0.3,1996
 48112,Zero-Point Condensate,0.2,1996
 48113,Agency 'Hardshell' TB9 Dose IV,1,303
