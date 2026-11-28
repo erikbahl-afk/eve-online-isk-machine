@@ -1065,6 +1065,7 @@ type_id,name,volume,group_id
 19151,Pithum A-Type Medium Remote Shield Booster,10,41
 19169,Gistii C-Type Small Shield Booster,5,40
 19171,,5,
+19173,,5,40
 19175,,5,
 19177,Pithi B-Type Small Shield Booster,5,
 19179,Pithi A-Type Small Shield Booster,5,40
@@ -1318,7 +1319,7 @@ type_id,name,volume,group_id
 22895,,5,
 22929,,5,
 22953,'Cartel' Power Diagnostic System I,5,
-22977,,0.0125,85
+22977,Federation Navy Antimatter Charge M,0.0125,85
 22983,,0.0125,85
 22993,Federation Navy Antimatter Charge L,0.025,85
 22995,,0.025,
@@ -1336,7 +1337,7 @@ type_id,name,volume,group_id
 23059,,1000,1652
 23061,Einherji I,1000,1652
 23071,Imperial Navy Multifrequency S,1,86
-23073,,1,
+23073,Imperial Navy Gamma S,1,86
 23079,Imperial Navy Standard S,1,86
 23085,,1,86
 23089,Imperial Navy Multifrequency M,1,86
@@ -1734,7 +1735,7 @@ type_id,name,volume,group_id
 31047,Medium Auxiliary Nano Pump I,10,773
 31053,Medium Auxiliary Nano Pump II,10,773
 31055,Medium Trimark Armor Pump I,10,773
-31057,,5,773
+31057,Small Trimark Armor Pump II,5,773
 31059,Medium Trimark Armor Pump II,10,773
 31067,Capital Nanobot Accelerator I,,
 31071,,10,773
