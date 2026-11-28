@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0395,
- "buy_orders": 5762,
- "buy_orders_reaching_jita": 5700,
+ "ask_ratio_median": 1.0482,
+ "buy_orders": 5744,
+ "buy_orders_reaching_jita": 5681,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6157,
- "sell_orders": 395,
- "share_ask_below_jita": 0.3129,
+ "orders": 6137,
+ "sell_orders": 393,
+ "share_ask_below_jita": 0.3079,
  "structure_id": 1042508032148,
- "t": 1795903250.0640256,
+ "t": 1795909284.352914,
  "top_ask_below_jita": [
   {
    "best_ask": 150000.0,
@@ -66,13 +66,6 @@
    "type_id": 44945
   },
   {
-   "best_ask": 49.2,
-   "gap": 0.5368,
-   "name": "",
-   "s_ask": 22.79,
-   "type_id": 21593
-  },
-  {
    "best_ask": 150000000.0,
    "gap": 0.5333,
    "name": "",
@@ -113,18 +106,39 @@
    "name": "",
    "s_ask": 700000.0,
    "type_id": 46940
+  },
+  {
+   "best_ask": 11580000.0,
+   "gap": 0.4866,
+   "name": "",
+   "s_ask": 5945000.0,
+   "type_id": 47304
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 179700000.0,
-   "gap": 0.0083,
-   "name": "",
-   "s_bid_reach": 181200000.0,
-   "type_id": 20201
+   "best_bid": 16750000.0,
+   "gap": 0.0006,
+   "name": "Ocular Filter - Standard",
+   "s_bid_reach": 16760000.0,
+   "type_id": 10216
+  },
+  {
+   "best_bid": 4432000.0,
+   "gap": 0.0002,
+   "name": "Mega Pulse Laser II",
+   "s_bid_reach": 4433000.0,
+   "type_id": 3057
+  },
+  {
+   "best_bid": 66130000.0,
+   "gap": 0.0002,
+   "name": "Pithum C-Type Medium Shield Booster",
+   "s_bid_reach": 66140000.0,
+   "type_id": 19187
   }
  ],
- "types": 3753,
- "types_also_in_jita": 3753,
- "types_bid_over_jita_reaching": 1
+ "types": 3749,
+ "types_also_in_jita": 3749,
+ "types_bid_over_jita_reaching": 3
 }

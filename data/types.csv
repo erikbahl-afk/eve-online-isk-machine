@@ -639,7 +639,7 @@ type_id,name,volume,group_id
 14074,Shadow Serpentis Multispectrum Energized Membrane,5,326
 14094,Dark Blood Thermal Energized Membrane,,
 14100,Domination Tracking Enhancer,5,
-14104,,5,46
+14104,Shadow Serpentis 100MN Afterburner,5,46
 14106,Domination 10MN Afterburner,5,46
 14108,Shadow Serpentis 10MN Afterburner,5,46
 14112,Shadow Serpentis 1MN Afterburner,5,46
@@ -983,7 +983,7 @@ type_id,name,volume,group_id
 18849,Corpum B-Type Multispectrum Energized Membrane,5,326
 18851,Centum B-Type Multispectrum Energized Membrane,5,326
 18855,,5,326
-18859,Centum B-Type Explosive Energized Membrane,5,
+18859,Centum B-Type Explosive Energized Membrane,5,326
 18861,,5,326
 18863,Centum B-Type Thermal Energized Membrane,5,326
 18865,Corpum A-Type Thermal Energized Membrane,5,326
@@ -999,6 +999,7 @@ type_id,name,volume,group_id
 18891,Centus C-Type Explosive Armor Hardener,5,328
 18897,Corpus C-Type Thermal Armor Hardener,5,
 18899,Centus C-Type Thermal Armor Hardener,5,328
+18901,Corpus B-Type EM Armor Hardener,,
 18905,Corpus B-Type Explosive Armor Hardener,5,328
 18909,Corpus B-Type Kinetic Armor Hardener,,
 18913,Corpus B-Type Thermal Armor Hardener,5,328
@@ -1398,6 +1399,7 @@ type_id,name,volume,group_id
 24539,Mjolnir Precision Cruise Missile,0.05,656
 24560,,2000,873
 24632,Zainou 'Deadeye' Guided Missile Precision GP-803,1,746
+24638,,1,746
 24640,Zainou 'Deadeye' Guided Missile Precision GP-805,,
 24644,Capital Tractor Beam I,,
 24663,Zor's Custom Navigation Hyper-Link,1,747
@@ -2816,6 +2818,7 @@ type_id,name,volume,group_id
 85929,,0.01,1950
 85930,Archon Arkombine Arisen SKIN,0.01,1950
 85931,Chimera Arkombine Arisen SKIN,0.01,1950
+85932,,0.01,1950
 86260,Breacher Pod Launcher Operation,0.01,256
 86261,Breacher Pod Clone Efficacity,0.01,256
 86262,,0.01,
