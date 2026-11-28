@@ -558,3 +558,21 @@
 - Grades: all topics changed something except Tue (marginal). No reassignment. Usage flat (avg 22/day vs 22 baseline).
 - Asked the user: shift main's capital from station to imports before imports_only reports (~12-10)?
 - Next: Sat check the Mon bids got cancelled and whether a courier ships with the freed cash.
+
+## 2026-11-28 · risk and concentration (Saturday)
+- Exit value (best bid ÷ cost, Amarr/Jita books 23:38Z): stock 3.67B at cost, 1.34B at bids. 10 holdings under 50% = 2.39B,
+  all from the 10-31 Amarr courier except Antikythera. No bids at all: Typhoon SKIN 418M, Golem SKIN 389M, Void XL; then
+  Boots 0.01, M-Set 0.07, Crystal Epsilon 0.13 (exit list), Valdimar 0.28, Antikythera 0.41, Dread Guristas 0.44. Liq/NW 54% (50% a week ago).
+- Concentration: top 5 = 35.5% of NW. Only Typhoon is over 8% (8.17%, bought before the SKIN exclusion). 94% of stock is
+  Amarr imports. Stress: top 3 −30% = 6.9% of NW. Age: 3.57B of stock > 7 d, 2.75B > 14 d (the 10-31 courier lot).
+- Step-down is working: ledger shows −10% per Amarr visit on the lot (Typhoon ask 816M → 535M, 1.28× cost; M-Set 700M → 459M).
+  It reaches the floor in ~2–3 more visits. Then those orders stop being repriced and alert again, which is the useful signal.
+- Falling prices: State Defense Booster III (Jita stock, 26.2M) fell −46% (bid −81%) in 6 d. It got past the trend filter as a
+  station bid placed before the fall. Exit-listed (fast). Antikythera (exit fast for 6 d): our ask 0.23× sits below the best bid
+  0.41×, so switched to `dump`.
+- Alerts (33): the 24 stale-sell alerts are false alarms while the step-down acts, because `stale_handled_days` 3 < the 4–6 d gap
+  between Amarr visits. Changed to 7. Liquidation 54% / Typhoon 8.2%: legacy, accepted, no push (lines are 50% / 15%).
+  Hezorime III 196 u (152k) and idle Jita bids are dust. Mon's 1-unit bids (0.84B): behind a rival, cancelled at tonight's 03:48Z login (buy_stale_days 4).
+- No new probe: slots 6/6 (stale_step_20 is already the risk probe). Process note: I ran `trader.run --help` by mistake, and it does a
+  full run with no argument parsing. Its local state edits were left uncommitted and the bot owns state.
+- Next: Sun confirm Mon bids cancelled + 98425/34575 sold; next Sat track liq/NW and lot step-down progress.

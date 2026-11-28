@@ -8,7 +8,12 @@
   },
   {
    "type_id": 34575,
-   "reason": "Jita sell 13 d untouched (8 units, cost 6.8M): best ask 0.54x cost, best bid 0.15x, below the stale floor so the step-down can't act. Take the ~3M loss, free the slot",
+   "reason": "Jita sell 13 d untouched (8 units, cost 6.8M): best ask 0.54x cost, best bid 0.15x, below the stale floor so the step-down can't act. Take the ~3M loss, free the slot. 11-28: mode fast->dump: our ask 0.23x cost sits below the best bid 0.41x (bid +148% in 6 d), so dumping pays more",
+   "mode": "dump"
+  },
+  {
+   "type_id": 98425,
+   "reason": "11-28 risk: Jita stock 1 unit, cost 26.2M; trade price -46% and best bid -81% in 6 d (bid 0.19x, ask 0.90x cost), 1.8 units/day. Sell at ask-1 tick, take ~3M loss before it falls further",
    "mode": "fast"
   }
  ]
