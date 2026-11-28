@@ -77,7 +77,7 @@ type_id,name,volume,group_id
 1978,Tracking Computer II,5,213
 1987,Signal Amplifier II,,
 1999,Tracking Enhancer II,,
-2006,,10000,26
+2006,Omen,10000,26
 2024,,10,76
 2032,Cap Recharger II,5,43
 2050,Gistum C-Type Multispectrum Shield Hardener,5,77
@@ -1096,7 +1096,7 @@ type_id,name,volume,group_id
 19219,,5,295
 19223,Pithum B-Type EM Shield Amplifier,5,295
 19227,Pithum A-Type Thermal Shield Amplifier,5,295
-19229,,5,295
+19229,Pithum A-Type Kinetic Shield Amplifier,5,295
 19231,Pithum A-Type EM Shield Amplifier,5,295
 19245,Gistum C-Type EM Shield Amplifier,5,295
 19247,Gistum B-Type EM Shield Amplifier,5,295
@@ -2327,6 +2327,7 @@ type_id,name,volume,group_id
 47701,Gravid Stasis Webifier Mutaplasmid,1,1964
 47730,,1,1964
 47734,Unstable Warp Disruptor Mutaplasmid,1,1964
+47737,,1,1964
 47738,Unstable 5MN Microwarpdrive Mutaplasmid,1,1964
 47741,,1,1964
 47743,Unstable 500MN Microwarpdrive Mutaplasmid,1,1964
@@ -3087,7 +3088,7 @@ type_id,name,volume,group_id
 98484,,0.01,1950
 98650,Oracle Navy Issue Mandate of Faith SKIN,0.01,1950
 98651,,0.01,1950
-98652,,0.01,1950
+98652,Talos Navy Issue Presidential Agent SKIN,0.01,1950
 98653,Tornado Fleet Issue Stark Strategist SKIN,0.01,1950
 98657,Ibis Copper Lightning SKIN,,
 98845,Imperial Navy Stasis Webifier,5,65

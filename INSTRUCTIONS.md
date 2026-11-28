@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sat 28 Nov 13:23 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Sat 28 Nov 14:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 38 · **Est. time:** 24 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -23,12 +23,12 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 1 | ☐ 'Cartel' Power Diagnostic System I | 67,940,000 | **67,730,000** | 30,280,000 | 67,740,000 |
-| 2 | ☐ Caesium | 6,635 | **6,604** | 5,951 | 6,605 |
-| 3 | ☐ Caldari Drone Specialization | 2,110,000 | **5,998,000** | 1,099,000 | 5,999,000 |
-| 4 | ☐ Dread Guristas Rocket Launcher | 80,240,000 | **72,210,000** | 47,280,000 | 99,010,000 |
-| 5 | ☐ Men's 'Precision' Boots | 65,600,000 | **59,040,000** | 49,760,000 | 100,000,000 |
-| 6 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,799,000** | 3,685,000 | 5,800,000 |
-| 7 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I | 458,900,000 | **413,000,000** | 335,200,000 | 715,000,000 |
+| 2 | ☐ Caldari Drone Specialization | 2,110,000 | **5,998,000** | 1,099,000 | 5,999,000 |
+| 3 | ☐ Dread Guristas Rocket Launcher | 80,240,000 | **72,210,000** | 47,280,000 | 99,010,000 |
+| 4 | ☐ Men's 'Precision' Boots | 65,600,000 | **59,040,000** | 49,760,000 | 100,000,000 |
+| 5 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,799,000** | 3,685,000 | 5,800,000 |
+| 6 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I | 458,900,000 | **413,000,000** | 335,200,000 | 715,000,000 |
+| 7 | ☐ Standup Moon Drill I | 138,600,000 | **135,100,000** | 126,400,000 | 135,200,000 |
 | 8 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 535,200,000 | **481,600,000** | 420,200,000 | - |
 
 ### Block 2 · should do · about 2 min
@@ -39,9 +39,9 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 9 | ☐ Improved 'Guise' Cloaking Device II | 49,960,000 | **49,240,000** | 30,830,000 | 49,250,000 |
-| 10 | ☐ Limited Expanded 'Archiver' Cargo | 49,530,000 | **49,360,000** | 25,080,000 | 49,370,000 |
-| 11 | ☐ Standup Moon Drill I | 138,600,000 | **135,100,000** | 126,400,000 | 135,200,000 |
+| 9 | ☐ Caesium | 6,635 | **5,971** | 5,951 | 6,800 |
+| 10 | ☐ Improved 'Guise' Cloaking Device II | 49,960,000 | **49,240,000** | 30,830,000 | 49,250,000 |
+| 11 | ☐ Limited Expanded 'Archiver' Cargo | 49,530,000 | **49,360,000** | 25,080,000 | 49,370,000 |
 | 12 | ☐ Void XL | 4,177 | **4,174** | 3,174 | 4,175 |
 
 #### List new stock
@@ -67,7 +67,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 16 | ☐ Strontium Clathrates | 3 | **5,833** | 5,104 | 5,834 |
+| 16 | ☐ Strontium Clathrates | 3 | **5,104** | 5,104 | 5,105 |
 
 ## 17. ☐ Jump clone to Jita IV - Moon 4 - Caldari Navy Assembly Plant
 _Clone Bay → Jump Clone → Jita IV - Moon 4 - Caldari Navy Assembly Plant. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
@@ -96,7 +96,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 20 | ☐ Low-grade Nomad Delta | 122,300,000 | **121,700,000** | 137,800,000 | 121,600,000 |
-| 21 | ☐ State Security Token | 12,210,000 | **16,230,000** | 18,220,000 | 16,220,000 |
+| 21 | ☐ State Security Token | 12,210,000 | **16,280,000** | 18,220,000 | 16,270,000 |
 
 #### Cancel buy orders
 _My Orders → Buying. Right-click → Cancel Order._
@@ -112,9 +112,9 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 25 | ☐ Aberrant Kangite | 75,111 | **221.60** | 372.90 | 221.50 |
+| 25 | ☐ Aberrant Kangite | 74,760 | **221.60** | 372.90 | 221.50 |
 | 26 | ☐ Capital Ancillary Remote Shield Booster | 1 | **21,200,000** | 43,130,000 | 21,190,000 |
-| 27 | ☐ Cartesian Temporal Coordinator | 523 | **159,500** | 171,800 | 159,400 |
+| 27 | ☐ Cartesian Temporal Coordinator | 525 | **158,600** | 171,800 | 158,500 |
 
 ### Block 2 · should do · about 5 min
 
@@ -130,7 +130,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 29 | ☐ Scorch Bomb | 6 | **1,581,000** | 1,214,000 | 1,582,000 |
+| 29 | ☐ Scorch Bomb | 6 | **1,582,000** | 1,214,000 | 1,583,000 |
 | 30 | ☐ State Defense Booster III | 1 | **27,270,000** | 27,270,000 | 23,490,000 |
 
 #### Fix outbid buy orders
@@ -153,7 +153,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 34 | ☐ Republic Mobility Booster III | 1 | **36,050,000** | 60,210,000 | 36,040,000 |
+| 34 | ☐ Republic Mobility Booster III | 1 | **36,070,000** | 60,210,000 | 36,060,000 |
 | 35 | ☐ Standup Manufacturing Plant I | 1 | **161,200,000** | 164,900,000 | 161,100,000 |
 
 ### Block 3 · if there's time · about 2 min
@@ -168,4 +168,4 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 | 38 | ☐ Compressed Mercoxit II-Grade | 41 | **22,120** | 20,730 | 22,130 |
 
 ---
-Wallet 449.74M · escrow 1.00B · stock 3.67B · in transit 0.00 · net worth 5.12B (liquidation 2.75B)
+Wallet 450.73M · escrow 1.00B · stock 3.67B · in transit 0.00 · net worth 5.12B (liquidation 2.75B)
