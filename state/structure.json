@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0386,
- "buy_orders": 5804,
- "buy_orders_reaching_jita": 5744,
+ "ask_ratio_median": 1.0409,
+ "buy_orders": 5778,
+ "buy_orders_reaching_jita": 5718,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6204,
- "sell_orders": 400,
- "share_ask_below_jita": 0.2982,
+ "orders": 6177,
+ "sell_orders": 399,
+ "share_ask_below_jita": 0.3038,
  "structure_id": 1042508032148,
- "t": 1795971433.7747397,
+ "t": 1795975260.9423811,
  "top_ask_below_jita": [
   {
    "best_ask": 150000.0,
@@ -59,32 +59,25 @@
    "type_id": 47809
   },
   {
+   "best_ask": 498.8,
+   "gap": 0.6261,
+   "name": "",
+   "s_ask": 186.5,
+   "type_id": 90484
+  },
+  {
+   "best_ask": 58900.0,
+   "gap": 0.6008,
+   "name": "",
+   "s_ask": 23510.0,
+   "type_id": 21080
+  },
+  {
    "best_ask": 90000000.0,
    "gap": 0.5556,
    "name": "",
    "s_ask": 40000000.0,
    "type_id": 44945
-  },
-  {
-   "best_ask": 150000000.0,
-   "gap": 0.5333,
-   "name": "",
-   "s_ask": 70000000.0,
-   "type_id": 44922
-  },
-  {
-   "best_ask": 5199000.0,
-   "gap": 0.5191,
-   "name": "",
-   "s_ask": 2500000.0,
-   "type_id": 46906
-  },
-  {
-   "best_ask": 18620000.0,
-   "gap": 0.5166,
-   "name": "",
-   "s_ask": 9000000.0,
-   "type_id": 45922
   },
   {
    "best_ask": 49760000.0,
@@ -113,18 +106,25 @@
    "name": "",
    "s_ask": 700000.0,
    "type_id": 46940
+  },
+  {
+   "best_ask": 11580000.0,
+   "gap": 0.4866,
+   "name": "",
+   "s_ask": 5945000.0,
+   "type_id": 47304
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 1962000.0,
-   "gap": 0.0005,
-   "name": "Medium EM Shield Reinforcer II",
-   "s_bid_reach": 1963000.0,
-   "type_id": 31724
+   "best_bid": 2358000.0,
+   "gap": 0.0004,
+   "name": "Small Tractor Beam II",
+   "s_bid_reach": 2359000.0,
+   "type_id": 4250
   }
  ],
- "types": 3786,
- "types_also_in_jita": 3786,
+ "types": 3774,
+ "types_also_in_jita": 3774,
  "types_bid_over_jita_reaching": 1
 }
