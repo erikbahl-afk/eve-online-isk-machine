@@ -81,7 +81,7 @@
   "key": "idle_buy:65",
   "severity": "info",
   "since": 1795802434.0793839,
-  "text": "Buy order for Low-grade Nomad Gamma in jita hasn't filled at all in 6 days (92.46M tied up)."
+  "text": "Buy order for Low-grade Nomad Gamma in jita hasn't filled at all in 7 days (92.46M tied up)."
  },
  {
   "key": "idle_buy:68",
@@ -94,6 +94,18 @@
   "severity": "info",
   "since": 1795852198.7536807,
   "text": "Buy order for Compressed Ytirium IV-Grade in jita hasn't filled at all in 6 days (1.50k tied up)."
+ },
+ {
+  "key": "idle_buy:72",
+  "severity": "info",
+  "since": 1795932032.9447649,
+  "text": "Buy order for Low-grade Nomad Delta in jita hasn't filled at all in 5 days (122.30M tied up)."
+ },
+ {
+  "key": "idle_buy:76",
+  "severity": "info",
+  "since": 1795932032.9447649,
+  "text": "Buy order for Neurotoxin Control in jita hasn't filled at all in 5 days (8.90M tied up)."
  },
  {
   "key": "stale_sell:11",
@@ -117,7 +129,7 @@
   "key": "stale_sell:15",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Low-grade Crystal Epsilon in amarr still has 2 left after 23 days (repriced 6 d ago: step-down working)."
+  "text": "Sell order for Low-grade Crystal Epsilon in amarr still has 2 left after 23 days (repriced 7 d ago: step-down working)."
  },
  {
   "key": "stale_sell:16",
@@ -189,12 +201,12 @@
   "key": "stale_sell:55",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Polarized Light Neutron Blaster in amarr still has 7 left after 12 days (repriced 6 d ago: step-down working)."
+  "text": "Sell order for Polarized Light Neutron Blaster in amarr still has 7 left after 12 days (repriced 7 d ago: step-down working)."
  },
  {
   "key": "stale_sell:9",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Black Market 'Valdimar' Drone Navigation DN-701 in amarr still has 3 left after 23 days (repriced 6 d ago: step-down working)."
+  "text": "Sell order for Black Market 'Valdimar' Drone Navigation DN-701 in amarr still has 3 left after 23 days (repriced 7 d ago: step-down working)."
  }
 ]

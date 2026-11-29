@@ -494,7 +494,7 @@ type_id,name,volume,group_id
 12304,Angel Copper Tag,0.1,370
 12356,350mm Railgun II,20,74
 12484,Amarr Drone Specialization,0.01,
-12486,Gallente Drone Specialization,0.01,
+12486,Gallente Drone Specialization,0.01,273
 12487,Caldari Drone Specialization,0.01,273
 12528,,0.1,370
 12529,,0.1,370
@@ -3112,4 +3112,5 @@ type_id,name,volume,group_id
 98652,Talos Navy Issue Presidential Agent SKIN,0.01,1950
 98653,Tornado Fleet Issue Stark Strategist SKIN,0.01,1950
 98657,Ibis Copper Lightning SKIN,,
+98659,,0.01,1950
 98845,Imperial Navy Stasis Webifier,5,65

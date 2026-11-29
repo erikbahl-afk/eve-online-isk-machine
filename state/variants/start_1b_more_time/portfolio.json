@@ -4,7 +4,14 @@
  "import_hub": "amarr",
  "in_transit": [],
  "inventory": {
-  "amarr": {},
+  "amarr": {
+   "97548": {
+    "cost": 60350.0,
+    "qty": 158,
+    "since": 1795931973.0,
+    "tag": "station"
+   }
+  },
   "jita": {
    "36910": {
     "cost": 14530000.0,
@@ -39,7 +46,7 @@
   }
  },
  "last_jump": 1795901029.7249444,
- "last_t": 1795924838.9653518,
+ "last_t": 1795932032.9447649,
  "location": "amarr",
  "next_oid": 155,
  "orders": [
@@ -465,18 +472,6 @@
   },
   {
    "created": 1795752034.8099294,
-   "hub": "amarr",
-   "oid": 124,
-   "price": 60350.0,
-   "qty": 158,
-   "remain": 158,
-   "side": "buy",
-   "tag": "station",
-   "type_id": 97548,
-   "updated": 1795924838.9653518
-  },
-  {
-   "created": 1795752034.8099294,
    "hub": "jita",
    "oid": 125,
    "price": 31250000.0,
@@ -778,7 +773,7 @@
  ],
  "per_strategy": {
   "station": {
-   "buys": 841880179.8400002,
+   "buys": 851415479.8400002,
    "fees": 61491130.60830002,
    "realized": 27857385.222812474,
    "sales": 391000626.92999995
@@ -866,8 +861,8 @@
    "sold_units": 0
   },
   "amarr:97548": {
-   "bought_isk": 0.0,
-   "bought_units": 0,
+   "bought_isk": 9535300.0,
+   "bought_units": 158,
    "fees": 200189.15999999997,
    "realized": -200189.15999999997,
    "sold_net": 0.0,
@@ -1508,7 +1503,7 @@
  },
  "pnl": {
   "broker": 47692702.6851,
-  "buys": 841880179.8400002,
+  "buys": 851415479.8400002,
   "courier": 0.0,
   "realized": 27857385.222812474,
   "relist": 13798427.923199996,
