@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0376,
- "buy_orders": 5822,
- "buy_orders_reaching_jita": 5762,
+ "ask_ratio_median": 1.0386,
+ "buy_orders": 5804,
+ "buy_orders_reaching_jita": 5744,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6221,
- "sell_orders": 399,
- "share_ask_below_jita": 0.307,
+ "orders": 6204,
+ "sell_orders": 400,
+ "share_ask_below_jita": 0.2982,
  "structure_id": 1042508032148,
- "t": 1795968068.6273873,
+ "t": 1795971433.7747397,
  "top_ask_below_jita": [
   {
    "best_ask": 150000.0,
@@ -73,8 +73,8 @@
    "type_id": 44922
   },
   {
-   "best_ask": 5200000.0,
-   "gap": 0.5192,
+   "best_ask": 5199000.0,
+   "gap": 0.5191,
    "name": "",
    "s_ask": 2500000.0,
    "type_id": 46906
@@ -117,14 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 32000000.0,
-   "gap": 0.0031,
-   "name": "Veles Light Entropic Disintegrator",
-   "s_bid_reach": 32100000.0,
-   "type_id": 47915
+   "best_bid": 1962000.0,
+   "gap": 0.0005,
+   "name": "Medium EM Shield Reinforcer II",
+   "s_bid_reach": 1963000.0,
+   "type_id": 31724
   }
  ],
- "types": 3796,
- "types_also_in_jita": 3796,
+ "types": 3786,
+ "types_also_in_jita": 3786,
  "types_bid_over_jita_reaching": 1
 }

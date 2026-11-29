@@ -1338,6 +1338,7 @@ type_id,name,volume,group_id
 22875,,5,
 22895,,5,
 22929,,5,
+22933,'Investor' Tracking Disruptor I,5,291
 22953,'Cartel' Power Diagnostic System I,5,
 22977,Federation Navy Antimatter Charge M,0.0125,85
 22983,,0.0125,85
@@ -1388,7 +1389,7 @@ type_id,name,volume,group_id
 23797,,10,62
 23803,'Censer' Medium Cap Battery,10,
 23805,'Thurifer' Large Cap Battery,15,61
-23817,Medium 'Ditch' Energy Neutralizer,,
+23817,Medium 'Ditch' Energy Neutralizer,5,71
 23819,,5,71
 23868,'Warhammer' Large EMP Smartbomb,50,72
 23894,'Page' Capacitor Flux Coil I,5,768
@@ -2498,7 +2499,7 @@ type_id,name,volume,group_id
 53706,Mid-grade Nirvana Delta,1,
 53707,Mid-grade Nirvana Epsilon,,
 53708,Mid-grade Nirvana Gamma,1,300
-53709,Mid-grade Nirvana Omega,1,
+53709,Mid-grade Nirvana Omega,1,300
 53710,High-grade Nirvana Alpha,1,300
 53711,High-grade Nirvana Beta,1,
 53712,High-grade Nirvana Delta,1,300
@@ -2839,6 +2840,7 @@ type_id,name,volume,group_id
 85641,Glorified Unstable Warp Disruptor Mutaplasmid,1,1964
 85642,,1,1964
 85645,Glorified Unstable Warp Scrambler Mutaplasmid,1,1964
+85654,,1,1964
 85656,Glorified Unstable Entropic Radiation Sink Mutaplasmid,1,1964
 85662,Glorified Unstable Gyrostabilizer Mutaplasmid,1,1964
 85664,Glorified Unstable Heat Sink Mutaplasmid,1,1964
@@ -2963,6 +2965,7 @@ type_id,name,volume,group_id
 93350,Guerilla Republic - Unlimited,,
 93466,Imperial Benediction - Unlimited,,
 93470,,0.1,4726
+93655,Armageddon Navy Issue Penumbral Shadows SKIN,,
 93663,Drake Navy Issue Penumbral Shadows SKIN,0.01,1950
 93691,,0.01,1950
 93745,Tempest Fleet Issue Capsuleer Day XXIII SKIN,0.01,

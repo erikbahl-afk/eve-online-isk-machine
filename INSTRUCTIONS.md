@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sun 29 Nov 08:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Sun 29 Nov 08:56 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 35 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -24,7 +24,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 1 | ☐ Compressed Glistening Zeolites | 2,886 | **2,719** | 2,629 | 2,720 |
 | 2 | ☐ Scorch Bomb | 1,580,000 | **1,580,000** | 1,214,000 | 1,581,000 |
-| 3 | ☐ State Security Token | 28,630,000 | **21,990,000** | 12,700,000 | 22,000,000 |
+| 3 | ☐ State Security Token | 28,630,000 | **25,790,000** | 12,700,000 | 25,800,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -32,14 +32,14 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 4 | ☐ Cartesian Temporal Coordinator | 156 | **208,600** | 165,400 | 208,700 |
-| 5 | ☐ State Security Token | 1 | **21,990,000** | 17,190,000 | 22,000,000 |
+| 5 | ☐ State Security Token | 1 | **25,790,000** | 17,190,000 | 25,800,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 6 | ☐ Cartesian Temporal Coordinator | 159,000 | **161,200** | 175,100 | 161,100 |
+| 6 | ☐ Cartesian Temporal Coordinator | 159,000 | **161,500** | 175,100 | 161,400 |
 | 7 | ☐ Low-grade Nomad Delta | 122,300,000 | **122,100,000** | 138,300,000 | 122,000,000 |
 | 8 | ☐ Low-grade Virtue Epsilon | 211,300,000 | **211,300,000** | 238,500,000 | 211,200,000 |
 
@@ -55,9 +55,9 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 10 | ☐ Republic Silence Token | 6 | **11,150,000** | 12,350,000 | 11,140,000 |
-| 11 | ☐ Standup Point Defense Battery II | 1 | **310,600,000** | 331,000,000 | 310,500,000 |
-| 12 | ☐ State Security Token | 5 | **16,510,000** | 19,120,000 | 16,500,000 |
+| 10 | ☐ Compressed Polycrase X-Grade | 133,761 | **260.20** | 336.30 | 260.10 |
+| 11 | ☐ Republic Silence Token | 6 | **11,170,000** | 12,610,000 | 11,160,000 |
+| 12 | ☐ State Security Token | 5 | **16,650,000** | 19,270,000 | 16,640,000 |
 
 ### Block 2 · should do · about 6 min
 _Short on time? Skip to the jump (step 24): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -67,12 +67,12 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 13 | ☐ Corpus B-Type Explosive Armor Hardener | 1 | **79,990,000** | 90,270,000 | 79,980,000 |
-| 14 | ☐ Eifyr and Co. 'Gunslinger' Large Projectile Turret LP-1003 | 4 | **15,320,000** | 16,160,000 | 15,310,000 |
-| 15 | ☐ Federal Equilibrium Token | 3 | **11,020,000** | 13,120,000 | 11,010,000 |
-| 16 | ☐ Imperial Mobility Booster III | 1 | **41,390,000** | 60,080,000 | 41,380,000 |
-| 17 | ☐ Low-grade Harvest Epsilon | 1 | **224,100,000** | 246,500,000 | 224,000,000 |
-| 18 | ☐ State Strategic Intel | 239 | **75,230** | 100,600 | 75,220 |
+| 13 | ☐ Capital Asteroid Ore Compressor I | 1 | **17,900,000** | 25,540,000 | 17,890,000 |
+| 14 | ☐ Corpus B-Type Explosive Armor Hardener | 1 | **79,990,000** | 90,270,000 | 79,980,000 |
+| 15 | ☐ Imperial Mobility Booster III | 1 | **41,390,000** | 60,070,000 | 41,380,000 |
+| 16 | ☐ Low-grade Harvest Epsilon | 1 | **224,200,000** | 249,000,000 | 224,100,000 |
+| 17 | ☐ Standup Point Defense Battery II | 1 | **310,600,000** | 331,000,000 | 310,500,000 |
+| 18 | ☐ State Strategic Intel | 243 | **75,230** | 98,310 | 75,220 |
 
 ### Block 3 · if there's time · about 3 min
 _Short on time? Skip to the jump (step 24): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -82,7 +82,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 19 | ☐ State Defense Booster III | 23,440,000 | **19,490,000** | 0.01 | 19,500,000 |
+| 19 | ☐ State Defense Booster III | 23,440,000 | **17,990,000** | 0.01 | 18,000,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -98,7 +98,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 23 | ☐ Republic Mobility Booster III | 36,140,000 | **37,210,000** | 64,920,000 | 37,200,000 |
+| 23 | ☐ Republic Mobility Booster III | 36,140,000 | **37,210,000** | 65,280,000 | 37,200,000 |
 
 ## 24. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
@@ -137,7 +137,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 34 | ☐ Mobile Large Warp Disruptor I | 21,960,000 | **21,950,000** | 17,920,000 | 21,960,000 |
+| 34 | ☐ Mobile Large Warp Disruptor I | 21,960,000 | **21,940,000** | 17,920,000 | 21,950,000 |
 | 35 | ☐ Shrapnel Bomb | 1,349,000 | **1,348,000** | 1,265,000 | 1,349,000 |
 
 ---
