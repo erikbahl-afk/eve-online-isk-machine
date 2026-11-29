@@ -576,3 +576,21 @@
 - No new probe: slots 6/6 (stale_step_20 is already the risk probe). Process note: I ran `trader.run --help` by mistake, and it does a
   full run with no argument parsing. Its local state edits were left uncommitted and the bot owns state.
 - Next: Sun confirm Mon bids cancelled + 98425/34575 sold; next Sat track liq/NW and lot step-down progress.
+
+## 2026-11-29 · is the fill model realistic? (Sunday)
+- Calibration (6 full days 11-22..28, 11-25 outage skipped): Jita median **0.796** (0.662 last Sun), Amarr 0.712 (0.757); Jita max
+  1.26 (one item), Amarr max 0.97. Per-day Jita: 0.59–0.65 up to 11-18, 0.74–0.86 from 11-19 = the Perimeter reaching-bid merge
+  (11-18). Expected and not an overcount (region history includes Perimeter). Paper Jita fills are now ~20% more generous vs
+  official than when alpha 0.6 was set; kept alpha/gone_weight, watch Jita ratio stays < 0.9.
+- Own fills since 11-22, all portfolios (280; 205 checkable before today, ±1 d vs region history): ISK-weighted 90% in range,
+  8.6% conservative, 1.1% optimistic (last Sun 88/11/1). Today's 1.7B of fills look 12% optimistic only because 11-29 history
+  isn't out yet (e.g. 30024 bid 159k: daily low reached it on 15/20 days). Median fill 1.0% of day volume.
+- Time on top since 11-22 (28.3k checks): predicted 0.13 vs observed 0.46; observed plateaus at 0.41–0.45 after 24 h while the
+  plain model decays to 0.04–0.10. Floor fit now 0.37 (bias 0) / 0.4 (MSE): supports adopting top_floor ~0.3–0.35 at Tue's
+  fill_floor decision. No time-of-day effect (0.42–0.49 per 6 h block). Snapshot gaps median 1.7 h, p90 2.0 h: spacing fine.
+- Alerts: 9 medium stale sells are orders the step-down skipped. Gap: `new > floor` check froze orders whose 10% cut would cross
+  the floor (Valdimar 134.8M vs floor ~130M, 24 d). Changed: step goes to the floor instead (test added, 42 pass). 18/49/55 are
+  partial fills waiting for the 10-day idle rule; 28/53 (station/import, never repriced) and 14 (Golem SKIN) need a look Mon.
+  Liquidation 55% / Typhoon 8.2%: legacy, accepted (push lines 50%/15%). Idle Jita bids: dust or on-top no-sellers. Thresholds kept.
+- Sat's check: Mon 1-unit bids cancelled (41525, 85656, 57119, 52236, 98440). 98425 listed (exit fast), not sold yet.
+- Next: Mon look at why oid 14/28/53 never stepped; Tue adopt top_floor in main if beat-rate fit agrees.

@@ -426,6 +426,30 @@ def test_only_seller_stale_order_gets_step_down_not_a_noop_refresh():
     assert mod and mod[0]["target"] == 720.0 and mod[0].get("step")
 
 
+def test_stale_step_down_stops_at_floor_instead_of_freezing():
+    from trader.sim import floor_price
+    from trader.strategy import Planner
+    pl = Planner.__new__(Planner)
+    pl.cfg = {**CFG, "strategy": {**CFG["strategy"], "stale_step": 0.1, "stale_days": 10}}
+    pl.t, pl.specs, pl.exits, pl.fees, pl.home, pl.s = 12 * 86400, {}, {}, Fees(CFG), "jita", pl.cfg["strategy"]
+    pl.station = {}
+    fl = floor_price(pl.fees, pl.cfg, 400.0, 0, pl.t)
+    price = round(fl * 1.04, 2)                   # 0.9x would be under the floor
+    pl.pf = {"orders": [{"oid": 1, "hub": "amarr", "side": "sell", "type_id": 7, "price": price, "qty": 1, "remain": 1,
+                         "since": 0, "updated": 0, "unit_cost": 400.0}], "inventory": {}, "in_transit": []}
+    pl.best = lambda hub, ty, col: float("nan")
+    pl.lam = lambda hub, ty, side: 1.0
+    pl.step = lambda kind, hub, value, **kw: {"kind": kind, **kw}
+    out = pl.maintenance("amarr")
+    steps = [s for tier in (out if isinstance(out, tuple) else (out,)) for s in tier if isinstance(s, dict)]
+    mod = [s for s in steps if s.get("oid") == 1]
+    assert mod and mod[0]["target"] == fl and mod[0].get("step")
+    pl.pf["orders"][0]["price"] = fl              # already at the floor: no further step
+    out = pl.maintenance("amarr")
+    steps = [s for tier in (out if isinstance(out, tuple) else (out,)) for s in tier if isinstance(s, dict)]
+    assert not [s for s in steps if s.get("oid") == 1 and s.get("step")]
+
+
 def test_surv_floor_and_scale():
     import numpy as np
     from trader.sim import surv, surv_avg

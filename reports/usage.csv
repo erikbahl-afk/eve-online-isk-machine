@@ -23,3 +23,4 @@ date,topic,tool_calls,notes
 2026-11-26,experiments,24,exports+rotation killed; imports cash-gated (0.45B free vs 0.9B contract); imports_only (bold) + stale_step_20 started; station_enabled knob
 2026-11-27,weekly review,24,memo; buy_stale_days 5->4 (0.6B of Mon Jita bids never on top; would miss Sat login by minutes); station vs import question to user
 2026-11-28,risk,27,liq 54% (2.39B under 50% exit, legacy 10-31 lot); stale_handled_days 3->7; 98425 exit fast; Antikythera dump; accidental trader.run
+2026-11-29,fill model,25,Jita calib 0.80 (Perimeter merge 11-19); fills 90% in range; ToT obs 0.46 vs pred 0.13 (floor ~0.37); step-down now goes to floor

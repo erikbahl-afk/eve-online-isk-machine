@@ -302,7 +302,10 @@ class Planner:
                 sp = self.specs.get((hub, o["type_id"]), {})
                 fl = floor_price(self.fees, self.cfg, o["unit_cost"], o.get("since"), t, sp.get("min_sell", 0.0))
                 new = valid_down(o["price"] * (1 - self.cfg["strategy"].get("stale_step", 0.0)))
-                if new > fl and new < o["price"]:
+                # a full step would cross the floor: go to the floor instead of freezing just above it (11-29:
+                # Valdimar sat 4% over its floor for 24 days because 0.9x was below it)
+                new = max(new, fl)
+                if new < o["price"]:
                     tier1.append(self.step("modify_sell", hub, o["remain"] * o["price"], oid=o["oid"],
                                            type_id=o["type_id"], floor=fl, ref=ba, mine=o["price"], target=new, step=True))
         for key, it in self.pf["inventory"].get(hub, {}).items():
