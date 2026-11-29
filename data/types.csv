@@ -170,6 +170,7 @@ type_id,name,volume,group_id
 2905,250mm Light Artillery Cannon II,5,55
 2913,425mm AutoCannon II,10,55
 2929,800mm Repeating Cannon II,20,55
+2937,,10,55
 2945,Dual 425mm AutoCannon II,20,55
 2953,,20,
 2961,1400mm Howitzer Artillery II,20,55
@@ -338,7 +339,7 @@ type_id,name,volume,group_id
 9838,Superconductors,0.75,1034
 9840,,0.75,1034
 9842,,0.75,1034
-9846,,3,1040
+9846,Planetary Vehicles,3,1040
 9899,,1,745
 9941,Memory Augmentation - Basic,1,745
 9942,,1,745
@@ -495,7 +496,7 @@ type_id,name,volume,group_id
 12263,Heavy Energy Nosferatu II,5,68
 12267,Medium Energy Neutralizer II,5,71
 12269,Heavy Energy Neutralizer I,,
-12271,,5,
+12271,Heavy Energy Neutralizer II,5,71
 12304,Angel Copper Tag,0.1,370
 12356,350mm Railgun II,20,74
 12484,Amarr Drone Specialization,0.01,
@@ -588,7 +589,7 @@ type_id,name,volume,group_id
 13868,Shadow Serpentis 200mm Railgun,,
 13872,Shadow Serpentis 250mm Railgun,,
 13879,Dread Guristas 425mm Railgun,,
-13888,,5,74
+13888,Shadow Serpentis Light Neutron Blaster,5,74
 13891,Shadow Serpentis Neutron Blaster Cannon,20,74
 13919,Domination Rapid Light Missile Launcher,10,511
 13920,Dread Guristas Rapid Light Missile Launcher,10,511
@@ -653,6 +654,7 @@ type_id,name,volume,group_id
 14104,Shadow Serpentis 100MN Afterburner,5,46
 14106,Domination 10MN Afterburner,5,46
 14108,Shadow Serpentis 10MN Afterburner,5,46
+14110,,5,46
 14112,Shadow Serpentis 1MN Afterburner,5,46
 14114,,10,46
 14116,,10,46
@@ -1759,7 +1761,7 @@ type_id,name,volume,group_id
 31029,,10,
 31035,Medium Thermal Armor Reinforcer I,,
 31037,Capital Thermal Armor Reinforcer I,,
-31039,Small Thermal Armor Reinforcer II,5,
+31039,Small Thermal Armor Reinforcer II,5,773
 31041,,10,
 31045,Small Auxiliary Nano Pump I,5,773
 31047,Medium Auxiliary Nano Pump I,10,773
@@ -1833,6 +1835,7 @@ type_id,name,volume,group_id
 31720,Capital EM Shield Reinforcer I,,
 31722,Small EM Shield Reinforcer II,5,774
 31724,Medium EM Shield Reinforcer II,10,774
+31726,,40,774
 31748,,10,
 31760,Medium Thermal Shield Reinforcer II,10,774
 31770,,5,
@@ -2596,7 +2599,7 @@ type_id,name,volume,group_id
 57450,Electro-Neural Signaller,0.25,526
 57451,,2.5,526
 57452,Isotropic Deposition Guide,5,526
-57454,Oxy-Organic Solvents,,
+57454,Oxy-Organic Solvents,0.1,428
 57455,Thermosetting Polymer,0.2,428
 57456,Pressurized Oxidizers,0.1,429
 57457,Reinforced Carbon Fiber,0.1,429
@@ -2826,6 +2829,7 @@ type_id,name,volume,group_id
 85178,Tetrimonic Warclone Blanks,0.1,314
 85179,Overseer Sabik Vial,,
 85230,Mercenary Den,50,4810
+85316,,0.1,4821
 85390,Armor Mutaplasmid Residue,0.01,1996
 85392,Damage Control Mutaplasmid Residue,0.01,1996
 85393,,0.01,1996
