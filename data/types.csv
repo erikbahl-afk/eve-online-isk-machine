@@ -57,7 +57,7 @@ type_id,name,volume,group_id
 974,Rupture Blueprint,,
 976,,0.01,
 990,Epithal Blueprint,0.01,108
-1183,,5,
+1183,,5,62
 1224,Pyroxeres,,
 1230,Veldspar,0.1,462
 1231,Hemorphite,,
@@ -97,6 +97,7 @@ type_id,name,volume,group_id
 2301,EM Shield Hardener II,5,77
 2303,Thermal Shield Hardener II,5,77
 2305,Autotrophs,,
+2306,,0.005,1032
 2309,Ionic Solutions,0.005,1033
 2310,Noble Gas,0.005,1033
 2311,Reactive Gas,0.005,1033
@@ -318,6 +319,7 @@ type_id,name,volume,group_id
 8529,,20,38
 8635,Large Murky Compact Remote Shield Booster,25,41
 8863,200mm Light 'Scout' Autocannon I,5,55
+9127,220mm Medium 'Scout' Autocannon I,10,55
 9411,,5,
 9491,1400mm 'Scout' Artillery I,20,55
 9497,1400mm Prototype Siege Cannon,,
@@ -341,6 +343,7 @@ type_id,name,volume,group_id
 9956,,1,745
 9957,Eifyr and Co. 'Gunslinger' Motion Prediction MR-703,1,742
 10151,,1,
+10152,,1,303
 10155,Improved Blue Pill Booster,1,303
 10156,Strong Blue Pill Booster,1,303
 10165,Improved Sooth Sayer Booster,1,
@@ -2875,6 +2878,7 @@ type_id,name,volume,group_id
 90468,Gravid Modulated Strip Miner Mutaplasmid,1,1964
 90469,Unstable Modulated Strip Miner Mutaplasmid,1,1964
 90491,Unstable Strip Miner Mutaplasmid,1,1964
+90501,,1,1964
 90523,Unstable Ice Harvester Mutaplasmid,1,1964
 90528,Unstable Gas Cloud Scoop Mutaplasmid,1,1964
 90592,,1,1964

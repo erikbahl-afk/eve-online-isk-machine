@@ -166,5 +166,17 @@
   "secs": 1670,
   "t": 1795897260.0,
   "to": "amarr"
+ },
+ {
+  "done": 36,
+  "frac": 1.0,
+  "from": "amarr",
+  "local": "Sat 28 Nov 18:42",
+  "merged": 1,
+  "planned": 36,
+  "run_t": 1795924838.9653518,
+  "secs": 1295,
+  "t": 1795920120.0,
+  "to": "amarr"
  }
 ]

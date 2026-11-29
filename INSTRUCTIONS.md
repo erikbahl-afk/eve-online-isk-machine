@@ -3,8 +3,8 @@
 
 # Session checklist
 
-**Updated:** Sat 28 Nov 18:39 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
-**Steps:** 39 · **Est. time:** 25 min. Work top to bottom; stop any time.  
+**Updated:** Sat 28 Nov 20:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Steps:** 20 · **Est. time:** 19 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
 **Prices:** "Type this" was correct when written. If the market moved since then, apply the rule instead (4 significant digits: 1 tick below 12,340,000 is 12,330,000). "Lowest/highest" means other people's orders; yours are highlighted.
@@ -13,166 +13,99 @@ _Left out 15 small steps worth less than 1.02M per minute of your time (0.02% of
 
 Each hub's steps come in **priority blocks**: finish Block 1 before anything else, and stop wherever your time runs out. Within a block, steps follow the in-game windows for speed.
 
-## At Amarr VIII (Oris) - Emperor Family Academy
-
-### Block 1 · must do · about 4 min
-
-#### Fix undercut sell orders
-_My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
-
-| # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
-|---|---|---|---|---|---|
-| 1 | ☐ 'Cartel' Power Diagnostic System I | 67,940,000 | **67,730,000** | 30,280,000 | 67,740,000 |
-| 2 | ☐ Caldari Drone Specialization | 2,110,000 | **5,998,000** | 1,099,000 | 5,999,000 |
-| 3 | ☐ Dread Guristas Rocket Launcher | 80,240,000 | **72,210,000** | 47,280,000 | 99,010,000 |
-| 4 | ☐ Gravid Vorton Tuning System Mutaplasmid | 67,670,000 | **67,670,000** | 54,540,000 | - |
-| 5 | ☐ Men's 'Precision' Boots | 65,600,000 | **59,040,000** | 49,760,000 | 100,000,000 |
-| 6 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,928,000** | 3,685,000 | 5,929,000 |
-| 7 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I | 458,900,000 | **413,000,000** | 335,200,000 | 715,000,000 |
-| 8 | ☐ Standup Moon Drill I | 138,600,000 | **135,100,000** | 126,400,000 | 135,200,000 |
-| 9 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 535,200,000 | **481,600,000** | 420,200,000 | - |
-
-### Block 2 · should do · about 3 min
-_Short on time? Skip to the jump (step 19): the next hub's Block 1 is worth more per minute than the rest of this hub._
-
-#### Fix undercut sell orders
-_My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
-
-| # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
-|---|---|---|---|---|---|
-| 10 | ☐ Caesium | 6,635 | **5,971** | 5,951 | 6,800 |
-| 11 | ☐ Improved 'Guise' Cloaking Device II | 49,960,000 | **49,240,000** | 30,830,000 | 49,250,000 |
-| 12 | ☐ Limited Expanded 'Archiver' Cargo | 49,530,000 | **49,360,000** | 25,080,000 | 49,370,000 |
-| 13 | ☐ Mobile Large Warp Disruptor I | 24,450,000 | **21,960,000** | 17,920,000 | 21,970,000 |
-| 14 | ☐ Void XL | 4,177 | **4,170** | 3,174 | 4,171 |
-
-#### List new stock
-_Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
-
-| # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
-|---|---|---|---|---|---|
-| 15 | ☐ Chaotic Exotic Filament | 2 | **27,180,000** | 22,950,000 | 27,190,000 |
-
-### Block 3 · if there's time · about 2 min
-_Short on time? Skip to the jump (step 19): the next hub's Block 1 is worth more per minute than the rest of this hub._
-
-#### Fix undercut sell orders
-_My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
-
-| # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
-|---|---|---|---|---|---|
-| 16 | ☐ Shrapnel Bomb | 1,474,000 | **1,349,000** | 1,265,000 | 1,350,000 |
-
-#### List new stock
-_Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
-
-| # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
-|---|---|---|---|---|---|
-| 17 | ☐ Strontium Clathrates | 3 | **5,799** | 5,104 | 5,800 |
-
-#### New buy orders
-_Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
-
-| # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
-|---|---|---|---|---|---|
-| 18 | ☐ Hyperspherical Housing | 54 | **50,010** | 55,880 | 50,000 |
-
-## 19. ☐ Jump clone to Jita IV - Moon 4 - Caldari Navy Assembly Plant
-_Clone Bay → Jump Clone → Jita IV - Moon 4 - Caldari Navy Assembly Plant. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
-
 ## At Jita IV - Moon 4 - Caldari Navy Assembly Plant
 
-### Block 1 · must do · about 5 min
+### Block 1 · must do · about 6 min
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 20 | ☐ Compressed Glistening Zeolites | 2,886 | **3,006** | 2,629 | 3,007 |
-
-#### List new stock
-_Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
-
-| # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
-|---|---|---|---|---|---|
-| 21 | ☐ State Security Token | 1 | **21,990,000** | 12,700,000 | 22,000,000 |
+| 1 | ☐ Compressed Glistening Zeolites | 2,886 | **3,004** | 2,629 | 3,005 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 22 | ☐ Low-grade Nomad Delta | 122,300,000 | **122,000,000** | 138,300,000 | 121,900,000 |
-| 23 | ☐ State Security Token | 12,210,000 | **16,410,000** | 18,700,000 | 16,400,000 |
-
-#### Cancel buy orders
-_My Orders → Buying. Right-click → Cancel Order._
-
-| # | Item | Your price |
-|---|---|---|
-| 24 | ☐ Capital Flex Armor Hardener II | 64,740,000 |
-| 25 | ☐ Glorified Unstable Entropic Radiation Sink Mutaplasmid | 172,600,000 |
-| 26 | ☐ Mid-grade Rapture Gamma | 122,800,000 |
-| 27 | ☐ Zorya's Light Entropic Disintegrator | 231,900,000 |
+| 2 | ☐ Low-grade Nomad Delta | 122,300,000 | **122,000,000** | 138,300,000 | 121,900,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 28 | ☐ Cartesian Temporal Coordinator | 465 | **159,000** | 173,500 | 158,900 |
-| 29 | ☐ Republic Mobility Booster III | 1 | **36,140,000** | 61,910,000 | 36,130,000 |
+| 3 | ☐ Distribution Connections | 2 | **28,300,000** | 32,690,000 | 28,290,000 |
+| 4 | ☐ Imperial Defense Booster III | 1 | **21,890,000** | 45,740,000 | 21,880,000 |
+| 5 | ☐ Imperial Mobility Booster III | 1 | **41,280,000** | 61,050,000 | 41,270,000 |
+| 6 | ☐ Scarab II | 2 | **21,570,000** | 25,220,000 | 21,560,000 |
+| 7 | ☐ Standup Point Defense Battery II | 1 | **310,500,000** | 331,000,000 | 310,400,000 |
 
 ### Block 2 · should do · about 5 min
-
-#### Fix undercut sell orders
-_My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
-
-| # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
-|---|---|---|---|---|---|
-| 30 | ☐ Compressed Mercoxit II-Grade | 23,240 | **22,130** | 20,730 | 22,140 |
-
-#### List new stock
-_Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
-
-| # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
-|---|---|---|---|---|---|
-| 31 | ☐ Scorch Bomb | 6 | **1,581,000** | 1,214,000 | 1,582,000 |
-| 32 | ☐ State Defense Booster III | 1 | **23,440,000** | 0.01 | 23,450,000 |
+_Short on time? Skip to the jump (step 17): the next hub's Block 1 is worth more per minute than the rest of this hub._
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 33 | ☐ Low-grade Nomad Gamma | 92,460,000 | **25,020,000** | 92,560,000 | 25,010,000 |
-
-#### Cancel buy orders
-_My Orders → Buying. Right-click → Cancel Order._
-
-| # | Item | Your price |
-|---|---|---|
-| 34 | ☐ Federation Mobility Booster III | 23,020,000 |
+| 8 | ☐ Low-grade Nomad Gamma | 92,460,000 | **25,020,000** | 92,560,000 | 25,010,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 35 | ☐ Low-grade Virtue Epsilon | 1 | **211,300,000** | 238,600,000 | 211,200,000 |
-| 36 | ☐ State Strategic Intel | 254 | **75,180** | 98,840 | 75,170 |
+| 9 | ☐ Capital Asteroid Ore Compressor I | 1 | **17,900,000** | 24,650,000 | 17,890,000 |
+| 10 | ☐ Eifyr and Co. 'Gunslinger' Large Projectile Turret LP-1003 | 4 | **15,320,000** | 16,170,000 | 15,310,000 |
+| 11 | ☐ Energy Neutralizing Battery | 2 | **2,501,000** | 3,917,000 | 2,500,000 |
+| 12 | ☐ Federation Mobility Booster III | 1 | **23,280,000** | 44,100,000 | 23,270,000 |
+| 13 | ☐ Inherent Implants 'Squire' Energy Grid Upgrades EU-703 | 1 | **12,570,000** | 17,140,000 | 12,560,000 |
 
 ### Block 3 · if there's time · about 2 min
+_Short on time? Skip to the jump (step 17): the next hub's Block 1 is worth more per minute than the rest of this hub._
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 37 | ☐ Compressed Hezorime | 8 | **924.30** | 676.80 | 924.40 |
-| 38 | ☐ Compressed Hezorime III-Grade | 196 | **999.10** | 809.40 | 999.20 |
-| 39 | ☐ Compressed Mercoxit II-Grade | 41 | **22,130** | 20,730 | 22,140 |
+| 14 | ☐ Compressed Hezorime | 8 | **924.40** | 676.80 | 924.50 |
+| 15 | ☐ Compressed Hezorime III-Grade | 196 | **999.20** | 809.40 | 999.30 |
+| 16 | ☐ Compressed Mercoxit II-Grade | 41 | **22,130** | 20,730 | 22,140 |
+
+## 17. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
+_Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
+
+## At Amarr VIII (Oris) - Emperor Family Academy
+
+### Block 1 · must do · about 1 min
+
+#### Fix undercut sell orders
+_My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
+
+| # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
+|---|---|---|---|---|---|
+| 18 | ☐ Caldari Drone Specialization | 2,110,000 | **5,998,000** | 1,099,000 | 5,999,000 |
+
+### Block 2 · should do · about 1 min
+
+#### Fix undercut sell orders
+_My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
+
+| # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
+|---|---|---|---|---|---|
+| 19 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,928,000** | 3,685,000 | 5,929,000 |
+
+### Block 3 · if there's time · about 1 min
+
+#### Fix undercut sell orders
+_My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
+
+| # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
+|---|---|---|---|---|---|
+| 20 | ☐ Gravid Vorton Tuning System Mutaplasmid | 67,670,000 | **67,670,000** | 54,540,000 | - |
 
 ---
-Wallet 450.73M · escrow 1.00B · stock 3.67B · in transit 0.00 · net worth 5.12B (liquidation 2.75B)
+Wallet 722.32M · escrow 718.07M · stock 3.67B · in transit 0.00 · net worth 5.11B (liquidation 2.73B)

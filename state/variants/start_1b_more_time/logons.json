@@ -105,7 +105,7 @@
   "week": "2026-11-23"
  },
  {
-  "done": false,
+  "done": true,
   "frac": 1.0,
   "local": "Sat 28 Nov 18:42",
   "t": 1795920120.0,
