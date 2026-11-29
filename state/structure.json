@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0371,
+ "ask_ratio_median": 1.0453,
  "buy_orders": 5755,
- "buy_orders_reaching_jita": 5694,
+ "buy_orders_reaching_jita": 5696,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6145,
- "sell_orders": 390,
- "share_ask_below_jita": 0.3264,
+ "orders": 6146,
+ "sell_orders": 391,
+ "share_ask_below_jita": 0.3136,
  "structure_id": 1042508032148,
- "t": 1795939267.7617366,
+ "t": 1795946453.4857295,
  "top_ask_below_jita": [
   {
    "best_ask": 150000.0,
@@ -73,8 +73,8 @@
    "type_id": 46906
   },
   {
-   "best_ask": 510.3,
-   "gap": 0.4993,
+   "best_ask": 510.0,
+   "gap": 0.499,
    "name": "",
    "s_ask": 255.5,
    "type_id": 238
@@ -117,21 +117,35 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 8870000000.0,
-   "gap": 0.0003,
-   "name": "",
-   "s_bid_reach": 8873000000.0,
-   "type_id": 44996
+   "best_bid": 1063000000.0,
+   "gap": 0.0009,
+   "name": "Orca",
+   "s_bid_reach": 1064000000.0,
+   "type_id": 28606
   },
   {
-   "best_bid": 5763000000.0,
-   "gap": 0.0002,
+   "best_bid": 19910.0,
+   "gap": 0.0005,
+   "name": "Fullerite-C32",
+   "s_bid_reach": 19920.0,
+   "type_id": 30376
+  },
+  {
+   "best_bid": 39410000.0,
+   "gap": 0.0003,
    "name": "",
-   "s_bid_reach": 5764000000.0,
-   "type_id": 28850
+   "s_bid_reach": 39420000.0,
+   "type_id": 16227
+  },
+  {
+   "best_bid": 840000000.0,
+   "gap": 0.0001,
+   "name": "Golem",
+   "s_bid_reach": 840100000.0,
+   "type_id": 28710
   }
  ],
- "types": 3775,
- "types_also_in_jita": 3775,
- "types_bid_over_jita_reaching": 2
+ "types": 3767,
+ "types_also_in_jita": 3767,
+ "types_bid_over_jita_reaching": 4
 }

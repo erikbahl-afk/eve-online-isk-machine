@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 54% of net worth (2.76B of 5.11B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 54% of net worth (2.79B of 5.13B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:77169",
@@ -63,7 +63,7 @@
   "key": "idle_buy:22",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Buy order for Compressed Dark Glitter in jita hasn't filled at all in 20 days (2.25M tied up)."
+  "text": "Buy order for Compressed Dark Glitter in jita hasn't filled at all in 21 days (2.25M tied up)."
  },
  {
   "key": "idle_buy:40",
@@ -147,7 +147,7 @@
   "key": "stale_sell:26",
   "severity": "info",
   "since": 1794780029.8794281,
-  "text": "Sell order for Antikythera Element in jita still has 8 left after 20 days (repriced 5 d ago: step-down working)."
+  "text": "Sell order for Antikythera Element in jita still has 8 left after 21 days (repriced 5 d ago: step-down working)."
  },
  {
   "key": "stale_sell:30",
@@ -159,7 +159,7 @@
   "key": "stale_sell:45",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Improved 'Guise' Cloaking Device II in amarr still has 2 left after 12 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Improved 'Guise' Cloaking Device II in amarr still has 1 left after 12 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:46",
@@ -177,7 +177,7 @@
   "key": "stale_sell:48",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Caesium in amarr still has 17,005 left after 12 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Caesium in amarr still has 15,505 left after 12 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:50",

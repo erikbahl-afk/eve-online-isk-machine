@@ -49,7 +49,7 @@ type_id,name,volume,group_id
 645,Dominix,50000,27
 648,Badger,20000,28
 652,,20000,28
-655,,20000,28
+655,Epithal,20000,28
 686,,0.01,
 687,Caracal Blueprint,0.01,
 969,Maller Blueprint,,
@@ -67,7 +67,7 @@ type_id,name,volume,group_id
 1436,Auto Targeting System II,,
 1541,Power Diagnostic System II,5,766
 1565,Small EMP Smartbomb II,,
-1818,Scourge Auto-Targeting Heavy Missile I,0.03,
+1818,Scourge Auto-Targeting Heavy Missile I,0.03,395
 1826,Scourge Auto-Targeting Cruise Missile I,0.05,396
 1828,,0.05,396
 1830,,0.05,
@@ -271,7 +271,7 @@ type_id,name,volume,group_id
 3993,Large EMP Smartbomb I,50,72
 3995,Large EMP Smartbomb II,50,72
 4033,Women's 'Impress' Skirt (black leather),,
-4051,,5,1136
+4051,Nitrogen Fuel Block,5,1136
 4144,Women's 'Structure' Dress (black/white),0.1,
 4147,Dual Heavy Pulse Laser II,20,53
 4246,Hydrogen Fuel Block,5,1136
@@ -587,6 +587,7 @@ type_id,name,volume,group_id
 13891,Shadow Serpentis Neutron Blaster Cannon,20,74
 13919,Domination Rapid Light Missile Launcher,10,511
 13920,Dread Guristas Rapid Light Missile Launcher,10,511
+13922,Dread Guristas Heavy Missile Launcher,10,510
 13923,Domination Torpedo Launcher,20,
 13924,Dread Guristas Torpedo Launcher,20,508
 13925,Domination Light Missile Launcher,5,509
@@ -1752,7 +1753,7 @@ type_id,name,volume,group_id
 31057,Small Trimark Armor Pump II,5,773
 31059,Medium Trimark Armor Pump II,10,773
 31067,Capital Nanobot Accelerator I,,
-31071,,10,773
+31071,Medium Nanobot Accelerator II,10,773
 31073,Medium Remote Repair Augmentor I,,
 31077,,5,
 31079,Medium Remote Repair Augmentor II,10,773
@@ -2456,7 +2457,7 @@ type_id,name,volume,group_id
 52226,Unstable Damage Control Mutaplasmid,1,1964
 52236,Zorya's Light Entropic Disintegrator,5,1986
 52238,Zorya's Heavy Entropic Disintegrator,10,1986
-52240,,20,1986
+52240,Zorya's Supratidal Entropic Disintegrator,20,1986
 52242,Zorya's Entropic Radiation Sink,5,1988
 52244,Veles Entropic Radiation Sink,5,1988
 52250,Nergal,2500,324
@@ -2945,6 +2946,7 @@ type_id,name,volume,group_id
 93466,Imperial Benediction - Unlimited,,
 93470,,0.1,4726
 93663,Drake Navy Issue Penumbral Shadows SKIN,0.01,1950
+93691,,0.01,1950
 93745,Tempest Fleet Issue Capsuleer Day XXIII SKIN,0.01,
 93840,,25,325
 93841,Federation Navy Large Remote Armor Repairer,25,325
