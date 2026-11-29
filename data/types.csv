@@ -31,6 +31,7 @@ type_id,name,volume,group_id
 621,Caracal,10000,26
 622,Stabber,10000,26
 623,,10000,26
+624,Maller,10000,26
 625,,10000,26
 626,Vexor,10000,26
 627,Thorax,10000,26
@@ -326,7 +327,7 @@ type_id,name,volume,group_id
 9497,1400mm Prototype Siege Cannon,,
 9580,,5,295
 9632,,5,77
-9668,,50,72
+9668,'Concussion' Compact Large Graviton Smartbomb,50,72
 9734,,10,72
 9772,,50,72
 9828,,0.19,1042
@@ -544,6 +545,7 @@ type_id,name,volume,group_id
 13222,Eifyr and Co. 'Gunslinger' Medium Projectile Turret MP-803,,
 13223,Inherent Implants 'Lancer' Small Energy Turret SE-603,1,742
 13226,,1,746
+13228,Zainou 'Snapshot' Auto-Targeting Explosion Radius FR-1003,,
 13229,Zainou 'Snapshot' Heavy Missiles HM-703,1,746
 13231,,1,746
 13237,Eifyr and Co. 'Rogue' Navigation NN-603,1,747
@@ -1229,6 +1231,7 @@ type_id,name,volume,group_id
 20779,,0.0125,83
 20781,,0.0125,83
 20783,Domination EMP M,0.0125,83
+20793,Domination Titanium Sabot L,,
 20839,Sanshas Multifrequency L,,
 20847,,1,86
 20855,True Sanshas Standard S,,
@@ -1241,6 +1244,7 @@ type_id,name,volume,group_id
 21021,,2000,873
 21023,Capital Shield Emitter,2000,873
 21027,Capital Cargo Bay,2000,873
+21037,,2000,873
 21041,Capital Launcher Hardpoint,,
 21074,,1,735
 21088,,0.1,528
@@ -2070,6 +2074,7 @@ type_id,name,volume,group_id
 37230,Standup M-Set Electronic Warfare Economy I,10,1620
 37234,Standup M-Set Enhanced Targeting System I,10,1622
 37292,Rapid Torpedo Launcher II,1000,
+37294,,1000,524
 37296,Quad Mega Pulse Laser II,1000,53
 37298,Dual Giga Pulse Laser II,1000,53
 37300,Triple Neutron Blaster Cannon II,1000,74
@@ -2928,6 +2933,7 @@ type_id,name,volume,group_id
 92041,Humboldt EC-900-I,25,5239
 92283,Moreau YC128 Campaign Bus,10000,5087
 92284,Roden YC128 Campaign Bus,10000,5087
+92453,,5,481
 92454,Roden’s Modified Nanofiber Internal Structure,5,763
 92456,Presidential Mining Foreman Burst,60,1770
 92458,,60,1770
