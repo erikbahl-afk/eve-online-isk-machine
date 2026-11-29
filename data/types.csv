@@ -318,6 +318,7 @@ type_id,name,volume,group_id
 8521,,5,38
 8529,,20,38
 8635,Large Murky Compact Remote Shield Booster,25,41
+8639,,25,41
 8863,200mm Light 'Scout' Autocannon I,5,55
 9127,220mm Medium 'Scout' Autocannon I,10,55
 9411,,5,
@@ -530,7 +531,7 @@ type_id,name,volume,group_id
 12822,,1,374
 12824,,1,374
 12826,,1,374
-12836,,3,1040
+12836,Transcranial Microcontrollers,3,1040
 13003,Small Energy Neutralizer II,5,71
 13209,Armored Command Mindlink,1,744
 13216,Zainou 'Gypsy' CPU Management EE-603,1,741
@@ -2341,7 +2342,7 @@ type_id,name,volume,group_id
 47734,Unstable Warp Disruptor Mutaplasmid,1,1964
 47737,,1,1964
 47738,Unstable 5MN Microwarpdrive Mutaplasmid,1,1964
-47741,,1,1964
+47741,Gravid 50MN Microwarpdrive Mutaplasmid,1,1964
 47742,,1,1964
 47743,Unstable 500MN Microwarpdrive Mutaplasmid,1,1964
 47751,,1,1964
