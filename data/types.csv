@@ -84,6 +84,7 @@ type_id,name,volume,group_id
 2032,Cap Recharger II,5,43
 2050,Gistum C-Type Multispectrum Shield Hardener,5,77
 2078,,500,1022
+2082,,1,1730
 2117,,5,80
 2175,Infiltrator II,10,100
 2185,Hammerhead II,10,100
@@ -148,7 +149,7 @@ type_id,name,volume,group_id
 2571,Gravimetric ECM II,5,201
 2575,,5,201
 2605,Nanofiber Internal Structure II,5,763
-2613,Mjolnir Fury Light Missile,,
+2613,Mjolnir Fury Light Missile,0.015,653
 2621,,0.05,656
 2629,,0.03,655
 2637,,0.05,656
@@ -330,10 +331,10 @@ type_id,name,volume,group_id
 9668,'Concussion' Compact Large Graviton Smartbomb,50,72
 9734,,10,72
 9772,,50,72
-9828,,0.19,1042
+9828,Silicon,0.19,1042
 9830,Rocket Fuel,0.75,1034
 9832,,0.75,1034
-9836,,0.75,1034
+9836,Consumer Electronics,0.75,1034
 9838,Superconductors,0.75,1034
 9840,,0.75,1034
 9842,,0.75,1034
@@ -1180,7 +1181,7 @@ type_id,name,volume,group_id
 20159,High-grade Crystal Delta,1,300
 20160,High-grade Crystal Epsilon,1,300
 20161,High-grade Crystal Omega,,
-20171,,0.1,333
+20171,Datacore - Hydromagnetic Physics,0.1,333
 20172,,0.1,
 20183,,1300000,
 20185,Charon,1300000,
@@ -1315,6 +1316,7 @@ type_id,name,volume,group_id
 22446,Vulture,15000,540
 22448,Absolution,15000,540
 22456,,5000,541
+22460,,5000,541
 22464,Flycatcher,5000,541
 22466,Astarte,15000,540
 22468,Claymore,15000,540
@@ -1357,6 +1359,7 @@ type_id,name,volume,group_id
 23061,Einherji I,1000,1652
 23071,Imperial Navy Multifrequency S,1,86
 23073,Imperial Navy Gamma S,1,86
+23077,,1,86
 23079,Imperial Navy Standard S,1,86
 23085,,1,86
 23089,Imperial Navy Multifrequency M,1,86
@@ -1385,6 +1388,7 @@ type_id,name,volume,group_id
 23797,,10,62
 23803,'Censer' Medium Cap Battery,10,
 23805,'Thurifer' Large Cap Battery,15,61
+23817,Medium 'Ditch' Energy Neutralizer,,
 23819,,5,71
 23868,'Warhammer' Large EMP Smartbomb,50,72
 23894,'Page' Capacitor Flux Coil I,5,768
@@ -2258,6 +2262,7 @@ type_id,name,volume,group_id
 45591,Tengu Defensive - Amplification Node,40,954
 45592,Proteus Defensive - Covert Reconfiguration,40,954
 45595,Loki Defensive - Covert Reconfiguration,40,954
+45596,,40,954
 45597,Loki Defensive - Adaptive Defense Node,40,954
 45598,Legion Offensive - Liquid Crystal Magnifiers,40,956
 45599,Legion Offensive - Assault Optimization,40,956
@@ -2409,6 +2414,7 @@ type_id,name,volume,group_id
 47917,Heavy Scoped Entropic Disintegrator,10,1986
 47918,Heavy Entropic Disintegrator II,10,1986
 47919,Veles Heavy Entropic Disintegrator,10,1986
+47922,,20,1986
 47923,,20,1986
 47924,Baryon Exotic Plasma S,0.01,1987
 47926,Occult S,0.01,1989
@@ -2605,6 +2611,7 @@ type_id,name,volume,group_id
 57486,Life Support Backup Unit,45,334
 57487,Capital Core Temperature Regulator,28000,873
 57488,Neurolink Protection Cell,5500,873
+57490,,0.01,1888
 57492,,0.01,1888
 57733,,0.01,1950
 58876,,0.01,1950

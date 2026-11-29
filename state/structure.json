@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0375,
- "buy_orders": 5797,
- "buy_orders_reaching_jita": 5737,
+ "ask_ratio_median": 1.0376,
+ "buy_orders": 5822,
+ "buy_orders_reaching_jita": 5762,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6192,
- "sell_orders": 395,
- "share_ask_below_jita": 0.2941,
+ "orders": 6221,
+ "sell_orders": 399,
+ "share_ask_below_jita": 0.307,
  "structure_id": 1042508032148,
- "t": 1795960865.0050056,
+ "t": 1795968068.6273873,
  "top_ask_below_jita": [
   {
    "best_ask": 150000.0,
@@ -24,7 +24,7 @@
    "type_id": 84404
   },
   {
-   "best_ask": 17380.0,
+   "best_ask": 17370.0,
    "gap": 0.9238,
    "name": "",
    "s_ask": 1324.0,
@@ -38,7 +38,7 @@
    "type_id": 84402
   },
   {
-   "best_ask": 8883.0,
+   "best_ask": 8882.0,
    "gap": 0.807,
    "name": "",
    "s_ask": 1714.0,
@@ -52,18 +52,11 @@
    "type_id": 84407
   },
   {
-   "best_ask": 99810.0,
+   "best_ask": 99800.0,
    "gap": 0.6806,
    "name": "",
    "s_ask": 31880.0,
    "type_id": 47809
-  },
-  {
-   "best_ask": 59000.0,
-   "gap": 0.6015,
-   "name": "",
-   "s_ask": 23510.0,
-   "type_id": 21080
   },
   {
    "best_ask": 90000000.0,
@@ -87,11 +80,11 @@
    "type_id": 46906
   },
   {
-   "best_ask": 510.1,
-   "gap": 0.4991,
+   "best_ask": 18620000.0,
+   "gap": 0.5166,
    "name": "",
-   "s_ask": 255.5,
-   "type_id": 238
+   "s_ask": 9000000.0,
+   "type_id": 45922
   },
   {
    "best_ask": 49760000.0,
@@ -108,6 +101,13 @@
    "type_id": 48220
   },
   {
+   "best_ask": 49000.0,
+   "gap": 0.49,
+   "name": "",
+   "s_ask": 24990.0,
+   "type_id": 22576
+  },
+  {
    "best_ask": 1370000.0,
    "gap": 0.4891,
    "name": "",
@@ -117,28 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 83100.0,
-   "gap": 0.0108,
-   "name": "Nuclear Reactors",
-   "s_bid_reach": 84000.0,
-   "type_id": 2352
-  },
-  {
-   "best_bid": 102800.0,
-   "gap": 0.0029,
-   "name": "Hermetic Membranes",
-   "s_bid_reach": 103100.0,
-   "type_id": 2361
-  },
-  {
-   "best_bid": 5715000.0,
-   "gap": 0.0002,
-   "name": "Orbweaver SW-300-I",
-   "s_bid_reach": 5716000.0,
-   "type_id": 92033
+   "best_bid": 32000000.0,
+   "gap": 0.0031,
+   "name": "Veles Light Entropic Disintegrator",
+   "s_bid_reach": 32100000.0,
+   "type_id": 47915
   }
  ],
- "types": 3776,
- "types_also_in_jita": 3776,
- "types_bid_over_jita_reaching": 3
+ "types": 3796,
+ "types_also_in_jita": 3796,
+ "types_bid_over_jita_reaching": 1
 }
