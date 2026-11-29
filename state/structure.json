@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0453,
- "buy_orders": 5755,
- "buy_orders_reaching_jita": 5696,
+ "ask_ratio_median": 1.04,
+ "buy_orders": 5777,
+ "buy_orders_reaching_jita": 5718,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6146,
- "sell_orders": 391,
- "share_ask_below_jita": 0.3136,
+ "orders": 6167,
+ "sell_orders": 390,
+ "share_ask_below_jita": 0.3056,
  "structure_id": 1042508032148,
- "t": 1795946453.4857295,
+ "t": 1795953670.8732436,
  "top_ask_below_jita": [
   {
    "best_ask": 150000.0,
@@ -22,6 +22,13 @@
    "name": "",
    "s_ask": 1528.0,
    "type_id": 84404
+  },
+  {
+   "best_ask": 17380.0,
+   "gap": 0.9238,
+   "name": "",
+   "s_ask": 1324.0,
+   "type_id": 90590
   },
   {
    "best_ask": 9899.0,
@@ -50,6 +57,13 @@
    "name": "",
    "s_ask": 31880.0,
    "type_id": 47809
+  },
+  {
+   "best_ask": 59370.0,
+   "gap": 0.604,
+   "name": "",
+   "s_ask": 23510.0,
+   "type_id": 21080
   },
   {
    "best_ask": 90000000.0,
@@ -99,53 +113,10 @@
    "name": "",
    "s_ask": 24990.0,
    "type_id": 22576
-  },
-  {
-   "best_ask": 1370000.0,
-   "gap": 0.4891,
-   "name": "",
-   "s_ask": 700000.0,
-   "type_id": 46940
-  },
-  {
-   "best_ask": 11580000.0,
-   "gap": 0.4866,
-   "name": "",
-   "s_ask": 5945000.0,
-   "type_id": 47304
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 1063000000.0,
-   "gap": 0.0009,
-   "name": "Orca",
-   "s_bid_reach": 1064000000.0,
-   "type_id": 28606
-  },
-  {
-   "best_bid": 19910.0,
-   "gap": 0.0005,
-   "name": "Fullerite-C32",
-   "s_bid_reach": 19920.0,
-   "type_id": 30376
-  },
-  {
-   "best_bid": 39410000.0,
-   "gap": 0.0003,
-   "name": "",
-   "s_bid_reach": 39420000.0,
-   "type_id": 16227
-  },
-  {
-   "best_bid": 840000000.0,
-   "gap": 0.0001,
-   "name": "Golem",
-   "s_bid_reach": 840100000.0,
-   "type_id": 28710
-  }
- ],
- "types": 3767,
- "types_also_in_jita": 3767,
- "types_bid_over_jita_reaching": 4
+ "top_bid_over_jita": [],
+ "types": 3768,
+ "types_also_in_jita": 3768,
+ "types_bid_over_jita_reaching": 0
 }

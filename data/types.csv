@@ -285,7 +285,7 @@ type_id,name,volume,group_id
 4294,Triage Module II,1000,515
 4302,Oracle,15000,1201
 4306,Naga,15000,1201
-4308,,15000,1201
+4308,Talos,15000,1201
 4310,Tornado,15000,1201
 4312,,5,1136
 4313,Oxygen Fuel Block Blueprint,0.01,
@@ -520,7 +520,7 @@ type_id,name,volume,group_id
 12771,Tremor M,,
 12773,Barrage M,0.0125,372
 12775,,0.025,372
-12777,,0.0125,372
+12777,Hail M,0.0125,372
 12779,,0.025,
 12787,Null L,0.025,377
 12791,Void L,0.025,377
@@ -1257,7 +1257,7 @@ type_id,name,volume,group_id
 21493,Limited Expanded 'Archiver' Cargo,5,765
 21510,'Interruptive' Warp Disruptor,5,52
 21512,'Delineative' Warp Scrambler,5,52
-21538,,50,72
+21538,'Regressive' Large Proton Smartbomb,50,72
 21540,'Inception' Target Painter,5,
 21569,Sleeper Profound Research Notes,1,732
 21586,,1,530
@@ -1333,6 +1333,7 @@ type_id,name,volume,group_id
 22953,'Cartel' Power Diagnostic System I,5,
 22977,Federation Navy Antimatter Charge M,0.0125,85
 22983,,0.0125,85
+22991,Federation Navy Iron Charge M,,
 22993,Federation Navy Antimatter Charge L,0.025,85
 22995,,0.025,
 22999,Federation Navy Thorium Charge L,,
@@ -1422,6 +1423,7 @@ type_id,name,volume,group_id
 25252,Pure Standard Frentix Booster,1,712
 25266,Gas Cloud Scoop I,5,737
 25267,,0.01,
+25277,,10,711
 25278,,10,711
 25349,Strong Exile Booster,1,303
 25530,Neurotoxin Recovery,0.01,1220
@@ -1471,7 +1473,7 @@ type_id,name,volume,group_id
 26070,,20,
 26076,Large EM Shield Reinforcer I,,
 26084,Large Core Defense Field Purger I,20,
-26088,,20,774
+26088,Large Core Defense Field Extender I,20,774
 26288,Large Explosive Armor Reinforcer II,20,773
 26290,,20,
 26292,,20,
@@ -1631,7 +1633,7 @@ type_id,name,volume,group_id
 28439,Compressed Glare Crust,100,465
 28440,Compressed Krystallos,100,465
 28576,Mining Laser Upgrade II,5,546
-28578,,5,546
+28578,Ice Harvester Upgrade II,5,546
 28606,Orca,500000,941
 28609,Heavy Interdiction Cruisers,,
 28652,Covert Jump Portal Generator I,125,4127
@@ -1885,7 +1887,7 @@ type_id,name,volume,group_id
 32311,Typhoon Fleet Issue,50000,27
 32414,Domination Target Painter,5,379
 32772,,10,1156
-32780,,50,1156
+32780,X-Large Ancillary Shield Booster,50,1156
 32881,Venture Blueprint,0.01,105
 32947,Unit P-343554's Modified Drone Navigation Computer,,
 33003,Enormous Freight Container,,
@@ -2106,7 +2108,7 @@ type_id,name,volume,group_id
 40346,Siren I,3000,1537
 40347,,3000,1537
 40349,25000mm Crystalline Carbonide Restrained Plates,1000,329
-40350,,1000,329
+40350,25000mm Rolled Tungsten Compact Plates,1000,329
 40351,25000mm Steel Plates II,1000,329
 40356,Capital F-S9 Regolith Compact Shield Extender,1000,38
 40357,Capital Shield Extender II,1000,38
@@ -2796,6 +2798,7 @@ type_id,name,volume,group_id
 84173,Imperial Gold Metallic - Limited,0.1,4726
 84422,Unstable Large EMP Smartbomb Mutaplasmid,1,1964
 84689,,0.01,1950
+84742,,5,379
 85084,Small Breacher Pod Launcher,5,4807
 85085,Medium Breacher Pod Launcher,10,4807
 85086,,15000,419
