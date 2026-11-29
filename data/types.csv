@@ -24,6 +24,7 @@ type_id,name,volume,group_id
 440,5MN Microwarpdrive II,10,46
 448,Warp Scrambler II,5,52
 462,,50,53
+509,'Basic' Capacitor Flux Coil,,
 519,Gyrostabilizer II,5,59
 527,,5,65
 620,,10000,26
@@ -741,7 +742,7 @@ type_id,name,volume,group_id
 15703,Republic Fleet Multispectrum Coating,5,98
 15705,Imperial Navy Thermal Armor Hardener,5,328
 15707,Imperial Navy Kinetic Armor Hardener,5,328
-15713,,5,328
+15713,Republic Fleet Thermal Armor Hardener,5,328
 15729,Imperial Navy Multispectrum Energized Membrane,5,326
 15739,Federation Navy Multispectrum Energized Membrane,5,326
 15743,Ammatar Navy Large Armor Repairer,,
@@ -954,7 +955,7 @@ type_id,name,volume,group_id
 18692,Coreli A-Type 1MN Afterburner,5,46
 18696,,5,46
 18698,Core X-Type 100MN Afterburner,,
-18704,,5,98
+18704,Corpii B-Type Multispectrum Coating,5,98
 18706,,5,98
 18708,Corpii A-Type Multispectrum Coating,5,98
 18710,Centii A-Type Multispectrum Coating,5,98
@@ -1220,6 +1221,7 @@ type_id,name,volume,group_id
 20741,,0.125,83
 20747,,0.125,83
 20779,,0.0125,83
+20781,,0.0125,83
 20783,Domination EMP M,0.0125,83
 20839,Sanshas Multifrequency L,,
 20847,,1,86
@@ -1240,6 +1242,7 @@ type_id,name,volume,group_id
 21238,Blood Multifrequency L,,
 21254,Blood Multifrequency XL,,
 21262,,1,86
+21284,Dark Blood Gamma M,,
 21368,Guristas Antimatter Charge XL,0.125,85
 21370,Guristas Iridium Charge XL,,
 21472,,5,
@@ -1766,6 +1769,7 @@ type_id,name,volume,group_id
 31220,Small Gravity Capacitor Upgrade II,5,1233
 31244,Small Memetic Algorithm Bank II,5,
 31282,,10,1234
+31292,Small Particle Dispersion Augmentor II,,
 31298,Small Particle Dispersion Projector I,,
 31330,Medium Targeting System Subcontroller II,10,
 31340,Small Targeting Systems Stabilizer II,5,786
@@ -1782,7 +1786,7 @@ type_id,name,volume,group_id
 31380,Capital Capacitor Control Circuit II,40,781
 31410,Capital Semiconductor Memory Cell I,40,
 31412,,5,781
-31414,,10,781
+31414,Medium Semiconductor Memory Cell II,10,781
 31450,Medium Energy Burst Aerator II,10,775
 31462,Medium Energy Collision Accelerator II,10,775
 31486,,10,775
@@ -1869,6 +1873,7 @@ type_id,name,volume,group_id
 32254,Imperial Navy Modified 'Noble' Implant,1,738
 32262,Black Eagle Drone Link Augmentor,25,647
 32305,Armageddon Navy Issue,50000,27
+32307,,50000,27
 32309,Scorpion Navy Issue,50000,27
 32311,Typhoon Fleet Issue,50000,27
 32414,Domination Target Painter,5,379
@@ -2142,7 +2147,7 @@ type_id,name,volume,group_id
 41249,50000MN Microwarpdrive I,1000,
 41251,50000MN Quad LiF Restrained Microwarpdrive,1000,
 41267,Compact Compounds,0.001,1676
-41268,,0.001,1676
+41268,Compact Conductors,0.001,1676
 41271,Scourge Rage XL Torpedo,0.3,1677
 41274,Mjolnir Javelin XL Torpedo,0.3,1677
 41275,Mjolnir Rage XL Torpedo,0.3,1677
@@ -2358,6 +2363,7 @@ type_id,name,volume,group_id
 47841,,1,1964
 47845,,1,
 47869,Precursor Battleship,,
+47873,Small Disintegrator Specialization,0.01,255
 47875,Large Disintegrator Specialization,0.01,255
 47886,Tetryon Exotic Plasma M,0.01,
 47887,,0.01,

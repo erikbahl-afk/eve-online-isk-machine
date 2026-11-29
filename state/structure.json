@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0482,
- "buy_orders": 5744,
- "buy_orders_reaching_jita": 5681,
+ "ask_ratio_median": 1.0475,
+ "buy_orders": 5746,
+ "buy_orders_reaching_jita": 5683,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6137,
- "sell_orders": 393,
- "share_ask_below_jita": 0.3079,
+ "orders": 6138,
+ "sell_orders": 392,
+ "share_ask_below_jita": 0.3088,
  "structure_id": 1042508032148,
- "t": 1795909284.352914,
+ "t": 1795910453.8506148,
  "top_ask_below_jita": [
   {
    "best_ask": 150000.0,
@@ -117,28 +117,21 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 16750000.0,
-   "gap": 0.0006,
-   "name": "Ocular Filter - Standard",
-   "s_bid_reach": 16760000.0,
-   "type_id": 10216
+   "best_bid": 19200000.0,
+   "gap": 0.0005,
+   "name": "Caldari Navy EM Shield Amplifier",
+   "s_bid_reach": 19210000.0,
+   "type_id": 15909
   },
   {
-   "best_bid": 4432000.0,
-   "gap": 0.0002,
-   "name": "Mega Pulse Laser II",
-   "s_bid_reach": 4433000.0,
-   "type_id": 3057
-  },
-  {
-   "best_bid": 66130000.0,
-   "gap": 0.0002,
-   "name": "Pithum C-Type Medium Shield Booster",
-   "s_bid_reach": 66140000.0,
-   "type_id": 19187
+   "best_bid": 85010.0,
+   "gap": 0.0001,
+   "name": "Camera Drones",
+   "s_bid_reach": 85020.0,
+   "type_id": 2345
   }
  ],
- "types": 3749,
- "types_also_in_jita": 3749,
- "types_bid_over_jita_reaching": 3
+ "types": 3750,
+ "types_also_in_jita": 3750,
+ "types_bid_over_jita_reaching": 2
 }
