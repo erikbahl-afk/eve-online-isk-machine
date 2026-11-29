@@ -101,7 +101,7 @@ type_id,name,volume,group_id
 2309,Ionic Solutions,0.005,1033
 2310,Noble Gas,0.005,1033
 2311,Reactive Gas,0.005,1033
-2312,,0.75,1034
+2312,Supertensile Plastics,0.75,1034
 2317,Oxides,0.75,1034
 2319,Test Cultures,0.75,1034
 2321,Polyaramids,0.75,1034
@@ -344,7 +344,7 @@ type_id,name,volume,group_id
 9956,,1,745
 9957,Eifyr and Co. 'Gunslinger' Motion Prediction MR-703,1,742
 10151,,1,
-10152,,1,303
+10152,Strong Crash Booster,1,303
 10155,Improved Blue Pill Booster,1,303
 10156,Strong Blue Pill Booster,1,303
 10165,Improved Sooth Sayer Booster,1,
@@ -1892,7 +1892,7 @@ type_id,name,volume,group_id
 33139,Clone Soldier Recruiter Tag,0.1,1206
 33140,Clone Soldier Transporter Tag,0.1,1206
 33141,Clone Soldier Negotiator Tag,0.1,1206
-33151,,15000,419
+33151,Brutix Navy Issue,15000,419
 33153,Drake Navy Issue,15000,419
 33155,Harbinger Navy Issue,15000,419
 33157,Hurricane Fleet Issue,15000,419
@@ -1968,6 +1968,7 @@ type_id,name,volume,group_id
 33942,Low-grade Harvest Beta,1,300
 33943,,1,300
 33944,Low-grade Harvest Epsilon,1,300
+33946,,1,300
 33948,Low-grade Nomad Beta,1,300
 33949,Low-grade Nomad Delta,1,300
 33950,,1,300
