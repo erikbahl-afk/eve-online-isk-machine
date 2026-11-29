@@ -170,7 +170,7 @@ type_id,name,volume,group_id
 2945,Dual 425mm AutoCannon II,20,55
 2953,,20,
 2961,1400mm Howitzer Artillery II,20,55
-2969,,10,55
+2969,720mm Howitzer Artillery II,10,55
 2993,Dual Light Beam Laser II,5,53
 2998,Noctis,20000,28
 3001,Dual Light Pulse Laser II,5,53
@@ -2185,7 +2185,7 @@ type_id,name,volume,group_id
 41533,Ligature Integrated Analyzer,5,538
 41534,Zeugma Integrated Analyzer,5,538
 41565,Capital Radiative Scoped Remote Capacitor Transmitter,,
-41566,,1000,67
+41566,Capital Inductive Compact Remote Capacitor Transmitter,1000,67
 42145,Low-grade Asklepian Alpha,1,300
 42146,Low-grade Asklepian Beta,,
 42200,,1,300
@@ -2858,6 +2858,7 @@ type_id,name,volume,group_id
 89654,,0.01,1950
 89657,,0.01,1950
 89658,Hurricane Arkombine Arisen SKIN,,
+89664,,0.01,1950
 89665,,0.01,1950
 89689,Advanced Armor Layering,,
 90022,Babaroga Deathglow Remnant SKIN,,
@@ -2931,6 +2932,7 @@ type_id,name,volume,group_id
 92819,Compressed Polycrase X-Grade,0.01,5084
 92954,Occult XL,0.01,1989
 92963,,0.01,1950
+92966,,0.01,1950
 93072,Viator Pride of the Federation SKIN,,
 93145,,1100,101
 93350,Guerilla Republic - Unlimited,,

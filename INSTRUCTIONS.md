@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sat 28 Nov 18:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Sat 28 Nov 18:39 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 39 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -27,7 +27,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 3 | ☐ Dread Guristas Rocket Launcher | 80,240,000 | **72,210,000** | 47,280,000 | 99,010,000 |
 | 4 | ☐ Gravid Vorton Tuning System Mutaplasmid | 67,670,000 | **67,670,000** | 54,540,000 | - |
 | 5 | ☐ Men's 'Precision' Boots | 65,600,000 | **59,040,000** | 49,760,000 | 100,000,000 |
-| 6 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,799,000** | 3,685,000 | 5,800,000 |
+| 6 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,928,000** | 3,685,000 | 5,929,000 |
 | 7 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I | 458,900,000 | **413,000,000** | 335,200,000 | 715,000,000 |
 | 8 | ☐ Standup Moon Drill I | 138,600,000 | **135,100,000** | 126,400,000 | 135,200,000 |
 | 9 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 535,200,000 | **481,600,000** | 420,200,000 | - |
@@ -61,7 +61,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 16 | ☐ Shrapnel Bomb | 1,474,000 | **1,369,000** | 1,265,000 | 1,370,000 |
+| 16 | ☐ Shrapnel Bomb | 1,474,000 | **1,349,000** | 1,265,000 | 1,350,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -75,7 +75,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 18 | ☐ Hyperspherical Housing | 1 | **50,030** | 55,820 | 50,020 |
+| 18 | ☐ Hyperspherical Housing | 54 | **50,010** | 55,880 | 50,000 |
 
 ## 19. ☐ Jump clone to Jita IV - Moon 4 - Caldari Navy Assembly Plant
 _Clone Bay → Jump Clone → Jita IV - Moon 4 - Caldari Navy Assembly Plant. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
@@ -96,7 +96,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 21 | ☐ State Security Token | 1 | **25,880,000** | 12,700,000 | 25,890,000 |
+| 21 | ☐ State Security Token | 1 | **21,990,000** | 12,700,000 | 22,000,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -104,7 +104,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 22 | ☐ Low-grade Nomad Delta | 122,300,000 | **122,000,000** | 138,300,000 | 121,900,000 |
-| 23 | ☐ State Security Token | 12,210,000 | **16,410,000** | 18,690,000 | 16,400,000 |
+| 23 | ☐ State Security Token | 12,210,000 | **16,410,000** | 18,700,000 | 16,400,000 |
 
 #### Cancel buy orders
 _My Orders → Buying. Right-click → Cancel Order._
@@ -121,8 +121,8 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 28 | ☐ Cartesian Temporal Coordinator | 486 | **159,000** | 173,500 | 158,900 |
-| 29 | ☐ Republic Mobility Booster III | 1 | **36,130,000** | 61,490,000 | 36,120,000 |
+| 28 | ☐ Cartesian Temporal Coordinator | 465 | **159,000** | 173,500 | 158,900 |
+| 29 | ☐ Republic Mobility Booster III | 1 | **36,140,000** | 61,910,000 | 36,130,000 |
 
 ### Block 2 · should do · about 5 min
 
@@ -161,7 +161,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 35 | ☐ Low-grade Virtue Epsilon | 1 | **211,300,000** | 238,600,000 | 211,200,000 |
-| 36 | ☐ State Strategic Intel | 245 | **75,160** | 98,840 | 75,150 |
+| 36 | ☐ State Strategic Intel | 254 | **75,180** | 98,840 | 75,170 |
 
 ### Block 3 · if there's time · about 2 min
 
