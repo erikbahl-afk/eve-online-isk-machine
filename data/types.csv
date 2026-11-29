@@ -538,6 +538,7 @@ type_id,name,volume,group_id
 12826,,1,374
 12836,Transcranial Microcontrollers,3,1040
 13003,Small Energy Neutralizer II,5,71
+13166,,1,742
 13209,Armored Command Mindlink,1,744
 13216,Zainou 'Gypsy' CPU Management EE-603,1,741
 13217,Inherent Implants 'Lancer' Large Energy Turret LE-1003,1,742
@@ -1069,7 +1070,7 @@ type_id,name,volume,group_id
 19109,Corpum B-Type Medium Energy Nosferatu,5,68
 19111,Corpum A-Type Medium Energy Nosferatu,5,68
 19113,Corpus C-Type Heavy Energy Nosferatu,5,68
-19115,,5,68
+19115,Corpus B-Type Heavy Energy Nosferatu,5,68
 19119,Corpus X-Type Heavy Energy Nosferatu,5,68
 19133,,5,41
 19139,Pithi A-Type Small Remote Shield Booster,5,41

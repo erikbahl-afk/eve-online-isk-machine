@@ -3,8 +3,8 @@
 
 # Session checklist
 
-**Updated:** Sun 29 Nov 13:28 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
-**Steps:** 35 · **Est. time:** 25 min. Work top to bottom; stop any time.  
+**Updated:** Sun 29 Nov 14:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Steps:** 36 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
 **Prices:** "Type this" was correct when written. If the market moved since then, apply the rule instead (4 significant digits: 1 tick below 12,340,000 is 12,330,000). "Lowest/highest" means other people's orders; yours are highlighted.
@@ -24,22 +24,22 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 1 | ☐ Compressed Glistening Zeolites | 2,886 | **3,000** | 2,629 | 3,001 |
 | 2 | ☐ Scorch Bomb | 1,580,000 | **1,579,000** | 1,214,000 | 1,580,000 |
-| 3 | ☐ State Security Token | 28,630,000 | **24,490,000** | 12,700,000 | 24,500,000 |
+| 3 | ☐ State Security Token | 28,630,000 | **24,480,000** | 12,700,000 | 24,490,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 4 | ☐ Cartesian Temporal Coordinator | 156 | **208,600** | 165,400 | 208,700 |
-| 5 | ☐ State Security Token | 1 | **24,490,000** | 17,190,000 | 24,500,000 |
+| 4 | ☐ Cartesian Temporal Coordinator | 156 | **205,900** | 165,400 | 206,000 |
+| 5 | ☐ State Security Token | 1 | **24,480,000** | 17,190,000 | 24,490,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 6 | ☐ Cartesian Temporal Coordinator | 159,000 | **161,600** | 175,700 | 161,500 |
+| 6 | ☐ Cartesian Temporal Coordinator | 159,000 | **161,700** | 175,800 | 161,600 |
 | 7 | ☐ Low-grade Nomad Delta | 122,300,000 | **122,200,000** | 138,200,000 | 122,100,000 |
 | 8 | ☐ Low-grade Virtue Epsilon | 211,300,000 | **211,300,000** | 229,100,000 | 211,200,000 |
 
@@ -57,10 +57,10 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 |---|---|---|---|---|---|
 | 10 | ☐ Republic Silence Token | 6 | **11,530,000** | 12,610,000 | 11,520,000 |
 | 11 | ☐ Standup Point Defense Battery II | 1 | **310,500,000** | 331,000,000 | 310,400,000 |
-| 12 | ☐ State Security Token | 5 | **17,540,000** | 19,270,000 | 17,530,000 |
+| 12 | ☐ State Security Token | 5 | **17,530,000** | 19,270,000 | 17,520,000 |
 
-### Block 2 · should do · about 6 min
-_Short on time? Skip to the jump (step 24): the next hub's Block 1 is worth more per minute than the rest of this hub._
+### Block 2 · should do · about 5 min
+_Short on time? Skip to the jump (step 23): the next hub's Block 1 is worth more per minute than the rest of this hub._
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
@@ -68,39 +68,38 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 13 | ☐ Capital Asteroid Ore Compressor I | 1 | **17,900,000** | 26,380,000 | 17,890,000 |
-| 14 | ☐ Compressed Polycrase X-Grade | 159,147 | **275.10** | 309.00 | 275.00 |
-| 15 | ☐ Corpus B-Type Explosive Armor Hardener | 1 | **79,990,000** | 90,270,000 | 79,980,000 |
-| 16 | ☐ Eifyr and Co. 'Gunslinger' Large Projectile Turret LP-1003 | 3 | **15,320,000** | 16,160,000 | 15,310,000 |
-| 17 | ☐ Imperial Mobility Booster III | 1 | **41,410,000** | 60,110,000 | 41,400,000 |
-| 18 | ☐ Low-grade Harvest Epsilon | 1 | **224,700,000** | 242,200,000 | 224,600,000 |
+| 14 | ☐ Compressed Polycrase X-Grade | 157,425 | **275.20** | 308.90 | 275.10 |
+| 15 | ☐ Corpus B-Type Explosive Armor Hardener | 1 | **80,020,000** | 90,270,000 | 80,010,000 |
+| 16 | ☐ Imperial Mobility Booster III | 1 | **41,410,000** | 60,110,000 | 41,400,000 |
+| 17 | ☐ Low-grade Harvest Epsilon | 1 | **224,700,000** | 242,200,000 | 224,600,000 |
 
 ### Block 3 · if there's time · about 3 min
-_Short on time? Skip to the jump (step 24): the next hub's Block 1 is worth more per minute than the rest of this hub._
+_Short on time? Skip to the jump (step 23): the next hub's Block 1 is worth more per minute than the rest of this hub._
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 19 | ☐ State Defense Booster III | 23,440,000 | **19,490,000** | 0.01 | 19,500,000 |
+| 18 | ☐ State Defense Booster III | 23,440,000 | **19,130,000** | 0.01 | 19,140,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 20 | ☐ Compressed Hezorime | 8 | **921.30** | 676.80 | 921.40 |
-| 21 | ☐ Compressed Hezorime III-Grade | 196 | **999.20** | 809.40 | 999.30 |
-| 22 | ☐ Compressed Mercoxit II-Grade | 41 | **22,130** | 20,730 | 22,140 |
+| 19 | ☐ Compressed Hezorime | 8 | **921.30** | 676.80 | 921.40 |
+| 20 | ☐ Compressed Hezorime III-Grade | 196 | **999.20** | 809.40 | 999.30 |
+| 21 | ☐ Compressed Mercoxit II-Grade | 41 | **22,130** | 20,730 | 22,140 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 23 | ☐ Republic Mobility Booster III | 36,140,000 | **37,340,000** | 65,910,000 | 37,330,000 |
+| 22 | ☐ Republic Mobility Booster III | 36,140,000 | **37,340,000** | 65,910,000 | 37,330,000 |
 
-## 24. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
+## 23. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
 
 ## At Amarr VIII (Oris) - Emperor Family Academy
@@ -112,10 +111,11 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 25 | ☐ Caldari Drone Specialization | 2,110,000 | **5,998,000** | 1,099,000 | 5,999,000 |
+| 24 | ☐ Caldari Drone Specialization | 2,110,000 | **5,998,000** | 1,099,000 | 5,999,000 |
+| 25 | ☐ Gravid Vorton Tuning System Mutaplasmid | 67,670,000 | **67,670,000** | 54,540,000 | - |
 | 26 | ☐ Low-grade Crystal Epsilon | 134,900,000 | **133,900,000** | 0.01 | 134,000,000 |
 | 27 | ☐ Men's 'Precision' Boots | 59,040,000 | **99,990,000** | 49,760,000 | 100,000,000 |
-| 28 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,919,000** | 3,685,000 | 5,920,000 |
+| 28 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,529,000** | 3,685,000 | 5,530,000 |
 | 29 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I | 413,000,000 | **714,900,000** | 335,200,000 | 715,000,000 |
 
 ### Block 2 · should do · about 2 min
@@ -125,10 +125,10 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 30 | ☐ Gravid Vorton Tuning System Mutaplasmid | 67,670,000 | **67,670,000** | 54,540,000 | - |
-| 31 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,309 | **2,298** | 1,098 | 2,299 |
+| 30 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,309 | **2,298** | 1,098 | 2,299 |
+| 31 | ☐ Limited Expanded 'Archiver' Cargo | 49,360,000 | **49,320,000** | 25,080,000 | 49,330,000 |
 | 32 | ☐ Mobile Large Warp Disruptor I | 21,960,000 | **20,970,000** | 17,920,000 | 20,980,000 |
-| 33 | ☐ Void XL | 4,170 | **4,170** | 3,174 | 4,171 |
+| 33 | ☐ Void XL | 4,170 | **4,169** | 3,174 | 4,170 |
 
 ### Block 3 · if there's time · about 1 min
 
@@ -138,7 +138,8 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 34 | ☐ Chaotic Exotic Filament | 27,180,000 | **22,950,000** | 22,950,000 | 22,130,000 |
-| 35 | ☐ Shrapnel Bomb | 1,349,000 | **1,299,000** | 1,265,000 | 1,300,000 |
+| 35 | ☐ Improved 'Guise' Cloaking Device II | 49,250,000 | **49,220,000** | 30,830,000 | 49,230,000 |
+| 36 | ☐ Shrapnel Bomb | 1,349,000 | **1,299,000** | 1,265,000 | 1,300,000 |
 
 ---
-Wallet 1.05B · escrow 675.58M · stock 3.41B · in transit 0.00 · net worth 5.13B (liquidation 2.80B)
+Wallet 1.06B · escrow 675.58M · stock 3.40B · in transit 0.00 · net worth 5.13B (liquidation 2.81B)
