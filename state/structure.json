@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0475,
- "buy_orders": 5746,
- "buy_orders_reaching_jita": 5683,
+ "ask_ratio_median": 1.0382,
+ "buy_orders": 5748,
+ "buy_orders_reaching_jita": 5685,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6138,
- "sell_orders": 392,
- "share_ask_below_jita": 0.3088,
+ "orders": 6141,
+ "sell_orders": 393,
+ "share_ask_below_jita": 0.3147,
  "structure_id": 1042508032148,
- "t": 1795910453.8506148,
+ "t": 1795917654.618742,
  "top_ask_below_jita": [
   {
    "best_ask": 150000.0,
@@ -94,8 +94,8 @@
    "type_id": 48220
   },
   {
-   "best_ask": 49000.0,
-   "gap": 0.49,
+   "best_ask": 48990.0,
+   "gap": 0.4899,
    "name": "",
    "s_ask": 24990.0,
    "type_id": 22576
@@ -115,23 +115,8 @@
    "type_id": 47304
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 19200000.0,
-   "gap": 0.0005,
-   "name": "Caldari Navy EM Shield Amplifier",
-   "s_bid_reach": 19210000.0,
-   "type_id": 15909
-  },
-  {
-   "best_bid": 85010.0,
-   "gap": 0.0001,
-   "name": "Camera Drones",
-   "s_bid_reach": 85020.0,
-   "type_id": 2345
-  }
- ],
- "types": 3750,
- "types_also_in_jita": 3750,
- "types_bid_over_jita_reaching": 2
+ "top_bid_over_jita": [],
+ "types": 3762,
+ "types_also_in_jita": 3762,
+ "types_bid_over_jita_reaching": 0
 }

@@ -153,7 +153,7 @@ type_id,name,volume,group_id
 2655,,0.03,655
 2679,,0.015,654
 2801,Nova Javelin Torpedo,0.05,
-2811,,0.05,657
+2811,Inferno Rage Torpedo,0.05,657
 2867,Broadcast Node,50,1041
 2868,Integrity Response Drones,50,1041
 2869,Nano-Factory,50,1041
@@ -283,7 +283,7 @@ type_id,name,volume,group_id
 4292,Siege Module II,1000,515
 4294,Triage Module II,1000,515
 4302,Oracle,15000,1201
-4306,,15000,1201
+4306,Naga,15000,1201
 4308,,15000,1201
 4310,Tornado,15000,1201
 4312,,5,1136
@@ -317,7 +317,7 @@ type_id,name,volume,group_id
 8521,,5,38
 8529,,20,38
 8635,Large Murky Compact Remote Shield Booster,25,41
-8863,,5,
+8863,200mm Light 'Scout' Autocannon I,5,55
 9411,,5,
 9491,1400mm 'Scout' Artillery I,20,55
 9497,1400mm Prototype Siege Cannon,,
@@ -595,7 +595,7 @@ type_id,name,volume,group_id
 13939,Domination Gyrostabilizer,5,59
 13941,Dark Blood Heat Sink,5,205
 13943,True Sansha Heat Sink,5,205
-13945,,5,302
+13945,Shadow Serpentis Magnetic Field Stabilizer,5,302
 13947,Dread Guristas Large Shield Booster,25,40
 13948,Domination Large Shield Booster,25,40
 13949,Dread Guristas Medium Shield Booster,10,40
@@ -1361,6 +1361,7 @@ type_id,name,volume,group_id
 23128,,0.1,528
 23134,Takmahl Dynamic Gauge,0.1,528
 23137,Takmahl Quantum Sphere,0.1,528
+23139,Yan Jung Glass Scale,,
 23149,,0.1,528
 23152,,0.1,528
 23172,Yan Jung Singularity Fact Sheet,1,733
@@ -1378,7 +1379,7 @@ type_id,name,volume,group_id
 23896,,5,767
 24242,Infomorph Psychology,,
 24283,Fighter Support Unit I,1000,407
-24348,,50,650
+24348,Small Tractor Beam I,50,650
 24417,,25,644
 24427,Drone Link Augmentor II,25,647
 24438,Omnidirectional Tracking Link II,,
@@ -1642,7 +1643,7 @@ type_id,name,volume,group_id
 28682,Synth X-Instinct Booster,1,303
 28684,Synth Sooth Sayer Booster,1,
 28694,Amber Mykoserocin,10,711
-28695,,10,711
+28695,Azure Mykoserocin,10,711
 28696,Celadon Mykoserocin,,
 28697,,10,711
 28698,Lime Mykoserocin,10,711
@@ -1669,6 +1670,7 @@ type_id,name,volume,group_id
 28798,Mid-grade Nomad Delta,1,300
 28799,Mid-grade Nomad Epsilon,1,300
 28800,Mid-grade Nomad Gamma,1,300
+28801,Mid-grade Nomad Omega,1,300
 28802,Mid-grade Harvest Alpha,1,300
 28803,Mid-grade Harvest Beta,,
 28808,Mid-grade Virtue Alpha,1,300
@@ -2337,6 +2339,7 @@ type_id,name,volume,group_id
 47737,,1,1964
 47738,Unstable 5MN Microwarpdrive Mutaplasmid,1,1964
 47741,,1,1964
+47742,,1,1964
 47743,Unstable 500MN Microwarpdrive Mutaplasmid,1,1964
 47751,,1,1964
 47752,Gravid 10MN Afterburner Mutaplasmid,1,
@@ -2357,6 +2360,7 @@ type_id,name,volume,group_id
 47807,Gravid Large Shield Extender Mutaplasmid,1,1964
 47818,Unstable Large Armor Plate Mutaplasmid,1,1964
 47822,Unstable Small Energy Neutralizer Mutaplasmid,1,1964
+47823,,1,1964
 47826,Unstable Medium Energy Neutralizer Mutaplasmid,1,1964
 47830,Unstable Heavy Energy Neutralizer Mutaplasmid,1,1964
 47831,,1,1964
@@ -2927,6 +2931,7 @@ type_id,name,volume,group_id
 92819,Compressed Polycrase X-Grade,0.01,5084
 92954,Occult XL,0.01,1989
 92963,,0.01,1950
+93072,Viator Pride of the Federation SKIN,,
 93145,,1100,101
 93350,Guerilla Republic - Unlimited,,
 93466,Imperial Benediction - Unlimited,,
@@ -2955,6 +2960,7 @@ type_id,name,volume,group_id
 94154,Confessor Mandate of Faith SKIN,,
 94155,Cerberus State Regulator SKIN,0.01,1950
 95228,Manifest Homecoming Background,0.1,5082
+95268,Corax Navy Issue Penumbral Shadows SKIN,,
 95275,,0.1,5082
 95292,,0.01,1950
 95413,Harmonius Bridge - Unlimited,,
