@@ -1207,6 +1207,7 @@ type_id,name,volume,group_id
 20416,Datacore - Nanite Engineering,0.1,333
 20418,Datacore - Electronic Engineering,0.1,333
 20419,Datacore - Graviton Physics,0.1,333
+20420,,0.1,333
 20421,Datacore - Amarrian Starship Engineering,0.1,333
 20424,Datacore - Mechanical Engineering,0.1,333
 20443,Ogdin's Eye Coordination Enhancer,1,
@@ -2045,7 +2046,7 @@ type_id,name,volume,group_id
 34631,Rokh Wiyrkomi SKIN,,
 34828,Jackdaw,5000,1305
 35658,,10,46
-35661,,10,46
+35661,500MN Y-T8 Compact Microwarpdrive,10,46
 35662,,10,46
 35683,Hecate,5000,1305
 35789,Astro-Inertial Compact Missile Guidance Computer,5,1396
@@ -2815,6 +2816,7 @@ type_id,name,volume,group_id
 83472,Serpentis NET Resonator,1,334
 83473,SoE NET Resonator,1,334
 83485,,1000,4769
+83709,,1,1194
 84100,Paladin War for the Empire SKIN,0.01,
 84173,Imperial Gold Metallic - Limited,0.1,4726
 84422,Unstable Large EMP Smartbomb Mutaplasmid,1,1964
