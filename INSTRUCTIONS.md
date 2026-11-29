@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sun 29 Nov 04:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Sun 29 Nov 04:39 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 35 · **Est. time:** 24 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -31,7 +31,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 4 | ☐ Cartesian Temporal Coordinator | 156 | **209,900** | 165,400 | 210,000 |
+| 4 | ☐ Cartesian Temporal Coordinator | 156 | **209,200** | 165,400 | 209,300 |
 | 5 | ☐ State Security Token | 1 | **24,190,000** | 17,190,000 | 24,200,000 |
 
 #### Fix outbid buy orders
@@ -39,7 +39,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 6 | ☐ Cartesian Temporal Coordinator | 159,000 | **160,600** | 174,600 | 160,500 |
+| 6 | ☐ Cartesian Temporal Coordinator | 159,000 | **170,100** | 174,600 | 170,000 |
 | 7 | ☐ Low-grade Nomad Delta | 122,300,000 | **122,100,000** | 138,200,000 | 122,000,000 |
 | 8 | ☐ Low-grade Virtue Epsilon | 211,300,000 | **211,300,000** | 238,500,000 | 211,200,000 |
 
@@ -55,8 +55,8 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 10 | ☐ Aberrant Kangite | 91,193 | **224.00** | 353.50 | 223.90 |
-| 11 | ☐ State Security Token | 5 | **16,830,000** | 19,100,000 | 16,820,000 |
+| 10 | ☐ Compressed Polycrase X-Grade | 103,027 | **255.30** | 331.70 | 255.20 |
+| 11 | ☐ State Security Token | 5 | **16,840,000** | 19,100,000 | 16,830,000 |
 
 ### Block 2 · should do · about 5 min
 _Short on time? Skip to the jump (step 23): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -73,11 +73,11 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 13 | ☐ Compressed Polycrase X-Grade | 106,452 | **255.30** | 333.00 | 255.20 |
-| 14 | ☐ Corpus B-Type Explosive Armor Hardener | 1 | **79,990,000** | 90,270,000 | 79,980,000 |
+| 13 | ☐ Corpus B-Type Explosive Armor Hardener | 1 | **79,990,000** | 90,270,000 | 79,980,000 |
+| 14 | ☐ Distribution Connections | 2 | **28,260,000** | 33,050,000 | 28,250,000 |
 | 15 | ☐ Imperial Mobility Booster III | 1 | **41,360,000** | 61,000,000 | 41,350,000 |
 | 16 | ☐ Standup Point Defense Battery II | 1 | **310,600,000** | 331,100,000 | 310,500,000 |
-| 17 | ☐ State Strategic Intel | 242 | **75,200** | 105,300 | 75,190 |
+| 17 | ☐ State Strategic Intel | 239 | **75,210** | 105,300 | 75,200 |
 
 ### Block 3 · if there's time · about 3 min
 _Short on time? Skip to the jump (step 23): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -88,7 +88,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 18 | ☐ Compressed Mercoxit II-Grade | 22,130 | **22,130** | 20,730 | 22,140 |
-| 19 | ☐ State Defense Booster III | 23,440,000 | **19,890,000** | 0.01 | 19,900,000 |
+| 19 | ☐ State Defense Booster III | 23,440,000 | **19,860,000** | 0.01 | 19,870,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -112,7 +112,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 24 | ☐ Caldari Drone Specialization | 2,110,000 | **5,998,000** | 1,099,000 | 5,999,000 |
-| 25 | ☐ Chaotic Exotic Filament | 27,180,000 | **27,190,000** | 22,950,000 | 27,200,000 |
+| 25 | ☐ Chaotic Exotic Filament | 27,180,000 | **27,180,000** | 22,950,000 | 27,190,000 |
 | 26 | ☐ Men's 'Precision' Boots | 59,040,000 | **99,990,000** | 49,760,000 | 100,000,000 |
 | 27 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,899,000** | 3,685,000 | 5,900,000 |
 | 28 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I | 413,000,000 | **714,900,000** | 335,200,000 | 715,000,000 |
@@ -133,7 +133,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 32 | ☐ Imperial Hardpoint Booster II | 2 | **6,001,000** | 12,810,000 | 6,000,000 |
+| 32 | ☐ Imperial Hardpoint Booster II | 2 | **6,001,000** | 12,360,000 | 6,000,000 |
 
 ### Block 3 · if there's time · about 1 min
 
@@ -142,7 +142,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 33 | ☐ Mobile Large Warp Disruptor I | 21,960,000 | **21,960,000** | 17,920,000 | 21,970,000 |
+| 33 | ☐ Mobile Large Warp Disruptor I | 21,960,000 | **21,950,000** | 17,920,000 | 21,960,000 |
 | 34 | ☐ Shrapnel Bomb | 1,349,000 | **1,348,000** | 1,265,000 | 1,349,000 |
 | 35 | ☐ Void XL | 4,170 | **4,170** | 3,174 | 4,171 |
 

@@ -328,6 +328,7 @@ type_id,name,volume,group_id
 9632,,5,77
 9668,,50,72
 9734,,10,72
+9772,,50,72
 9828,,0.19,1042
 9830,Rocket Fuel,0.75,1034
 9832,,0.75,1034
@@ -681,7 +682,7 @@ type_id,name,volume,group_id
 14184,Dark Blood Small Capacitor Booster,5,76
 14190,True Sansha Large EMP Smartbomb,50,72
 14194,True Sansha Medium EMP Smartbomb,10,72
-14200,,5,72
+14200,Dark Blood Small EMP Smartbomb,5,72
 14202,True Sansha Small EMP Smartbomb,5,72
 14204,Dread Guristas Large Graviton Smartbomb,50,72
 14206,Shadow Serpentis Large Plasma Smartbomb,50,72
@@ -973,7 +974,7 @@ type_id,name,volume,group_id
 18799,Corelum C-Type Multispectrum Energized Membrane,5,326
 18807,Corelum C-Type Thermal Energized Membrane,5,326
 18809,Corelum B-Type Multispectrum Energized Membrane,5,326
-18813,,5,
+18813,,5,326
 18817,Corelum B-Type Thermal Energized Membrane,5,326
 18819,Corelum A-Type Multispectrum Energized Membrane,5,326
 18821,,5,326
@@ -1266,6 +1267,7 @@ type_id,name,volume,group_id
 21720,Sleeper Thermal Regulator,,
 21721,,0.1,
 21722,,0.1,528
+21725,Guristas Medium Weapon Console,,
 21733,,0.1,528
 21740,Caldari Navy Antimatter Charge L,0.025,85
 21802,Capital Shield Operation,,

@@ -1,4 +1,4 @@
-# Summary · Sun 29 Nov 04:00 PST
+# Summary · Sun 29 Nov 04:39 PST
 
 Updated every ~2 hours. **Your real character** is the first section; everything after it is the **practice trader** (pretend ISK, real market data). Each section starts with a line on how to read it.
 
@@ -119,47 +119,47 @@ _Market size = ISK spent per day buying from sell orders in that station. Items 
 
 | Hub | Market size/day | Station items | Station profit/day | Import items | Import profit/day |
 |---|---|---|---|---|---|
-| jita | 5.46T | 28 | 45.19M | - | - |
-| amarr | 523.15B | 5 | 7.66M | 26 | 71.90M |
-| dodixie | 167.80B | 3 | 3.54M | 40 | 82.27M |
-| rens | 30.70B | 0 | - | 14 | 38.20M |
-| hek | 68.72B | 0 | - | 17 | 45.81M |
+| jita | 5.47T | 27 | 40.24M | - | - |
+| amarr | 523.27B | 5 | 7.64M | 26 | 72.50M |
+| dodixie | 167.70B | 3 | 3.86M | 40 | 81.38M |
+| rens | 30.92B | 0 | - | 14 | 38.23M |
+| hek | 68.85B | 0 | - | 16 | 44.21M |
 
 ## 8. Best items to trade inside Jita
 _Buy at the highest buy price + 1 tick, sell at the lowest sell price − 1 tick. Margin is after all fees. On top = how much of the time between your logins our order would stay the best price before a rival undercuts it (sell side / buy side). Limited by = which resource it eats most: order slots, ISK, or your time._
 
 | Item | Buy → sell price | Margin | Sold per day | On top (sell/buy) | Profit/day | Limited by |
 |---|---|---|---|---|---|---|
-| Aberrant Kangite | 224.00 → 399.90 | 68.3% | 22798.2 | 2% / 2% | 3.43M | time |
-| State Security Token | 16.83M → 21.61M | 20.6% | 1.0 | 2% / 2% | 3.38M | time |
-| Cartesian Temporal Coordinator | 160.60k → 197.50k | 15.5% | 133.0 | 3% / 3% | 3.10M | time |
+| State Security Token | 16.84M → 21.61M | 20.6% | 1.0 | 2% / 2% | 3.36M | time |
 | Corpus B-Type Explosive Armor Hardener | 79.99M → 102.10M | 19.9% | 0.1 | 31% / 86% | 1.81M | time |
-| Compressed Polycrase X-Grade | 255.30 → 376.70 | 38.9% | 26613.0 | 3% / 2% | 2.57M | time |
 | Standup Point Defense Battery II | 310.60M → 374.50M | 13.2% | 0.1 | 38% / 17% | 2.21M | time |
-| State Strategic Intel | 75.20k → 119.20k | 49.3% | 60.3 | 6% / 4% | 2.18M | time |
+| Compressed Polycrase X-Grade | 255.30 → 375.20 | 38.3% | 25756.5 | 2% / 2% | 2.45M | time |
+| State Strategic Intel | 75.21k → 119.20k | 49.3% | 59.7 | 6% / 4% | 2.16M | time |
 | Imperial Mobility Booster III | 41.36M → 69.00M | 57.2% | 0.1 | 7% / 13% | 2.09M | time |
-| Distribution Connections | 28.25M → 37.37M | 24.3% | 0.3 | 10% / 11% | 2.01M | time |
+| Distribution Connections | 28.26M → 37.39M | 24.4% | 0.3 | 10% / 11% | 1.97M | time |
 | Low-grade Virtue Epsilon | 211.30M → 269.80M | 20.0% | 0.0 | 16% / 16% | 1.78M | time |
 | Low-grade Nomad Delta | 122.10M → 156.40M | 20.3% | 0.1 | 16% / 26% | 1.68M | time |
-| Pilot's Body Resculpt Certificate | 211.10M → 253.30M | 12.6% | 0.1 | 25% / 26% | 1.56M | time |
+| Cartesian Temporal Coordinator | 170.10k → 197.50k | 8.9% | 132.4 | 3% / 3% | 1.80M | time |
+| Pilot's Body Resculpt Certificate | 211.10M → 253.30M | 12.6% | 0.1 | 25% / 27% | 1.56M | time |
+| Low-grade Harvest Epsilon | 223.90M → 279.80M | 17.4% | 0.0 | 10% / 11% | 1.60M | time |
 
 ## 9. Best items to import Jita → Amarr
 _Buy from Jita sellers, ship by courier, sell just under the cheapest seller there. Margin is after shipping and fees. m³ = cargo volume per unit._
 
 | Item | Jita price → sell price | m³ | Margin | Sold per day | On top | Profit/day | Limited by |
 |---|---|---|---|---|---|---|---|
-| Naga Navy Issue | 169.80M → 247.90M | 15,000.0 | 29.1% | 0.2 | 11% | 12.07M | ISK |
-| Standup Cloning Center I | 221.90M → 281.70M | 4,000.0 | 16.2% | 0.4 | 46% | 15.02M | ISK |
-| Imperial Navy Stasis Webifier | 88.31M → 109.20M | 5.0 | 13.0% | 0.3 | 24% | 3.46M | time |
+| Naga Navy Issue | 170.70M → 247.80M | 15,000.0 | 28.4% | 0.2 | 11% | 11.66M | ISK |
+| Standup Cloning Center I | 221.90M → 281.70M | 4,000.0 | 16.2% | 0.4 | 46% | 14.98M | ISK |
+| Imperial Navy Stasis Webifier | 88.31M → 109.20M | 5.0 | 13.0% | 0.3 | 24% | 3.48M | time |
 | Shadow Serpentis 10MN Afterburner | 38.84M → 92.37M | 5.0 | 121.6% | 0.1 | 34% | 3.33M | time |
-| Caldari Navy Inferno Torpedo | 2.17k → 2.98k | 0.1 | 26.0% | 5313.8 | 47% | 2.97M | time |
-| Tholos | 142.70M → 197.40M | 5,000.0 | 27.0% | 0.1 | 13% | 3.12M | time |
+| Caldari Navy Inferno Torpedo | 2.17k → 2.98k | 0.1 | 26.0% | 5337.7 | 47% | 2.98M | time |
+| Tholos | 142.70M → 197.40M | 5,000.0 | 27.0% | 0.1 | 14% | 3.11M | time |
 | Eos | 259.80M → 319.10M | 15,000.0 | 10.5% | 0.1 | 14% | 2.83M | time |
-| Imperial Navy Small Armor Repairer | 16.74M → 40.30M | 5.0 | 124.4% | 0.1 | 23% | 2.71M | time |
-| Shadow Serpentis 1MN Afterburner | 28.37M → 53.73M | 5.0 | 75.6% | 0.1 | 75% | 2.21M | time |
-| Pith C-Type Shield Boost Amplifier | 70.70M → 95.94M | 5.0 | 24.5% | 0.1 | 42% | 2.30M | time |
-| Medium Vorton Projector II | 151.30M → 190.70M | 25.0 | 15.3% | 0.1 | 31% | 1.98M | time |
-| Armored Command Mindlink | 46.48M → 57.74M | 1.0 | 13.6% | 0.3 | 28% | 1.88M | time |
+| Pith C-Type Shield Boost Amplifier | 70.70M → 95.95M | 5.0 | 24.5% | 0.2 | 42% | 2.63M | time |
+| Imperial Navy Small Armor Repairer | 16.74M → 40.30M | 5.0 | 124.4% | 0.1 | 23% | 2.72M | time |
+| Shadow Serpentis 1MN Afterburner | 28.37M → 53.73M | 5.0 | 75.6% | 0.1 | 75% | 2.20M | time |
+| Shadow Serpentis 100MN Afterburner | 43.49M → 58.39M | 5.0 | 23.1% | 0.2 | 100% | 1.94M | time |
+| Medium Vorton Projector II | 151.30M → 190.70M | 25.0 | 15.3% | 0.1 | 32% | 1.98M | time |
 
 ## 10. Cornering watchlist (read-only, nothing is traded)
 _Items where buying out the cheapest few sell orders and relisting higher would pay on paper. We only watch them, to learn whether such prices hold or get undercut._
@@ -167,25 +167,25 @@ _Items where buying out the cheapest few sell orders and relisting higher would 
 | Hub | Item | Cheapest now | Buy out | Cost | Relist at | Paper profit | Return | Days to sell | Rival updates/day |
 |---|---|---|---|---|---|---|---|---|---|
 | dodixie | Ice Mining Laser I | 520.70k | 10 orders / 400 units | 213.09M | 1.06M | 189.48M | 89% | 9.7 | 1.5 |
-| amarr | Epithal | 2.29M | 6 orders / 85 units | 203.67M | 4.81M | 185.50M | 91% | 4.3 | 2.9 |
+| amarr | Epithal | 2.29M | 6 orders / 85 units | 203.67M | 4.81M | 185.58M | 91% | 4.3 | 2.9 |
 | jita | Inherent Implants 'Squire' Capacitor Emission Systems ES-703 | 19.60M | 1 orders / 20 units | 392.00M | 29.96M | 177.99M | 45% | 5.1 | 0.9 |
-| jita | Mobile Small Warp Disruptor II | 4.46M | 7 orders / 89 units | 403.05M | 6.57M | 153.00M | 38% | 3.9 | 1.8 |
+| amarr | Guristas Medium Weapon Console | 2.00M | 5 orders / 8 units | 20.52M | 24.79M | 168.14M | 820% | 7.6 | 0.9 |
+| jita | Mobile Small Warp Disruptor II | 4.46M | 7 orders / 89 units | 403.05M | 6.57M | 153.00M | 38% | 4.0 | 1.8 |
 | jita | Vorton Projector Operation | 21.89M | 5 orders / 16 units | 363.93M | 32.81M | 135.44M | 37% | 3.6 | 0.6 |
 | jita | Zainou 'Gypsy' Electronics Upgrades EU-603 | 18.68M | 4 orders / 16 units | 299.27M | 28.03M | 127.35M | 43% | 5.1 | 0.5 |
 | jita | Zainou 'Snapshot' Light Missiles LM-902 | 6.49M | 3 orders / 47 units | 304.92M | 9.25M | 108.63M | 36% | 5.8 | 2.0 |
 | jita | Sleeper Thermal Regulator | 8.83M | 14 orders / 41 units | 385.44M | 12.63M | 107.14M | 28% | 2.9 | 2.3 |
 | jita | Capital Shipboard Compression Technology | 180.00M | 2 orders / 2 units | 369.90M | 249.90M | 105.53M | 29% | 4.7 | 0.6 |
-| jita | Federation Navy Iron Charge M | 636.90 | 14 orders / 578,944 units | 378.41M | 877.90 | 105.07M | 28% | 8.7 | 2.9 |
 
 ## 11. Data health
 _Is the market data flowing? Orders = orders seen in the station · Hours today = hours of data collected since 00:00 UTC · Trades seen = trades inferred since the last snapshot. Any note means something went wrong._
 
 | Hub | Orders | Hours today | Trades seen | Note |
 |---|---|---|---|---|
-| jita | 377,431 | 12.3 | 7,923 |  |
-| amarr | 132,752 | 12.3 | 2,271 |  |
-| dodixie | 70,108 | 12.3 | 1,164 |  |
-| rens | 32,662 | 12.3 | 437 |  |
-| hek | 42,649 | 12.3 | 790 |  |
+| jita | 377,502 | 12.9 | 4,363 |  |
+| amarr | 132,935 | 13.0 | 1,375 |  |
+| dodixie | 70,060 | 13.0 | 797 |  |
+| rens | 32,662 | 13.0 | 165 |  |
+| hek | 42,651 | 13.0 | 272 |  |
 
-_This run took 69 s (market data 34 s, stats and character 8 s, experiments 25 s, main portfolio 2 s, cornering scan 1 s, ESI back-off 0 s; 1,500 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._
+_This run took 82 s (market data 42 s, stats and character 8 s, experiments 30 s, main portfolio 1 s, cornering scan 0 s, ESI back-off 0 s; 1,546 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._
