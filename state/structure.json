@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0387,
- "buy_orders": 5712,
- "buy_orders_reaching_jita": 5649,
+ "buy_orders": 5726,
+ "buy_orders_reaching_jita": 5663,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6088,
+ "orders": 6102,
  "sell_orders": 376,
- "share_ask_below_jita": 0.2857,
+ "share_ask_below_jita": 0.3075,
  "structure_id": 1042508032148,
- "t": 1796040091.4284093,
+ "t": 1796047269.7361493,
  "top_ask_below_jita": [
   {
    "best_ask": 100000.0,
@@ -24,6 +24,13 @@
    "type_id": 84407
   },
   {
+   "best_ask": 40.0,
+   "gap": 0.7335,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
+  {
    "best_ask": 99800.0,
    "gap": 0.6806,
    "name": "",
@@ -31,11 +38,18 @@
    "type_id": 47809
   },
   {
-   "best_ask": 58730.0,
-   "gap": 0.5997,
+   "best_ask": 58700.0,
+   "gap": 0.5995,
    "name": "",
    "s_ask": 23510.0,
    "type_id": 21080
+  },
+  {
+   "best_ask": 76540000.0,
+   "gap": 0.5427,
+   "name": "",
+   "s_ask": 35000000.0,
+   "type_id": 47621
   },
   {
    "best_ask": 8155000.0,
@@ -45,18 +59,18 @@
    "type_id": 46968
   },
   {
+   "best_ask": 60.03,
+   "gap": 0.4998,
+   "name": "",
+   "s_ask": 30.03,
+   "type_id": 23164
+  },
+  {
    "best_ask": 69390000.0,
    "gap": 0.4956,
    "name": "",
    "s_ask": 35000000.0,
    "type_id": 48220
-  },
-  {
-   "best_ask": 48980.0,
-   "gap": 0.4898,
-   "name": "",
-   "s_ask": 24990.0,
-   "type_id": 22576
   },
   {
    "best_ask": 1367000.0,
@@ -80,6 +94,13 @@
    "type_id": 54440
   },
   {
+   "best_ask": 45000.0,
+   "gap": 0.4447,
+   "name": "",
+   "s_ask": 24990.0,
+   "type_id": 22576
+  },
+  {
    "best_ask": 17980000.0,
    "gap": 0.4438,
    "name": "",
@@ -87,36 +108,23 @@
    "type_id": 13235
   },
   {
-   "best_ask": 448.9,
-   "gap": 0.4308,
+   "best_ask": 50.0,
+   "gap": 0.4358,
    "name": "",
-   "s_ask": 255.5,
-   "type_id": 238
-  },
-  {
-   "best_ask": 699900000.0,
-   "gap": 0.4285,
-   "name": "",
-   "s_ask": 400000000.0,
-   "type_id": 45665
-  },
-  {
-   "best_ask": 34800000.0,
-   "gap": 0.4253,
-   "name": "",
-   "s_ask": 20000000.0,
-   "type_id": 47638
-  },
-  {
-   "best_ask": 17800000.0,
-   "gap": 0.4169,
-   "name": "",
-   "s_ask": 10380000.0,
-   "type_id": 44939
+   "s_ask": 28.21,
+   "type_id": 23158
   }
  ],
- "top_bid_over_jita": [],
- "types": 3743,
- "types_also_in_jita": 3743,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 3691000.0,
+   "gap": 0.0003,
+   "name": "Imperial Navy General Insignia I",
+   "s_bid_reach": 3692000.0,
+   "type_id": 15615
+  }
+ ],
+ "types": 3741,
+ "types_also_in_jita": 3741,
+ "types_bid_over_jita_reaching": 1
 }

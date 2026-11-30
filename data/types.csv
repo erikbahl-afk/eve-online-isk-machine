@@ -1016,6 +1016,7 @@ type_id,name,volume,group_id
 18881,Corpum A-Type Multispectrum Energized Membrane,5,326
 18883,Centum A-Type Multispectrum Energized Membrane,5,326
 18885,Corpus C-Type EM Armor Hardener,5,328
+18887,,5,328
 18891,Centus C-Type Explosive Armor Hardener,5,328
 18897,Corpus C-Type Thermal Armor Hardener,5,
 18899,Centus C-Type Thermal Armor Hardener,5,328
@@ -1023,6 +1024,7 @@ type_id,name,volume,group_id
 18905,Corpus B-Type Explosive Armor Hardener,5,328
 18909,Corpus B-Type Kinetic Armor Hardener,,
 18913,Corpus B-Type Thermal Armor Hardener,5,328
+18917,Corpus A-Type Thermal Armor Hardener,5,328
 18923,Centus A-Type Kinetic Armor Hardener,,
 18931,Centus A-Type EM Armor Hardener,5,328
 18933,Corpus X-Type EM Armor Hardener,5,328
@@ -1070,6 +1072,7 @@ type_id,name,volume,group_id
 19046,Centus X-Type Large Armor Repairer,50,62
 19051,Centii A-Type Small Remote Armor Repairer,5,325
 19053,Centum C-Type Medium Remote Armor Repairer,10,325
+19057,,10,325
 19081,Corpum A-Type Medium Remote Capacitor Transmitter,10,
 19087,Centum A-Type Medium Remote Capacitor Transmitter,10,67
 19105,,5,68
@@ -1222,6 +1225,7 @@ type_id,name,volume,group_id
 20424,Datacore - Mechanical Engineering,0.1,333
 20443,Ogdin's Eye Coordination Enhancer,1,
 20445,Dual Giga Pulse Laser I Blueprint,,
+20498,High-grade Halo Alpha,,
 20499,,1,
 20500,,1,300
 20501,High-grade Amulet Beta,,
@@ -1320,6 +1324,7 @@ type_id,name,volume,group_id
 22124,Mid-grade Amulet Omega,1,300
 22125,Mid-grade Snake Alpha,1,300
 22126,Mid-grade Snake Beta,1,300
+22127,,1,300
 22128,Mid-grade Snake Epsilon,1,300
 22229,Ice Harvester II,5,464
 22291,Ballistic Control System II,5,367
@@ -1372,6 +1377,7 @@ type_id,name,volume,group_id
 23047,Caldari Navy Lead Charge L,,
 23053,,0.025,85
 23055,Templar I,1000,1652
+23057,,1000,1652
 23059,,1000,1652
 23061,Einherji I,1000,1652
 23071,Imperial Navy Multifrequency S,1,86
@@ -1413,7 +1419,7 @@ type_id,name,volume,group_id
 24242,Infomorph Psychology,,
 24283,Fighter Support Unit I,1000,407
 24348,Small Tractor Beam I,50,650
-24417,,25,644
+24417,Drone Navigation Computer II,25,644
 24427,Drone Link Augmentor II,25,647
 24438,Omnidirectional Tracking Link II,,
 24486,Inferno Rage Heavy Assault Missile,,
@@ -2966,6 +2972,7 @@ type_id,name,volume,group_id
 92035,Arabellata SW-900-I,25,5239
 92036,Tick EV-300-I,5,5239
 92037,Mosquito EV-600-I,10,5239
+92038,,25,5239
 92039,Inshore EC-300-I,5,5239
 92040,Nertic EC-600-I,10,5239
 92041,Humboldt EC-900-I,25,5239
