@@ -1446,7 +1446,7 @@ type_id,name,volume,group_id
 24640,Zainou 'Deadeye' Guided Missile Precision GP-805,,
 24644,Capital Tractor Beam I,,
 24663,Zor's Custom Navigation Hyper-Link,1,747
-24688,,50000,27
+24688,Rokh,50000,27
 24690,Hyperion,50000,27
 24692,,50000,
 24696,,15000,419
@@ -2571,10 +2571,10 @@ type_id,name,volume,group_id
 54782,,0.025,
 54783,ElectroPunch Ultra L,0.025,4061
 54785,StrikeSnipe Ultra M,0.0125,4061
-54786,ElectroPunch Ultra M,0.0125,
+54786,ElectroPunch Ultra M,0.0125,4061
 54794,EDENCOM Battleship,,
 54827,,0.01,
-54828,Medium Vorton Specialization,0.01,
+54828,Medium Vorton Specialization,0.01,255
 54829,,0.01,255
 54841,Vorton Arc Guidance,,
 54975,Vorton Tuning System II,5,4067
@@ -3142,7 +3142,7 @@ type_id,name,volume,group_id
 98338,Ultra-Indigo Matte - Unlimited,,
 98408,,1,303
 98409,Imperial Electronics Booster II,1,303
-98410,,1,303
+98410,Imperial Electronics Booster III,1,303
 98412,Imperial Defense Booster II,1,303
 98413,Imperial Defense Booster III,1,303
 98414,,1,303

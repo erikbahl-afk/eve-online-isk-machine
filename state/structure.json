@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0374,
- "buy_orders": 5714,
- "buy_orders_reaching_jita": 5651,
+ "ask_ratio_median": 1.0362,
+ "buy_orders": 5712,
+ "buy_orders_reaching_jita": 5649,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6088,
- "sell_orders": 374,
- "share_ask_below_jita": 0.3115,
+ "orders": 6093,
+ "sell_orders": 381,
+ "share_ask_below_jita": 0.3056,
  "structure_id": 1042508032148,
- "t": 1796054472.8315058,
+ "t": 1796061668.5884159,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -17,11 +17,18 @@
    "type_id": 84403
   },
   {
-   "best_ask": 174.2,
-   "gap": 0.9388,
+   "best_ask": 173.9,
+   "gap": 0.9387,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
+  },
+  {
+   "best_ask": 169900.0,
+   "gap": 0.8234,
+   "name": "",
+   "s_ask": 30000.0,
+   "type_id": 3301
   },
   {
    "best_ask": 4600.0,
@@ -43,6 +50,13 @@
    "name": "",
    "s_ask": 31880.0,
    "type_id": 47809
+  },
+  {
+   "best_ask": 976.0,
+   "gap": 0.631,
+   "name": "",
+   "s_ask": 360.1,
+   "type_id": 3446
   },
   {
    "best_ask": 55.94,
@@ -99,46 +113,25 @@
    "name": "",
    "s_ask": 5945000.0,
    "type_id": 47304
-  },
-  {
-   "best_ask": 54590000.0,
-   "gap": 0.4779,
-   "name": "",
-   "s_ask": 28500000.0,
-   "type_id": 54440
-  },
-  {
-   "best_ask": 17980000.0,
-   "gap": 0.4438,
-   "name": "",
-   "s_ask": 10000000.0,
-   "type_id": 13235
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 511900.0,
-   "gap": 0.9535,
-   "name": "Inherent Implants 'Lancer' Small Energy Turret SE-603",
-   "s_bid_reach": 1000000.0,
-   "type_id": 13223
+   "best_bid": 288400000.0,
+   "gap": 0.0003,
+   "name": "Centus X-Type Thermal Armor Hardener",
+   "s_bid_reach": 288500000.0,
+   "type_id": 18947
   },
   {
-   "best_bid": 1485000.0,
-   "gap": 0.0007,
-   "name": "Caldari Navy Admiral Insignia I",
-   "s_bid_reach": 1486000.0,
-   "type_id": 15604
-  },
-  {
-   "best_bid": 6406000.0,
+   "best_bid": 44350000.0,
    "gap": 0.0002,
-   "name": "Gravid Modulated Strip Miner Mutaplasmid",
-   "s_bid_reach": 6407000.0,
-   "type_id": 90468
+   "name": "Thukker Large Cap Battery",
+   "s_bid_reach": 44360000.0,
+   "type_id": 41220
   }
  ],
- "types": 3739,
- "types_also_in_jita": 3739,
- "types_bid_over_jita_reaching": 3
+ "types": 3745,
+ "types_also_in_jita": 3745,
+ "types_bid_over_jita_reaching": 2
 }
