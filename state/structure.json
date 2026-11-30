@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0368,
- "buy_orders": 5764,
- "buy_orders_reaching_jita": 5701,
+ "ask_ratio_median": 1.0374,
+ "buy_orders": 5750,
+ "buy_orders_reaching_jita": 5687,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6145,
+ "orders": 6131,
  "sell_orders": 381,
- "share_ask_below_jita": 0.3058,
+ "share_ask_below_jita": 0.2997,
  "structure_id": 1042508032148,
- "t": 1796004058.3280745,
+ "t": 1796007505.6467636,
  "top_ask_below_jita": [
   {
    "best_ask": 100000.0,
@@ -117,21 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 191100.0,
-   "gap": 0.0016,
-   "name": "",
-   "s_bid_reach": 191400.0,
-   "type_id": 30744
-  },
-  {
-   "best_bid": 267600000.0,
-   "gap": 0.0004,
-   "name": "Triplot Scan Acquisition Array",
-   "s_bid_reach": 267700000.0,
-   "type_id": 88147
+   "best_bid": 1112000.0,
+   "gap": 0.0009,
+   "name": "Heavy Capacitor Booster II",
+   "s_bid_reach": 1113000.0,
+   "type_id": 3578
   }
  ],
- "types": 3763,
- "types_also_in_jita": 3763,
- "types_bid_over_jita_reaching": 2
+ "types": 3761,
+ "types_also_in_jita": 3761,
+ "types_bid_over_jita_reaching": 1
 }

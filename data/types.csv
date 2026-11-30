@@ -1032,7 +1032,7 @@ type_id,name,volume,group_id
 18947,Centus X-Type Thermal Armor Hardener,5,328
 18949,,5,328
 18951,Core C-Type Explosive Armor Hardener,5,328
-18955,,5,328
+18955,Core C-Type Thermal Armor Hardener,5,328
 18963,Core B-Type Thermal Armor Hardener,5,328
 18973,Core X-Type EM Armor Hardener,5,328
 18975,Core X-Type Explosive Armor Hardener,5,328
@@ -1281,7 +1281,7 @@ type_id,name,volume,group_id
 21720,Sleeper Thermal Regulator,,
 21721,,0.1,
 21722,,0.1,528
-21725,Guristas Medium Weapon Console,,
+21725,Guristas Medium Weapon Console,0.1,528
 21733,,0.1,528
 21740,Caldari Navy Antimatter Charge L,0.025,85
 21802,Capital Shield Operation,,
