@@ -1008,7 +1008,7 @@ type_id,name,volume,group_id
 18863,Centum B-Type Thermal Energized Membrane,5,326
 18865,Corpum A-Type Thermal Energized Membrane,5,326
 18867,Centum A-Type Thermal Energized Membrane,5,326
-18869,,5,326
+18869,Corpum A-Type EM Energized Membrane,5,326
 18871,Centum A-Type EM Energized Membrane,5,326
 18875,,5,326
 18877,Corpum A-Type Kinetic Energized Membrane,5,326
@@ -1422,7 +1422,7 @@ type_id,name,volume,group_id
 24499,,0.015,
 24507,,0.03,655
 24509,,0.03,
-24511,Inferno Fury Heavy Missile,0.03,
+24511,Inferno Fury Heavy Missile,0.03,655
 24513,,0.03,655
 24515,,0.03,
 24517,Mjolnir Precision Heavy Missile,0.03,
