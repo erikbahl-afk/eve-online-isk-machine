@@ -81,7 +81,7 @@
   "key": "stale_stock:jita:82314",
   "severity": "medium",
   "since": 1795852830.0415847,
-  "text": "196 \u00d7 Compressed Hezorime III-Grade unsold in the jita hangar for 9 days."
+  "text": "196 \u00d7 Compressed Hezorime III-Grade unsold in the jita hangar for 10 days."
  },
  {
   "key": "idle_buy:21",
@@ -177,7 +177,7 @@
   "key": "stale_sell:30",
   "severity": "info",
   "since": 1795219233.463793,
-  "text": "Sell order for Void XL in amarr still has 2,434 left after 17 days (repriced 2 d ago: step-down working)."
+  "text": "Sell order for Void XL in amarr still has 2,257 left after 17 days (repriced 2 d ago: step-down working)."
  },
  {
   "key": "stale_sell:45",

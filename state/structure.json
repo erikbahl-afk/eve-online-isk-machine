@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0362,
- "buy_orders": 5712,
- "buy_orders_reaching_jita": 5649,
+ "ask_ratio_median": 1.0365,
+ "buy_orders": 5722,
+ "buy_orders_reaching_jita": 5658,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6093,
- "sell_orders": 381,
- "share_ask_below_jita": 0.3056,
+ "orders": 6098,
+ "sell_orders": 376,
+ "share_ask_below_jita": 0.3034,
  "structure_id": 1042508032148,
- "t": 1796061668.5884159,
+ "t": 1796068869.497673,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -17,11 +17,18 @@
    "type_id": 84403
   },
   {
-   "best_ask": 173.9,
-   "gap": 0.9387,
+   "best_ask": 150.0,
+   "gap": 0.9289,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
+  },
+  {
+   "best_ask": 135.0,
+   "gap": 0.8436,
+   "name": "",
+   "s_ask": 21.12,
+   "type_id": 21587
   },
   {
    "best_ask": 169900.0,
@@ -38,8 +45,8 @@
    "type_id": 84407
   },
   {
-   "best_ask": 100.0,
-   "gap": 0.7179,
+   "best_ask": 90.0,
+   "gap": 0.6866,
    "name": "",
    "s_ask": 28.21,
    "type_id": 23158
@@ -52,29 +59,22 @@
    "type_id": 47809
   },
   {
-   "best_ask": 976.0,
-   "gap": 0.631,
-   "name": "",
-   "s_ask": 360.1,
-   "type_id": 3446
-  },
-  {
-   "best_ask": 55.94,
-   "gap": 0.5926,
+   "best_ask": 55.0,
+   "gap": 0.5856,
    "name": "",
    "s_ask": 22.79,
    "type_id": 21593
   },
   {
-   "best_ask": 71.0,
-   "gap": 0.577,
+   "best_ask": 70.0,
+   "gap": 0.571,
    "name": "",
    "s_ask": 30.03,
    "type_id": 23164
   },
   {
-   "best_ask": 76540000.0,
-   "gap": 0.5427,
+   "best_ask": 76500000.0,
+   "gap": 0.5425,
    "name": "",
    "s_ask": 35000000.0,
    "type_id": 47621
@@ -117,18 +117,18 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 288400000.0,
-   "gap": 0.0003,
-   "name": "Centus X-Type Thermal Armor Hardener",
-   "s_bid_reach": 288500000.0,
-   "type_id": 18947
+   "best_bid": 58700000.0,
+   "gap": 0.0002,
+   "name": "Unstable Modulated Strip Miner Mutaplasmid",
+   "s_bid_reach": 58710000.0,
+   "type_id": 90469
   },
   {
-   "best_bid": 44350000.0,
+   "best_bid": 60810000.0,
    "gap": 0.0002,
-   "name": "Thukker Large Cap Battery",
-   "s_bid_reach": 44360000.0,
-   "type_id": 41220
+   "name": "Hecate",
+   "s_bid_reach": 60820000.0,
+   "type_id": 35683
   }
  ],
  "types": 3745,

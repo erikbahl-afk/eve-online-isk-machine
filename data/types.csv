@@ -804,7 +804,7 @@ type_id,name,volume,group_id
 15902,Republic Fleet Small Shield Booster,5,40
 15905,Caldari Navy Shield Boost Amplifier,5,338
 15907,Republic Fleet Shield Boost Amplifier,5,338
-15909,Caldari Navy EM Shield Amplifier,5,
+15909,Caldari Navy EM Shield Amplifier,5,295
 15931,Caldari Navy Large Graviton Smartbomb,50,72
 15935,Republic Fleet Small Proton Smartbomb,5,72
 15949,Federation Navy Small Plasma Smartbomb,5,72
@@ -1068,6 +1068,7 @@ type_id,name,volume,group_id
 19037,Core A-Type Large Armor Repairer,50,
 19038,Core X-Type Large Armor Repairer,50,62
 19039,Corpus C-Type Large Armor Repairer,50,
+19042,,50,62
 19045,Corpus X-Type Large Armor Repairer,50,62
 19046,Centus X-Type Large Armor Repairer,50,62
 19051,Centii A-Type Small Remote Armor Repairer,5,325
@@ -2088,7 +2089,7 @@ type_id,name,volume,group_id
 35940,Standup Variable Spectrum ECM I,4000,1332
 35941,,4000,1719
 35944,,4000,1331
-35947,Standup Target Painter I,4000,
+35947,Standup Target Painter I,4000,1719
 35949,,4000,1442
 35959,Standup Ballistic Control System I,4000,1429
 35962,Standup Missile Guidance Enhancer I,4000,1429
@@ -2097,7 +2098,7 @@ type_id,name,volume,group_id
 36910,Antipharmakon Iokira,1,303
 36911,Antipharmakon Toxot,1,303
 36912,Antipharmakon Aeolis,1,303
-37135,,2500,1283
+37135,Endurance,2500,1283
 37146,Standup M-Set Basic Medium Ship Manufacturing Material Efficiency I,10,
 37154,Standup M-Set Basic Small Ship Manufacturing Material Efficiency I,10,
 37216,Standup M-Set Missile Precision I,,
@@ -2446,7 +2447,7 @@ type_id,name,volume,group_id
 47918,Heavy Entropic Disintegrator II,10,1986
 47919,Veles Heavy Entropic Disintegrator,10,1986
 47922,,20,1986
-47923,,20,1986
+47923,Veles Supratidal Entropic Disintegrator,20,1986
 47924,Baryon Exotic Plasma S,0.01,1987
 47926,Occult S,0.01,1989
 47927,Mystic S,0.01,1989
@@ -2597,7 +2598,7 @@ type_id,name,volume,group_id
 56142,Cataclysmic Firestorm Filament,0.1,1979
 56143,Cataclysmic Gamma Filament,0.1,1979
 56201,Astrahus Upwell Quantum Core,500,4086
-56202,,500,4086
+56202,Athanor Upwell Quantum Core,500,4086
 56226,Men's Triglavian Survival Suit (Liminality),,
 56290,Unstable Capital Energy Nosferatu Mutaplasmid,,
 56701,Mobile Sanguine Harvester,100,1250
@@ -2682,6 +2683,7 @@ type_id,name,volume,group_id
 60476,Radical Drone Damage Amplifier Mutaplasmid,1,1964
 60515,,0.01,
 60575,Quafe Zero Green Apple,1,303
+60757,,0.01,1950
 60766,Aralez,20,100
 60951,,0.01,1950
 61199,Ubiquitous Moon Mining Crystal Type B II,10,
