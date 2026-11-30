@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0365,
- "buy_orders": 5722,
- "buy_orders_reaching_jita": 5658,
+ "ask_ratio_median": 1.0378,
+ "buy_orders": 5725,
+ "buy_orders_reaching_jita": 5660,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6098,
+ "orders": 6101,
  "sell_orders": 376,
- "share_ask_below_jita": 0.3034,
+ "share_ask_below_jita": 0.2972,
  "structure_id": 1042508032148,
- "t": 1796068869.497673,
+ "t": 1796076066.95495,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -17,15 +17,15 @@
    "type_id": 84403
   },
   {
-   "best_ask": 150.0,
+   "best_ask": 149.9,
    "gap": 0.9289,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
   },
   {
-   "best_ask": 135.0,
-   "gap": 0.8436,
+   "best_ask": 134.8,
+   "gap": 0.8433,
    "name": "",
    "s_ask": 21.12,
    "type_id": 21587
@@ -45,8 +45,8 @@
    "type_id": 84407
   },
   {
-   "best_ask": 90.0,
-   "gap": 0.6866,
+   "best_ask": 89.99,
+   "gap": 0.6865,
    "name": "",
    "s_ask": 28.21,
    "type_id": 23158
@@ -66,13 +66,6 @@
    "type_id": 21593
   },
   {
-   "best_ask": 70.0,
-   "gap": 0.571,
-   "name": "",
-   "s_ask": 30.03,
-   "type_id": 23164
-  },
-  {
    "best_ask": 76500000.0,
    "gap": 0.5425,
    "name": "",
@@ -80,8 +73,8 @@
    "type_id": 47621
   },
   {
-   "best_ask": 8155000.0,
-   "gap": 0.5095,
+   "best_ask": 8153000.0,
+   "gap": 0.5094,
    "name": "",
    "s_ask": 4000000.0,
    "type_id": 46968
@@ -101,37 +94,93 @@
    "type_id": 22576
   },
   {
-   "best_ask": 1365000.0,
-   "gap": 0.4872,
-   "name": "",
-   "s_ask": 700000.0,
-   "type_id": 46940
-  },
-  {
    "best_ask": 11580000.0,
    "gap": 0.4866,
    "name": "",
    "s_ask": 5945000.0,
    "type_id": 47304
+  },
+  {
+   "best_ask": 1363000.0,
+   "gap": 0.4864,
+   "name": "",
+   "s_ask": 700000.0,
+   "type_id": 46940
+  },
+  {
+   "best_ask": 54590000.0,
+   "gap": 0.4779,
+   "name": "",
+   "s_ask": 28500000.0,
+   "type_id": 54440
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 58700000.0,
-   "gap": 0.0002,
-   "name": "Unstable Modulated Strip Miner Mutaplasmid",
-   "s_bid_reach": 58710000.0,
-   "type_id": 90469
+   "best_bid": 11660000.0,
+   "gap": 0.0009,
+   "name": "'Augmented' Mining Drone",
+   "s_bid_reach": 11670000.0,
+   "type_id": 43694
   },
   {
-   "best_bid": 60810000.0,
+   "best_bid": 39050000.0,
+   "gap": 0.0005,
+   "name": "Caldari Navy Warp Scrambler",
+   "s_bid_reach": 39070000.0,
+   "type_id": 15887
+  },
+  {
+   "best_bid": 212800000.0,
+   "gap": 0.0005,
+   "name": "Coreli A-Type Multispectrum Coating",
+   "s_bid_reach": 212900000.0,
+   "type_id": 18789
+  },
+  {
+   "best_bid": 35560000.0,
+   "gap": 0.0003,
+   "name": "Breacher Pod Launcher Operation",
+   "s_bid_reach": 35570000.0,
+   "type_id": 86260
+  },
+  {
+   "best_bid": 62860000.0,
    "gap": 0.0002,
-   "name": "Hecate",
-   "s_bid_reach": 60820000.0,
-   "type_id": 35683
+   "name": "Breacher Pod Clone Efficacity",
+   "s_bid_reach": 62870000.0,
+   "type_id": 86261
+  },
+  {
+   "best_bid": 65480000.0,
+   "gap": 0.0002,
+   "name": "Breacher Pod Projection",
+   "s_bid_reach": 65490000.0,
+   "type_id": 86263
+  },
+  {
+   "best_bid": 70890000.0,
+   "gap": 0.0001,
+   "name": "Breacher Pod Rapid Firing",
+   "s_bid_reach": 70900000.0,
+   "type_id": 86264
+  },
+  {
+   "best_bid": 7632000.0,
+   "gap": 0.0001,
+   "name": "Raging Gamma Filament",
+   "s_bid_reach": 7633000.0,
+   "type_id": 47902
+  },
+  {
+   "best_bid": 90470000.0,
+   "gap": 0.0001,
+   "name": "",
+   "s_bid_reach": 90480000.0,
+   "type_id": 86262
   }
  ],
- "types": 3745,
- "types_also_in_jita": 3745,
- "types_bid_over_jita_reaching": 2
+ "types": 3744,
+ "types_also_in_jita": 3744,
+ "types_bid_over_jita_reaching": 9
 }

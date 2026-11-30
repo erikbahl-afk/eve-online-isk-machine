@@ -331,7 +331,7 @@ type_id,name,volume,group_id
 9491,1400mm 'Scout' Artillery I,20,55
 9497,1400mm Prototype Siege Cannon,,
 9580,,5,295
-9632,,5,77
+9632,Compact Multispectrum Shield Hardener,5,77
 9668,'Concussion' Compact Large Graviton Smartbomb,50,72
 9734,,10,72
 9772,,50,72
@@ -1410,7 +1410,7 @@ type_id,name,volume,group_id
 23707,,5,639
 23785,'Bailey' 1600mm Steel Plates,20,329
 23797,,10,62
-23803,'Censer' Medium Cap Battery,10,
+23803,'Censer' Medium Cap Battery,10,61
 23805,'Thurifer' Large Cap Battery,15,61
 23817,Medium 'Ditch' Energy Neutralizer,5,71
 23819,,5,71
@@ -2865,6 +2865,7 @@ type_id,name,volume,group_id
 85392,Damage Control Mutaplasmid Residue,0.01,1996
 85393,,0.01,1996
 85394,Warp Disruption Mutaplasmid Residue,0.01,1996
+85395,,0.01,1996
 85400,X-Large Mutaplasmid Residue,0.01,1996
 85401,Engineering Mutaplasmid Residue,0.01,1996
 85447,Glorified Gravid Medium Armor Plate Mutaplasmid,,
