@@ -1,16 +1,16 @@
 {
  "ask_ratio_median": 1.0387,
- "buy_orders": 5726,
- "buy_orders_reaching_jita": 5663,
+ "buy_orders": 5731,
+ "buy_orders_reaching_jita": 5668,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6102,
+ "orders": 6107,
  "sell_orders": 376,
- "share_ask_below_jita": 0.3075,
+ "share_ask_below_jita": 0.3168,
  "structure_id": 1042508032148,
- "t": 1796047269.7361493,
+ "t": 1796049126.4383283,
  "top_ask_below_jita": [
   {
-   "best_ask": 100000.0,
+   "best_ask": 99990.0,
    "gap": 0.99,
    "name": "",
    "s_ask": 998.6,
@@ -38,6 +38,13 @@
    "type_id": 47809
   },
   {
+   "best_ask": 976.6,
+   "gap": 0.6313,
+   "name": "",
+   "s_ask": 360.1,
+   "type_id": 3446
+  },
+  {
    "best_ask": 58700.0,
    "gap": 0.5995,
    "name": "",
@@ -59,13 +66,6 @@
    "type_id": 46968
   },
   {
-   "best_ask": 60.03,
-   "gap": 0.4998,
-   "name": "",
-   "s_ask": 30.03,
-   "type_id": 23164
-  },
-  {
    "best_ask": 69390000.0,
    "gap": 0.4956,
    "name": "",
@@ -73,8 +73,8 @@
    "type_id": 48220
   },
   {
-   "best_ask": 1367000.0,
-   "gap": 0.4879,
+   "best_ask": 1365000.0,
+   "gap": 0.4872,
    "name": "",
    "s_ask": 700000.0,
    "type_id": 46940
@@ -108,23 +108,15 @@
    "type_id": 13235
   },
   {
-   "best_ask": 50.0,
-   "gap": 0.4358,
+   "best_ask": 699900000.0,
+   "gap": 0.4285,
    "name": "",
-   "s_ask": 28.21,
-   "type_id": 23158
+   "s_ask": 400000000.0,
+   "type_id": 45665
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 3691000.0,
-   "gap": 0.0003,
-   "name": "Imperial Navy General Insignia I",
-   "s_bid_reach": 3692000.0,
-   "type_id": 15615
-  }
- ],
- "types": 3741,
- "types_also_in_jita": 3741,
- "types_bid_over_jita_reaching": 1
+ "top_bid_over_jita": [],
+ "types": 3736,
+ "types_also_in_jita": 3736,
+ "types_bid_over_jita_reaching": 0
 }

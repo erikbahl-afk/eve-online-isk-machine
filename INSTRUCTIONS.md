@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Mon 30 Nov 06:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Mon 30 Nov 06:31 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 40 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -30,7 +30,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 3 | ☐ Cartesian Temporal Coordinator | 156 | **199,800** | 165,400 | 199,900 |
+| 3 | ☐ Cartesian Temporal Coordinator | 156 | **205,400** | 165,400 | 205,500 |
 | 4 | ☐ State Security Token | 1 | **22,530,000** | 17,190,000 | 22,540,000 |
 
 #### Fix outbid buy orders
@@ -38,7 +38,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 5 | ☐ Cartesian Temporal Coordinator | 159,000 | **165,300** | 176,600 | 165,200 |
+| 5 | ☐ Cartesian Temporal Coordinator | 159,000 | **165,500** | 177,800 | 165,400 |
 | 6 | ☐ Low-grade Virtue Epsilon | 211,300,000 | **211,300,000** | 238,500,000 | 211,200,000 |
 | 7 | ☐ Republic Mobility Booster III | 36,140,000 | **38,330,000** | 61,880,000 | 38,320,000 |
 
@@ -82,7 +82,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 |---|---|---|---|---|---|
 | 14 | ☐ Eifyr and Co. 'Gunslinger' Large Projectile Turret LP-1003 | 5 | **15,310,000** | 16,140,000 | 15,300,000 |
 | 15 | ☐ Imperial Mobility Booster III | 1 | **41,440,000** | 65,870,000 | 41,430,000 |
-| 16 | ☐ Republic Silence Token | 7 | **11,690,000** | 12,610,000 | 11,680,000 |
+| 16 | ☐ Republic Silence Token | 6 | **11,690,000** | 12,610,000 | 11,680,000 |
 
 ### Block 3 · if there's time · about 2 min
 _Short on time? Skip to the jump (step 20): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -94,7 +94,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 |---|---|---|---|---|---|
 | 17 | ☐ Compressed Hezorime | 8 | **921.30** | 676.80 | 921.40 |
 | 18 | ☐ Compressed Hezorime III-Grade | 196 | **999.20** | 809.40 | 999.30 |
-| 19 | ☐ Compressed Mercoxit II-Grade | 41 | **21,990** | 20,730 | 22,000 |
+| 19 | ☐ Compressed Mercoxit II-Grade | 41 | **21,980** | 20,730 | 21,990 |
 
 ## 20. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
@@ -149,7 +149,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 40 | ☐ Imperial Hardpoint Booster II | 2 | **6,001,000** | 12,810,000 | 6,000,000 |
+| 40 | ☐ Imperial Hardpoint Booster II | 2 | **6,001,000** | 12,800,000 | 6,000,000 |
 
 ---
 Wallet 1.06B · escrow 673.24M · stock 3.40B · in transit 0.00 · net worth 5.13B (liquidation 2.81B)

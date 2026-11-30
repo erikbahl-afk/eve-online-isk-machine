@@ -1366,7 +1366,7 @@ type_id,name,volume,group_id
 22991,Federation Navy Iron Charge M,,
 22993,Federation Navy Antimatter Charge L,0.025,85
 22995,,0.025,
-22999,Federation Navy Thorium Charge L,,
+22999,Federation Navy Thorium Charge L,0.025,85
 23005,Federation Navy Tungsten Charge L,0.025,85
 23007,Federation Navy Iron Charge L,,
 23009,Caldari Navy Antimatter Charge S,0.0025,85
@@ -1648,6 +1648,7 @@ type_id,name,volume,group_id
 28304,'Augmented' Warrior,5,100
 28308,,25,100
 28324,,0.025,
+28326,,0.0125,83
 28332,,0.025,83
 28334,,0.0125,83
 28336,Republic Fleet Depleted Uranium S,,
@@ -2168,7 +2169,7 @@ type_id,name,volume,group_id
 40690,Sentient Burst Jammer,5,80
 40730,Heavy Warp Disruptor I,100,52
 40734,,100,
-40758,,100,52
+40758,Heavy Warp Scrambler II,100,52
 41038,Republic Fleet Stasis Webifier,5,65
 41057,Heavy Stasis Grappler II,50,
 41058,Shadow Serpentis Heavy Stasis Grappler,50,1672
@@ -3043,7 +3044,7 @@ type_id,name,volume,group_id
 95720,,0.01,1950
 95741,Akoman,15000,1201
 96128,,5,5140
-96144,,5,5140
+96144,Medium Caldari Navy Synchronizer,5,5140
 96145,,5,5140
 96317,Omen Navy Issue Sanguinary Savant SKIN,0.01,1950
 96318,Absolution Sanguinary Savant SKIN,0.01,1950
