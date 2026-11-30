@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sun 29 Nov 16:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Sun 29 Nov 16:17 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 39 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -24,7 +24,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 1 | ☐ Compressed Glistening Zeolites | 2,886 | **2,998** | 2,629 | 2,999 |
 | 2 | ☐ Scorch Bomb | 1,580,000 | **1,579,000** | 1,214,000 | 1,580,000 |
-| 3 | ☐ State Security Token | 28,630,000 | **24,190,000** | 12,700,000 | 24,200,000 |
+| 3 | ☐ State Security Token | 28,630,000 | **23,990,000** | 12,700,000 | 24,000,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -32,7 +32,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 4 | ☐ Cartesian Temporal Coordinator | 156 | **205,600** | 165,400 | 205,700 |
-| 5 | ☐ State Security Token | 1 | **24,190,000** | 17,190,000 | 24,200,000 |
+| 5 | ☐ State Security Token | 1 | **23,990,000** | 17,190,000 | 24,000,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -66,11 +66,11 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 12 | ☐ Compressed Polycrase X-Grade | 165,900 | **276.20** | 308.60 | 276.10 |
+| 12 | ☐ Compressed Polycrase X-Grade | 166,267 | **276.10** | 308.60 | 276.00 |
 | 13 | ☐ Eifyr and Co. 'Gunslinger' Large Projectile Turret LP-1003 | 4 | **15,320,000** | 16,160,000 | 15,310,000 |
 | 14 | ☐ Imperial Mobility Booster III | 1 | **41,410,000** | 60,100,000 | 41,400,000 |
-| 15 | ☐ Low-grade Harvest Epsilon | 1 | **225,100,000** | 242,200,000 | 225,000,000 |
-| 16 | ☐ Republic Silence Token | 6 | **11,530,000** | 12,610,000 | 11,520,000 |
+| 15 | ☐ Republic Silence Token | 6 | **11,530,000** | 12,610,000 | 11,520,000 |
+| 16 | ☐ State Security Token | 3 | **18,010,000** | 21,210,000 | 18,000,000 |
 
 ### Block 3 · if there's time · about 3 min
 _Short on time? Skip to the jump (step 21): the next hub's Block 1 is worth more per minute than the rest of this hub._
