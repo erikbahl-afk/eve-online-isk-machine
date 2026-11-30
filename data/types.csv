@@ -239,6 +239,7 @@ type_id,name,volume,group_id
 3488,Small Cap Battery II,5,61
 3512,Focused Medium Pulse Laser II,10,53
 3520,Heavy Pulse Laser II,10,53
+3530,,10,62
 3532,,2500,25
 3534,CONCORD Capital Armor Repairer,1000,62
 3536,CONCORD Capital Remote Armor Repairer,1000,325
@@ -322,6 +323,7 @@ type_id,name,volume,group_id
 8529,,20,38
 8635,Large Murky Compact Remote Shield Booster,25,41
 8639,,25,41
+8759,,5,55
 8863,200mm Light 'Scout' Autocannon I,5,55
 9127,220mm Medium 'Scout' Autocannon I,10,55
 9411,,5,
@@ -337,7 +339,7 @@ type_id,name,volume,group_id
 9832,,0.75,1034
 9836,Consumer Electronics,0.75,1034
 9838,Superconductors,0.75,1034
-9840,,0.75,1034
+9840,Transmitter,0.75,1034
 9842,,0.75,1034
 9846,Planetary Vehicles,3,1040
 9899,,1,745
@@ -508,6 +510,7 @@ type_id,name,volume,group_id
 12533,Blood Silver Tag,0.1,370
 12537,Serpentis Bronze Tag,0.1,370
 12542,,0.1,370
+12548,Sansha Silver Tag,,
 12563,Scorch S,1,375
 12565,,1,375
 12608,Hail S,0.0025,372
@@ -726,7 +729,7 @@ type_id,name,volume,group_id
 15465,Strong Mindflood Booster,1,303
 15466,Standard Drop Booster,1,303
 15477,Improved Drop Booster,1,303
-15478,Strong Drop Booster,,
+15478,Strong Drop Booster,1,303
 15479,Standard Exile Booster,1,303
 15480,Improved Exile Booster,1,303
 15508,,10,100
@@ -769,7 +772,7 @@ type_id,name,volume,group_id
 15768,,10,46
 15770,Federation Navy 100MN Afterburner,5,46
 15780,,5,76
-15784,,10,76
+15784,Imperial Navy Medium Capacitor Booster,10,76
 15790,Caldari Navy Cloaking Device,100,330
 15792,Federation Navy Tracking Computer,5,213
 15804,Imperial Navy Heavy Energy Neutralizer,,
@@ -1206,6 +1209,7 @@ type_id,name,volume,group_id
 20414,Datacore - Quantum Physics,0.1,333
 20415,Datacore - Molecular Engineering,0.1,333
 20416,Datacore - Nanite Engineering,0.1,333
+20417,,0.1,333
 20418,Datacore - Electronic Engineering,0.1,333
 20419,Datacore - Graviton Physics,0.1,333
 20420,,0.1,333
@@ -1341,7 +1345,7 @@ type_id,name,volume,group_id
 22619,Frigoris Restrained Ice Harvester Upgrade,5,546
 22778,Warp Disrupt Probe,5,548
 22782,Interdiction Sphere Launcher I,,
-22875,,5,
+22875,,5,315
 22895,,5,
 22929,,5,
 22933,'Investor' Tracking Disruptor I,5,291
@@ -1979,6 +1983,7 @@ type_id,name,volume,group_id
 33900,Large Transverse Bulkhead II,20,773
 33904,Capital Transverse Bulkhead II,40,
 33917,Low-grade Centurion Alpha,1,300
+33921,Low-grade Centurion Gamma,1,300
 33923,Low-grade Crystal Alpha,1,300
 33924,Low-grade Crystal Beta,1,300
 33925,Low-grade Crystal Delta,1,300
@@ -2144,6 +2149,7 @@ type_id,name,volume,group_id
 40568,,3000,1537
 40569,Scarab II,3000,1537
 40570,Siren II,3000,1537
+40571,,3000,1537
 40661,Capital Infectious Scoped Energy Neutralizer,1000,71
 40690,Sentient Burst Jammer,5,80
 40730,Heavy Warp Disruptor I,100,52
@@ -2245,7 +2251,7 @@ type_id,name,volume,group_id
 42890,Capital Industrial Core II,,
 43551,Mining Foreman Burst II,60,1770
 43552,,60,1770
-43555,,60,1770
+43555,Shield Command Burst II,60,1770
 43556,Skirmish Command Burst II,60,1770
 43662,Gallente Phenomena Generator,,
 43688,Astral Mining Inc. Strong Box,,
@@ -2592,7 +2598,7 @@ type_id,name,volume,group_id
 57319,Mobile Cynosural Beacon,400,4093
 57442,Counter-Subversion Sensor Array,2,526
 57443,Meta-Molecular Combiner,1,526
-57444,,1,
+57444,,1,526
 57445,LM-Composite Molecular Condenser,1,526
 57446,AG-Composite Molecular Condenser,1,526
 57447,CV-Composite Molecular Condenser,1,526
@@ -2705,6 +2711,7 @@ type_id,name,volume,group_id
 62534,,0.006,469
 62535,Compressed Omber IV-Grade,0.006,469
 62536,Compressed Kernite,0.012,457
+62537,Compressed Kernite II-Grade,0.012,457
 62538,Compressed Kernite III-Grade,0.012,457
 62539,Compressed Kernite IV-Grade,0.012,457
 62540,,0.02,456
@@ -2781,6 +2788,7 @@ type_id,name,volume,group_id
 79951,Machariel Luminae Polaris SKIN,,
 79954,Mamba Luminae Polaris SKIN,,
 81008,,20000,
+81013,,0.01,1950
 81014,,0.01,1950
 81019,Scythe Fleet Issue Arkombine Arisen SKIN,,
 81023,,0.01,1950
@@ -2896,7 +2904,7 @@ type_id,name,volume,group_id
 89664,,0.01,1950
 89665,,0.01,1950
 89689,Advanced Armor Layering,,
-90022,Babaroga Deathglow Remnant SKIN,,
+90022,Babaroga Deathglow Remnant SKIN,0.01,1950
 90037,Mobile Phase Anchor,50,
 90134,Historic Crimson Harvest SKIN Crate,1,1194
 90135,Crimson Harvest SKINR Crate,,
@@ -2982,7 +2990,7 @@ type_id,name,volume,group_id
 93840,,25,325
 93841,Federation Navy Large Remote Armor Repairer,25,325
 93908,Caldari Navy Missile Guidance Enhancer,5,1395
-93909,Republic Fleet Missile Guidance Enhancer,5,
+93909,Republic Fleet Missile Guidance Enhancer,5,1395
 93912,Revelli’s Modified Integrated Analyzer,5,538
 93913,Imperial Navy 'Atonement' Tracking Enhancer,5,211
 93998,Federation Navy 'Argyreos' Magnetic Field Stabilizer,5,302
@@ -3115,6 +3123,7 @@ type_id,name,volume,group_id
 98408,,1,303
 98409,Imperial Electronics Booster II,1,303
 98410,,1,303
+98412,Imperial Defense Booster II,1,303
 98413,Imperial Defense Booster III,1,303
 98414,,1,303
 98415,Imperial Mobility Booster II,1,303
