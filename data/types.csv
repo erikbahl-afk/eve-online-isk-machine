@@ -405,6 +405,7 @@ type_id,name,volume,group_id
 11399,Morphite,0.01,18
 11400,Jaguar,2500,324
 11433,High Energy Physics,0.01,
+11446,,0.01,270
 11448,Electromagnetic Physics,0.01,270
 11449,Rocket Science,0.01,270
 11452,Mechanical Engineering,0.01,270
@@ -2332,6 +2333,7 @@ type_id,name,volume,group_id
 46213,Ferrogel Reaction Formula,,
 46218,,0.01,1888
 46251,Improved Blue Pill Booster Reaction Formula,,
+46325,,10,1913
 46355,Ubiquitous Moon Mining Crystal Type A I,6,482
 46356,Ubiquitous Moon Mining Crystal Type A II,10,482
 46375,Daily Alpha Injector,0.01,1739
@@ -2667,6 +2669,7 @@ type_id,name,volume,group_id
 60515,,0.01,
 60575,Quafe Zero Green Apple,1,303
 60766,Aralez,20,100
+60951,,0.01,1950
 61199,Ubiquitous Moon Mining Crystal Type B II,10,
 62380,Compressed Celadon Mykoserocin,1,4168
 62383,Compressed Malachite Mykoserocin,1,4168
