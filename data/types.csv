@@ -417,7 +417,7 @@ type_id,name,volume,group_id
 11532,,1,334
 11534,Gravimetric Sensor Cluster,1,334
 11535,Magnetometric Sensor Cluster,1,334
-11536,,1,
+11536,,1,334
 11537,Radar Sensor Cluster,1,334
 11538,Nanomechanical Microprocessor,1,334
 11539,Nanoelectrical Microprocessor,1,334
@@ -1660,7 +1660,7 @@ type_id,name,volume,group_id
 28377,Caldari Navy Heavy Assault Missile Launcher,10,771
 28379,Domination Heavy Assault Missile Launcher,10,771
 28381,Dread Guristas Heavy Assault Missile Launcher,10,771
-28433,Compressed Blue Ice,,
+28433,Compressed Blue Ice,100,465
 28435,Compressed Dark Glitter,100,465
 28437,Compressed Gelidus,100,465
 28438,,100,465
@@ -1755,7 +1755,7 @@ type_id,name,volume,group_id
 30371,Fullerite-C60,1,711
 30372,Fullerite-C70,1,711
 30373,Fullerite-C72,2,711
-30374,,2,711
+30374,Fullerite-C84,2,711
 30375,Fullerite-C28,2,711
 30376,Fullerite-C32,5,711
 30377,Fullerite-C320,5,711

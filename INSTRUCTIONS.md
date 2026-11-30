@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Mon 30 Nov 06:31 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Mon 30 Nov 08:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 40 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -22,25 +22,25 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 1 | ☐ Compressed Glistening Zeolites | 2,886 | **2,996** | 2,537 | 2,997 |
-| 2 | ☐ State Security Token | 28,630,000 | **22,530,000** | 12,700,000 | 22,540,000 |
+| 1 | ☐ Compressed Glistening Zeolites | 2,886 | **2,988** | 2,537 | 2,989 |
+| 2 | ☐ State Security Token | 28,630,000 | **22,520,000** | 12,700,000 | 22,530,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 3 | ☐ Cartesian Temporal Coordinator | 156 | **205,400** | 165,400 | 205,500 |
-| 4 | ☐ State Security Token | 1 | **22,530,000** | 17,190,000 | 22,540,000 |
+| 3 | ☐ Cartesian Temporal Coordinator | 156 | **205,200** | 165,400 | 205,300 |
+| 4 | ☐ State Security Token | 1 | **22,520,000** | 17,190,000 | 22,530,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 5 | ☐ Cartesian Temporal Coordinator | 159,000 | **165,500** | 177,800 | 165,400 |
+| 5 | ☐ Cartesian Temporal Coordinator | 159,000 | **166,300** | 177,800 | 166,200 |
 | 6 | ☐ Low-grade Virtue Epsilon | 211,300,000 | **211,300,000** | 238,500,000 | 211,200,000 |
-| 7 | ☐ Republic Mobility Booster III | 36,140,000 | **38,330,000** | 61,880,000 | 38,320,000 |
+| 7 | ☐ Republic Mobility Booster III | 36,140,000 | **38,340,000** | 61,880,000 | 38,330,000 |
 
 #### Cancel buy orders
 _My Orders → Buying. Right-click → Cancel Order._
@@ -82,7 +82,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 |---|---|---|---|---|---|
 | 14 | ☐ Eifyr and Co. 'Gunslinger' Large Projectile Turret LP-1003 | 5 | **15,310,000** | 16,140,000 | 15,300,000 |
 | 15 | ☐ Imperial Mobility Booster III | 1 | **41,440,000** | 65,870,000 | 41,430,000 |
-| 16 | ☐ Republic Silence Token | 6 | **11,690,000** | 12,610,000 | 11,680,000 |
+| 16 | ☐ Republic Silence Token | 6 | **11,730,000** | 12,610,000 | 11,720,000 |
 
 ### Block 3 · if there's time · about 2 min
 _Short on time? Skip to the jump (step 20): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -128,7 +128,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 31 | ☐ Caesium | 5,971 | **6,602** | 5,951 | 6,603 |
 | 32 | ☐ Caldari Drone Specialization | 2,110,000 | **1,899,000** | 1,099,000 | 8,999,000 |
-| 33 | ☐ Chaotic Exotic Filament | 27,180,000 | **25,740,000** | 22,950,000 | 25,750,000 |
+| 33 | ☐ Chaotic Exotic Filament | 27,180,000 | **25,730,000** | 22,950,000 | 25,740,000 |
 | 34 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,309 | **2,298** | 1,098 | 2,299 |
 | 35 | ☐ Limited Expanded 'Archiver' Cargo | 49,360,000 | **49,250,000** | 25,080,000 | 49,260,000 |
 | 36 | ☐ Zero-Point Mass Entangler | 8,875,000 | **8,566,000** | 8,566,000 | 9,724,000 |
@@ -141,8 +141,8 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 37 | ☐ Improved 'Guise' Cloaking Device II | 49,250,000 | **49,220,000** | 30,830,000 | 49,230,000 |
-| 38 | ☐ Mobile Large Warp Disruptor I | 21,960,000 | **20,950,000** | 17,920,000 | 20,960,000 |
-| 39 | ☐ Shrapnel Bomb | 1,349,000 | **1,298,000** | 1,265,000 | 1,299,000 |
+| 38 | ☐ Mobile Large Warp Disruptor I | 21,960,000 | **20,940,000** | 17,920,000 | 20,950,000 |
+| 39 | ☐ Shrapnel Bomb | 1,349,000 | **1,265,000** | 1,265,000 | 1,250,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._

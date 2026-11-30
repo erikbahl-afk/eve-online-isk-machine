@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0387,
- "buy_orders": 5731,
- "buy_orders_reaching_jita": 5668,
+ "ask_ratio_median": 1.0374,
+ "buy_orders": 5714,
+ "buy_orders_reaching_jita": 5651,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6107,
- "sell_orders": 376,
- "share_ask_below_jita": 0.3168,
+ "orders": 6088,
+ "sell_orders": 374,
+ "share_ask_below_jita": 0.3115,
  "structure_id": 1042508032148,
- "t": 1796049126.4383283,
+ "t": 1796054472.8315058,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -17,6 +17,13 @@
    "type_id": 84403
   },
   {
+   "best_ask": 174.2,
+   "gap": 0.9388,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
+  {
    "best_ask": 4600.0,
    "gap": 0.7826,
    "name": "",
@@ -24,32 +31,32 @@
    "type_id": 84407
   },
   {
-   "best_ask": 40.0,
-   "gap": 0.7335,
+   "best_ask": 100.0,
+   "gap": 0.7179,
    "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
+   "s_ask": 28.21,
+   "type_id": 23158
   },
   {
-   "best_ask": 99800.0,
+   "best_ask": 99810.0,
    "gap": 0.6806,
    "name": "",
    "s_ask": 31880.0,
    "type_id": 47809
   },
   {
-   "best_ask": 976.6,
-   "gap": 0.6313,
+   "best_ask": 55.94,
+   "gap": 0.5926,
    "name": "",
-   "s_ask": 360.1,
-   "type_id": 3446
+   "s_ask": 22.79,
+   "type_id": 21593
   },
   {
-   "best_ask": 58700.0,
-   "gap": 0.5995,
+   "best_ask": 71.0,
+   "gap": 0.577,
    "name": "",
-   "s_ask": 23510.0,
-   "type_id": 21080
+   "s_ask": 30.03,
+   "type_id": 23164
   },
   {
    "best_ask": 76540000.0,
@@ -73,6 +80,13 @@
    "type_id": 48220
   },
   {
+   "best_ask": 48980.0,
+   "gap": 0.4898,
+   "name": "",
+   "s_ask": 24990.0,
+   "type_id": 22576
+  },
+  {
    "best_ask": 1365000.0,
    "gap": 0.4872,
    "name": "",
@@ -94,29 +108,37 @@
    "type_id": 54440
   },
   {
-   "best_ask": 45000.0,
-   "gap": 0.4447,
-   "name": "",
-   "s_ask": 24990.0,
-   "type_id": 22576
-  },
-  {
    "best_ask": 17980000.0,
    "gap": 0.4438,
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 13235
-  },
-  {
-   "best_ask": 699900000.0,
-   "gap": 0.4285,
-   "name": "",
-   "s_ask": 400000000.0,
-   "type_id": 45665
   }
  ],
- "top_bid_over_jita": [],
- "types": 3736,
- "types_also_in_jita": 3736,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 511900.0,
+   "gap": 0.9535,
+   "name": "Inherent Implants 'Lancer' Small Energy Turret SE-603",
+   "s_bid_reach": 1000000.0,
+   "type_id": 13223
+  },
+  {
+   "best_bid": 1485000.0,
+   "gap": 0.0007,
+   "name": "Caldari Navy Admiral Insignia I",
+   "s_bid_reach": 1486000.0,
+   "type_id": 15604
+  },
+  {
+   "best_bid": 6406000.0,
+   "gap": 0.0002,
+   "name": "Gravid Modulated Strip Miner Mutaplasmid",
+   "s_bid_reach": 6407000.0,
+   "type_id": 90468
+  }
+ ],
+ "types": 3739,
+ "types_also_in_jita": 3739,
+ "types_bid_over_jita_reaching": 3
 }
