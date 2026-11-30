@@ -59,6 +59,7 @@ type_id,name,volume,group_id
 976,,0.01,
 990,Epithal Blueprint,0.01,108
 1183,,5,62
+1201,,25,100
 1224,Pyroxeres,,
 1230,Veldspar,0.1,462
 1231,Hemorphite,,
@@ -569,6 +570,7 @@ type_id,name,volume,group_id
 13254,Zainou 'Gypsy' Electronics Upgrades EU-603,,
 13255,Inherent Implants 'Squire' Energy Grid Upgrades EU-703,1,741
 13256,Inherent Implants 'Noble' Hull Upgrades HG-1003,1,
+13257,,1,738
 13258,Inherent Implants 'Noble' Repair Systems RS-603,,
 13259,Inherent Implants 'Squire' Capacitor Management EM-803,1,741
 13260,Inherent Implants 'Squire' Capacitor Systems Operation EO-603,1,741
@@ -1245,6 +1247,7 @@ type_id,name,volume,group_id
 20781,,0.0125,83
 20783,Domination EMP M,0.0125,83
 20793,Domination Titanium Sabot L,,
+20797,,0.025,83
 20839,Sanshas Multifrequency L,,
 20847,,1,86
 20855,True Sanshas Standard S,,
@@ -2578,6 +2581,7 @@ type_id,name,volume,group_id
 56069,Proximity-15 'Extraction' Filament,0.1,4087
 56076,Border-5 'Pochven' Filament,0.1,4087
 56131,Tranquil Electrical Filament,0.1,1979
+56132,,0.1,1979
 56133,,0.1,1979
 56136,Tranquil Gamma Filament,,
 56139,Cataclysmic Electrical Filament,0.1,1979
