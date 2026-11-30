@@ -60,6 +60,12 @@
   "text": "Sell order for Polarized Light Neutron Blaster in amarr still has 7 left after 13 days."
  },
  {
+  "key": "stale_sell:66",
+  "severity": "medium",
+  "since": 1796018434.4248078,
+  "text": "Sell order for Compressed Glistening Zeolites in jita still has 36,784 left after 7 days."
+ },
+ {
   "key": "stale_sell:9",
   "severity": "medium",
   "since": 1794613405.4287903,
@@ -99,7 +105,7 @@
   "key": "idle_buy:65",
   "severity": "info",
   "since": 1795802434.0793839,
-  "text": "Buy order for Low-grade Nomad Gamma in jita hasn't filled at all in 7 days (92.46M tied up)."
+  "text": "Buy order for Low-grade Nomad Gamma in jita hasn't filled at all in 8 days (92.46M tied up)."
  },
  {
   "key": "idle_buy:68",

@@ -109,7 +109,7 @@ type_id,name,volume,group_id
 2321,Polyaramids,0.75,1034
 2327,Microfiber Shielding,0.75,1034
 2328,Water-Cooled CPU,0.75,1034
-2329,,0.75,1034
+2329,Biocells,0.75,1034
 2333,,5,49
 2344,,3,1040
 2345,Camera Drones,3,1040
@@ -1052,6 +1052,7 @@ type_id,name,volume,group_id
 19015,Coreli A-Type Small Armor Repairer,5,62
 19017,Corpum C-Type Medium Armor Repairer,10,62
 19019,Corpum B-Type Medium Armor Repairer,10,62
+19021,,10,62
 19023,Centum C-Type Medium Armor Repairer,10,62
 19025,Centum B-Type Medium Armor Repairer,10,62
 19027,Centum A-Type Medium Armor Repairer,10,62
@@ -1951,7 +1952,7 @@ type_id,name,volume,group_id
 33516,,1,300
 33522,'Yurt' Mobile Depot,50,1246
 33525,,1,300
-33526,,1,300
+33526,High-grade Ascendancy Delta,1,300
 33527,High-grade Ascendancy Epsilon,1,300
 33528,High-grade Ascendancy Gamma,1,300
 33529,,1,300
@@ -2103,6 +2104,7 @@ type_id,name,volume,group_id
 37306,Hexa 2500mm Repeating Cannon II,1000,55
 37450,Ice Mining Laser I,5,54
 37452,ORE Ice Mining Laser,5,54
+37453,Crucifier Navy Issue,,
 37454,,2500,
 37456,,2500,
 37457,Deacon,2500,1527
@@ -2252,7 +2254,7 @@ type_id,name,volume,group_id
 42882,Mining Laser Optimization Charge Blueprint,0.01,
 42890,Capital Industrial Core II,,
 43551,Mining Foreman Burst II,60,1770
-43552,,60,1770
+43552,Armor Command Burst II,60,1770
 43555,Shield Command Burst II,60,1770
 43556,Skirmish Command Burst II,60,1770
 43662,Gallente Phenomena Generator,,
