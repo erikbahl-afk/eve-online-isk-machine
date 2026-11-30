@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0378,
- "buy_orders": 5725,
- "buy_orders_reaching_jita": 5660,
+ "ask_ratio_median": 1.0365,
+ "buy_orders": 5715,
+ "buy_orders_reaching_jita": 5651,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6101,
- "sell_orders": 376,
- "share_ask_below_jita": 0.2972,
+ "orders": 6092,
+ "sell_orders": 377,
+ "share_ask_below_jita": 0.291,
  "structure_id": 1042508032148,
- "t": 1796076066.95495,
+ "t": 1796081104.6845245,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -22,13 +22,6 @@
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
-  },
-  {
-   "best_ask": 134.8,
-   "gap": 0.8433,
-   "name": "",
-   "s_ask": 21.12,
-   "type_id": 21587
   },
   {
    "best_ask": 169900.0,
@@ -59,15 +52,8 @@
    "type_id": 47809
   },
   {
-   "best_ask": 55.0,
-   "gap": 0.5856,
-   "name": "",
-   "s_ask": 22.79,
-   "type_id": 21593
-  },
-  {
-   "best_ask": 76500000.0,
-   "gap": 0.5425,
+   "best_ask": 76480000.0,
+   "gap": 0.5424,
    "name": "",
    "s_ask": 35000000.0,
    "type_id": 47621
@@ -87,8 +73,8 @@
    "type_id": 48220
   },
   {
-   "best_ask": 48980.0,
-   "gap": 0.4898,
+   "best_ask": 48970.0,
+   "gap": 0.4897,
    "name": "",
    "s_ask": 24990.0,
    "type_id": 22576
@@ -113,74 +99,88 @@
    "name": "",
    "s_ask": 28500000.0,
    "type_id": 54440
+  },
+  {
+   "best_ask": 17980000.0,
+   "gap": 0.4438,
+   "name": "",
+   "s_ask": 10000000.0,
+   "type_id": 13235
+  },
+  {
+   "best_ask": 699900000.0,
+   "gap": 0.4285,
+   "name": "",
+   "s_ask": 400000000.0,
+   "type_id": 45665
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 11660000.0,
-   "gap": 0.0009,
-   "name": "'Augmented' Mining Drone",
-   "s_bid_reach": 11670000.0,
-   "type_id": 43694
+   "best_bid": 10400.0,
+   "gap": 0.0096,
+   "name": "Scoped Conductors",
+   "s_bid_reach": 10500.0,
+   "type_id": 41312
   },
   {
-   "best_bid": 39050000.0,
-   "gap": 0.0005,
-   "name": "Caldari Navy Warp Scrambler",
-   "s_bid_reach": 39070000.0,
-   "type_id": 15887
-  },
-  {
-   "best_bid": 212800000.0,
-   "gap": 0.0005,
-   "name": "Coreli A-Type Multispectrum Coating",
-   "s_bid_reach": 212900000.0,
-   "type_id": 18789
-  },
-  {
-   "best_bid": 35560000.0,
-   "gap": 0.0003,
-   "name": "Breacher Pod Launcher Operation",
-   "s_bid_reach": 35570000.0,
-   "type_id": 86260
-  },
-  {
-   "best_bid": 62860000.0,
-   "gap": 0.0002,
-   "name": "Breacher Pod Clone Efficacity",
-   "s_bid_reach": 62870000.0,
-   "type_id": 86261
-  },
-  {
-   "best_bid": 65480000.0,
-   "gap": 0.0002,
-   "name": "Breacher Pod Projection",
-   "s_bid_reach": 65490000.0,
-   "type_id": 86263
-  },
-  {
-   "best_bid": 70890000.0,
-   "gap": 0.0001,
-   "name": "Breacher Pod Rapid Firing",
-   "s_bid_reach": 70900000.0,
-   "type_id": 86264
-  },
-  {
-   "best_bid": 7632000.0,
-   "gap": 0.0001,
-   "name": "Raging Gamma Filament",
-   "s_bid_reach": 7633000.0,
-   "type_id": 47902
-  },
-  {
-   "best_bid": 90470000.0,
-   "gap": 0.0001,
+   "best_bid": 563000.0,
+   "gap": 0.0018,
    "name": "",
-   "s_bid_reach": 90480000.0,
-   "type_id": 86262
+   "s_bid_reach": 564000.0,
+   "type_id": 11443
+  },
+  {
+   "best_bid": 168600.0,
+   "gap": 0.0006,
+   "name": "",
+   "s_bid_reach": 168700.0,
+   "type_id": 60463
+  },
+  {
+   "best_bid": 19000000.0,
+   "gap": 0.0005,
+   "name": "Tengu Propulsion - Fuel Catalyst",
+   "s_bid_reach": 19010000.0,
+   "type_id": 45615
+  },
+  {
+   "best_bid": 3568.0,
+   "gap": 0.0003,
+   "name": "",
+   "s_bid_reach": 3569.0,
+   "type_id": 21079
+  },
+  {
+   "best_bid": 454500000.0,
+   "gap": 0.0002,
+   "name": "Skill Extractor",
+   "s_bid_reach": 454600000.0,
+   "type_id": 40519
+  },
+  {
+   "best_bid": 590400.0,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 590500.0,
+   "type_id": 47815
+  },
+  {
+   "best_bid": 5960000.0,
+   "gap": 0.0002,
+   "name": "Limited Hyperspatial Accelerator",
+   "s_bid_reach": 5961000.0,
+   "type_id": 33981
+  },
+  {
+   "best_bid": 61070000.0,
+   "gap": 0.0002,
+   "name": "Hecate",
+   "s_bid_reach": 61080000.0,
+   "type_id": 35683
   }
  ],
- "types": 3744,
- "types_also_in_jita": 3744,
+ "types": 3739,
+ "types_also_in_jita": 3739,
  "types_bid_over_jita_reaching": 9
 }

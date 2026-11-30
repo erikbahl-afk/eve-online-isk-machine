@@ -592,6 +592,7 @@ type_id,name,volume,group_id
 13829,,5,53
 13830,,5,53
 13832,True Sansha Mega Pulse Laser,20,53
+13834,,20,53
 13865,Dread Guristas 125mm Railgun,,
 13868,Shadow Serpentis 200mm Railgun,,
 13872,Shadow Serpentis 250mm Railgun,,
@@ -2740,7 +2741,7 @@ type_id,name,volume,group_id
 62553,Compressed Gneiss II-Grade,0.05,467
 62554,Compressed Gneiss III-Grade,0.05,467
 62555,Compressed Gneiss IV-Grade,0.05,467
-62556,,0.08,453
+62556,Compressed Dark Ochre,0.08,453
 62557,,0.08,453
 62558,Compressed Dark Ochre III-Grade,0.08,453
 62559,Compressed Dark Ochre IV-Grade,0.08,453
