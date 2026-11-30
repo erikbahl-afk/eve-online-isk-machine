@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sun 29 Nov 22:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Mon 30 Nov 00:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 39 · **Est. time:** 24 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -22,32 +22,32 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 1 | ☐ Compressed Glistening Zeolites | 2,886 | **2,996** | 2,629 | 2,997 |
+| 1 | ☐ Compressed Glistening Zeolites | 2,886 | **2,996** | 2,537 | 2,997 |
 | 2 | ☐ Scorch Bomb | 1,580,000 | **1,579,000** | 1,214,000 | 1,580,000 |
-| 3 | ☐ State Security Token | 28,630,000 | **23,790,000** | 12,700,000 | 23,800,000 |
+| 3 | ☐ State Security Token | 28,630,000 | **23,670,000** | 12,700,000 | 23,680,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 4 | ☐ Cartesian Temporal Coordinator | 156 | **205,500** | 165,400 | 205,600 |
-| 5 | ☐ State Security Token | 1 | **23,790,000** | 17,190,000 | 23,800,000 |
+| 4 | ☐ Cartesian Temporal Coordinator | 156 | **205,400** | 165,400 | 205,500 |
+| 5 | ☐ State Security Token | 1 | **23,670,000** | 17,190,000 | 23,680,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 6 | ☐ Cartesian Temporal Coordinator | 159,000 | **161,900** | 177,200 | 161,800 |
-| 7 | ☐ Low-grade Nomad Delta | 122,300,000 | **122,300,000** | 138,300,000 | 122,200,000 |
-| 8 | ☐ Low-grade Virtue Epsilon | 211,300,000 | **211,300,000** | 229,100,000 | 211,200,000 |
+| 6 | ☐ Cartesian Temporal Coordinator | 159,000 | **165,200** | 177,300 | 165,100 |
+| 7 | ☐ Low-grade Virtue Epsilon | 211,300,000 | **211,300,000** | 238,500,000 | 211,200,000 |
 
 #### Cancel buy orders
 _My Orders → Buying. Right-click → Cancel Order._
 
 | # | Item | Your price |
 |---|---|---|
+| 8 | ☐ Low-grade Nomad Delta | 122,300,000 |
 | 9 | ☐ Low-grade Nomad Gamma | 92,460,000 |
 
 #### New buy orders
@@ -57,27 +57,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 |---|---|---|---|---|---|
 | 10 | ☐ Standup Point Defense Battery II | 1 | **310,500,000** | 330,900,000 | 310,400,000 |
 
-### Block 2 · should do · about 4 min
-_Short on time? Skip to the jump (step 20): the next hub's Block 1 is worth more per minute than the rest of this hub._
-
-#### Fix outbid buy orders
-_My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
-
-| # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
-|---|---|---|---|---|---|
-| 11 | ☐ Republic Mobility Booster III | 36,140,000 | **38,290,000** | 66,710,000 | 38,280,000 |
-
-#### New buy orders
-_Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
-
-| # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
-|---|---|---|---|---|---|
-| 12 | ☐ Compressed Polycrase X-Grade | 132,579 | **276.20** | 328.90 | 276.10 |
-| 13 | ☐ Eifyr and Co. 'Gunslinger' Large Projectile Turret LP-1003 | 5 | **15,320,000** | 16,160,000 | 15,310,000 |
-| 14 | ☐ Imperial Mobility Booster III | 1 | **41,430,000** | 60,100,000 | 41,420,000 |
-| 15 | ☐ Republic Silence Token | 7 | **11,610,000** | 12,610,000 | 11,600,000 |
-
-### Block 3 · if there's time · about 3 min
+### Block 2 · should do · about 5 min
 _Short on time? Skip to the jump (step 20): the next hub's Block 1 is worth more per minute than the rest of this hub._
 
 #### Fix undercut sell orders
@@ -85,7 +65,27 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 16 | ☐ State Defense Booster III | 23,440,000 | **19,080,000** | 0.01 | 19,090,000 |
+| 11 | ☐ State Defense Booster III | 23,440,000 | **18,980,000** | 0.01 | 18,990,000 |
+
+#### Fix outbid buy orders
+_My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
+
+| # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
+|---|---|---|---|---|---|
+| 12 | ☐ Republic Mobility Booster III | 36,140,000 | **38,300,000** | 66,990,000 | 38,290,000 |
+
+#### New buy orders
+_Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
+
+| # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
+|---|---|---|---|---|---|
+| 13 | ☐ Compressed Polycrase X-Grade | 131,260 | **277.10** | 328.90 | 277.00 |
+| 14 | ☐ Eifyr and Co. 'Gunslinger' Large Projectile Turret LP-1003 | 5 | **15,320,000** | 16,160,000 | 15,310,000 |
+| 15 | ☐ Imperial Mobility Booster III | 1 | **41,440,000** | 60,090,000 | 41,430,000 |
+| 16 | ☐ Republic Silence Token | 6 | **11,630,000** | 12,610,000 | 11,620,000 |
+
+### Block 3 · if there's time · about 2 min
+_Short on time? Skip to the jump (step 20): the next hub's Block 1 is worth more per minute than the rest of this hub._
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -108,7 +108,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 21 | ☐ 'Cartel' Power Diagnostic System I | 67,730,000 | **67,710,000** | 30,280,000 | 67,720,000 |
+| 21 | ☐ 'Cartel' Power Diagnostic System I | 67,730,000 | **67,700,000** | 30,280,000 | 67,710,000 |
 | 22 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 | 134,800,000 | **126,600,000** | 126,600,000 | 199,900,000 |
 | 23 | ☐ Dread Guristas Rocket Launcher | 72,210,000 | **64,980,000** | 47,280,000 | 98,880,000 |
 | 24 | ☐ Golem Exoplanets Hunter SKIN | 142,000,000 | **130,200,000** | 130,200,000 | - |
@@ -142,7 +142,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 36 | ☐ Chaotic Exotic Filament | 27,180,000 | **22,950,000** | 22,950,000 | 22,040,000 |
 | 37 | ☐ Improved 'Guise' Cloaking Device II | 49,250,000 | **49,220,000** | 30,830,000 | 49,230,000 |
 | 38 | ☐ Mobile Large Warp Disruptor I | 21,960,000 | **20,950,000** | 17,920,000 | 20,960,000 |
-| 39 | ☐ Shrapnel Bomb | 1,349,000 | **1,314,000** | 1,265,000 | 1,315,000 |
+| 39 | ☐ Shrapnel Bomb | 1,349,000 | **1,312,000** | 1,265,000 | 1,313,000 |
 
 ---
 Wallet 1.06B · escrow 675.58M · stock 3.40B · in transit 0.00 · net worth 5.13B (liquidation 2.81B)

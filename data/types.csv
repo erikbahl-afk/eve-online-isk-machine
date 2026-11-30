@@ -687,7 +687,7 @@ type_id,name,volume,group_id
 14168,Dark Blood Heavy Energy Neutralizer,5,71
 14170,True Sansha Heavy Energy Neutralizer,5,71
 14172,Dark Blood Heavy Capacitor Booster,20,76
-14174,,20,76
+14174,True Sansha Heavy Capacitor Booster,20,76
 14176,Dark Blood Medium Capacitor Booster,10,76
 14178,,10,76
 14184,Dark Blood Small Capacitor Booster,5,76
@@ -1110,6 +1110,7 @@ type_id,name,volume,group_id
 19203,Pith B-Type Large Shield Booster,25,40
 19204,Pith B-Type X-Large Shield Booster,50,40
 19205,Pith A-Type Large Shield Booster,25,40
+19206,,50,40
 19207,Pith X-Type Large Shield Booster,25,40
 19208,Pith X-Type X-Large Shield Booster,50,40
 19215,Pithum C-Type EM Shield Amplifier,5,295
@@ -3031,6 +3032,7 @@ type_id,name,volume,group_id
 95720,,0.01,1950
 95741,Akoman,15000,1201
 96128,,5,5140
+96144,,5,5140
 96145,,5,5140
 96317,Omen Navy Issue Sanguinary Savant SKIN,0.01,1950
 96318,Absolution Sanguinary Savant SKIN,0.01,1950
