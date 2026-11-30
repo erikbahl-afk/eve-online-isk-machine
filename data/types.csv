@@ -775,7 +775,7 @@ type_id,name,volume,group_id
 15784,Imperial Navy Medium Capacitor Booster,10,76
 15790,Caldari Navy Cloaking Device,100,330
 15792,Federation Navy Tracking Computer,5,213
-15804,Imperial Navy Heavy Energy Neutralizer,,
+15804,Imperial Navy Heavy Energy Neutralizer,5,71
 15806,Republic Fleet Gyrostabilizer,5,59
 15810,Imperial Navy Heat Sink,5,205
 15812,Republic Fleet Overdrive Injector,5,764
@@ -833,7 +833,7 @@ type_id,name,volume,group_id
 16248,Zainou 'Gnome' Shield Operation SP-905,1,749
 16249,,1,742
 16272,Heavy Water,0.4,423
-16273,,0.4,423
+16273,Liquid Ozone,0.4,423
 16274,Helium Isotopes,0.03,423
 16275,Strontium Clathrates,3,423
 16278,Ice Harvester I,5,464
@@ -1199,7 +1199,7 @@ type_id,name,volume,group_id
 20212,Cruise Missile Specialization,0.01,256
 20213,,0.01,256
 20327,Capital Energy Turret,,
-20342,Advanced Spaceship Command,,
+20342,Advanced Spaceship Command,0.01,257
 20351,800mm Steel Plates II,,
 20353,1600mm Steel Plates II,20,329
 20358,Numon Family Heirloom,1,
@@ -2000,8 +2000,9 @@ type_id,name,volume,group_id
 33950,,1,300
 33951,Low-grade Nomad Gamma,1,300
 33952,Low-grade Nomad Omega,1,300
+33954,,1,300
 33955,Low-grade Amulet Delta,1,300
-33956,,1,300
+33956,Low-grade Amulet Epsilon,1,300
 33957,,1,300
 33960,Low-grade Snake Beta,1,300
 33961,Low-grade Snake Delta,1,300
@@ -2066,7 +2067,7 @@ type_id,name,volume,group_id
 35878,Standup Manufacturing Plant I,4000,1415
 35886,Standup Invention Lab I,,
 35894,Standup Cloning Center I,4000,1321
-35899,,4000,1322
+35899,Standup Reprocessing Facility I,4000,1322
 35922,,4000,1562
 35923,Standup Guided Bomb Launcher I,8000,1328
 35924,,8000,1329
@@ -2075,7 +2076,7 @@ type_id,name,volume,group_id
 35941,,4000,1719
 35944,,4000,1331
 35947,Standup Target Painter I,4000,
-35949,,4000,
+35949,,4000,1442
 35959,Standup Ballistic Control System I,4000,1429
 35962,Standup Missile Guidance Enhancer I,4000,1429
 36908,Antipharmakon Thureo,1,303
@@ -2272,7 +2273,7 @@ type_id,name,volume,group_id
 45586,Legion Defensive - Covert Reconfiguration,40,954
 45587,Legion Defensive - Augmented Plating,40,
 45588,Legion Defensive - Nanobot Injector,40,954
-45589,Tengu Defensive - Covert Reconfiguration,40,
+45589,Tengu Defensive - Covert Reconfiguration,40,954
 45590,Tengu Defensive - Supplemental Screening,40,954
 45591,Tengu Defensive - Amplification Node,40,954
 45592,Proteus Defensive - Covert Reconfiguration,40,954
@@ -2801,7 +2802,7 @@ type_id,name,volume,group_id
 81084,,1,303
 81143,Magmatic Gas,0.01,4729
 81144,Superionic Ice,1.5,4729
-81350,Kerr Sequencer,0.001,
+81350,Kerr Sequencer,0.001,4725
 81920,Integrated Moon Drill Armature,3000,4086
 81948,Consortium Small Tractor Beam,50,650
 81951,Consortium Mobile Tractor Unit,80,1250

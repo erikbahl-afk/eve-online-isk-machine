@@ -1,27 +1,20 @@
 {
- "ask_ratio_median": 1.0371,
- "buy_orders": 5773,
- "buy_orders_reaching_jita": 5710,
+ "ask_ratio_median": 1.0368,
+ "buy_orders": 5764,
+ "buy_orders_reaching_jita": 5701,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6155,
- "sell_orders": 382,
- "share_ask_below_jita": 0.3119,
+ "orders": 6145,
+ "sell_orders": 381,
+ "share_ask_below_jita": 0.3058,
  "structure_id": 1042508032148,
- "t": 1795997855.2685773,
+ "t": 1796004058.3280745,
  "top_ask_below_jita": [
   {
-   "best_ask": 100100.0,
+   "best_ask": 100000.0,
    "gap": 0.99,
    "name": "",
    "s_ask": 998.6,
    "type_id": 84403
-  },
-  {
-   "best_ask": 99000.0,
-   "gap": 0.9846,
-   "name": "",
-   "s_ask": 1528.0,
-   "type_id": 84404
   },
   {
    "best_ask": 9899.0,
@@ -29,6 +22,13 @@
    "name": "",
    "s_ask": 999.9,
    "type_id": 84402
+  },
+  {
+   "best_ask": 96.96,
+   "gap": 0.8606,
+   "name": "",
+   "s_ask": 13.52,
+   "type_id": 21594
   },
   {
    "best_ask": 4600.0,
@@ -45,8 +45,8 @@
    "type_id": 90480
   },
   {
-   "best_ask": 40.6,
-   "gap": 0.7374,
+   "best_ask": 40.0,
+   "gap": 0.7335,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
@@ -64,13 +64,6 @@
    "name": "",
    "s_ask": 186.5,
    "type_id": 90484
-  },
-  {
-   "best_ask": 58820.0,
-   "gap": 0.6003,
-   "name": "",
-   "s_ask": 23510.0,
-   "type_id": 21080
   },
   {
    "best_ask": 90000000.0,
@@ -113,32 +106,32 @@
    "name": "",
    "s_ask": 28500000.0,
    "type_id": 54440
+  },
+  {
+   "best_ask": 375700000.0,
+   "gap": 0.4677,
+   "name": "",
+   "s_ask": 200000000.0,
+   "type_id": 34650
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 10900000.0,
-   "gap": 0.0009,
+   "best_bid": 191100.0,
+   "gap": 0.0016,
    "name": "",
-   "s_bid_reach": 10910000.0,
-   "type_id": 12547
+   "s_bid_reach": 191400.0,
+   "type_id": 30744
   },
   {
-   "best_bid": 178700.0,
-   "gap": 0.0006,
-   "name": "",
-   "s_bid_reach": 178800.0,
-   "type_id": 7043
-  },
-  {
-   "best_bid": 78050.0,
-   "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 78060.0,
-   "type_id": 12528
+   "best_bid": 267600000.0,
+   "gap": 0.0004,
+   "name": "Triplot Scan Acquisition Array",
+   "s_bid_reach": 267700000.0,
+   "type_id": 88147
   }
  ],
- "types": 3760,
- "types_also_in_jita": 3760,
- "types_bid_over_jita_reaching": 3
+ "types": 3763,
+ "types_also_in_jita": 3763,
+ "types_bid_over_jita_reaching": 2
 }
