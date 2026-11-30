@@ -1,5 +1,11 @@
 {
- "avoid": [],
+ "avoid": [
+  {
+   "type_id": 30024,
+   "reason": "11-30 audit: Jita 7 d official avg 195k vs 90 d avg 65k (3.0x spike); we hold 156 + bid 309 at 159k (74M). Stop adding while it may revert; held stock still sells normally",
+   "until": "2026-12-14"
+  }
+ ],
  "exit": [
   {
    "type_id": 33926,

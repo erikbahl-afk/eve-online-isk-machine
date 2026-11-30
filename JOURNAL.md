@@ -594,3 +594,23 @@
   Liquidation 55% / Typhoon 8.2%: legacy, accepted (push lines 50%/15%). Idle Jita bids: dust or on-top no-sellers. Thresholds kept.
 - Sat's check: Mon 1-unit bids cancelled (41525, 85656, 57119, 52236, 98440). 98425 listed (exit fast), not sold yet.
 - Next: Mon look at why oid 14/28/53 never stepped; Tue adopt top_floor in main if beat-rate fit agrees.
+
+## 2026-11-30 · audit the picks (Monday)
+- Holdings vs 90 d official history (ESI, region): the 1.06B at cost in 3 legacy Amarr items barely trade there: Typhoon SKIN
+  (1 trading day in 90), Golem SKIN (2), Men's Boots (2). That's 21% of NW with no bids. SKIN and Apparel are already excluded
+  (categories 30/91), so nothing new can get in that way. Known legacy (10-31 lot), so no push. NW overstates them.
+- Other holdings have real demand. Dread Guristas RL trades 67/90 d (3.4/d), but our ask 72.2M is above the 7 d avg 65M, so the step-down
+  will close the gap. Zero-Point Mass Entangler: 15/d in the region, yet 0 fills in 13 d at the cheapest Amarr ask. Region volume
+  isn't station volume, so the sim is right to be stingy.
+- Mon look at oid 9/14/53: today's plan already steps them to the floor (126.6M / 130.2M / 8.57M), so Sun's fix works. oid 28
+  (Infomorph Key, 12M) is skipped as low value. It's dust.
+- Candidates (12 station + 12 import in the summary): all traded on 7/7 days. Spike flags (7 d ÷ 90 d avg price): Core C-Type
+  Thermal Hardener 2.14 (station, 106% margin), Shadow Serpentis 10MN AB 1.67 (import, 123%), Corpus A-Type 1.55, Precursor
+  Dread 1.42. New boosters/tokens have only 15–19 d of history. Our implant bids (Nomad γ/δ, Virtue ε) sit at 0.73–0.84 of the 90 d avg, so they're falling.
+- Changed: avoid Cartesian Temporal Coordinator to 12-14 (7 d avg 195k vs 90 d 65k, a 3.0× spike; held 156 + bid 309 = 74M). Alerts:
+  new `[alerts] stale_min_frac` 0.005. Stale stock/sells under 0.5% of NW at cost are now info (6 of 14 medium were <15M dust:
+  Mordunium 100 ISK, Hezorime, Mercoxit, Infomorph, Caldari Drone Spec). Test added, 42 pass.
+- Alerts: liquidation 55% / Typhoon 8.2%: legacy, accepted (push lines 50%/15%). The other medium stale sells get stepped to the floor next
+  Amarr visit. Idle Jita bids: dust, or on top with no sellers (Bomb Launcher, Nomads).
+- Idea for Thu: a spike-guard probe (skip buys whose 7 d official avg is > 1.4× the 90 d avg) in fill_floor's slot if Tue adopts top_floor.
+- Next: Tue fill_floor/top_floor decision. Sat check whether Golem/Typhoon freeze at the floor, then decide on a deeper stale_loss for no-market items.

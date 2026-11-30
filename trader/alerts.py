@@ -38,20 +38,24 @@ def compute(cfg, pf, val, plan, health, char, now, names=None):
             add(f"position:{ty}", "medium", f"{nm(ty)} is {v / nw:.1%} of net worth ({isk(v)}).")
 
     day = 86400
+    # stale stock/sells worth under this share of net worth are "info": dust, not worth a look (11-30)
+    dust = a.get("stale_min_frac", 0.0) * nw
     for hub, h in pf["inventory"].items():
         for ty, it in h.items():
             age = (now - it.get("since", now)) / day
             if age > a["stale_days"]:
-                add(f"stale_stock:{hub}:{ty}", "medium",
+                add(f"stale_stock:{hub}:{ty}", "info" if it["qty"] * it["cost"] < dust else "medium",
                     f"{it['qty']:,} × {nm(ty)} unsold in the {hub} hangar for {age:.0f} days.")
     for o in pf["orders"]:
         age = (now - o["created"]) / day
         if o["side"] == "sell" and age > a["stale_days"]:
             cut = (now - o.get("updated", o["created"])) / day
             handled = o.get("updated", o["created"]) > o["created"] and cut < a.get("stale_handled_days", 3)
-            add(f"stale_sell:{o['oid']}", "info" if handled else "medium",
+            small = o["remain"] * o.get("unit_cost", o["price"]) < dust
+            add(f"stale_sell:{o['oid']}", "info" if handled or small else "medium",
                 f"Sell order for {nm(o['type_id'])} in {o['hub']} still has {o['remain']:,} left after {age:.0f} days"
-                + (f" (repriced {cut:.0f} d ago: step-down working)." if handled else "."))
+                + (f" (repriced {cut:.0f} d ago: step-down working)." if handled
+                   else " (small: under the dust line)." if small else "."))
         if o["side"] == "buy" and o["remain"] == o["qty"] and age > a["buy_stale_days"]:
             add(f"idle_buy:{o['oid']}", "info",
                 f"Buy order for {nm(o['type_id'])} in {o['hub']} hasn't filled at all in {age:.0f} days "

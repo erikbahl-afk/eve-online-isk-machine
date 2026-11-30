@@ -198,13 +198,16 @@ def test_alerts():
 def test_stale_sell_alert_info_when_recently_repriced():
     from trader import alerts
     pf = new_portfolio(CFG, 0)
-    o = {"oid": 1, "side": "sell", "type_id": 7, "hub": "amarr", "qty": 1, "remain": 1, "price": 1e6,
-         "unit_cost": 1e6, "created": 0, "updated": 0}
-    pf["orders"] = [o, {**o, "oid": 2, "updated": 9 * 86400}]
+    o = {"oid": 1, "side": "sell", "type_id": 7, "hub": "amarr", "qty": 1, "remain": 1, "price": 1e8,
+         "unit_cost": 1e8, "created": 0, "updated": 0}
+    pf["orders"] = [o, {**o, "oid": 2, "updated": 9 * 86400}, {**o, "oid": 3, "price": 1e6, "unit_cost": 1e6}]
+    pf["inventory"] = {"jita": {"8": {"qty": 10, "cost": 1e5, "since": 0}}}
     val = {"nw_book": 5e9, "nw_liquid": 5e9, "cash": 5e9}
     out = {a["key"]: a for a in alerts.compute(CFG, pf, val, {}, {}, None, 10 * 86400, {7: "Thing"})}
     assert out["stale_sell:1"]["severity"] == "medium"   # never touched: needs a look
     assert out["stale_sell:2"]["severity"] == "info"     # cut 1 day ago: the step-down is handling it
+    assert out["stale_sell:3"]["severity"] == "info"     # 1M of 5B net worth: dust (stale_min_frac)
+    assert out["stale_stock:jita:8"]["severity"] == "info"
 
 
 

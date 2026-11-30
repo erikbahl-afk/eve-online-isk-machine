@@ -132,6 +132,7 @@ liquidation_ratio = 0.7      # liquidation value / net worth below this
 position_frac = 0.08         # one item above this share of net worth
 stale_days = 7               # stock or sell orders unsold this long
 stale_handled_days = 7       # ...but only "info" if repriced this recently (step-down at work; 7 not 3: 11-28, Amarr visits ~4-6 d apart)
+stale_min_frac = 0.005       # ...or if worth < 0.5% of net worth at cost (11-30: 6 of 14 medium stale alerts were < 15M dust)
 buy_stale_days = 5           # buy orders with zero fills this long
 analysis_stale_days = 2      # no JOURNAL.md entry for this long = the daily analysis may have stopped
 
