@@ -786,6 +786,7 @@ type_id,name,volume,group_id
 15784,Imperial Navy Medium Capacitor Booster,10,76
 15790,Caldari Navy Cloaking Device,100,330
 15792,Federation Navy Tracking Computer,5,213
+15800,Imperial Navy Small Energy Neutralizer,5,71
 15804,Imperial Navy Heavy Energy Neutralizer,5,71
 15806,Republic Fleet Gyrostabilizer,5,59
 15810,Imperial Navy Heat Sink,5,205
@@ -1154,6 +1155,7 @@ type_id,name,volume,group_id
 19297,Gist C-Type Shield Boost Amplifier,5,338
 19299,,5,338
 19301,Gist X-Type Shield Boost Amplifier,5,338
+19303,Pith B-Type Shield Boost Amplifier,,
 19311,,5,
 19313,,10,46
 19315,Corelum C-Type 50MN Microwarpdrive,10,46
@@ -3158,6 +3160,7 @@ type_id,name,volume,group_id
 98137,SARO Enforcement Booster,1,303
 98145,Blood Raider Blueprint Crate,1,1194
 98147,Crimson Totality Background,0.1,5082
+98168,Sver's Modified Salvager,5,1122
 98296,Gradated Sunrise - Unlimited,,
 98306,Minmatar Republic Emblem - Unlimited,,
 98317,Carmine Chrome Metallic - Unlimited,,
