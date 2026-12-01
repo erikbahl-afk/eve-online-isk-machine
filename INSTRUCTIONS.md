@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Mon 30 Nov 16:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Mon 30 Nov 18:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 39 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -24,15 +24,15 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 1 | ☐ Compressed Glistening Zeolites | 2,886 | **2,612** | 2,537 | 2,613 |
 | 2 | ☐ Scorch Bomb | 1,580,000 | **1,699,000** | 1,214,000 | 1,700,000 |
-| 3 | ☐ State Security Token | 28,630,000 | **22,160,000** | 12,700,000 | 22,170,000 |
+| 3 | ☐ State Security Token | 28,630,000 | **21,990,000** | 12,700,000 | 22,000,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 4 | ☐ Cartesian Temporal Coordinator | 156 | **188,700** | 165,400 | 188,800 |
-| 5 | ☐ State Security Token | 1 | **22,160,000** | 17,190,000 | 22,170,000 |
+| 4 | ☐ Cartesian Temporal Coordinator | 156 | **188,900** | 165,400 | 189,000 |
+| 5 | ☐ State Security Token | 1 | **21,990,000** | 17,190,000 | 22,000,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -54,7 +54,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 9 | ☐ Imperial Mobility Booster III | 1 | **41,620,000** | 64,710,000 | 41,610,000 |
+| 9 | ☐ Imperial Mobility Booster III | 1 | **41,630,000** | 64,870,000 | 41,620,000 |
 | 10 | ☐ Standup Point Defense Battery II | 1 | **310,500,000** | 330,900,000 | 310,400,000 |
 
 ### Block 2 · should do · about 4 min
@@ -79,8 +79,8 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 13 | ☐ Aberrant Moissanite | 278,093 | **218.90** | 237.50 | 218.80 |
-| 14 | ☐ Aberrant Polycrase | 114,650 | **286.70** | 340.70 | 286.60 |
+| 13 | ☐ Aberrant Moissanite | 271,463 | **218.90** | 237.50 | 218.80 |
+| 14 | ☐ Eifyr and Co. 'Gunslinger' Large Projectile Turret LP-1003 | 5 | **15,360,000** | 16,170,000 | 15,350,000 |
 | 15 | ☐ Imperial Navy Medium Capacitor Booster | 1 | **36,570,000** | 51,490,000 | 36,560,000 |
 
 ### Block 3 · if there's time · about 3 min
@@ -91,14 +91,14 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 16 | ☐ State Defense Booster III | 23,440,000 | **16,970,000** | 0.01 | 16,980,000 |
+| 16 | ☐ State Defense Booster III | 23,440,000 | **16,390,000** | 0.01 | 16,400,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 17 | ☐ Compressed Hezorime | 8 | **899.50** | 676.80 | 899.60 |
+| 17 | ☐ Compressed Hezorime | 8 | **899.30** | 676.80 | 899.40 |
 | 18 | ☐ Compressed Hezorime III-Grade | 196 | **988.90** | 809.40 | 989.00 |
 | 19 | ☐ Compressed Mercoxit II-Grade | 41 | **21,590** | 20,730 | 21,600 |
 
@@ -142,7 +142,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 35 | ☐ Compressed Zeolites | 60,882 | **978.20** | 1,060 | 978.10 |
+| 35 | ☐ Compressed Zeolites | 60,706 | **978.20** | 1,060 | 978.10 |
 
 ### Block 3 · if there's time · about 2 min
 
@@ -154,7 +154,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 36 | ☐ Chaotic Exotic Filament | 27,180,000 | **23,770,000** | 22,950,000 | 23,780,000 |
 | 37 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,309 | **2,301** | 1,098 | 2,302 |
 | 38 | ☐ Mobile Large Warp Disruptor I | 21,960,000 | **20,900,000** | 17,920,000 | 20,910,000 |
-| 39 | ☐ Shrapnel Bomb | 1,349,000 | **1,265,000** | 1,265,000 | 1,249,000 |
+| 39 | ☐ Shrapnel Bomb | 1,349,000 | **1,265,000** | 1,265,000 | 1,245,000 |
 
 ---
 Wallet 1.06B · escrow 672.07M · stock 3.40B · in transit 0.00 · net worth 5.13B (liquidation 2.81B)

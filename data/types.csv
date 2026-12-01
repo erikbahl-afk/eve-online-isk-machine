@@ -186,6 +186,7 @@ type_id,name,volume,group_id
 3049,Mega Beam Laser II,20,53
 3057,Mega Pulse Laser II,20,53
 3065,Tachyon Beam Laser II,20,53
+3074,150mm Railgun II,5,74
 3080,,1,
 3082,,10,74
 3084,,1,749
@@ -414,7 +415,7 @@ type_id,name,volume,group_id
 11452,Mechanical Engineering,0.01,270
 11453,Electronic Engineering,0.01,270
 11529,Molecular Engineering,0.01,270
-11530,,1,334
+11530,Plasma Thruster,1,334
 11531,Ion Thruster,1,334
 11532,,1,334
 11534,Gravimetric Sensor Cluster,1,334
@@ -1313,6 +1314,7 @@ type_id,name,volume,group_id
 21922,Republic Fleet Phased Plasma M,0.0125,83
 21924,,0.0025,83
 21926,Republic Fleet Proton L,0.025,83
+21935,,0.025,83
 22043,Tactical Weapon Reconfiguration,,
 22107,,1,300
 22108,Mid-grade Crystal Beta,1,300
@@ -1403,6 +1405,7 @@ type_id,name,volume,group_id
 23117,,1,86
 23119,Imperial Navy Radio L,1,86
 23128,,0.1,528
+23132,,0.1,528
 23134,Takmahl Dynamic Gauge,0.1,528
 23137,Takmahl Quantum Sphere,0.1,528
 23139,Yan Jung Glass Scale,,
@@ -1548,7 +1551,7 @@ type_id,name,volume,group_id
 26450,Large Core Defense Field Purger II,20,774
 26890,Mobile Medium Warp Disruptor II,195,361
 26892,Mobile Small Warp Disruptor II,65,361
-26912,Small Remote Armor Repairer II,5,
+26912,Small Remote Armor Repairer II,5,325
 26913,,10,325
 26914,Large Remote Armor Repairer II,25,325
 26931,,5,781
@@ -1562,6 +1565,7 @@ type_id,name,volume,group_id
 27126,Inherent Implants 'Squire' Power Grid Management EG-605,1,741
 27142,Zainou 'Gypsy' CPU Management EE-605,1,
 27143,Zainou 'Gypsy' CPU Management EE-601,,
+27147,,1,1231
 27148,Eifyr and Co. 'Alchemist' Biology BY-810,1,1231
 27167,Zainou 'Beancounter' Industry BX-802,1,743
 27169,Zainou 'Beancounter' Reprocessing RX-802,1,1229
@@ -2037,6 +2041,7 @@ type_id,name,volume,group_id
 33985,Prototype Hyperspatial Accelerator,5,1289
 34049,Women's 'Hover' Tights (opaque black),,
 34057,Men's 'Tectonic' Headwear (matte black),,
+34124,,3500,1299
 34126,Prototype Jump Drive Economizer,3500,1299
 34132,Pilot's Body Resculpt Certificate,0.01,1301
 34201,,0.1,1304
@@ -3151,6 +3156,7 @@ type_id,name,volume,group_id
 98319,Deep-Space Crimson Metallic - Unlimited,,
 98321,Amber Comet Metallic - Unlimited,,
 98338,Ultra-Indigo Matte - Unlimited,,
+98340,Oceanic Coral Satin - Unlimited,,
 98408,,1,303
 98409,Imperial Electronics Booster II,1,303
 98410,Imperial Electronics Booster III,1,303
@@ -3190,3 +3196,4 @@ type_id,name,volume,group_id
 98657,Ibis Copper Lightning SKIN,,
 98659,,0.01,1950
 98845,Imperial Navy Stasis Webifier,5,65
+99268,,0.01,1950
