@@ -614,3 +614,24 @@
   Amarr visit. Idle Jita bids: dust, or on top with no sellers (Bomb Launcher, Nomads).
 - Idea for Thu: a spike-guard probe (skip buys whose 7 d official avg is > 1.4× the 90 d avg) in fill_floor's slot if Tue adopts top_floor.
 - Next: Tue fill_floor/top_floor decision. Sat check whether Golem/Typhoon freeze at the floor, then decide on a deeper stale_loss for no-market items.
+
+## 2026-12-01 · competition and timing (Tuesday)
+- First look at `ask_beat`/`bid_beat` (6 full days 11-25..30): real undercuts are 87% (ask) / 93% (bid) of near-top updates, so
+  last week's "most updates sit behind us" was the exception (State Security Token), not the rule. Beat rate ranks time on top
+  no better than plain updates (rank corr −0.29 both, 194 item-sides with 8+ checks past 24 h).
+- Time on top past 24 h by beats/h: ≤0.01 obs 0.70 (pred 0.54), 0.01–0.05 0.55 (0.16), 0.05–0.15 0.46 (0.04), 0.15–0.4 0.27
+  (0.005), >0.4 0.24 (0.001). Busy books keep a ~0.25 floor. Row fit since 11-25 (15.7k): best f 0.35 k 0.5 (log-loss 10.37k),
+  f 0.3 k 1 10.59k, plain 41.4k. Third consistent week (0.33, 0.28, Sun 0.37, 0.35). Still bimodal: 89 of 194 never on top.
+- **Changed: `[sim] top_floor` 0 → 0.3 in main (and all variants); fill_floor killed (adopted).** 0.3 is under the 0.35 fit and
+  near the busy-book 0.24, so planning doesn't over-favour bot books. fill_floor +0.95% vs main +0.55% since 11-27, liq 85%.
+  Slot free for Thu (spike guard). Only picks change (fills come from prints). e2e test pinned to plain model: with the floor its
+  synthetic book never shipped a courier; live fill_floor kept 2.1B free (1 courier/11 d), so watch main's imports. 42 pass.
+- Bots by beats (≥1 undercut/h on 5 of 6 days): 39 Jita ask + 68 Jita bid books, Amarr 1 + 2. Main sits on 3: Neurotoxin
+  Control bid (0/48 on top), 50MN MWD II bid (0/48, part-filled so buy_stale_days skips it, 41.7M), State Security Token sell
+  (1/44). Neurotoxin (never filled, 4.96 d at Sat's login) was one of the 4 low-value steps Sat's 74% session dropped; next
+  Jita session cancels it. No avoid entries: the rules cover them. Rival timing by block/weekday unchanged from 11-24, not redone.
+- Alerts (35): liquidation 55% / Typhoon 8.1%: legacy 10-31 lot, accepted (push lines 50%/15%). Medium stale Amarr sells: Sun's
+  fix steps them to the floor next Amarr visit (Mon verified plan). Zeolites 36.8k Jita sell 9 d: under 10-day idle rule. Idle
+  Jita bids: dust, or on top with no sellers; Neurotoxin above. Antikythera dump hasn't run: main has had no Jita session since
+  Mon 11-23 (Sat ran Amarr→Jita at 74%). Thresholds kept.
+- Next: Thu fill the 6th slot; watch if main's picks shift toward busy books after top_floor (share of new bids on bot books).

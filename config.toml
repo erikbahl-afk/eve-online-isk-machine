@@ -29,7 +29,7 @@ daily_min_isk = 1_000_000    # rows below this daily traded value are not stored
 
 [sim]
 alpha = 0.6                  # share of eligible observed trades we assume we'd have captured
-top_floor = 0.0              # share of orders rivals never contest (time-on-top fit 11-17: 0.33; 0 = plain exp model)
+top_floor = 0.3              # share of orders rivals never contest (fits 11-17 0.33, 11-24 0.28, 12-01 0.35; adopted 12-01; 0 = plain exp model)
 hazard_scale = 1.0           # multiplier on rival update rates in time-on-top survival (fit 11-17: 1.4 with the floor)
 history_gate = true          # scale fills by how often official daily trades reached our price (phantom-fill guard)
 history_days = 14            # trading days looked back for that check
@@ -173,12 +173,8 @@ weekday_logons = [2, 3]
 plan_seconds = 3300
 
 # seeding killed 2026-11-19: 0 seeds placed in 14 days (no second import courier), results = a fresh-main clone
-[[variants]]
-name = "fill_floor"
-kind = "regular"
-note = "fill probe: top_floor 0.3 (time-on-top fit 11-17); judged by paper fills vs official volume, not profit"
-[variants.sim]
-top_floor = 0.3
+# fill_floor adopted 2026-12-01: top_floor 0.3 now in main (3 weekly fits 0.28-0.37, log-loss 10.6k vs 41.4k plain;
+# probe +0.95% vs main +0.55% since 11-27). Slot free for Thursday (spike-guard idea, 11-30).
 
 # exports killed 2026-11-26: export stock (1.04B, Amarr) mostly unsold after 20 d (126M sold; 248M + 399M singles
 # untouched); its picker bought big-ticket thin items. Revive only with a per-item value cap.

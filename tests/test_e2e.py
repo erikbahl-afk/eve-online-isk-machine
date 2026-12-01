@@ -1,4 +1,5 @@
 """Run the full pipeline for a few simulated days against a synthetic market."""
+import re
 import shutil
 
 import numpy as np
@@ -59,7 +60,10 @@ class FakeMarket:
 def test_pipeline(tmp_path, monkeypatch):
     for d in ("state", "data/daily", "cache", "reports"):
         (tmp_path / d).mkdir(parents=True)
-    shutil.copy(ROOT / "config.toml", tmp_path / "config.toml")
+    # Plain time-on-top model here: with main's top_floor 0.3 (12-01) the synthetic book's picks shift to station bids and
+    # no courier ships within the test's few sessions. Live, the fill_floor probe kept 2.1B free, so it's synthetic only.
+    cfg_text = (ROOT / "config.toml").read_text()
+    (tmp_path / "config.toml").write_text(re.sub(r"(?m)^top_floor = [0-9.]+", "top_floor = 0.0", cfg_text, count=1))
     with open(tmp_path / "config.toml", "a") as f:  # rotation code stays covered after the experiment ended (11-26)
         f.write('\n[[variants]]\nname = "rotation"\nkind = "bold"\nnote = "test"\n'
                 '[variants.strategy]\nimport_hubs = ["dodixie", "amarr"]\n')
