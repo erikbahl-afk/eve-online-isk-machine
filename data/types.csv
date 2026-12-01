@@ -303,6 +303,7 @@ type_id,name,volume,group_id
 4348,Pithum B-Type Multispectrum Shield Hardener,5,77
 4349,Pithum C-Type Multispectrum Shield Hardener,5,77
 4383,Large Micro Jump Drive,10,1189
+4397,Large Processor Overclocking Unit I,,
 4399,,5,781
 4403,Reactive Armor Hardener,25,1150
 4405,Drone Damage Amplifier II,5,645
@@ -983,6 +984,7 @@ type_id,name,volume,group_id
 18692,Coreli A-Type 1MN Afterburner,5,46
 18696,,5,46
 18698,Core X-Type 100MN Afterburner,,
+18700,,5,98
 18704,Corpii B-Type Multispectrum Coating,5,98
 18706,,5,98
 18708,Corpii A-Type Multispectrum Coating,5,98
@@ -1577,6 +1579,7 @@ type_id,name,volume,group_id
 27171,Zainou 'Beancounter' Industry BX-804,1,743
 27174,Zainou 'Beancounter' Reprocessing RX-804,1,1229
 27176,Zainou 'Beancounter' Metallurgy MY-703,,
+27177,,1,748
 27179,Zainou 'Beancounter' Research RR-605,1,748
 27181,Zainou 'Beancounter' Metallurgy MY-705,1,748
 27184,Zainou 'Beancounter' Science SC-805,1,748
@@ -2125,7 +2128,7 @@ type_id,name,volume,group_id
 37230,Standup M-Set Electronic Warfare Economy I,10,1620
 37234,Standup M-Set Enhanced Targeting System I,10,1622
 37292,Rapid Torpedo Launcher II,1000,
-37294,,1000,524
+37294,XL Torpedo Launcher II,1000,524
 37296,Quad Mega Pulse Laser II,1000,53
 37298,Dual Giga Pulse Laser II,1000,53
 37300,Triple Neutron Blaster Cannon II,1000,74
