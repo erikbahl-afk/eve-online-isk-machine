@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Tue 01 Dec 08:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Tue 01 Dec 08:05 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 39 · **Est. time:** 24 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -24,7 +24,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 1 | ☐ Compressed Glistening Zeolites | 2,886 | **2,999** | 2,537 | 3,000 |
 | 2 | ☐ Scorch Bomb | 1,580,000 | **1,699,000** | 1,214,000 | 1,700,000 |
-| 3 | ☐ State Security Token | 28,630,000 | **16,590,000** | 12,700,000 | 16,600,000 |
+| 3 | ☐ State Security Token | 28,630,000 | **16,580,000** | 12,700,000 | 16,590,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -92,7 +92,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 14 | ☐ Aberrant Moissanite | 255,906 | **219.10** | 237.50 | 219.00 |
+| 14 | ☐ Aberrant Moissanite | 255,852 | **219.10** | 237.50 | 219.00 |
 | 15 | ☐ Imperial Defense Booster II | 3 | **9,030,000** | 11,380,000 | 9,029,000 |
 | 16 | ☐ Imperial Navy Medium Capacitor Booster | 1 | **36,570,000** | 51,430,000 | 36,560,000 |
 
