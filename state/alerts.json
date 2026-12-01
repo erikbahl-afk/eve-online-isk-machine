@@ -165,7 +165,7 @@
   "key": "stale_sell:48",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Caesium in amarr still has 13,504 left after 14 days (repriced 2 d ago: step-down working)."
+  "text": "Sell order for Caesium in amarr still has 13,371 left after 14 days (repriced 2 d ago: step-down working)."
  },
  {
   "key": "stale_sell:49",

@@ -825,7 +825,7 @@ type_id,name,volume,group_id
 16002,Federation Navy Sergeant Insignia III,0.1,409
 16004,Eifyr and Co. 'Rogue' Evasive Maneuvering EM-705,1,747
 16006,,1,747
-16008,Eifyr and Co. 'Rogue' Acceleration Control AC-603,,
+16008,Eifyr and Co. 'Rogue' Acceleration Control AC-603,1,747
 16050,Republic Fleet 200mm Autocannon,,
 16053,Republic Fleet 280mm Howitzer Artillery,5,55
 16056,Republic Fleet 720mm Howitzer Artillery,10,55
@@ -1043,7 +1043,7 @@ type_id,name,volume,group_id
 18937,Corpus X-Type Explosive Armor Hardener,5,328
 18939,Centus X-Type Explosive Armor Hardener,5,328
 18941,Corpus X-Type Kinetic Armor Hardener,5,328
-18943,,5,328
+18943,Centus X-Type Kinetic Armor Hardener,5,328
 18945,Corpus X-Type Thermal Armor Hardener,5,328
 18947,Centus X-Type Thermal Armor Hardener,5,328
 18949,,5,328
@@ -1168,6 +1168,7 @@ type_id,name,volume,group_id
 19327,Corelum A-Type 50MN Microwarpdrive,,
 19329,Core A-Type 500MN Microwarpdrive,,
 19335,Core X-Type 500MN Microwarpdrive,10,46
+19337,Gistii C-Type 5MN Microwarpdrive,,
 19339,Gistum C-Type 50MN Microwarpdrive,10,46
 19345,Gistum B-Type 50MN Microwarpdrive,10,46
 19351,Gistum A-Type 50MN Microwarpdrive,10,46
@@ -1436,6 +1437,7 @@ type_id,name,volume,group_id
 23896,,5,767
 24242,Infomorph Psychology,,
 24283,Fighter Support Unit I,1000,407
+24305,,5,483
 24348,Small Tractor Beam I,50,650
 24417,Drone Navigation Computer II,25,644
 24427,Drone Link Augmentor II,25,647
@@ -2713,6 +2715,7 @@ type_id,name,volume,group_id
 60766,Aralez,20,100
 60951,,0.01,1950
 61199,Ubiquitous Moon Mining Crystal Type B II,10,
+62379,,1,4168
 62380,Compressed Celadon Mykoserocin,1,4168
 62383,Compressed Malachite Mykoserocin,1,4168
 62385,Compressed Viridian Mykoserocin,,
