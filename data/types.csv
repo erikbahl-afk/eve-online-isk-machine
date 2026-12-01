@@ -495,6 +495,7 @@ type_id,name,volume,group_id
 12209,Large Autocannon Specialization,,
 12212,Large Blaster Specialization,,
 12214,Medium Pulse Laser Specialization,,
+12215,Large Pulse Laser Specialization,0.01,255
 12221,Medium Remote Capacitor Transmitter II,10,
 12223,,1000,
 12235,,8000,365
@@ -570,6 +571,7 @@ type_id,name,volume,group_id
 13248,Zainou 'Deadeye' Missile Projection MP-703,1,
 13249,Zainou 'Deadeye' Rapid Launch RL-1003,1,746
 13250,,1,746
+13251,Inherent Implants 'Squire' Energy Pulse Weapons EP-703,,
 13254,Zainou 'Gypsy' Electronics Upgrades EU-603,,
 13255,Inherent Implants 'Squire' Energy Grid Upgrades EU-703,1,741
 13256,Inherent Implants 'Noble' Hull Upgrades HG-1003,1,
@@ -2029,6 +2031,7 @@ type_id,name,volume,group_id
 33957,,1,300
 33960,Low-grade Snake Beta,1,300
 33961,Low-grade Snake Delta,1,300
+33962,,1,300
 33964,,1,300
 33971,Low-grade Virtue Alpha,1,300
 33972,Low-grade Virtue Beta,1,300
@@ -2934,6 +2937,7 @@ type_id,name,volume,group_id
 89654,,0.01,1950
 89657,,0.01,1950
 89658,Hurricane Arkombine Arisen SKIN,,
+89660,,0.01,1950
 89664,,0.01,1950
 89665,,0.01,1950
 89689,Advanced Armor Layering,,
