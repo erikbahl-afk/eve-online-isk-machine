@@ -90,6 +90,7 @@ type_id,name,volume,group_id
 2175,Infiltrator II,10,100
 2185,Hammerhead II,10,100
 2195,Praetor II,25,100
+2205,Acolyte II,5,100
 2270,,0.005,1032
 2272,,0.005,1032
 2281,Multispectrum Shield Hardener II,5,77
@@ -1123,7 +1124,7 @@ type_id,name,volume,group_id
 19203,Pith B-Type Large Shield Booster,25,40
 19204,Pith B-Type X-Large Shield Booster,50,40
 19205,Pith A-Type Large Shield Booster,25,40
-19206,,50,40
+19206,Pith A-Type X-Large Shield Booster,50,40
 19207,Pith X-Type Large Shield Booster,25,40
 19208,Pith X-Type X-Large Shield Booster,50,40
 19215,Pithum C-Type EM Shield Amplifier,5,295
@@ -1460,7 +1461,7 @@ type_id,name,volume,group_id
 24688,Rokh,50000,27
 24690,Hyperion,50000,27
 24692,,50000,
-24696,,15000,419
+24696,Harbinger,15000,419
 24698,Drake,15000,419
 24700,Myrmidon,15000,419
 24702,Hurricane,15000,419
@@ -1788,6 +1789,7 @@ type_id,name,volume,group_id
 31005,Medium EM Armor Reinforcer II,10,773
 31011,Medium Explosive Armor Reinforcer I,10,773
 31017,Medium Explosive Armor Reinforcer II,10,773
+31023,Medium Kinetic Armor Reinforcer I,,
 31027,,5,
 31029,,10,
 31035,Medium Thermal Armor Reinforcer I,,
@@ -1823,6 +1825,7 @@ type_id,name,volume,group_id
 31207,,5,1233
 31220,Small Gravity Capacitor Upgrade II,5,1233
 31244,Small Memetic Algorithm Bank II,5,
+31280,Small Ionic Field Projector II,5,1234
 31282,,10,1234
 31292,Small Particle Dispersion Augmentor II,,
 31298,Small Particle Dispersion Projector I,,
@@ -2407,7 +2410,7 @@ type_id,name,volume,group_id
 47741,Gravid 50MN Microwarpdrive Mutaplasmid,1,1964
 47742,,1,1964
 47743,Unstable 500MN Microwarpdrive Mutaplasmid,1,1964
-47751,,1,1964
+47751,Unstable 10MN Afterburner Mutaplasmid,1,1964
 47752,Gravid 10MN Afterburner Mutaplasmid,1,
 47754,,1,1964
 47755,Unstable 100MN Afterburner Mutaplasmid,1,1964
@@ -2613,6 +2616,7 @@ type_id,name,volume,group_id
 56143,Cataclysmic Gamma Filament,0.1,1979
 56201,Astrahus Upwell Quantum Core,500,4086
 56202,Athanor Upwell Quantum Core,500,4086
+56203,,500,4086
 56226,Men's Triglavian Survival Suit (Liminality),,
 56290,Unstable Capital Energy Nosferatu Mutaplasmid,,
 56701,Mobile Sanguine Harvester,100,1250

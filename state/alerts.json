@@ -75,7 +75,7 @@
   "key": "idle_buy:65",
   "severity": "info",
   "since": 1795802434.0793839,
-  "text": "Buy order for Low-grade Nomad Gamma in jita hasn't filled at all in 8 days (92.46M tied up)."
+  "text": "Buy order for Low-grade Nomad Gamma in jita hasn't filled at all in 9 days (92.46M tied up)."
  },
  {
   "key": "idle_buy:68",
@@ -135,7 +135,7 @@
   "key": "stale_sell:26",
   "severity": "info",
   "since": 1794780029.8794281,
-  "text": "Sell order for Antikythera Element in jita still has 8 left after 22 days (repriced 7 d ago: step-down working)."
+  "text": "Sell order for Antikythera Element in jita still has 8 left after 22 days (small: under the dust line)."
  },
  {
   "key": "stale_sell:28",
@@ -177,7 +177,7 @@
   "key": "stale_sell:50",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 2,900 left after 14 days (repriced 7 d ago: step-down working)."
+  "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 2,900 left after 14 days (small: under the dust line)."
  },
  {
   "key": "stale_sell:51",
