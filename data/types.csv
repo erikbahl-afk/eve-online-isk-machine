@@ -984,7 +984,7 @@ type_id,name,volume,group_id
 18692,Coreli A-Type 1MN Afterburner,5,46
 18696,,5,46
 18698,Core X-Type 100MN Afterburner,,
-18700,,5,98
+18700,Corpii C-Type Multispectrum Coating,5,98
 18704,Corpii B-Type Multispectrum Coating,5,98
 18706,,5,98
 18708,Corpii A-Type Multispectrum Coating,5,98
@@ -2033,7 +2033,7 @@ type_id,name,volume,group_id
 33950,,1,300
 33951,Low-grade Nomad Gamma,1,300
 33952,Low-grade Nomad Omega,1,300
-33954,,1,300
+33954,Low-grade Amulet Beta,1,300
 33955,Low-grade Amulet Delta,1,300
 33956,Low-grade Amulet Epsilon,1,300
 33957,,1,300
@@ -2261,7 +2261,7 @@ type_id,name,volume,group_id
 42145,Low-grade Asklepian Alpha,1,300
 42146,Low-grade Asklepian Beta,,
 42200,,1,300
-42201,Low-grade Asklepian Epsilon,1,
+42201,Low-grade Asklepian Epsilon,1,300
 42203,Low-grade Asklepian Omega,1,300
 42204,Mid-grade Asklepian Alpha,1,300
 42205,Mid-grade Asklepian Beta,1,300
@@ -2396,6 +2396,7 @@ type_id,name,volume,group_id
 47298,Standup Multirole Missile Launcher II,4000,
 47323,Standup Anticapital Missile Launcher II,,
 47327,Standup Point Defense Battery II,8000,1330
+47332,,8000,1329
 47334,,4000,1442
 47340,Standup Missile Guidance Enhancer II,,
 47342,Standup Ballistic Control System II,4000,
@@ -3001,7 +3002,7 @@ type_id,name,volume,group_id
 92035,Arabellata SW-900-I,25,5239
 92036,Tick EV-300-I,5,5239
 92037,Mosquito EV-600-I,10,5239
-92038,,25,5239
+92038,Tabanida EV-900-I,25,5239
 92039,Inshore EC-300-I,5,5239
 92040,Nertic EC-600-I,10,5239
 92041,Humboldt EC-900-I,25,5239

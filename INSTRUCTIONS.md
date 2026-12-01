@@ -3,8 +3,8 @@
 
 # Session checklist
 
-**Updated:** Tue 01 Dec 02:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
-**Steps:** 39 · **Est. time:** 25 min. Work top to bottom; stop any time.  
+**Updated:** Tue 01 Dec 04:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Steps:** 39 · **Est. time:** 24 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
 **Prices:** "Type this" was correct when written. If the market moved since then, apply the rule instead (4 significant digits: 1 tick below 12,340,000 is 12,330,000). "Lowest/highest" means other people's orders; yours are highlighted.
@@ -22,69 +22,42 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 1 | ☐ Compressed Glistening Zeolites | 2,886 | **3,004** | 2,537 | 3,005 |
+| 1 | ☐ Compressed Glistening Zeolites | 2,886 | **3,001** | 2,537 | 3,002 |
 | 2 | ☐ Scorch Bomb | 1,580,000 | **1,548,000** | 1,214,000 | 1,549,000 |
-| 3 | ☐ State Security Token | 28,630,000 | **20,670,000** | 12,700,000 | 20,680,000 |
+| 3 | ☐ State Security Token | 28,630,000 | **17,200,000** | 12,700,000 | 17,210,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 4 | ☐ Cartesian Temporal Coordinator | 156 | **188,800** | 165,400 | 188,900 |
-| 5 | ☐ State Security Token | 1 | **20,670,000** | 17,190,000 | 20,680,000 |
+| 4 | ☐ Cartesian Temporal Coordinator | 156 | **188,600** | 165,400 | 188,700 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 6 | ☐ Low-grade Virtue Epsilon | 211,300,000 | **211,300,000** | 236,700,000 | 211,200,000 |
+| 5 | ☐ Low-grade Virtue Epsilon | 211,300,000 | **211,300,000** | 236,700,000 | 211,200,000 |
 
 #### Cancel buy orders
 _My Orders → Buying. Right-click → Cancel Order._
 
 | # | Item | Your price |
 |---|---|---|
-| 7 | ☐ Low-grade Nomad Delta | 122,300,000 |
-| 8 | ☐ Low-grade Nomad Gamma | 92,460,000 |
+| 6 | ☐ Low-grade Nomad Delta | 122,300,000 |
+| 7 | ☐ Low-grade Nomad Gamma | 92,460,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 9 | ☐ Compressed Polycrase X-Grade | 120,442 | **251.30** | 326.80 | 251.20 |
+| 8 | ☐ Compressed Polycrase X-Grade | 110,501 | **251.30** | 326.60 | 251.20 |
+| 9 | ☐ Imperial Mobility Booster III | 1 | **41,710,000** | 65,290,000 | 41,700,000 |
 | 10 | ☐ Standup Point Defense Battery II | 1 | **310,500,000** | 330,300,000 | 310,400,000 |
 
-### Block 2 · should do · about 5 min
-_Short on time? Skip to the jump (step 21): the next hub's Block 1 is worth more per minute than the rest of this hub._
-
-#### List new stock
-_Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
-
-| # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
-|---|---|---|---|---|---|
-| 11 | ☐ Scorch Bomb | 4 | **1,548,000** | 1,214,000 | 1,549,000 |
-
-#### Cancel buy orders
-_My Orders → Buying. Right-click → Cancel Order._
-
-| # | Item | Your price |
-|---|---|---|
-| 12 | ☐ Cartesian Temporal Coordinator | 159,000 |
-
-#### New buy orders
-_Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
-
-| # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
-|---|---|---|---|---|---|
-| 13 | ☐ Aberrant Moissanite | 249,521 | **218.90** | 237.50 | 218.80 |
-| 14 | ☐ Imperial Mobility Booster III | 1 | **41,680,000** | 65,290,000 | 41,670,000 |
-| 15 | ☐ Imperial Navy Medium Capacitor Booster | 1 | **36,570,000** | 51,460,000 | 36,560,000 |
-| 16 | ☐ Republic Silence Token | 6 | **11,700,000** | 12,360,000 | 11,690,000 |
-
-### Block 3 · if there's time · about 3 min
+### Block 2 · should do · about 4 min
 _Short on time? Skip to the jump (step 21): the next hub's Block 1 is worth more per minute than the rest of this hub._
 
 #### Fix undercut sell orders
@@ -92,16 +65,49 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 17 | ☐ State Defense Booster III | 23,440,000 | **22,780,000** | 0.01 | 22,790,000 |
+| 11 | ☐ State Defense Booster III | 23,440,000 | **22,760,000** | 0.01 | 22,770,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 18 | ☐ Compressed Hezorime | 8 | **898.20** | 676.80 | 898.30 |
-| 19 | ☐ Compressed Hezorime III-Grade | 196 | **988.90** | 781.20 | 989.00 |
-| 20 | ☐ Compressed Mercoxit II-Grade | 41 | **21,980** | 20,730 | 21,990 |
+| 12 | ☐ Scorch Bomb | 4 | **1,548,000** | 1,214,000 | 1,549,000 |
+
+#### Cancel buy orders
+_My Orders → Buying. Right-click → Cancel Order._
+
+| # | Item | Your price |
+|---|---|---|
+| 13 | ☐ Cartesian Temporal Coordinator | 159,000 |
+
+#### New buy orders
+_Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
+
+| # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
+|---|---|---|---|---|---|
+| 14 | ☐ Aberrant Moissanite | 264,365 | **218.90** | 237.50 | 218.80 |
+| 15 | ☐ Imperial Navy Medium Capacitor Booster | 1 | **36,570,000** | 51,450,000 | 36,560,000 |
+| 16 | ☐ Republic Silence Token | 7 | **11,740,000** | 12,360,000 | 11,730,000 |
+
+### Block 3 · if there's time · about 3 min
+_Short on time? Skip to the jump (step 21): the next hub's Block 1 is worth more per minute than the rest of this hub._
+
+#### List new stock
+_Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
+
+| # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
+|---|---|---|---|---|---|
+| 17 | ☐ Compressed Hezorime | 8 | **897.90** | 676.80 | 898.00 |
+| 18 | ☐ Compressed Hezorime III-Grade | 196 | **988.90** | 781.20 | 989.00 |
+| 19 | ☐ Compressed Mercoxit II-Grade | 41 | **21,980** | 20,730 | 21,990 |
+
+#### Fix outbid buy orders
+_My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
+
+| # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
+|---|---|---|---|---|---|
+| 20 | ☐ Bomb Launcher II | 2,250,000 | **2,193,000** | 2,558,000 | 2,192,000 |
 
 ## 21. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
