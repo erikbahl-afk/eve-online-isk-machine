@@ -2193,6 +2193,7 @@ type_id,name,volume,group_id
 40571,,3000,1537
 40661,Capital Infectious Scoped Energy Neutralizer,1000,71
 40690,Sentient Burst Jammer,5,80
+40696,,2000,842
 40730,Heavy Warp Disruptor I,100,52
 40734,,100,
 40758,Heavy Warp Scrambler II,100,52
@@ -2786,6 +2787,7 @@ type_id,name,volume,group_id
 62572,Compressed Spodumain,0.16,461
 62573,Compressed Spodumain II-Grade,0.16,
 62587,Compressed Mercoxit II-Grade,0.4,468
+62588,,0.4,468
 62590,Medium Industrial Core I,3500,515
 62591,Medium Industrial Core II,3500,515
 62622,Medium Asteroid Ore Compressor I,500,4174
