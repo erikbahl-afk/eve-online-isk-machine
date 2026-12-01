@@ -599,7 +599,7 @@ type_id,name,volume,group_id
 13829,,5,53
 13830,,5,53
 13832,True Sansha Mega Pulse Laser,20,53
-13834,,20,53
+13834,True Sansha Tachyon Beam Laser,20,53
 13865,Dread Guristas 125mm Railgun,,
 13868,Shadow Serpentis 200mm Railgun,,
 13872,Shadow Serpentis 250mm Railgun,,
@@ -659,7 +659,7 @@ type_id,name,volume,group_id
 14061,Shadow Serpentis Explosive Armor Hardener,5,328
 14063,,5,328
 14065,Shadow Serpentis Thermal Armor Hardener,5,328
-14067,Shadow Serpentis Large Armor Repairer,50,
+14067,Shadow Serpentis Large Armor Repairer,50,62
 14068,,10,
 14069,,5,
 14070,Dark Blood Multispectrum Energized Membrane,5,326
@@ -1707,7 +1707,7 @@ type_id,name,volume,group_id
 28684,Synth Sooth Sayer Booster,1,
 28694,Amber Mykoserocin,10,711
 28695,Azure Mykoserocin,10,711
-28696,Celadon Mykoserocin,,
+28696,Celadon Mykoserocin,10,711
 28697,,10,711
 28698,Lime Mykoserocin,10,711
 28700,,10,711
@@ -2443,6 +2443,7 @@ type_id,name,volume,group_id
 47826,Unstable Medium Energy Neutralizer Mutaplasmid,1,1964
 47830,Unstable Heavy Energy Neutralizer Mutaplasmid,1,1964
 47831,,1,1964
+47837,,1,1964
 47841,,1,1964
 47845,,1,
 47869,Precursor Battleship,,
@@ -2954,6 +2955,7 @@ type_id,name,volume,group_id
 89657,,0.01,1950
 89658,Hurricane Arkombine Arisen SKIN,,
 89660,,0.01,1950
+89663,Huginn Arkombine Arisen SKIN,,
 89664,,0.01,1950
 89665,,0.01,1950
 89689,Advanced Armor Layering,,
