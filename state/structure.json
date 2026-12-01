@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0414,
- "buy_orders": 5757,
- "buy_orders_reaching_jita": 5692,
+ "buy_orders": 5770,
+ "buy_orders_reaching_jita": 5705,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6129,
+ "orders": 6142,
  "sell_orders": 372,
  "share_ask_below_jita": 0.2853,
  "structure_id": 1042508032148,
- "t": 1796104873.6888983,
+ "t": 1796105394.6083338,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -17,8 +17,8 @@
    "type_id": 84403
   },
   {
-   "best_ask": 149.9,
-   "gap": 0.9289,
+   "best_ask": 149.8,
+   "gap": 0.9288,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
@@ -38,8 +38,8 @@
    "type_id": 84407
   },
   {
-   "best_ask": 89.99,
-   "gap": 0.6865,
+   "best_ask": 89.89,
+   "gap": 0.6862,
    "name": "",
    "s_ask": 28.21,
    "type_id": 23158
@@ -117,28 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 11310000.0,
-   "gap": 0.0027,
-   "name": "Federal Equilibrium Token",
-   "s_bid_reach": 11340000.0,
-   "type_id": 96516
-  },
-  {
-   "best_bid": 114.0,
-   "gap": 0.0009,
+   "best_bid": 8260000.0,
+   "gap": 0.1961,
    "name": "",
-   "s_bid_reach": 114.1,
-   "type_id": 17868
+   "s_bid_reach": 9880000.0,
+   "type_id": 32342
   },
   {
-   "best_bid": 9708.0,
-   "gap": 0.0001,
-   "name": "Standup XL Cruise Missile",
-   "s_bid_reach": 9709.0,
-   "type_id": 37844
+   "best_bid": 13720.0,
+   "gap": 0.0007,
+   "name": "",
+   "s_bid_reach": 13730.0,
+   "type_id": 27084
+  },
+  {
+   "best_bid": 355500.0,
+   "gap": 0.0003,
+   "name": "",
+   "s_bid_reach": 355600.0,
+   "type_id": 27075
   }
  ],
- "types": 3766,
- "types_also_in_jita": 3766,
+ "types": 3773,
+ "types_also_in_jita": 3773,
  "types_bid_over_jita_reaching": 3
 }

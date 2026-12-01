@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Mon 30 Nov 22:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Mon 30 Nov 22:09 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 39 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -79,8 +79,8 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 13 | ☐ Aberrant Moissanite | 253,152 | **219.10** | 237.50 | 219.00 |
-| 14 | ☐ Aberrant Polycrase | 95,333 | **295.10** | 340.70 | 295.00 |
+| 13 | ☐ Aberrant Moissanite | 253,189 | **219.10** | 237.50 | 219.00 |
+| 14 | ☐ Aberrant Polycrase | 95,341 | **295.10** | 340.70 | 295.00 |
 | 15 | ☐ Imperial Navy Medium Capacitor Booster | 1 | **36,570,000** | 51,480,000 | 36,560,000 |
 
 ### Block 3 · if there's time · about 3 min
