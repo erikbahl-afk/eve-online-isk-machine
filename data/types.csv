@@ -192,6 +192,7 @@ type_id,name,volume,group_id
 3090,425mm Railgun II,20,74
 3092,Zainou 'Gnome' Shield Operation SP-906,1,749
 3095,Eifyr and Co. 'Rogue' Evasive Maneuvering EM-706,1,747
+3096,Eifyr and Co. 'Rogue' Navigation NN-602,,
 3106,,10,74
 3113,Eifyr and Co. 'Rogue' High Speed Maneuvering HS-904,,
 3119,Eifyr and Co. 'Rogue' Warp Drive Speed WS-618,1,747
@@ -406,6 +407,7 @@ type_id,name,volume,group_id
 11399,Morphite,0.01,18
 11400,Jaguar,2500,324
 11433,High Energy Physics,0.01,
+11442,,0.01,270
 11446,,0.01,270
 11448,Electromagnetic Physics,0.01,270
 11449,Rocket Science,0.01,270
@@ -417,7 +419,7 @@ type_id,name,volume,group_id
 11532,,1,334
 11534,Gravimetric Sensor Cluster,1,334
 11535,Magnetometric Sensor Cluster,1,334
-11536,,1,334
+11536,Ladar Sensor Cluster,1,334
 11537,Radar Sensor Cluster,1,334
 11538,Nanomechanical Microprocessor,1,334
 11539,Nanoelectrical Microprocessor,1,334
@@ -639,6 +641,7 @@ type_id,name,volume,group_id
 13984,Dark Blood Thermal Armor Hardener,5,328
 13988,,5,328
 13990,,5,328
+13992,Domination Thermal Armor Hardener,5,328
 13998,Domination Multispectrum Shield Hardener,5,77
 14001,True Sansha Multispectrum Coating,5,98
 14003,,5,98
@@ -703,7 +706,7 @@ type_id,name,volume,group_id
 14208,Domination Large Proton Smartbomb,50,72
 14210,,10,72
 14220,Shadow Serpentis Medium Plasma Smartbomb,10,72
-14228,,5,72
+14228,Shadow Serpentis Small Plasma Smartbomb,5,72
 14230,Dread Guristas Co-Processor,5,285
 14234,Dread Guristas Cloaking Device,100,
 14236,Shadow Serpentis Sensor Booster,5,212
@@ -1200,7 +1203,7 @@ type_id,name,volume,group_id
 20161,High-grade Crystal Omega,,
 20171,Datacore - Hydromagnetic Physics,0.1,333
 20172,,0.1,
-20183,,1300000,
+20183,,1300000,513
 20185,Charon,1300000,
 20187,,1300000,513
 20189,,1300000,513
@@ -1384,6 +1387,7 @@ type_id,name,volume,group_id
 23061,Einherji I,1000,1652
 23071,Imperial Navy Multifrequency S,1,86
 23073,Imperial Navy Gamma S,1,86
+23075,,1,86
 23077,,1,86
 23079,Imperial Navy Standard S,1,86
 23085,,1,86
@@ -2172,6 +2176,7 @@ type_id,name,volume,group_id
 40730,Heavy Warp Disruptor I,100,52
 40734,,100,
 40758,Heavy Warp Scrambler II,100,52
+41030,,1100,101
 41038,Republic Fleet Stasis Webifier,5,65
 41057,Heavy Stasis Grappler II,50,
 41058,Shadow Serpentis Heavy Stasis Grappler,50,1672
@@ -2429,7 +2434,7 @@ type_id,name,volume,group_id
 47891,Chaotic Exotic Filament,0.1,1979
 47894,Raging Dark Filament,0.1,1979
 47895,Chaotic Dark Filament,0.1,1979
-47897,,0.1,
+47897,,0.1,1979
 47898,,0.1,1979
 47899,Chaotic Firestorm Filament,0.1,1979
 47901,Fierce Gamma Filament,0.1,1979
@@ -2811,6 +2816,7 @@ type_id,name,volume,group_id
 81008,,20000,
 81013,,0.01,1950
 81014,,0.01,1950
+81015,,0.01,1950
 81019,Scythe Fleet Issue Arkombine Arisen SKIN,,
 81023,,0.01,1950
 81024,Corax Arkombine Arisen SKIN,,
@@ -3037,6 +3043,7 @@ type_id,name,volume,group_id
 95275,,0.1,5082
 95292,,0.01,1950
 95413,Harmonius Bridge - Unlimited,,
+95452,,1,4091
 95458,,0.1,5082
 95556,Lorharyth’s Modified Inertial Stabilizer,5,762
 95629,Oracle Navy Issue,15000,1201

@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0365,
- "buy_orders": 5715,
- "buy_orders_reaching_jita": 5651,
+ "buy_orders": 5717,
+ "buy_orders_reaching_jita": 5653,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6092,
+ "orders": 6094,
  "sell_orders": 377,
- "share_ask_below_jita": 0.291,
+ "share_ask_below_jita": 0.2941,
  "structure_id": 1042508032148,
- "t": 1796081104.6845245,
+ "t": 1796083257.755284,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -115,72 +115,8 @@
    "type_id": 45665
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 10400.0,
-   "gap": 0.0096,
-   "name": "Scoped Conductors",
-   "s_bid_reach": 10500.0,
-   "type_id": 41312
-  },
-  {
-   "best_bid": 563000.0,
-   "gap": 0.0018,
-   "name": "",
-   "s_bid_reach": 564000.0,
-   "type_id": 11443
-  },
-  {
-   "best_bid": 168600.0,
-   "gap": 0.0006,
-   "name": "",
-   "s_bid_reach": 168700.0,
-   "type_id": 60463
-  },
-  {
-   "best_bid": 19000000.0,
-   "gap": 0.0005,
-   "name": "Tengu Propulsion - Fuel Catalyst",
-   "s_bid_reach": 19010000.0,
-   "type_id": 45615
-  },
-  {
-   "best_bid": 3568.0,
-   "gap": 0.0003,
-   "name": "",
-   "s_bid_reach": 3569.0,
-   "type_id": 21079
-  },
-  {
-   "best_bid": 454500000.0,
-   "gap": 0.0002,
-   "name": "Skill Extractor",
-   "s_bid_reach": 454600000.0,
-   "type_id": 40519
-  },
-  {
-   "best_bid": 590400.0,
-   "gap": 0.0002,
-   "name": "",
-   "s_bid_reach": 590500.0,
-   "type_id": 47815
-  },
-  {
-   "best_bid": 5960000.0,
-   "gap": 0.0002,
-   "name": "Limited Hyperspatial Accelerator",
-   "s_bid_reach": 5961000.0,
-   "type_id": 33981
-  },
-  {
-   "best_bid": 61070000.0,
-   "gap": 0.0002,
-   "name": "Hecate",
-   "s_bid_reach": 61080000.0,
-   "type_id": 35683
-  }
- ],
- "types": 3739,
- "types_also_in_jita": 3739,
- "types_bid_over_jita_reaching": 9
+ "top_bid_over_jita": [],
+ "types": 3744,
+ "types_also_in_jita": 3744,
+ "types_bid_over_jita_reaching": 0
 }

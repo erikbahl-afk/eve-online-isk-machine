@@ -30,24 +30,6 @@
   "text": "Sell order for Gravid Vorton Tuning System Mutaplasmid in amarr still has 3 left after 25 days."
  },
  {
-  "key": "stale_sell:28",
-  "severity": "medium",
-  "since": 1795219233.463793,
-  "text": "Sell order for Infomorph Decryption Key in amarr still has 3,642 left after 17 days."
- },
- {
-  "key": "stale_sell:34",
-  "severity": "medium",
-  "since": 1795219233.463793,
-  "text": "Sell order for Compressed Mordunium IV-Grade in jita still has 5 left after 17 days."
- },
- {
-  "key": "stale_sell:49",
-  "severity": "medium",
-  "since": 1795536033.3301058,
-  "text": "Sell order for Caldari Drone Specialization in amarr still has 7 left after 13 days."
- },
- {
   "key": "stale_sell:53",
   "severity": "medium",
   "since": 1795536033.3301058,
@@ -70,18 +52,6 @@
   "severity": "medium",
   "since": 1794613405.4287903,
   "text": "Sell order for Black Market 'Valdimar' Drone Navigation DN-701 in amarr still has 3 left after 25 days."
- },
- {
-  "key": "stale_stock:jita:62587",
-  "severity": "medium",
-  "since": 1796054433.6770391,
-  "text": "41 \u00d7 Compressed Mercoxit II-Grade unsold in the jita hangar for 7 days."
- },
- {
-  "key": "stale_stock:jita:82314",
-  "severity": "medium",
-  "since": 1795852830.0415847,
-  "text": "196 \u00d7 Compressed Hezorime III-Grade unsold in the jita hangar for 10 days."
  },
  {
   "key": "idle_buy:21",
@@ -174,10 +144,22 @@
   "text": "Sell order for Antikythera Element in jita still has 8 left after 22 days (repriced 7 d ago: step-down working)."
  },
  {
+  "key": "stale_sell:28",
+  "severity": "info",
+  "since": 1795219233.463793,
+  "text": "Sell order for Infomorph Decryption Key in amarr still has 3,642 left after 17 days (small: under the dust line)."
+ },
+ {
   "key": "stale_sell:30",
   "severity": "info",
   "since": 1795219233.463793,
   "text": "Sell order for Void XL in amarr still has 2,257 left after 17 days (repriced 2 d ago: step-down working)."
+ },
+ {
+  "key": "stale_sell:34",
+  "severity": "info",
+  "since": 1795219233.463793,
+  "text": "Sell order for Compressed Mordunium IV-Grade in jita still has 5 left after 17 days (small: under the dust line)."
  },
  {
   "key": "stale_sell:45",
@@ -198,6 +180,12 @@
   "text": "Sell order for Caesium in amarr still has 13,504 left after 13 days (repriced 2 d ago: step-down working)."
  },
  {
+  "key": "stale_sell:49",
+  "severity": "info",
+  "since": 1795536033.3301058,
+  "text": "Sell order for Caldari Drone Specialization in amarr still has 7 left after 13 days (small: under the dust line)."
+ },
+ {
   "key": "stale_sell:50",
   "severity": "info",
   "since": 1795536033.3301058,
@@ -214,5 +202,23 @@
   "severity": "info",
   "since": 1795536033.3301058,
   "text": "Sell order for Shrapnel Bomb in amarr still has 29 left after 13 days (repriced 2 d ago: step-down working)."
+ },
+ {
+  "key": "stale_stock:jita:62587",
+  "severity": "info",
+  "since": 1796054433.6770391,
+  "text": "41 \u00d7 Compressed Mercoxit II-Grade unsold in the jita hangar for 7 days."
+ },
+ {
+  "key": "stale_stock:jita:82312",
+  "severity": "info",
+  "since": 1796083233.3753543,
+  "text": "8 \u00d7 Compressed Hezorime unsold in the jita hangar for 7 days."
+ },
+ {
+  "key": "stale_stock:jita:82314",
+  "severity": "info",
+  "since": 1795852830.0415847,
+  "text": "196 \u00d7 Compressed Hezorime III-Grade unsold in the jita hangar for 10 days."
  }
 ]
