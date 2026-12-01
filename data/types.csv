@@ -614,7 +614,7 @@ type_id,name,volume,group_id
 13925,Domination Light Missile Launcher,5,509
 13926,Dread Guristas Light Missile Launcher,5,509
 13927,,20,506
-13929,,20,506
+13929,Dread Guristas Cruise Missile Launcher,20,506
 13933,Dread Guristas Rocket Launcher,5,
 13935,Domination Ballistic Control System,5,367
 13937,Dread Guristas Ballistic Control System,5,367
@@ -1161,6 +1161,7 @@ type_id,name,volume,group_id
 19311,,5,
 19313,,10,46
 19315,Corelum C-Type 50MN Microwarpdrive,10,46
+19317,,10,46
 19321,Corelum B-Type 50MN Microwarpdrive,10,46
 19323,Core B-Type 500MN Microwarpdrive,10,46
 19325,Coreli A-Type 5MN Microwarpdrive,10,46
@@ -1244,6 +1245,7 @@ type_id,name,volume,group_id
 20501,High-grade Amulet Beta,,
 20503,High-grade Amulet Delta,1,300
 20504,High-grade Halo Epsilon,,
+20505,,1,300
 20507,High-grade Amulet Gamma,1,
 20508,High-grade Halo Omega,1,
 20509,High-grade Amulet Omega,1,300
@@ -2539,7 +2541,7 @@ type_id,name,volume,group_id
 52568,HyperCore,0.01,526
 52694,Industrial Cynosural Field Generator,25,658
 52915,Ultratidal Entropic Disintegrator I,1600,1986
-52916,,0.01,1987
+52916,Baryon Exotic Plasma XL,0.01,1987
 52919,High-grade Mimesis Delta,1,
 52997,Precursor Dreadnought,0.01,257
 52998,Capital Precursor Weapon,0.01,255
@@ -2935,6 +2937,7 @@ type_id,name,volume,group_id
 88120,Low-grade Wedge Beta,,
 88133,Historic Capsuleer Day SKIN Crate,0,
 88147,Triplot Scan Acquisition Array,5,1238
+88711,,10,1189
 88716,Xarasier Medium Ancillary Shield Booster,,
 89156,Vigilance Resonance Key,0.1,474
 89219,Stability Telemetry,,
