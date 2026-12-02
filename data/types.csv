@@ -244,7 +244,7 @@ type_id,name,volume,group_id
 3512,Focused Medium Pulse Laser II,10,53
 3520,Heavy Pulse Laser II,10,53
 3530,,10,62
-3532,,2500,25
+3532,Echelon,2500,25
 3534,CONCORD Capital Armor Repairer,1000,62
 3536,CONCORD Capital Remote Armor Repairer,1000,325
 3540,Large Armor Repairer II,50,62
@@ -545,6 +545,7 @@ type_id,name,volume,group_id
 12787,Null L,0.025,377
 12791,Void L,0.025,377
 12807,,0.025,373
+12814,Conflagration M,1,375
 12816,Conflagration L,1,375
 12818,Scorch M,,
 12820,Scorch L,1,375
@@ -1253,7 +1254,7 @@ type_id,name,volume,group_id
 20501,High-grade Amulet Beta,,
 20503,High-grade Amulet Delta,1,300
 20504,High-grade Halo Epsilon,,
-20505,,1,300
+20505,High-grade Amulet Epsilon,1,300
 20507,High-grade Amulet Gamma,1,
 20508,High-grade Halo Omega,1,
 20509,High-grade Amulet Omega,1,300
@@ -1879,6 +1880,7 @@ type_id,name,volume,group_id
 31616,,10,
 31622,Medium Warhead Calefaction Catalyst I,,
 31628,Medium Warhead Calefaction Catalyst II,10,779
+31636,Capital Warhead Flare Catalyst I,,
 31650,,5,
 31652,,10,
 31654,Capital Warhead Rigor Catalyst II,40,

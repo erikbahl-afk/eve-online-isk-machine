@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0374,
- "buy_orders": 5844,
- "buy_orders_reaching_jita": 5777,
+ "ask_ratio_median": 1.0387,
+ "buy_orders": 5837,
+ "buy_orders_reaching_jita": 5769,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6221,
+ "orders": 6214,
  "sell_orders": 377,
  "share_ask_below_jita": 0.3075,
  "structure_id": 1042508032148,
- "t": 1796220058.2794092,
+ "t": 1796227251.3681526,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -24,13 +24,6 @@
    "type_id": 23165
   },
   {
-   "best_ask": 128.9,
-   "gap": 0.8362,
-   "name": "",
-   "s_ask": 21.12,
-   "type_id": 21587
-  },
-  {
    "best_ask": 169900.0,
    "gap": 0.8234,
    "name": "",
@@ -45,32 +38,11 @@
    "type_id": 84407
   },
   {
-   "best_ask": 489900000.0,
-   "gap": 0.694,
-   "name": "",
-   "s_ask": 149900000.0,
-   "type_id": 53230
-  },
-  {
    "best_ask": 99810.0,
    "gap": 0.6806,
    "name": "",
    "s_ask": 31880.0,
    "type_id": 47809
-  },
-  {
-   "best_ask": 976.0,
-   "gap": 0.631,
-   "name": "",
-   "s_ask": 360.1,
-   "type_id": 3446
-  },
-  {
-   "best_ask": 487.0,
-   "gap": 0.617,
-   "name": "",
-   "s_ask": 186.5,
-   "type_id": 90484
   },
   {
    "best_ask": 76500000.0,
@@ -113,10 +85,88 @@
    "name": "",
    "s_ask": 28500000.0,
    "type_id": 54440
+  },
+  {
+   "best_ask": 46750.0,
+   "gap": 0.4655,
+   "name": "",
+   "s_ask": 24990.0,
+   "type_id": 22576
+  },
+  {
+   "best_ask": 17980000.0,
+   "gap": 0.4438,
+   "name": "",
+   "s_ask": 10000000.0,
+   "type_id": 13235
+  },
+  {
+   "best_ask": 699900000.0,
+   "gap": 0.4285,
+   "name": "",
+   "s_ask": 400000000.0,
+   "type_id": 45665
+  },
+  {
+   "best_ask": 17800000.0,
+   "gap": 0.4169,
+   "name": "",
+   "s_ask": 10380000.0,
+   "type_id": 44939
   }
  ],
- "top_bid_over_jita": [],
- "types": 3803,
- "types_also_in_jita": 3803,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 19620000.0,
+   "gap": 0.0025,
+   "name": "Republic Fleet Thermal Armor Hardener",
+   "s_bid_reach": 19670000.0,
+   "type_id": 15713
+  },
+  {
+   "best_bid": 26060000.0,
+   "gap": 0.0008,
+   "name": "Dark Blood Medium Capacitor Booster",
+   "s_bid_reach": 26080000.0,
+   "type_id": 14176
+  },
+  {
+   "best_bid": 354400.0,
+   "gap": 0.0006,
+   "name": "",
+   "s_bid_reach": 354600.0,
+   "type_id": 28203
+  },
+  {
+   "best_bid": 185900.0,
+   "gap": 0.0005,
+   "name": "Simple Asteroid Mining Crystal Type A II",
+   "s_bid_reach": 186000.0,
+   "type_id": 60281
+  },
+  {
+   "best_bid": 501500.0,
+   "gap": 0.0004,
+   "name": "",
+   "s_bid_reach": 501700.0,
+   "type_id": 4254
+  },
+  {
+   "best_bid": 6985000.0,
+   "gap": 0.0001,
+   "name": "Proximity-5 'Extraction' Filament",
+   "s_bid_reach": 6986000.0,
+   "type_id": 56068
+  },
+  {
+   "best_bid": 962400.0,
+   "gap": 0.0001,
+   "name": "Heavy Missile Launcher II",
+   "s_bid_reach": 962500.0,
+   "type_id": 2410
+  }
+ ],
+ "types": 3802,
+ "types_also_in_jita": 3802,
+ "types_bid_over_jita_reaching": 7
 }
