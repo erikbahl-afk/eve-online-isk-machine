@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Wed 02 Dec 00:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Wed 02 Dec 02:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 40 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -22,8 +22,8 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 1 | ☐ Compressed Glistening Zeolites | 2,886 | **2,978** | 2,537 | 2,979 |
-| 2 | ☐ State Security Token | 28,630,000 | **19,490,000** | 12,700,000 | 19,500,000 |
+| 1 | ☐ Compressed Glistening Zeolites | 2,886 | **2,976** | 2,537 | 2,977 |
+| 2 | ☐ State Security Token | 28,630,000 | **18,990,000** | 12,700,000 | 19,000,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -37,11 +37,11 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 4 | ☐ Datacore - Mechanical Engineering | 9,595 | **23,290** | 25,640 | 23,280 |
-| 5 | ☐ Gistii C-Type 5MN Microwarpdrive | 2 | **35,100,000** | 44,620,000 | 35,090,000 |
-| 6 | ☐ Glorified Gravid Stasis Webifier Mutaplasmid | 4 | **48,940,000** | 55,660,000 | 48,930,000 |
-| 7 | ☐ Imperial Mobility Booster III | 2 | **42,080,000** | 64,650,000 | 42,070,000 |
-| 8 | ☐ Unstable Heavy Energy Neutralizer Mutaplasmid | 5 | **41,420,000** | 48,910,000 | 41,410,000 |
+| 4 | ☐ Caldari Navy Light Missile Launcher | 5 | **42,650,000** | 47,720,000 | 42,640,000 |
+| 5 | ☐ Glorified Gravid Stasis Webifier Mutaplasmid | 4 | **48,960,000** | 55,650,000 | 48,950,000 |
+| 6 | ☐ Imperial Mobility Booster III | 2 | **42,120,000** | 64,650,000 | 42,110,000 |
+| 7 | ☐ Tengu Propulsion - Fuel Catalyst | 9 | **30,040,000** | 32,560,000 | 30,030,000 |
+| 8 | ☐ Unstable Heavy Energy Neutralizer Mutaplasmid | 5 | **41,440,000** | 48,860,000 | 41,430,000 |
 
 ### Block 2 · should do · about 5 min
 _Short on time? Skip to the jump (step 23): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -58,18 +58,18 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 10 | ☐ Cartesian Temporal Coordinator | 156 | **188,200** | 165,400 | 188,300 |
+| 10 | ☐ Cartesian Temporal Coordinator | 156 | **204,800** | 165,400 | 204,900 |
 | 11 | ☐ Scorch Bomb | 4 | **1,699,000** | 1,214,000 | 1,700,000 |
-| 12 | ☐ State Security Token | 1 | **19,490,000** | 17,190,000 | 19,500,000 |
+| 12 | ☐ State Security Token | 1 | **18,990,000** | 17,190,000 | 19,000,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 13 | ☐ 50MN Microwarpdrive II | 3,793,000 | **4,109,000** | 4,113,000 | 4,108,000 |
+| 13 | ☐ 50MN Microwarpdrive II | 3,793,000 | **4,111,000** | 4,116,000 | 4,110,000 |
 | 14 | ☐ Bomb Launcher II | 2,250,000 | **2,193,000** | 2,557,000 | 2,192,000 |
-| 15 | ☐ Republic Mobility Booster III | 36,140,000 | **39,130,000** | 72,180,000 | 39,120,000 |
+| 15 | ☐ Republic Mobility Booster III | 36,140,000 | **39,140,000** | 72,180,000 | 39,130,000 |
 
 #### Cancel buy orders
 _My Orders → Buying. Right-click → Cancel Order._
@@ -88,7 +88,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 19 | ☐ State Defense Booster III | 23,440,000 | **18,690,000** | 0.01 | 18,700,000 |
+| 19 | ☐ State Defense Booster III | 23,440,000 | **19,480,000** | 0.01 | 19,490,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._

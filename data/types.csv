@@ -480,6 +480,7 @@ type_id,name,volume,group_id
 12015,Muninn,10000,358
 12017,Devoter,10000,894
 12019,Sacrilege,10000,358
+12021,,10000,894
 12023,Deimos,10000,358
 12032,Manticore,2500,834
 12034,Hound,2500,834
@@ -773,6 +774,7 @@ type_id,name,volume,group_id
 15705,Imperial Navy Thermal Armor Hardener,5,328
 15707,Imperial Navy Kinetic Armor Hardener,5,328
 15713,Republic Fleet Thermal Armor Hardener,5,328
+15727,,5,326
 15729,Imperial Navy Multispectrum Energized Membrane,5,326
 15739,Federation Navy Multispectrum Energized Membrane,5,326
 15743,Ammatar Navy Large Armor Repairer,,
@@ -1440,7 +1442,7 @@ type_id,name,volume,group_id
 23896,,5,767
 24242,Infomorph Psychology,,
 24283,Fighter Support Unit I,1000,407
-24305,,5,483
+24305,Modulated Deep Core Strip Miner II,5,483
 24348,Small Tractor Beam I,50,650
 24417,Drone Navigation Computer II,25,644
 24427,Drone Link Augmentor II,25,647
@@ -1764,6 +1766,7 @@ type_id,name,volume,group_id
 30021,Modified Fluid Router,0.01,966
 30024,Cartesian Temporal Coordinator,0.01,966
 30187,Intact Thruster Sections,10,971
+30248,Emergent Combat Analyzer,0.01,966
 30251,Neurovisual Input Matrix,0.01,966
 30252,Thermoelectric Catalysts,0.01,966
 30254,Electromechanical Hull Sheeting,0.01,966
@@ -2699,7 +2702,7 @@ type_id,name,volume,group_id
 60281,Simple Asteroid Mining Crystal Type A II,10,482
 60283,Simple Asteroid Mining Crystal Type B II,10,482
 60286,Coherent Asteroid Mining Crystal Type B I,,
-60288,,10,482
+60288,Coherent Asteroid Mining Crystal Type A II,10,482
 60289,Coherent Asteroid Mining Crystal Type B II,10,482
 60291,Variegated Asteroid Mining Crystal Type A I,6,
 60292,,6,
