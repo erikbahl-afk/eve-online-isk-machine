@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Wed 02 Dec 05:53 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Wed 02 Dec 06:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 40 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -37,10 +37,10 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 4 | ☐ Compressed Kernite IV-Grade | 832,673 | **215.10** | 238.50 | 215.00 |
+| 4 | ☐ Compressed Kernite IV-Grade | 832,338 | **215.10** | 238.50 | 215.00 |
 | 5 | ☐ Gistii C-Type 5MN Microwarpdrive | 2 | **35,080,000** | 44,910,000 | 35,070,000 |
 | 6 | ☐ Imperial Mobility Booster III | 2 | **42,130,000** | 64,650,000 | 42,120,000 |
-| 7 | ☐ Modified Fluid Router | 52,218 | **3,132** | 3,593 | 3,131 |
+| 7 | ☐ Large Asteroid Ore Compressor I | 14 | **16,270,000** | 18,130,000 | 16,260,000 |
 | 8 | ☐ Republic Strategic Intel | 963 | **75,050** | 108,600 | 75,040 |
 
 ### Block 2 · should do · about 5 min

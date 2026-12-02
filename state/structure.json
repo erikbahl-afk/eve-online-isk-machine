@@ -5,9 +5,9 @@
  "name": "Perimeter - Tranquility Trading Tower",
  "orders": 6221,
  "sell_orders": 377,
- "share_ask_below_jita": 0.3043,
+ "share_ask_below_jita": 0.3075,
  "structure_id": 1042508032148,
- "t": 1796219619.3920367,
+ "t": 1796220058.2794092,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -115,16 +115,8 @@
    "type_id": 54440
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 1550000000.0,
-   "gap": 0.0006,
-   "name": "",
-   "s_bid_reach": 1551000000.0,
-   "type_id": 81040
-  }
- ],
+ "top_bid_over_jita": [],
  "types": 3803,
  "types_also_in_jita": 3803,
- "types_bid_over_jita_reaching": 1
+ "types_bid_over_jita_reaching": 0
 }

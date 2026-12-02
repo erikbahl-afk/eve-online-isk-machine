@@ -1,4 +1,4 @@
-# Summary · Wed 02 Dec 05:53 PST
+# Summary · Wed 02 Dec 06:00 PST
 
 Updated every ~2 hours. **Your real character** is the first section; everything after it is the **practice trader** (pretend ISK, real market data). Each section starts with a line on how to read it.
 
@@ -119,11 +119,11 @@ _Market size = ISK spent per day buying from sell orders in that station. Items 
 
 | Hub | Market size/day | Station items | Station profit/day | Import items | Import profit/day |
 |---|---|---|---|---|---|
-| jita | 5.56T | 526 | 238.26M | - | - |
-| amarr | 545.82B | 58 | 76.70M | 62 | 229.99M |
-| dodixie | 185.08B | 9 | 14.38M | 86 | 158.85M |
-| rens | 28.67B | 1 | 1.39M | 18 | 66.36M |
-| hek | 79.54B | 5 | 10.48M | 50 | 163.47M |
+| jita | 5.56T | 528 | 239.37M | - | - |
+| amarr | 545.69B | 59 | 77.13M | 61 | 230.03M |
+| dodixie | 185.41B | 9 | 14.38M | 84 | 158.34M |
+| rens | 28.73B | 1 | 1.39M | 18 | 67.58M |
+| hek | 79.50B | 5 | 10.48M | 50 | 163.38M |
 
 ## 8. Best items to trade inside Jita
 _Buy at the highest buy price + 1 tick, sell at the lowest sell price − 1 tick. Margin is after all fees. On top = how much of the time between your logins our order would stay the best price before a rival undercuts it (sell side / buy side). Limited by = which resource it eats most: order slots, ISK, or your time._
@@ -131,15 +131,15 @@ _Buy at the highest buy price + 1 tick, sell at the lowest sell price − 1 tick
 | Item | Buy → sell price | Margin | Sold per day | On top (sell/buy) | Profit/day | Limited by |
 |---|---|---|---|---|---|---|
 | Imperial Mobility Booster III | 42.13M → 73.13M | 63.6% | 0.4 | 33% / 34% | 9.78M | time |
-| Republic Strategic Intel | 75.05k → 122.90k | 54.3% | 240.6 | 38% / 32% | 9.66M | time |
-| Low-grade Virtue Epsilon | 211.20M → 267.00M | 18.8% | 0.2 | 40% / 45% | 9.15M | time |
-| Gistii C-Type 5MN Microwarpdrive | 35.08M → 50.80M | 36.3% | 0.5 | 71% / 100% | 6.19M | time |
-| Compressed Kernite IV-Grade | 215.10 → 269.80 | 17.8% | 208168.2 | 40% / 67% | 7.76M | time |
-| Modified Fluid Router | 3.13k → 4.06k | 21.9% | 13054.3 | 33% / 31% | 8.68M | time |
-| Emergent Combat Analyzer | 11.03k → 18.35k | 56.8% | 1372.6 | 36% / 34% | 8.47M | time |
+| Republic Strategic Intel | 75.05k → 122.90k | 54.3% | 240.5 | 38% / 32% | 9.66M | time |
+| Low-grade Virtue Epsilon | 211.20M → 267.00M | 18.8% | 0.2 | 40% / 45% | 9.14M | time |
+| Large Asteroid Ore Compressor I | 16.27M → 20.51M | 18.4% | 3.3 | 33% / 38% | 9.45M | time |
+| Gistii C-Type 5MN Microwarpdrive | 35.08M → 50.80M | 36.3% | 0.5 | 71% / 100% | 6.18M | time |
+| Compressed Kernite IV-Grade | 215.10 → 269.80 | 17.8% | 208084.4 | 40% / 67% | 7.76M | time |
+| Modified Fluid Router | 3.13k → 4.06k | 21.9% | 13047.6 | 33% / 31% | 8.68M | time |
+| Emergent Combat Analyzer | 11.03k → 18.35k | 56.8% | 1372.7 | 36% / 34% | 8.48M | time |
 | Standup Point Defense Battery II | 310.50M → 374.10M | 13.1% | 0.2 | 59% / 54% | 8.15M | ISK |
 | 'Aura' Warp Core Stabilizer I | 90.40M → 124.80M | 29.8% | 0.3 | 40% / 67% | 7.42M | time |
-| Glorified Gravid Stasis Webifier Mutaplasmid | 48.96M → 62.88M | 20.7% | 0.8 | 35% / 59% | 7.77M | time |
 | Imperial Navy Medium Capacitor Booster | 36.57M → 58.13M | 49.7% | 0.4 | 40% / 51% | 7.82M | time |
 | Caldari Navy Light Missile Launcher | 42.75M → 53.89M | 18.4% | 1.1 | 34% / 31% | 8.49M | time |
 
@@ -148,17 +148,17 @@ _Buy from Jita sellers, ship by courier, sell just under the cheapest seller the
 
 | Item | Jita price → sell price | m³ | Margin | Sold per day | On top | Profit/day | Limited by |
 |---|---|---|---|---|---|---|---|
-| Huntsman SW-600-I | 7.00M → 9.96M | 10.0 | 30.8% | 6.6 | 43% | 14.06M | time |
-| Biotech Research Reports | 103.00k → 152.10k | 3.0 | 35.9% | 293.4 | 37% | 10.76M | time |
+| Huntsman SW-600-I | 7.00M → 9.96M | 10.0 | 30.8% | 6.6 | 43% | 14.05M | time |
+| Biotech Research Reports | 103.00k → 152.10k | 3.0 | 35.9% | 293.5 | 37% | 10.76M | time |
 | Exigent Medium Drone Firepower Mutaplasmid | 26.00M → 38.07M | 1.0 | 34.7% | 1.0 | 47% | 8.84M | time |
-| Torrent | 220.60M → 292.80M | 20,000.0 | 16.2% | 0.5 | 34% | 17.98M | ISK |
+| Torrent | 220.60M → 292.80M | 20,000.0 | 16.2% | 0.5 | 34% | 17.97M | ISK |
 | Standup Cloning Center I | 224.70M → 279.90M | 4,000.0 | 13.9% | 0.9 | 57% | 27.06M | ISK |
-| Precursor Dreadnought | 106.80M → 144.90M | 0.0 | 24.5% | 0.3 | 41% | 6.76M | time |
-| Naga Navy Issue | 186.50M → 248.80M | 15,000.0 | 18.0% | 1.2 | 38% | 40.30M | ISK |
+| Precursor Dreadnought | 106.80M → 144.90M | 0.0 | 24.5% | 0.3 | 41% | 6.75M | time |
+| Naga Navy Issue | 186.50M → 248.80M | 15,000.0 | 18.0% | 1.2 | 38% | 40.28M | ISK |
+| Standup Moon Drill I | 102.50M → 132.90M | 8,000.0 | 14.7% | 0.4 | 40% | 5.82M | time |
 | Shadow Serpentis 10MN Afterburner | 38.57M → 92.22M | 5.0 | 122.8% | 0.1 | 51% | 5.56M | time |
-| Standup Moon Drill I | 102.80M → 132.90M | 8,000.0 | 14.4% | 0.4 | 40% | 5.70M | time |
 | Arabellata SW-900-I | 5.13M → 10.19M | 25.0 | 84.3% | 1.3 | 34% | 5.77M | time |
-| Corpus X-Type Thermal Armor Hardener | 315.90M → 385.10M | 5.0 | 11.4% | 0.2 | 35% | 6.37M | ISK |
+| Corpus X-Type Thermal Armor Hardener | 316.00M → 385.10M | 5.0 | 11.3% | 0.2 | 35% | 6.35M | ISK |
 | Imperial Navy Capacitor Power Relay | 68.10M → 86.90M | 5.0 | 16.8% | 0.5 | 47% | 5.48M | time |
 
 ## 10. Cornering watchlist (read-only, nothing is traded)
@@ -182,10 +182,10 @@ _Is the market data flowing? Orders = orders seen in the station · Hours today 
 
 | Hub | Orders | Hours today | Trades seen | Note |
 |---|---|---|---|---|
-| jita | 376,743 | 15.9 | 8,181 |  |
-| amarr | 133,399 | 15.9 | 2,358 |  |
-| dodixie | 69,896 | 15.9 | 1,175 |  |
-| rens | 32,516 | 15.9 | 355 |  |
-| hek | 42,178 | 15.9 | 695 |  |
+| jita | 376,811 | 16.0 | 949 |  |
+| amarr | 133,397 | 16.0 | 150 |  |
+| dodixie | 69,894 | 16.0 | 85 |  |
+| rens | 32,527 | 16.0 | 17 |  |
+| hek | 42,179 | 16.0 | 34 |  |
 
-_This run took 41 s (market data 16 s, stats and character 4 s, experiments 18 s, main portfolio 2 s, cornering scan 0 s, ESI back-off 0 s; 1,460 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._
+_This run took 45 s (market data 21 s, stats and character 5 s, experiments 18 s, main portfolio 1 s, cornering scan 0 s, ESI back-off 0 s; 1,448 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._
