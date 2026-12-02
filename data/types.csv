@@ -1196,7 +1196,7 @@ type_id,name,volume,group_id
 19694,Inherent Implants 'Lancer' Large Energy Turret LE-1005,1,742
 19695,,1,742
 19698,Zainou 'Deadeye' Large Hybrid Turret LH-1005,1,
-19699,Zainou 'Deadeye' Medium Hybrid Turret MH-805,,
+19699,Zainou 'Deadeye' Medium Hybrid Turret MH-805,1,742
 19719,Transport Ships,,
 19739,Cruise Missile Launcher II,20,506
 19744,,20000,28
@@ -2987,7 +2987,7 @@ type_id,name,volume,group_id
 90592,,1,1964
 90609,Exigent Mining Drone Mutaplasmid,1,1964
 90647,Oxidative Stress - Unlimited,,
-90733,,0.01,1771
+90733,Mining Laser Efficiency Charge,0.01,1771
 90734,,0.01,
 90739,,1,1194
 91174,Perseverance,5000,420

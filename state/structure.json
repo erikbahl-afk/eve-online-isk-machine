@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.029,
- "buy_orders": 5873,
- "buy_orders_reaching_jita": 5804,
+ "ask_ratio_median": 1.0296,
+ "buy_orders": 5837,
+ "buy_orders_reaching_jita": 5768,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6252,
- "sell_orders": 379,
- "share_ask_below_jita": 0.3211,
+ "orders": 6214,
+ "sell_orders": 377,
+ "share_ask_below_jita": 0.3108,
  "structure_id": 1042508032148,
- "t": 1796169649.8483129,
+ "t": 1796176863.4852798,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -117,21 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 234300000.0,
-   "gap": 0.0004,
-   "name": "",
-   "s_bid_reach": 234400000.0,
-   "type_id": 33404
-  },
-  {
-   "best_bid": 2667000.0,
-   "gap": 0.0004,
-   "name": "",
-   "s_bid_reach": 2668000.0,
-   "type_id": 85498
+   "best_bid": 58570000.0,
+   "gap": 0.0002,
+   "name": "Archon Arkombine Arisen SKIN",
+   "s_bid_reach": 58580000.0,
+   "type_id": 85930
   }
  ],
- "types": 3831,
- "types_also_in_jita": 3831,
- "types_bid_over_jita_reaching": 2
+ "types": 3812,
+ "types_also_in_jita": 3812,
+ "types_bid_over_jita_reaching": 1
 }
