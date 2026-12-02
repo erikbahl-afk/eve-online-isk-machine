@@ -635,3 +635,22 @@
   Jita bids: dust, or on top with no sellers; Neurotoxin above. Antikythera dump hasn't run: main has had no Jita session since
   Mon 11-23 (Sat ran Amarr→Jita at 74%). Thresholds kept.
 - Next: Thu fill the 6th slot; watch if main's picks shift toward busy books after top_floor (share of new bids on bot books).
+
+## 2026-12-02 · open questions: import hub (Q1), Wholesale (Q4), then time efficiency (Wednesday)
+- Q1 (import hub) from 8 days of `state/hubs.csv`: under the old fill model Dodixie led on top-30 import profit/day 7 of 7 days
+  (11-25..12-01 noon: 89–105M vs Amarr 57–91M, 1.1–1.55×). Since `top_floor` 0.3 (12-01 16:00) every hub jumped ~2× and
+  Amarr ≈ Dodixie (176M vs 176M at 14:00 today, Amarr ahead 6 of 10 runs). The ranking depends on the fill model, so the
+  pre-12-01 rows don't count. Keep Amarr; judge again Wed 12-16 on 2 weeks of post-floor rows only.
+- Also from hubs.csv: Jita station candidates 20–37 → 545 after top_floor (predicted 213M/day). Today's plan still only
+  places 4 new Jita bids (~9.3M/day profit each), so no capital rush onto bot books yet. Thu: check the share of new bids on bot books.
+- Q4 (Wholesale IV): slots 40/113, ISK 77%, time 24/25 min. Slots aren't the limit. Stays parked. The rest of the list is
+  live-only (Q6, Q9 structure fee) or running as experiments. **List exhausted pre-go-live → Wed turns to time efficiency.**
+- Time, today's Jita→Amarr plan (1345 s + 120 overhead of 1500): new buys earn 18.5 M/min, Amarr undercut sells 11–23,
+  low tail 1–6. Two leaks: (1) 3 aged Jita dust sells (Hezorime 5k, 152k, Mercoxit 0.8M) forced through for 135 s at ~0.1 M/min;
+  (2) all sell repricing is tier 1 and admitted before new buys whatever its rate (~9 steps under 6 M/min ≈ 250 s ≈ 4 bids, ~70M).
+- **Changed:** `[strategy] aged_min_frac` 0.0002: aged stock under 0.02% of NW at cost (~1M) is no longer forced. Test added.
+  (2) is a strategy change: Thu probe candidate (defer maintenance under ~5 M/min until after new buys) if a slot is free.
+- Alerts (35): same as Tue. Liquidation 55% / Typhoon 8.1%: legacy 10-31 lot, accepted (push lines 50%/15%). Medium stale Amarr
+  sells: today's plan steps them all (Amarr leg). Idle Nomad γ/δ bids (215M): the plan cancels both next Jita session (bot books).
+  Zeolites 36.8k Jita sell: 10-day idle rule. Dust: info. Thresholds kept.
+- Next: Thu spike guard / maintenance-deferral probes; Wed 12-09 check secs_* against Sat session reports.

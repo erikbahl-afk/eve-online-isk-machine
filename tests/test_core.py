@@ -334,6 +334,16 @@ def test_aged_stock_is_listed_even_if_low_value():
     assert not pl.aged({"kind": "new_buy", "hub": "amarr", "type_id": 7})
 
 
+def test_aged_dust_is_not_forced():
+    from trader.strategy import Planner
+    pl = Planner.__new__(Planner)
+    pl.s, pl.t, pl.nw = {"list_after_days": 3, "aged_min_frac": 0.0002}, 10 * 86400, 5e9
+    pl.pf = {"inventory": {"jita": {"7": {"qty": 8, "cost": 650.0, "since": 0},        # 5.2k ISK: dust
+                                    "8": {"qty": 156, "cost": 300_000.0, "since": 0}}}}  # 46.8M
+    assert not pl.aged({"kind": "new_sell", "hub": "jita", "type_id": 7})
+    assert pl.aged({"kind": "new_sell", "hub": "jita", "type_id": 8})
+
+
 def test_override_steps_skip_the_low_value_filter():
     from trader.strategy import Planner
     pl = Planner.__new__(Planner)

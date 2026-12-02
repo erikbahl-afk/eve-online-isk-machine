@@ -92,6 +92,7 @@ max_trend_drop = 0.10        # skip new buys if trade prices fell >10% vs the pr
 pick_min_reach = 0.25          # picks: official daily trades must reach our ask (and station bid) on >=25% of days
 pick_reach_top = 40          # how many top picks per hub get that check (one history call each)
 list_after_days = 3          # stock unlisted this long is listed even if the step looks low-value
+aged_min_frac = 0.0002       # ...unless it is dust: under 0.02% of net worth at cost (~1M at 5B), 12-02
 instant_sell_ratio = 0.97    # sell straight into buy orders if that nets >= 97% of listing (saves a slot,
                              # a reprice cycle and the risk of being undercut)
 

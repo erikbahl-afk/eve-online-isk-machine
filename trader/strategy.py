@@ -471,6 +471,10 @@ class Planner:
             return False
         it = self.pf["inventory"].get(st["hub"], {}).get(str(st.get("type_id")))
         days = self.s.get("list_after_days", 3)
+        # Dust isn't worth forcing: 2026-12-02 the Jita plan forced 3 aged sells worth 5k-0.8M (135 s, ~0.1 M/min)
+        # while new buys at ~18 M/min were cut for time.
+        if it and it["qty"] * it["cost"] < self.s.get("aged_min_frac", 0.0) * getattr(self, "nw", 0.0):
+            return False
         return bool(it) and (self.t - it.get("since", self.t)) / 86400 >= days
 
     def forced(self, st):
