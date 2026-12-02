@@ -3,8 +3,8 @@
 
 # Session checklist
 
-**Updated:** Wed 02 Dec 08:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
-**Steps:** 40 · **Est. time:** 24 min. Work top to bottom; stop any time.  
+**Updated:** Wed 02 Dec 10:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Steps:** 40 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
 **Prices:** "Type this" was correct when written. If the market moved since then, apply the rule instead (4 significant digits: 1 tick below 12,340,000 is 12,330,000). "Lowest/highest" means other people's orders; yours are highlighted.
@@ -23,27 +23,27 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 1 | ☐ Compressed Glistening Zeolites | 2,886 | **2,968** | 2,537 | 2,969 |
-| 2 | ☐ State Security Token | 28,630,000 | **18,780,000** | 12,700,000 | 18,790,000 |
+| 2 | ☐ State Security Token | 28,630,000 | **18,680,000** | 12,700,000 | 18,690,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 3 | ☐ Low-grade Virtue Epsilon | 211,300,000 | **210,000,000** | 236,000,000 | 209,900,000 |
+| 3 | ☐ Low-grade Virtue Epsilon | 211,300,000 | **210,100,000** | 235,900,000 | 210,000,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 4 | ☐ Corelum A-Type Medium Remote Armor Repairer | 1 | **230,800,000** | 256,100,000 | 230,700,000 |
+| 4 | ☐ Corelum A-Type Medium Remote Armor Repairer | 1 | **231,000,000** | 255,300,000 | 230,900,000 |
 | 5 | ☐ Gistii C-Type 5MN Microwarpdrive | 2 | **35,080,000** | 44,910,000 | 35,070,000 |
-| 6 | ☐ Imperial Mobility Booster III | 2 | **42,260,000** | 64,650,000 | 42,250,000 |
-| 7 | ☐ Large Asteroid Ore Compressor I | 14 | **16,300,000** | 18,110,000 | 16,290,000 |
-| 8 | ☐ Republic Strategic Intel | 952 | **75,140** | 108,600 | 75,130 |
+| 6 | ☐ Imperial Mobility Booster III | 2 | **42,270,000** | 64,650,000 | 42,260,000 |
+| 7 | ☐ Large Asteroid Ore Compressor I | 13 | **16,320,000** | 18,080,000 | 16,310,000 |
+| 8 | ☐ Republic Strategic Intel | 938 | **75,220** | 108,600 | 75,210 |
 
-### Block 2 · should do · about 4 min
+### Block 2 · should do · about 5 min
 _Short on time? Skip to the jump (step 23): the next hub's Block 1 is worth more per minute than the rest of this hub._
 
 #### Fix undercut sell orders
@@ -58,24 +58,24 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 10 | ☐ Cartesian Temporal Coordinator | 156 | **204,400** | 165,400 | 204,500 |
+| 10 | ☐ Cartesian Temporal Coordinator | 156 | **173,500** | 165,400 | 173,600 |
 | 11 | ☐ Scorch Bomb | 4 | **1,698,000** | 1,214,000 | 1,699,000 |
-| 12 | ☐ State Security Token | 1 | **18,780,000** | 17,190,000 | 18,790,000 |
+| 12 | ☐ State Security Token | 1 | **18,680,000** | 17,190,000 | 18,690,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 13 | ☐ Bomb Launcher II | 2,250,000 | **2,193,000** | 2,557,000 | 2,192,000 |
-| 14 | ☐ Republic Mobility Booster III | 36,140,000 | **39,150,000** | 72,180,000 | 39,140,000 |
+| 13 | ☐ 50MN Microwarpdrive II | 3,793,000 | **4,113,000** | 4,119,000 | 4,112,000 |
+| 14 | ☐ Bomb Launcher II | 2,250,000 | **2,193,000** | 2,557,000 | 2,192,000 |
+| 15 | ☐ Republic Mobility Booster III | 36,140,000 | **39,160,000** | 72,180,000 | 39,150,000 |
 
 #### Cancel buy orders
 _My Orders → Buying. Right-click → Cancel Order._
 
 | # | Item | Your price |
 |---|---|---|
-| 15 | ☐ 50MN Microwarpdrive II | 3,793,000 |
 | 16 | ☐ Cartesian Temporal Coordinator | 159,000 |
 | 17 | ☐ Low-grade Nomad Delta | 122,300,000 |
 | 18 | ☐ Low-grade Nomad Gamma | 92,460,000 |
@@ -95,7 +95,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 20 | ☐ Compressed Hezorime | 8 | **894.50** | 676.80 | 894.60 |
+| 20 | ☐ Compressed Hezorime | 8 | **897.40** | 676.80 | 897.50 |
 | 21 | ☐ Compressed Hezorime III-Grade | 196 | **988.80** | 781.20 | 988.90 |
 | 22 | ☐ Compressed Mercoxit II-Grade | 41 | **22,090** | 20,730 | 22,100 |
 
@@ -113,7 +113,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 24 | ☐ 'Cartel' Power Diagnostic System I | 67,730,000 | **67,670,000** | 30,280,000 | 67,680,000 |
 | 25 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 | 134,800,000 | **126,600,000** | 126,600,000 | 199,900,000 |
-| 26 | ☐ Dread Guristas Rocket Launcher | 72,210,000 | **64,980,000** | 47,280,000 | 98,850,000 |
+| 26 | ☐ Dread Guristas Rocket Launcher | 72,210,000 | **64,980,000** | 47,280,000 | 98,830,000 |
 | 27 | ☐ Golem Exoplanets Hunter SKIN | 142,000,000 | **130,200,000** | 130,200,000 | - |
 | 28 | ☐ Low-grade Crystal Epsilon | 134,900,000 | **133,800,000** | 0.01 | 133,900,000 |
 | 29 | ☐ Men's 'Precision' Boots | 59,040,000 | **53,130,000** | 49,760,000 | 100,000,000 |
@@ -127,7 +127,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 32 | ☐ Caesium | 5,971 | **6,597** | 5,951 | 6,598 |
+| 32 | ☐ Caesium | 5,971 | **6,595** | 5,951 | 6,596 |
 | 33 | ☐ Caldari Drone Specialization | 2,110,000 | **1,899,000** | 1,099,000 | 8,500,000 |
 | 34 | ☐ Gravid Vorton Tuning System Mutaplasmid | 67,670,000 | **60,900,000** | 54,540,000 | - |
 | 35 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,309 | **2,298** | 1,098 | 2,299 |
