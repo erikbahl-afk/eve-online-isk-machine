@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0296,
- "buy_orders": 5837,
- "buy_orders_reaching_jita": 5768,
+ "ask_ratio_median": 1.0331,
+ "buy_orders": 5834,
+ "buy_orders_reaching_jita": 5765,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6214,
- "sell_orders": 377,
- "share_ask_below_jita": 0.3108,
+ "orders": 6210,
+ "sell_orders": 376,
+ "share_ask_below_jita": 0.3025,
  "structure_id": 1042508032148,
- "t": 1796176863.4852798,
+ "t": 1796184048.510416,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -17,11 +17,25 @@
    "type_id": 84403
   },
   {
+   "best_ask": 173.6,
+   "gap": 0.9386,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
+  {
    "best_ask": 2500.0,
    "gap": 0.9078,
    "name": "",
    "s_ask": 230.5,
    "type_id": 90495
+  },
+  {
+   "best_ask": 128.9,
+   "gap": 0.8362,
+   "name": "",
+   "s_ask": 21.12,
+   "type_id": 21587
   },
   {
    "best_ask": 169900.0,
@@ -59,14 +73,7 @@
    "type_id": 90484
   },
   {
-   "best_ask": 54.99,
-   "gap": 0.5856,
-   "name": "",
-   "s_ask": 22.79,
-   "type_id": 21593
-  },
-  {
-   "best_ask": 67.35,
+   "best_ask": 67.34,
    "gap": 0.5541,
    "name": "",
    "s_ask": 30.03,
@@ -106,25 +113,53 @@
    "name": "",
    "s_ask": 5945000.0,
    "type_id": 47304
-  },
-  {
-   "best_ask": 54580000.0,
-   "gap": 0.4778,
-   "name": "",
-   "s_ask": 28500000.0,
-   "type_id": 54440
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 58570000.0,
+   "best_bid": 160000.0,
+   "gap": 0.0175,
+   "name": "",
+   "s_bid_reach": 162800.0,
+   "type_id": 87771
+  },
+  {
+   "best_bid": 160000.0,
+   "gap": 0.0112,
+   "name": "",
+   "s_bid_reach": 161800.0,
+   "type_id": 84178
+  },
+  {
+   "best_bid": 10000.0,
+   "gap": 0.002,
+   "name": "",
+   "s_bid_reach": 10020.0,
+   "type_id": 88616
+  },
+  {
+   "best_bid": 254900.0,
+   "gap": 0.0012,
+   "name": "",
+   "s_bid_reach": 255200.0,
+   "type_id": 16189
+  },
+  {
+   "best_bid": 34550.0,
+   "gap": 0.0009,
+   "name": "",
+   "s_bid_reach": 34580.0,
+   "type_id": 25268
+  },
+  {
+   "best_bid": 581.1,
    "gap": 0.0002,
-   "name": "Archon Arkombine Arisen SKIN",
-   "s_bid_reach": 58580000.0,
-   "type_id": 85930
+   "name": "Hydrogen Isotopes",
+   "s_bid_reach": 581.2,
+   "type_id": 17889
   }
  ],
- "types": 3812,
- "types_also_in_jita": 3812,
- "types_bid_over_jita_reaching": 1
+ "types": 3814,
+ "types_also_in_jita": 3814,
+ "types_bid_over_jita_reaching": 6
 }

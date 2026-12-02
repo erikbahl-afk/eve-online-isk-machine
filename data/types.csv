@@ -809,7 +809,7 @@ type_id,name,volume,group_id
 15893,,5,52
 15895,Federation Navy Magnetic Field Stabilizer,5,302
 15897,Caldari Navy X-Large Shield Booster,50,40
-15898,Caldari Navy Small Shield Booster,5,
+15898,Caldari Navy Small Shield Booster,5,40
 15899,Caldari Navy Medium Shield Booster,,
 15900,Caldari Navy Large Shield Booster,25,40
 15902,Republic Fleet Small Shield Booster,5,40
@@ -1840,6 +1840,7 @@ type_id,name,volume,group_id
 31282,,10,1234
 31292,Small Particle Dispersion Augmentor II,,
 31298,Small Particle Dispersion Projector I,,
+31316,,5,1233
 31330,Medium Targeting System Subcontroller II,10,
 31340,Small Targeting Systems Stabilizer II,5,786
 31342,Medium Targeting Systems Stabilizer II,10,786
@@ -1983,7 +1984,7 @@ type_id,name,volume,group_id
 33470,Stratios,10000,26
 33472,Nestor,50000,27
 33474,Mobile Depot,50,1246
-33475,,100,1250
+33475,Mobile Tractor Unit,100,1250
 33476,Mobile Cynosural Inhibitor,50,1249
 33513,Leopard,500,31
 33516,,1,300
@@ -2211,7 +2212,7 @@ type_id,name,volume,group_id
 41191,Sentient Sensor Booster,5,212
 41193,Unit F-435454's Modified Sensor Booster,,
 41196,Sentient Signal Amplifier,5,210
-41197,,5,
+41197,,5,210
 41198,Sentient Remote Sensor Booster,,
 41199,,25,290
 41200,Shadow Serpentis Damage Control,5,60
@@ -3039,6 +3040,7 @@ type_id,name,volume,group_id
 92572,Crystalline Kangite,,
 92818,Compressed Raspite X-Grade,0.01,5083
 92819,Compressed Polycrase X-Grade,0.01,5084
+92952,,0.01,1989
 92954,Occult XL,0.01,1989
 92963,,0.01,1950
 92966,,0.01,1950
@@ -3202,6 +3204,7 @@ type_id,name,volume,group_id
 98421,,1,303
 98422,State Electronics Booster III,1,303
 98425,State Defense Booster III,1,303
+98427,,1,303
 98428,State Mobility Booster III,1,303
 98429,State Hardpoint Booster I,1,303
 98430,State Hardpoint Booster II,1,303
