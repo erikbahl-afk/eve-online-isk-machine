@@ -2010,6 +2010,7 @@ type_id,name,volume,group_id
 33820,Barghest,50000,27
 33826,Sentient Omnidirectional Tracking Link,5,646
 33830,Dread Guristas Omnidirectional Tracking Enhancer,,
+33832,,5,1292
 33842,Federation Navy Drone Damage Amplifier,5,645
 33844,Imperial Navy Drone Damage Amplifier,5,645
 33846,Dread Guristas Drone Damage Amplifier,5,645
@@ -2666,6 +2667,7 @@ type_id,name,volume,group_id
 57457,Reinforced Carbon Fiber,0.1,429
 57459,Hypnagogic Neurolink Enhancer,4,4096
 57460,Axosomatic Neurolink Enhancer,4,4096
+57461,,4,4096
 57464,,8,4096
 57465,,8,4096
 57466,,10,

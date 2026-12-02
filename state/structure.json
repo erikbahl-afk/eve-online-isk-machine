@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0331,
- "buy_orders": 5834,
- "buy_orders_reaching_jita": 5765,
+ "ask_ratio_median": 1.0378,
+ "buy_orders": 5839,
+ "buy_orders_reaching_jita": 5772,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6210,
- "sell_orders": 376,
- "share_ask_below_jita": 0.3025,
+ "orders": 6216,
+ "sell_orders": 377,
+ "share_ask_below_jita": 0.3077,
  "structure_id": 1042508032148,
- "t": 1796184048.510416,
+ "t": 1796187694.5028293,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -59,8 +59,8 @@
    "type_id": 90480
   },
   {
-   "best_ask": 99800.0,
-   "gap": 0.6806,
+   "best_ask": 99790.0,
+   "gap": 0.6805,
    "name": "",
    "s_ask": 31880.0,
    "type_id": 47809
@@ -115,51 +115,8 @@
    "type_id": 47304
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 160000.0,
-   "gap": 0.0175,
-   "name": "",
-   "s_bid_reach": 162800.0,
-   "type_id": 87771
-  },
-  {
-   "best_bid": 160000.0,
-   "gap": 0.0112,
-   "name": "",
-   "s_bid_reach": 161800.0,
-   "type_id": 84178
-  },
-  {
-   "best_bid": 10000.0,
-   "gap": 0.002,
-   "name": "",
-   "s_bid_reach": 10020.0,
-   "type_id": 88616
-  },
-  {
-   "best_bid": 254900.0,
-   "gap": 0.0012,
-   "name": "",
-   "s_bid_reach": 255200.0,
-   "type_id": 16189
-  },
-  {
-   "best_bid": 34550.0,
-   "gap": 0.0009,
-   "name": "",
-   "s_bid_reach": 34580.0,
-   "type_id": 25268
-  },
-  {
-   "best_bid": 581.1,
-   "gap": 0.0002,
-   "name": "Hydrogen Isotopes",
-   "s_bid_reach": 581.2,
-   "type_id": 17889
-  }
- ],
- "types": 3814,
- "types_also_in_jita": 3814,
- "types_bid_over_jita_reaching": 6
+ "top_bid_over_jita": [],
+ "types": 3817,
+ "types_also_in_jita": 3817,
+ "types_bid_over_jita_reaching": 0
 }

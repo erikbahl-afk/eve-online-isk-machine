@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 55% of net worth (2.84B of 5.16B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 55% of net worth (2.85B of 5.16B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:77169",
@@ -33,7 +33,7 @@
   "key": "stale_sell:53",
   "severity": "medium",
   "since": 1795536033.3301058,
-  "text": "Sell order for Zero-Point Mass Entangler in amarr still has 15 left after 15 days."
+  "text": "Sell order for Zero-Point Mass Entangler in amarr still has 14 left after 15 days."
  },
  {
   "key": "stale_sell:66",
@@ -165,7 +165,7 @@
   "key": "stale_sell:49",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Caldari Drone Specialization in amarr still has 7 left after 15 days (small: under the dust line)."
+  "text": "Sell order for Caldari Drone Specialization in amarr still has 6 left after 15 days (small: under the dust line)."
  },
  {
   "key": "stale_sell:50",

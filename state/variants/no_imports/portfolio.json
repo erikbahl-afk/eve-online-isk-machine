@@ -49,7 +49,7 @@
    },
    "62587": {
     "cost": 19930.0,
-    "qty": 430,
+    "qty": 600,
     "since": 1795449471.0,
     "tag": "station"
    },
@@ -86,7 +86,7 @@
   }
  },
  "last_jump": null,
- "last_t": 1796184033.562543,
+ "last_t": 1796187671.906453,
  "location": "jita",
  "next_oid": 114,
  "orders": [
@@ -464,7 +464,7 @@
    "oid": 88,
    "price": 19930.0,
    "qty": 2506,
-   "remain": 2076,
+   "remain": 1906,
    "side": "buy",
    "tag": "station",
    "type_id": 62587,
@@ -639,7 +639,7 @@
  ],
  "per_strategy": {
   "station": {
-   "buys": 1117657393.1599998,
+   "buys": 1121045493.1599998,
    "fees": 184541014.65725,
    "realized": -163705289.506227,
    "sales": 349577091.04
@@ -1151,8 +1151,8 @@
    "sold_units": 127
   },
   "jita:62587": {
-   "bought_isk": 8569900.0,
-   "bought_units": 430,
+   "bought_isk": 11958000.0,
+   "bought_units": 600,
    "fees": 749168.7,
    "realized": -749168.7,
    "sold_net": 0.0,
@@ -1329,7 +1329,7 @@
  },
  "pnl": {
   "broker": 144796961.50475,
-  "buys": 1117657393.1599998,
+  "buys": 1121045493.1599998,
   "courier": 0.0,
   "realized": -163705289.506227,
   "relist": 39744053.15249999,
