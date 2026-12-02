@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Tue 01 Dec 21:01 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Tue 01 Dec 22:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 40 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -23,7 +23,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 1 | ☐ Compressed Glistening Zeolites | 2,886 | **2,989** | 2,537 | 2,990 |
-| 2 | ☐ State Security Token | 28,630,000 | **20,660,000** | 12,700,000 | 20,670,000 |
+| 2 | ☐ State Security Token | 28,630,000 | **20,000,000** | 12,700,000 | 20,010,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -37,11 +37,11 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 4 | ☐ Gistii C-Type 5MN Microwarpdrive | 3 | **35,100,000** | 44,620,000 | 35,090,000 |
+| 4 | ☐ Gistii C-Type 5MN Microwarpdrive | 2 | **35,100,000** | 44,620,000 | 35,090,000 |
 | 5 | ☐ Glorified Gravid Stasis Webifier Mutaplasmid | 4 | **48,940,000** | 55,660,000 | 48,930,000 |
-| 6 | ☐ Imperial Mobility Booster III | 2 | **42,000,000** | 64,650,000 | 41,990,000 |
+| 6 | ☐ Imperial Mobility Booster III | 2 | **42,010,000** | 64,650,000 | 42,000,000 |
 | 7 | ☐ Low-grade Amulet Delta | 2 | **45,050,000** | 69,150,000 | 45,040,000 |
-| 8 | ☐ Unstable Heavy Energy Neutralizer Mutaplasmid | 5 | **41,320,000** | 49,200,000 | 41,310,000 |
+| 8 | ☐ Unstable Heavy Energy Neutralizer Mutaplasmid | 5 | **41,320,000** | 49,140,000 | 41,310,000 |
 
 ### Block 2 · should do · about 5 min
 _Short on time? Skip to the jump (step 23): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -75,7 +75,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 |---|---|---|---|---|---|
 | 13 | ☐ 50MN Microwarpdrive II | 3,793,000 | **4,109,000** | 4,113,000 | 4,108,000 |
 | 14 | ☐ Bomb Launcher II | 2,250,000 | **2,193,000** | 2,557,000 | 2,192,000 |
-| 15 | ☐ Republic Mobility Booster III | 36,140,000 | **39,120,000** | 72,180,000 | 39,110,000 |
+| 15 | ☐ Republic Mobility Booster III | 36,140,000 | **39,130,000** | 72,180,000 | 39,120,000 |
 
 #### Cancel buy orders
 _My Orders → Buying. Right-click → Cancel Order._
@@ -137,7 +137,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 33 | ☐ Caldari Drone Specialization | 2,110,000 | **1,899,000** | 1,099,000 | 8,999,000 |
 | 34 | ☐ Gravid Vorton Tuning System Mutaplasmid | 67,670,000 | **60,900,000** | 54,540,000 | - |
 | 35 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,309 | **2,298** | 1,098 | 2,299 |
-| 36 | ☐ Limited Expanded 'Archiver' Cargo | 49,360,000 | **49,130,000** | 25,080,000 | 49,140,000 |
+| 36 | ☐ Limited Expanded 'Archiver' Cargo | 49,360,000 | **49,110,000** | 25,080,000 | 49,120,000 |
 | 37 | ☐ Zero-Point Mass Entangler | 8,875,000 | **8,566,000** | 8,566,000 | 9,725,000 |
 
 ### Block 3 · if there's time · about 1 min
@@ -148,7 +148,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 38 | ☐ Mobile Large Warp Disruptor I | 21,960,000 | **21,950,000** | 17,920,000 | 21,960,000 |
-| 39 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,525,000** | 3,685,000 | 5,526,000 |
+| 39 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,524,000** | 3,685,000 | 5,525,000 |
 | 40 | ☐ Shrapnel Bomb | 1,349,000 | **1,265,000** | 1,265,000 | 1,100,000 |
 
 ---

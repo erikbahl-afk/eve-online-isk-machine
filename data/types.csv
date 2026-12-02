@@ -1861,6 +1861,7 @@ type_id,name,volume,group_id
 31462,Medium Energy Collision Accelerator II,10,775
 31486,,10,775
 31498,Medium Energy Metastasis Adjuster II,10,
+31532,Small Hybrid Burst Aerator II,5,776
 31544,,5,
 31564,Medium Hybrid Locus Coordinator I,,
 31568,Small Hybrid Locus Coordinator II,5,776
@@ -2010,7 +2011,7 @@ type_id,name,volume,group_id
 33820,Barghest,50000,27
 33826,Sentient Omnidirectional Tracking Link,5,646
 33830,Dread Guristas Omnidirectional Tracking Enhancer,,
-33832,,5,1292
+33832,Imperial Navy Omnidirectional Tracking Enhancer,5,1292
 33842,Federation Navy Drone Damage Amplifier,5,645
 33844,Imperial Navy Drone Damage Amplifier,5,645
 33846,Dread Guristas Drone Damage Amplifier,5,645
@@ -2925,6 +2926,7 @@ type_id,name,volume,group_id
 85662,Glorified Unstable Gyrostabilizer Mutaplasmid,1,1964
 85664,Glorified Unstable Heat Sink Mutaplasmid,1,1964
 85665,Glorified Gravid Heat Sink Mutaplasmid,1,1964
+85667,Glorified Gravid Magnetic Field Stabilizer Mutaplasmid,,
 85668,Glorified Unstable Magnetic Field Stabilizer Mutaplasmid,,
 85746,Infomorph Decryption Key,,
 85747,Satori-Horigu Combat Scanner Probe,1,479
