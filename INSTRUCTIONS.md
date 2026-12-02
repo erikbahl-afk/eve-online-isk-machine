@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Wed 02 Dec 02:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Wed 02 Dec 04:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 40 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -22,7 +22,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 1 | ☐ Compressed Glistening Zeolites | 2,886 | **2,976** | 2,537 | 2,977 |
+| 1 | ☐ Compressed Glistening Zeolites | 2,886 | **2,970** | 2,537 | 2,971 |
 | 2 | ☐ State Security Token | 28,630,000 | **18,990,000** | 12,700,000 | 19,000,000 |
 
 #### Fix outbid buy orders
@@ -30,18 +30,18 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 3 | ☐ Low-grade Virtue Epsilon | 211,300,000 | **211,300,000** | 236,200,000 | 211,200,000 |
+| 3 | ☐ Low-grade Virtue Epsilon | 211,300,000 | **211,200,000** | 236,200,000 | 211,100,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 4 | ☐ Caldari Navy Light Missile Launcher | 5 | **42,650,000** | 47,720,000 | 42,640,000 |
-| 5 | ☐ Glorified Gravid Stasis Webifier Mutaplasmid | 4 | **48,960,000** | 55,650,000 | 48,950,000 |
-| 6 | ☐ Imperial Mobility Booster III | 2 | **42,120,000** | 64,650,000 | 42,110,000 |
-| 7 | ☐ Tengu Propulsion - Fuel Catalyst | 9 | **30,040,000** | 32,560,000 | 30,030,000 |
-| 8 | ☐ Unstable Heavy Energy Neutralizer Mutaplasmid | 5 | **41,440,000** | 48,860,000 | 41,430,000 |
+| 4 | ☐ Caldari Navy Light Missile Launcher | 5 | **42,730,000** | 47,720,000 | 42,720,000 |
+| 5 | ☐ Datacore - Mechanical Engineering | 9,569 | **23,300** | 25,580 | 23,290 |
+| 6 | ☐ Federation Hardpoint Booster II | 12 | **8,602,000** | 11,060,000 | 8,601,000 |
+| 7 | ☐ Imperial Mobility Booster III | 2 | **42,130,000** | 64,650,000 | 42,120,000 |
+| 8 | ☐ Republic Strategic Intel | 973 | **75,050** | 108,600 | 75,040 |
 
 ### Block 2 · should do · about 5 min
 _Short on time? Skip to the jump (step 23): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -58,7 +58,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 10 | ☐ Cartesian Temporal Coordinator | 156 | **204,800** | 165,400 | 204,900 |
+| 10 | ☐ Cartesian Temporal Coordinator | 156 | **204,700** | 165,400 | 204,800 |
 | 11 | ☐ Scorch Bomb | 4 | **1,699,000** | 1,214,000 | 1,700,000 |
 | 12 | ☐ State Security Token | 1 | **18,990,000** | 17,190,000 | 19,000,000 |
 
@@ -97,7 +97,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 |---|---|---|---|---|---|
 | 20 | ☐ Compressed Hezorime | 8 | **895.00** | 676.80 | 895.10 |
 | 21 | ☐ Compressed Hezorime III-Grade | 196 | **988.80** | 781.20 | 988.90 |
-| 22 | ☐ Compressed Mercoxit II-Grade | 41 | **21,970** | 20,730 | 21,980 |
+| 22 | ☐ Compressed Mercoxit II-Grade | 41 | **21,980** | 20,730 | 21,990 |
 
 ## 23. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
@@ -111,7 +111,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 24 | ☐ 'Cartel' Power Diagnostic System I | 67,730,000 | **67,680,000** | 30,280,000 | 67,690,000 |
+| 24 | ☐ 'Cartel' Power Diagnostic System I | 67,730,000 | **67,670,000** | 30,280,000 | 67,680,000 |
 | 25 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 | 134,800,000 | **126,600,000** | 126,600,000 | 199,900,000 |
 | 26 | ☐ Dread Guristas Rocket Launcher | 72,210,000 | **64,980,000** | 47,280,000 | 98,850,000 |
 | 27 | ☐ Golem Exoplanets Hunter SKIN | 142,000,000 | **130,200,000** | 130,200,000 | - |
