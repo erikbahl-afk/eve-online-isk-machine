@@ -1509,6 +1509,7 @@ type_id,name,volume,group_id
 25610,,0.01,754
 25611,Current Pump,0.01,754
 25613,,0.01,754
+25616,,0.01,754
 25617,Power Circuit,0.01,754
 25618,,0.01,754
 25619,Logic Circuit,0.01,754
@@ -1983,7 +1984,7 @@ type_id,name,volume,group_id
 33400,,200,
 33403,,1,744
 33404,,1,744
-33405,,1,744
+33405,Republic Fleet Command Mindlink,1,744
 33406,Caldari Navy Command Mindlink,,
 33446,Caldari Navy Rapid Heavy Missile Launcher,20,1245
 33450,Rapid Heavy Missile Launcher II,20,1245

@@ -48,6 +48,12 @@
   "text": "Sell order for Black Market 'Valdimar' Drone Navigation DN-701 in amarr still has 3 left after 27 days."
  },
  {
+  "key": "char_unallocated",
+  "severity": "info",
+  "since": 1796241637.073004,
+  "text": "10,000 unallocated SP on the trading character."
+ },
+ {
   "key": "idle_buy:21",
   "severity": "info",
   "since": 1794376824.645961,
@@ -201,6 +207,6 @@
   "key": "stale_stock:jita:82314",
   "severity": "info",
   "since": 1795852830.0415847,
-  "text": "196 \u00d7 Compressed Hezorime III-Grade unsold in the jita hangar for 11 days."
+  "text": "196 \u00d7 Compressed Hezorime III-Grade unsold in the jita hangar for 12 days."
  }
 ]
