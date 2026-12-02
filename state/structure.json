@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0306,
- "buy_orders": 5891,
- "buy_orders_reaching_jita": 5822,
+ "ask_ratio_median": 1.029,
+ "buy_orders": 5873,
+ "buy_orders_reaching_jita": 5804,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6272,
- "sell_orders": 381,
- "share_ask_below_jita": 0.31,
+ "orders": 6252,
+ "sell_orders": 379,
+ "share_ask_below_jita": 0.3211,
  "structure_id": 1042508032148,
- "t": 1796162449.3912916,
+ "t": 1796169649.8483129,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -17,6 +17,20 @@
    "type_id": 84403
   },
   {
+   "best_ask": 2500.0,
+   "gap": 0.9078,
+   "name": "",
+   "s_ask": 230.5,
+   "type_id": 90495
+  },
+  {
+   "best_ask": 169900.0,
+   "gap": 0.8234,
+   "name": "",
+   "s_ask": 30000.0,
+   "type_id": 3301
+  },
+  {
    "best_ask": 4600.0,
    "gap": 0.7826,
    "name": "",
@@ -24,11 +38,39 @@
    "type_id": 84407
   },
   {
-   "best_ask": 99810.0,
+   "best_ask": 977.8,
+   "gap": 0.7443,
+   "name": "",
+   "s_ask": 250.0,
+   "type_id": 90480
+  },
+  {
+   "best_ask": 99800.0,
    "gap": 0.6806,
    "name": "",
    "s_ask": 31880.0,
    "type_id": 47809
+  },
+  {
+   "best_ask": 488.0,
+   "gap": 0.6178,
+   "name": "",
+   "s_ask": 186.5,
+   "type_id": 90484
+  },
+  {
+   "best_ask": 54.99,
+   "gap": 0.5856,
+   "name": "",
+   "s_ask": 22.79,
+   "type_id": 21593
+  },
+  {
+   "best_ask": 67.35,
+   "gap": 0.5541,
+   "name": "",
+   "s_ask": 30.03,
+   "type_id": 23164
   },
   {
    "best_ask": 76500000.0,
@@ -36,13 +78,6 @@
    "name": "",
    "s_ask": 35000000.0,
    "type_id": 47621
-  },
-  {
-   "best_ask": 8151000.0,
-   "gap": 0.5093,
-   "name": "",
-   "s_ask": 4000000.0,
-   "type_id": 46968
   },
   {
    "best_ask": 7098000.0,
@@ -78,81 +113,25 @@
    "name": "",
    "s_ask": 28500000.0,
    "type_id": 54440
-  },
-  {
-   "best_ask": 47000.0,
-   "gap": 0.4683,
-   "name": "",
-   "s_ask": 24990.0,
-   "type_id": 22576
-  },
-  {
-   "best_ask": 17980000.0,
-   "gap": 0.4438,
-   "name": "",
-   "s_ask": 10000000.0,
-   "type_id": 13235
-  },
-  {
-   "best_ask": 699900000.0,
-   "gap": 0.4285,
-   "name": "",
-   "s_ask": 400000000.0,
-   "type_id": 45665
-  },
-  {
-   "best_ask": 34800000.0,
-   "gap": 0.4253,
-   "name": "",
-   "s_ask": 20000000.0,
-   "type_id": 47638
-  },
-  {
-   "best_ask": 17800000.0,
-   "gap": 0.4169,
-   "name": "",
-   "s_ask": 10380000.0,
-   "type_id": 44939
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 181800000.0,
-   "gap": 0.0006,
-   "name": "Core B-Type Thermal Armor Hardener",
-   "s_bid_reach": 181900000.0,
-   "type_id": 18963
-  },
-  {
-   "best_bid": 3019000.0,
-   "gap": 0.0003,
+   "best_bid": 234300000.0,
+   "gap": 0.0004,
    "name": "",
-   "s_bid_reach": 3020000.0,
-   "type_id": 4399
+   "s_bid_reach": 234400000.0,
+   "type_id": 33404
   },
   {
-   "best_bid": 6228000.0,
-   "gap": 0.0002,
-   "name": "Huntsman SW-600-I",
-   "s_bid_reach": 6229000.0,
-   "type_id": 92034
-  },
-  {
-   "best_bid": 663100.0,
-   "gap": 0.0002,
+   "best_bid": 2667000.0,
+   "gap": 0.0004,
    "name": "",
-   "s_bid_reach": 663200.0,
-   "type_id": 10250
-  },
-  {
-   "best_bid": 750200.0,
-   "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 750300.0,
-   "type_id": 21638
+   "s_bid_reach": 2668000.0,
+   "type_id": 85498
   }
  ],
- "types": 3824,
- "types_also_in_jita": 3824,
- "types_bid_over_jita_reaching": 5
+ "types": 3831,
+ "types_also_in_jita": 3831,
+ "types_bid_over_jita_reaching": 2
 }

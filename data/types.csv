@@ -1375,7 +1375,7 @@ type_id,name,volume,group_id
 22619,Frigoris Restrained Ice Harvester Upgrade,5,546
 22778,Warp Disrupt Probe,5,548
 22782,Interdiction Sphere Launcher I,,
-22875,,5,315
+22875,'Aura' Warp Core Stabilizer I,5,315
 22895,,5,
 22929,,5,
 22933,'Investor' Tracking Disruptor I,5,291
@@ -2084,6 +2084,7 @@ type_id,name,volume,group_id
 34412,,20,997
 34481,Domination Inertial Stabilizers,5,762
 34483,Shadow Serpentis Inertial Stabilizers,5,762
+34485,,5,78
 34489,,5,765
 34496,Council Diplomatic Shuttle,500,31
 34562,Svipul,5000,1305
@@ -2293,7 +2294,7 @@ type_id,name,volume,group_id
 42840,,0.01,1772
 42881,Mining Laser Field Enhancement Charge Blueprint,0.01,
 42882,Mining Laser Optimization Charge Blueprint,0.01,
-42890,Capital Industrial Core II,,
+42890,Capital Industrial Core II,1000,515
 43551,Mining Foreman Burst II,60,1770
 43552,Armor Command Burst II,60,1770
 43555,Shield Command Burst II,60,1770
@@ -2417,6 +2418,7 @@ type_id,name,volume,group_id
 47700,Unstable Stasis Webifier Mutaplasmid,1,1964
 47701,Gravid Stasis Webifier Mutaplasmid,1,1964
 47730,,1,1964
+47731,,1,1964
 47734,Unstable Warp Disruptor Mutaplasmid,1,1964
 47737,,1,1964
 47738,Unstable 5MN Microwarpdrive Mutaplasmid,1,1964
@@ -2848,6 +2850,7 @@ type_id,name,volume,group_id
 81019,Scythe Fleet Issue Arkombine Arisen SKIN,,
 81023,,0.01,1950
 81024,Corax Arkombine Arisen SKIN,,
+81025,,0.01,1950
 81040,,1300000,513
 81046,Deluge,20000,1202
 81047,Torrent,20000,380
@@ -2959,6 +2962,7 @@ type_id,name,volume,group_id
 89657,,0.01,1950
 89658,Hurricane Arkombine Arisen SKIN,,
 89660,,0.01,1950
+89661,,0.01,1950
 89663,Huginn Arkombine Arisen SKIN,,
 89664,,0.01,1950
 89665,,0.01,1950
@@ -3195,6 +3199,7 @@ type_id,name,volume,group_id
 98417,Imperial Hardpoint Booster I,1,303
 98418,Imperial Hardpoint Booster II,1,303
 98419,Imperial Hardpoint Booster III,1,303
+98421,,1,303
 98422,State Electronics Booster III,1,303
 98425,State Defense Booster III,1,303
 98428,State Mobility Booster III,1,303
@@ -3210,9 +3215,11 @@ type_id,name,volume,group_id
 98442,,1,303
 98443,Federation Hardpoint Booster III,1,303
 98446,Republic Electronics Booster III,,
+98447,,1,303
 98449,Republic Defense Booster III,1,303
 98451,Republic Mobility Booster II,1,303
 98452,Republic Mobility Booster III,1,303
+98453,,1,303
 98454,Republic Hardpoint Booster II,,
 98455,Republic Hardpoint Booster III,,
 98484,,0.01,1950
@@ -3220,6 +3227,7 @@ type_id,name,volume,group_id
 98651,,0.01,1950
 98652,Talos Navy Issue Presidential Agent SKIN,0.01,1950
 98653,Tornado Fleet Issue Stark Strategist SKIN,0.01,1950
+98655,,0.01,1950
 98657,Ibis Copper Lightning SKIN,,
 98659,,0.01,1950
 98845,Imperial Navy Stasis Webifier,5,65
