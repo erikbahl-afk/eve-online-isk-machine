@@ -348,6 +348,7 @@ type_id,name,volume,group_id
 9840,Transmitter,0.75,1034
 9842,,0.75,1034
 9846,Planetary Vehicles,3,1040
+9848,,3,1040
 9899,,1,745
 9941,Memory Augmentation - Basic,1,745
 9942,,1,745
@@ -980,6 +981,7 @@ type_id,name,volume,group_id
 18660,Gistum C-Type 10MN Afterburner,5,46
 18666,Gistum B-Type 10MN Afterburner,5,46
 18670,Gistii A-Type 1MN Afterburner,5,46
+18672,,5,46
 18676,Gist X-Type 100MN Afterburner,5,46
 18682,,5,46
 18684,Core C-Type 100MN Afterburner,5,46
@@ -1346,7 +1348,7 @@ type_id,name,volume,group_id
 22124,Mid-grade Amulet Omega,1,300
 22125,Mid-grade Snake Alpha,1,300
 22126,Mid-grade Snake Beta,1,300
-22127,,1,300
+22127,Mid-grade Snake Delta,1,300
 22128,Mid-grade Snake Epsilon,1,300
 22229,Ice Harvester II,5,464
 22291,Ballistic Control System II,5,367
@@ -2514,7 +2516,7 @@ type_id,name,volume,group_id
 48576,,0.01,1950
 48582,Master-at-Arms Cerebral Accelerator,1,303
 48720,Osprey Combat Medic Section SKIN,,
-48744,'Subverted' JVN-UC49,20,
+48744,'Subverted' JVN-UC49,20,100
 49099,Zero-Point Mass Entangler,50,2008
 49435,,0.01,1950
 49710,Kikimora,5000,420
