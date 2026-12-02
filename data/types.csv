@@ -316,6 +316,7 @@ type_id,name,volume,group_id
 6719,,5,
 6809,Focused Modulated Pulse Energy Beam I,10,53
 7087,,20,53
+7127,,20,53
 7171,Tachyon Modulated Energy Beam I,20,53
 7447,425mm Prototype Gauss Gun,20,74
 7579,Modal Light Neutron Particle Accelerator I,5,74
@@ -1133,7 +1134,7 @@ type_id,name,volume,group_id
 19207,Pith X-Type Large Shield Booster,25,40
 19208,Pith X-Type X-Large Shield Booster,50,40
 19215,Pithum C-Type EM Shield Amplifier,5,295
-19219,,5,295
+19219,Pithum B-Type Thermal Shield Amplifier,5,295
 19223,Pithum B-Type EM Shield Amplifier,5,295
 19227,Pithum A-Type Thermal Shield Amplifier,5,295
 19229,Pithum A-Type Kinetic Shield Amplifier,5,295
