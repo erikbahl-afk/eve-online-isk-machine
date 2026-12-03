@@ -2187,7 +2187,7 @@ type_id,name,volume,group_id
 37546,,5,291
 37599,,3000,1537
 37608,Pitfall Compact Warp Disruption Field Generator,50,899
-37612,,50,899
+37612,True Sansha Warp Disruption Field Generator,50,899
 37623,,5,71
 37624,Corpii A-Type Small Energy Neutralizer,5,71
 37625,Corpum C-Type Medium Energy Neutralizer,5,71
@@ -2321,7 +2321,7 @@ type_id,name,volume,group_id
 42832,,0.01,1774
 42835,,0.01,1773
 42836,Electronic Superiority Charge,,
-42840,,0.01,1772
+42840,Rapid Deployment Charge,0.01,1772
 42881,Mining Laser Field Enhancement Charge Blueprint,0.01,
 42882,Mining Laser Optimization Charge Blueprint,0.01,
 42890,Capital Industrial Core II,1000,515
@@ -2330,6 +2330,7 @@ type_id,name,volume,group_id
 43555,Shield Command Burst II,60,1770
 43556,Skirmish Command Burst II,60,1770
 43662,Gallente Phenomena Generator,,
+43681,,1100,101
 43688,Astral Mining Inc. Strong Box,,
 43694,'Augmented' Mining Drone,5,101
 43700,Ice Harvesting Drone II,50,101
@@ -2612,7 +2613,7 @@ type_id,name,volume,group_id
 53986,Signal-15 'Needlejack' Filament,0.1,4041
 54162,Bouquet of Flowers,1,1194
 54394,,1,300
-54398,Mid-grade Hydra Alpha,,
+54398,Mid-grade Hydra Alpha,1,300
 54399,Mid-grade Hydra Beta,,
 54400,Mid-grade Hydra Gamma,1,300
 54402,Mid-grade Hydra Epsilon,1,300

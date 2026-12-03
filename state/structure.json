@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0316,
- "buy_orders": 5691,
- "buy_orders_reaching_jita": 5625,
+ "ask_ratio_median": 1.0326,
+ "buy_orders": 5673,
+ "buy_orders_reaching_jita": 5607,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6054,
+ "orders": 6036,
  "sell_orders": 363,
- "share_ask_below_jita": 0.3065,
+ "share_ask_below_jita": 0.3,
  "structure_id": 1042508032148,
- "t": 1796315751.8208404,
+ "t": 1796320856.9263713,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -31,6 +31,13 @@
    "type_id": 47809
   },
   {
+   "best_ask": 979.0,
+   "gap": 0.6322,
+   "name": "",
+   "s_ask": 360.1,
+   "type_id": 3446
+  },
+  {
    "best_ask": 486.0,
    "gap": 0.6163,
    "name": "",
@@ -52,8 +59,8 @@
    "type_id": 46997
   },
   {
-   "best_ask": 439900.0,
-   "gap": 0.5003,
+   "best_ask": 440000.0,
+   "gap": 0.5005,
    "name": "",
    "s_ask": 219800.0,
    "type_id": 18795
@@ -106,32 +113,18 @@
    "name": "",
    "s_ask": 400000000.0,
    "type_id": 45665
-  },
-  {
-   "best_ask": 34800000.0,
-   "gap": 0.4253,
-   "name": "",
-   "s_ask": 20000000.0,
-   "type_id": 47638
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 30500000.0,
-   "gap": 0.0003,
-   "name": "Vorton Tuning System II",
-   "s_bid_reach": 30510000.0,
-   "type_id": 54975
-  },
-  {
-   "best_bid": 75060.0,
-   "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 75070.0,
-   "type_id": 7367
+   "best_bid": 24210000.0,
+   "gap": 0.0004,
+   "name": "Polarized Torpedo Launcher",
+   "s_bid_reach": 24220000.0,
+   "type_id": 34294
   }
  ],
- "types": 3749,
- "types_also_in_jita": 3749,
- "types_bid_over_jita_reaching": 2
+ "types": 3745,
+ "types_also_in_jita": 3745,
+ "types_bid_over_jita_reaching": 1
 }
