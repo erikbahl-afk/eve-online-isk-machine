@@ -721,7 +721,7 @@ type_id,name,volume,group_id
 14220,Shadow Serpentis Medium Plasma Smartbomb,10,72
 14228,Shadow Serpentis Small Plasma Smartbomb,5,72
 14230,Dread Guristas Co-Processor,5,285
-14234,Dread Guristas Cloaking Device,100,
+14234,Dread Guristas Cloaking Device,100,330
 14236,Shadow Serpentis Sensor Booster,5,212
 14238,Shadow Serpentis Tracking Computer,5,213
 14242,Dark Blood Warp Disruptor,5,52
@@ -2318,6 +2318,7 @@ type_id,name,volume,group_id
 42830,Mining Laser Optimization Charge,,
 42832,,0.01,1774
 42835,,0.01,1773
+42836,Electronic Superiority Charge,,
 42840,,0.01,1772
 42881,Mining Laser Field Enhancement Charge Blueprint,0.01,
 42882,Mining Laser Optimization Charge Blueprint,0.01,
@@ -2431,7 +2432,7 @@ type_id,name,volume,group_id
 47298,Standup Multirole Missile Launcher II,4000,
 47323,Standup Anticapital Missile Launcher II,,
 47327,Standup Point Defense Battery II,8000,1330
-47332,,8000,1329
+47332,Standup Heavy Energy Neutralizer II,8000,1329
 47334,,4000,1442
 47340,Standup Missile Guidance Enhancer II,,
 47342,Standup Ballistic Control System II,4000,

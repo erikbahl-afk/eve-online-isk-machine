@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0295,
- "buy_orders": 5677,
- "buy_orders_reaching_jita": 5611,
+ "ask_ratio_median": 1.0349,
+ "buy_orders": 5650,
+ "buy_orders_reaching_jita": 5584,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6045,
- "sell_orders": 368,
- "share_ask_below_jita": 0.327,
+ "orders": 6016,
+ "sell_orders": 366,
+ "share_ask_below_jita": 0.3003,
  "structure_id": 1042508032148,
- "t": 1796299252.3528633,
+ "t": 1796306457.2840617,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -38,8 +38,8 @@
    "type_id": 47809
   },
   {
-   "best_ask": 300000.0,
-   "gap": 0.6317,
+   "best_ask": 250000.0,
+   "gap": 0.558,
    "name": "",
    "s_ask": 110500.0,
    "type_id": 2444
@@ -52,8 +52,8 @@
    "type_id": 47621
   },
   {
-   "best_ask": 7098000.0,
-   "gap": 0.5069,
+   "best_ask": 7097000.0,
+   "gap": 0.5068,
    "name": "",
    "s_ask": 3500000.0,
    "type_id": 46997
@@ -117,14 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 127900000.0,
-   "gap": 0.0008,
-   "name": "Caldari Navy Ballistic Control System",
-   "s_bid_reach": 128000000.0,
-   "type_id": 15681
+   "best_bid": 14440000.0,
+   "gap": 0.0007,
+   "name": "Polarized Neutron Blaster Cannon",
+   "s_bid_reach": 14450000.0,
+   "type_id": 34282
+  },
+  {
+   "best_bid": 278300000.0,
+   "gap": 0.0004,
+   "name": "Radical Drone Damage Amplifier Mutaplasmid",
+   "s_bid_reach": 278400000.0,
+   "type_id": 60476
+  },
+  {
+   "best_bid": 9437.0,
+   "gap": 0.0001,
+   "name": "",
+   "s_bid_reach": 9438.0,
+   "type_id": 41033
   }
  ],
- "types": 3744,
- "types_also_in_jita": 3744,
- "types_bid_over_jita_reaching": 1
+ "types": 3731,
+ "types_also_in_jita": 3731,
+ "types_bid_over_jita_reaching": 3
 }
