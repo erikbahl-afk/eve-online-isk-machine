@@ -654,3 +654,23 @@
   sells: today's plan steps them all (Amarr leg). Idle Nomad γ/δ bids (215M): the plan cancels both next Jita session (bot books).
   Zeolites 36.8k Jita sell: 10-day idle rule. Dust: info. Thresholds kept.
 - Next: Thu spike guard / maintenance-deferral probes; Wed 12-09 check secs_* against Sat session reports.
+
+## 2026-12-03 · experiments (Thursday)
+- Scoreboard since 11-26 (book NW): main +0.69% (realized +35M, liq 54%), start_1b +0.21% (+2M, liq 93%), start_1b_more_time
+  +4.15% (+43M, liq 88%; since start +7.55% vs start_1b +2.67%), stale_step_20 −0.52% (−26M, 1 session), imports_only 0.00%, no_imports −0.32% (−15M).
+- **Bug: imports_only never traded.** At Sat 11-28's login its plan had 0 steps. Over 7 days ~1 in 4 runs planned nothing (11-27 10–20h,
+  11-28 18–23h, 11-30 14h–12-01 08h). Cause in `ship_bundle`: a load of 1.5–1.8B needs 2 contracts, each <60% full
+  (`min_contract_fill`), so the whole shipment was dropped instead of shipping one full contract. **Fixed:** trim the load to n−1 contracts
+  (greedy, in rank order) before the fill gate. Test added. Main (Amarr) is affected too whenever its load lands in that band.
+- Decisions: **no_imports killed** (answered: 36 d −3.30% / −165M realized vs main +3.12%; e2e test now defines it itself).
+  **control_fresh started** (regular): fresh 5B on current settings, the fair baseline for the fresh probes (main carries the 10-31 lot).
+  Success measure: none, it's the reference. imports_only **extended**, clock restarts at Fri 12-04's login. Judge it vs control_fresh on
+  return, liq and courier fees by Thu 12-17. stale_step_20 **extend** (1 session so far; judge vs control_fresh on liq/unsold). start_1b /
+  start_1b_more_time **extend**: more time leads by 4.9 pts after 36 d; one more week then write it up for go-live (Fri memo).
+- Slots: 5 of 6 (bold imports_only; regular control_fresh, start_1b, start_1b_more_time, stale_step_20). Flex slot open: spike guard
+  (7 d avg > 1.4× 90 d) or maintenance deferral (<5 M/min after new buys) both need code; build one next Thu. Over budget for today.
+- No login since Sat 11-28: random schedule (only 1 weekday logon drawn, next Fri 07:08), not a fault.
+- Alerts (35): same set as Wed. Liquidation 54% / Typhoon 8.1%: legacy 10-31 lot, accepted (push lines 50%/15%). Stale Amarr sells
+  step to the floor on the next Amarr leg. Idle Jita bids: dust, or the Nomad/Neurotoxin bot books cancelled next Jita session. Thresholds kept.
+- Projection 1B: start_1b +2.67%/36 d ≈ 0.5%/wk → 4B is out of reach at this pace; start_1b_more_time ≈ 1.5%/wk ≈ 93 wks. Not a plan yet.
+- Next: Fri check imports_only ships a courier; Sat whether main's import load now ships more often.

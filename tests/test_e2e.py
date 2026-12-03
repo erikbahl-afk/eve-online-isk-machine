@@ -66,7 +66,9 @@ def test_pipeline(tmp_path, monkeypatch):
     (tmp_path / "config.toml").write_text(re.sub(r"(?m)^top_floor = [0-9.]+", "top_floor = 0.0", cfg_text, count=1))
     with open(tmp_path / "config.toml", "a") as f:  # rotation code stays covered after the experiment ended (11-26)
         f.write('\n[[variants]]\nname = "rotation"\nkind = "bold"\nnote = "test"\n'
-                '[variants.strategy]\nimport_hubs = ["dodixie", "amarr"]\n')
+                '[variants.strategy]\nimport_hubs = ["dodixie", "amarr"]\n'
+                '\n[[variants]]\nname = "no_imports"\nkind = "regular"\nnote = "test (killed 12-03)"\n'
+                '[variants.strategy]\nimport_hub = "none"\n')
     for mod in (common, run, market):
         for name, sub in (("ROOT", ""), ("STATE", "state"), ("DATA", "data"), ("CACHE", "cache")):
             if hasattr(mod, name):

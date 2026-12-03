@@ -390,6 +390,7 @@ class Planner:
         route, book = self.cfg["routes"][far], self.books[src]
         T = self.c["logon_gap_hours"] + route["days"] * 24
         steps, value, m3, profit = [], 0.0, 0.0, 0.0
+        parts = []  # (cost, m3, profit) per buy step, for trimming to fewer contracts
         limit = self.s["max_type_frac"] * self.nw
         max_val, max_m3 = route["max_collateral"] * self.s["max_contracts"], route["max_m3"] * self.s["max_contracts"]
         inv = self.pf["inventory"].get(src, {})
@@ -417,11 +418,24 @@ class Planner:
             value += avg * got
             m3 += vol * got
             profit += r.profit_day
+            parts.append((avg * got, vol * got, r.profit_day))
         waiting_val = sum(inv[str(t)]["qty"] * inv[str(t)]["cost"] for t in waiting)
         if not steps and not waiting:
             return None
         n = contracts(route, value + waiting_val, m3)
         fill = max((value + waiting_val) / (n * route["max_collateral"]), m3 / (n * route["max_m3"]))
+        if fill < self.s["min_contract_fill"] and not waiting and n > 1:
+            # a load just over k full contracts would need k+1 underfull ones: trim it to k instead of
+            # shipping nothing (12-03: imports_only planned 0 steps at ~1/4 of runs, value 1.5-1.8B)
+            cap_v, cap_m = (n - 1) * route["max_collateral"], (n - 1) * route["max_m3"]
+            keep, value, m3, profit = [], 0.0, 0.0, 0.0
+            for st, (c, v, pr) in zip(steps, parts):
+                if value + c <= cap_v and m3 + v <= cap_m:
+                    keep.append(st)
+                    value, m3, profit = value + c, m3 + v, profit + pr
+            steps = keep
+            n = contracts(route, value, m3)
+            fill = max(value / (n * route["max_collateral"]), m3 / (n * route["max_m3"]))
         if fill < self.s["min_contract_fill"] and not waiting:
             return None  # too little to fill a contract; the fee would eat the margin
         tys = [s["type_id"] for s in steps] + [t for t in waiting if t not in {s["type_id"] for s in steps}]

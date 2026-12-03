@@ -571,3 +571,24 @@ def test_station_disabled_places_no_station_bids():
     assert [c[0] for c in p.new_buys("jita", set())] == ["station"]
     p.s["station_enabled"] = False
     assert p.new_buys("jita", set()) == []
+
+
+def test_import_bundle_trims_to_fewer_contracts():
+    """A load just over one contract (1.65B vs 1.5B max) would need 2 contracts at 55% fill: trim, don't drop."""
+    from trader.strategy import Planner
+    pl = Planner.__new__(Planner)
+    pf = new_portfolio(CFG, 0)
+    pl.cfg, pl.s, pl.c, pl.pf, pl.nw, pl.home = CFG, dict(CFG["strategy"]), CFG["sim"], pf, 50e9, "jita"
+    pl.s.update(max_type_frac=1.0, max_import_types=12, max_contracts=2, min_contract_fill=0.6)
+    pl.tops = {"jita": pd.DataFrame(), "dodixie": pd.DataFrame()}
+    prices = {1: 600e6, 2: 500e6, 3: 300e6, 4: 250e6}  # 1.65B in all
+    pl.books = {"jita": pd.DataFrame({"type_id": list(prices), "is_buy": [False] * 4,
+                                      "price": list(prices.values()), "vol": [1] * 4})}
+    cands = pd.DataFrame({"q": [1.0] * 4, "src_ask": list(prices.values()), "vol_m3": [10.0] * 4,
+                          "max_price": [p * 1.01 for p in prices.values()], "profit_day": [5e6] * 4},
+                         index=list(prices))
+    cands["q"] = 24 / (CFG["sim"]["logon_gap_hours"] + CFG["routes"]["dodixie"]["days"] * 24) / 1.2  # want 1
+    b = pl.ship_bundle("jita", "dodixie", cands, "import")
+    assert b is not None
+    buys = [s for s in b["steps"] if s["kind"] == "instant_buy"]
+    assert [s["type_id"] for s in buys] == [1, 2, 3] and b["steps"][-1]["contracts"] == 1

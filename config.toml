@@ -147,12 +147,12 @@ max_refill_day = 3           # rival sell-order updates near the top per day
 # each with these settings overridden. Compare them in state/summary.md; promote what wins.
 # Experiment slots (at most 6): 1 reserved for a bold experiment (a whole different approach), 1 flex slot
 # (bold or regular, whichever has better ideas waiting), the rest regular. kind = "regular" | "bold".
+# no_imports killed 2026-12-03: answered. 36 days -3.30% (realized -165M) vs main +3.12%; imports carry the book.
+
 [[variants]]
-name = "no_imports"
+name = "control_fresh"
 kind = "regular"
-note = "station trading only: measures what imports add"
-[variants.strategy]
-import_hub = "none"
+note = "fresh 5B on current settings from 12-03: fair baseline for the fresh probes (main carries the 10-31 legacy lot)"
 
 [[variants]]
 name = "start_1b"
@@ -184,7 +184,7 @@ plan_seconds = 3300
 [[variants]]
 name = "imports_only"
 kind = "bold"
-note = "BOLD: no Jita station bids at all, so cash stays free for full import contracts (main: station -52M, import +173M)"
+note = "BOLD (clock restarts 12-04: 0 trades to 12-03, see journal): no Jita station bids at all, so cash stays free for full import contracts (main: station -52M, import +173M)"
 [variants.strategy]
 station_enabled = false
 
