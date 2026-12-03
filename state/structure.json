@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0366,
- "buy_orders": 5701,
- "buy_orders_reaching_jita": 5633,
+ "ask_ratio_median": 1.0295,
+ "buy_orders": 5668,
+ "buy_orders_reaching_jita": 5602,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6069,
- "sell_orders": 368,
- "share_ask_below_jita": 0.3057,
+ "orders": 6037,
+ "sell_orders": 369,
+ "share_ask_below_jita": 0.3302,
  "structure_id": 1042508032148,
- "t": 1796284857.5365658,
+ "t": 1796292058.569913,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -17,8 +17,8 @@
    "type_id": 84403
   },
   {
-   "best_ask": 173.4,
-   "gap": 0.9385,
+   "best_ask": 173.1,
+   "gap": 0.9384,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
@@ -31,8 +31,8 @@
    "type_id": 53053
   },
   {
-   "best_ask": 169900.0,
-   "gap": 0.8234,
+   "best_ask": 169800.0,
+   "gap": 0.8233,
    "name": "",
    "s_ask": 30000.0,
    "type_id": 3301
@@ -94,6 +94,13 @@
    "type_id": 54440
   },
   {
+   "best_ask": 9000000.0,
+   "gap": 0.469,
+   "name": "",
+   "s_ask": 4779000.0,
+   "type_id": 14296
+  },
+  {
    "best_ask": 46730.0,
    "gap": 0.4652,
    "name": "",
@@ -106,32 +113,32 @@
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 13235
-  },
-  {
-   "best_ask": 699900000.0,
-   "gap": 0.4285,
-   "name": "",
-   "s_ask": 400000000.0,
-   "type_id": 45665
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 195.4,
-   "gap": 0.0005,
-   "name": "Isogen",
-   "s_bid_reach": 195.5,
-   "type_id": 37
+   "best_bid": 17500.0,
+   "gap": 0.0006,
+   "name": "",
+   "s_bid_reach": 17510.0,
+   "type_id": 15992
   },
   {
-   "best_bid": 516300.0,
+   "best_bid": 37810.0,
+   "gap": 0.0003,
+   "name": "",
+   "s_bid_reach": 37820.0,
+   "type_id": 15672
+  },
+  {
+   "best_bid": 9036.0,
    "gap": 0.0002,
    "name": "",
-   "s_bid_reach": 516400.0,
-   "type_id": 902
+   "s_bid_reach": 9038.0,
+   "type_id": 15619
   }
  ],
- "types": 3747,
- "types_also_in_jita": 3747,
- "types_bid_over_jita_reaching": 2
+ "types": 3738,
+ "types_also_in_jita": 3738,
+ "types_bid_over_jita_reaching": 3
 }

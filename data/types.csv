@@ -638,7 +638,7 @@ type_id,name,volume,group_id
 13954,Domination X-Large Shield Booster,50,40
 13956,True Sansha Large Armor Repairer,50,62
 13957,Dark Blood Large Armor Repairer,50,62
-13959,,10,62
+13959,True Sansha Medium Armor Repairer,10,62
 13960,Dark Blood Medium Armor Repairer,10,62
 13963,True Sansha Small Armor Repairer,,
 13965,Dread Guristas EM Shield Hardener,5,77
@@ -888,6 +888,7 @@ type_id,name,volume,group_id
 16653,Thulium,0.05,427
 16654,,0.2,428
 16655,,0.2,428
+16660,,0.2,428
 16661,,0.2,428
 16667,Neo Mercurite,0.2,428
 16668,Dysporite,0.2,428
@@ -1040,7 +1041,7 @@ type_id,name,volume,group_id
 18885,Corpus C-Type EM Armor Hardener,5,328
 18887,,5,328
 18891,Centus C-Type Explosive Armor Hardener,5,328
-18897,Corpus C-Type Thermal Armor Hardener,5,
+18897,Corpus C-Type Thermal Armor Hardener,5,328
 18899,Centus C-Type Thermal Armor Hardener,5,328
 18901,Corpus B-Type EM Armor Hardener,,
 18905,Corpus B-Type Explosive Armor Hardener,5,328
@@ -2039,6 +2040,7 @@ type_id,name,volume,group_id
 33850,Federation Navy Drone Navigation Computer,25,644
 33852,Sentient Drone Navigation Computer,25,644
 33890,Small Transverse Bulkhead I,5,773
+33892,,5,773
 33894,Medium Transverse Bulkhead I,10,
 33896,Medium Transverse Bulkhead II,10,773
 33898,Large Transverse Bulkhead I,20,773

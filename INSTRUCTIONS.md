@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Thu 03 Dec 00:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Thu 03 Dec 02:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 40 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -36,11 +36,11 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 3 | ☐ Compact Conductors | 1,230 | **52,410** | 77,540 | 52,400 |
-| 4 | ☐ Corelum A-Type Medium Remote Armor Repairer | 1 | **231,900,000** | 256,300,000 | 231,800,000 |
-| 5 | ☐ Domination 10MN Afterburner | 4 | **30,080,000** | 37,970,000 | 30,070,000 |
-| 6 | ☐ Imperial Mobility Booster III | 2 | **42,380,000** | 64,930,000 | 42,370,000 |
-| 7 | ☐ Modified Fluid Router | 57,772 | **3,140** | 3,578 | 3,139 |
+| 3 | ☐ Breacher Pod Launcher Operation | 4 | **41,130,000** | 47,780,000 | 41,120,000 |
+| 4 | ☐ Compact Conductors | 1,223 | **52,410** | 77,560 | 52,400 |
+| 5 | ☐ Corelum A-Type Medium Remote Armor Repairer | 1 | **232,000,000** | 256,300,000 | 231,900,000 |
+| 6 | ☐ Domination 10MN Afterburner | 4 | **30,080,000** | 37,970,000 | 30,070,000 |
+| 7 | ☐ Low-grade Amulet Epsilon | 1 | **110,500,000** | 141,900,000 | 110,400,000 |
 
 ### Block 2 · should do · about 5 min
 _Short on time? Skip to the jump (step 22): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -59,7 +59,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Cartesian Temporal Coordinator | 156 | **188,900** | 165,400 | 189,000 |
+| 11 | ☐ Cartesian Temporal Coordinator | 156 | **188,400** | 165,400 | 188,500 |
 | 12 | ☐ Low-grade Nomad Gamma | 1 | **96,170,000** | 96,170,000 | 90,450,000 |
 | 13 | ☐ Scorch Bomb | 4 | **1,697,000** | 1,214,000 | 1,698,000 |
 
@@ -87,7 +87,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 18 | ☐ State Defense Booster III | 23,440,000 | **19,990,000** | 0.01 | 20,000,000 |
+| 18 | ☐ State Defense Booster III | 23,440,000 | **19,980,000** | 0.01 | 19,990,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -132,10 +132,10 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 31 | ☐ Caesium | 5,971 | **6,597** | 5,951 | 6,598 |
-| 32 | ☐ Caldari Drone Specialization | 2,110,000 | **1,899,000** | 1,099,000 | 8,500,000 |
+| 31 | ☐ Caesium | 5,971 | **6,604** | 5,951 | 6,605 |
+| 32 | ☐ Caldari Drone Specialization | 2,110,000 | **1,899,000** | 1,099,000 | 8,999,000 |
 | 33 | ☐ Gravid Vorton Tuning System Mutaplasmid | 67,670,000 | **60,900,000** | 54,540,000 | - |
-| 34 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,309 | **2,299** | 1,098 | 2,300 |
+| 34 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,309 | **2,305** | 1,098 | 2,306 |
 | 35 | ☐ Zero-Point Mass Entangler | 8,875,000 | **8,566,000** | 8,566,000 | 9,753,000 |
 
 #### List new stock
@@ -143,7 +143,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 36 | ☐ Hyperspherical Housing | 54 | **157,700** | 52,020 | 157,800 |
+| 36 | ☐ Hyperspherical Housing | 54 | **128,700** | 52,020 | 128,800 |
 
 ### Block 3 · if there's time · about 2 min
 
@@ -152,10 +152,10 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 37 | ☐ Limited Expanded 'Archiver' Cargo | 49,360,000 | **48,900,000** | 25,080,000 | 48,910,000 |
+| 37 | ☐ Limited Expanded 'Archiver' Cargo | 49,360,000 | **48,890,000** | 25,080,000 | 48,900,000 |
 | 38 | ☐ Mobile Large Warp Disruptor I | 21,960,000 | **21,950,000** | 17,920,000 | 21,960,000 |
 | 39 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,516,000** | 3,685,000 | 5,517,000 |
 | 40 | ☐ Shrapnel Bomb | 1,349,000 | **1,265,000** | 1,265,000 | 1,100,000 |
 
 ---
-Wallet 1.22B · escrow 570.16M · stock 3.37B · in transit 0.00 · net worth 5.16B (liquidation 2.81B)
+Wallet 1.22B · escrow 570.16M · stock 3.36B · in transit 0.00 · net worth 5.16B (liquidation 2.81B)

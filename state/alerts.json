@@ -63,7 +63,7 @@
   "key": "idle_buy:22",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Buy order for Compressed Dark Glitter in jita hasn't filled at all in 24 days (2.25M tied up)."
+  "text": "Buy order for Compressed Dark Glitter in jita hasn't filled at all in 25 days (2.25M tied up)."
  },
  {
   "key": "idle_buy:59",
@@ -153,7 +153,7 @@
   "key": "stale_sell:48",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Caesium in amarr still has 10,650 left after 16 days (repriced 4 d ago: step-down working)."
+  "text": "Sell order for Caesium in amarr still has 10,057 left after 16 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_sell:49",
