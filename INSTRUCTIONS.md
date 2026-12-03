@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Wed 02 Dec 21:38 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Wed 02 Dec 22:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 40 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -22,7 +22,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 1 | ☐ Compressed Glistening Zeolites | 2,886 | **2,961** | 2,537 | 2,962 |
+| 1 | ☐ State Security Token | 28,630,000 | **17,330,000** | 12,700,000 | 17,340,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -36,8 +36,8 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 3 | ☐ Compact Conductors | 1,245 | **52,350** | 77,530 | 52,340 |
-| 4 | ☐ Dark Blood Medium Energy Neutralizer | 2 | **99,780,000** | 124,600,000 | 99,770,000 |
+| 3 | ☐ Compact Conductors | 1,242 | **52,410** | 77,530 | 52,400 |
+| 4 | ☐ Dark Blood Medium Energy Neutralizer | 2 | **99,810,000** | 124,600,000 | 99,800,000 |
 | 5 | ☐ Domination 10MN Afterburner | 4 | **30,070,000** | 37,970,000 | 30,060,000 |
 | 6 | ☐ Imperial Mobility Booster III | 2 | **42,340,000** | 64,860,000 | 42,330,000 |
 | 7 | ☐ Imperial Navy Sergeant Insignia I | 285 | **281,400** | 386,300 | 281,300 |
@@ -50,8 +50,8 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 8 | ☐ Scorch Bomb | 1,580,000 | **1,697,000** | 1,214,000 | 1,698,000 |
-| 9 | ☐ State Security Token | 28,630,000 | **17,340,000** | 12,700,000 | 17,350,000 |
+| 8 | ☐ Compressed Glistening Zeolites | 2,886 | **2,597** | 2,537 | 2,961 |
+| 9 | ☐ Scorch Bomb | 1,580,000 | **1,697,000** | 1,214,000 | 1,698,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -95,7 +95,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 19 | ☐ Bomb Launcher II | 3 | **2,893,000** | 2,341,000 | 2,894,000 |
-| 20 | ☐ State Security Token | 1 | **17,340,000** | 17,190,000 | 17,350,000 |
+| 20 | ☐ State Security Token | 1 | **17,330,000** | 17,190,000 | 17,340,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -152,7 +152,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 37 | ☐ Limited Expanded 'Archiver' Cargo | 49,360,000 | **48,960,000** | 25,080,000 | 48,970,000 |
+| 37 | ☐ Limited Expanded 'Archiver' Cargo | 49,360,000 | **48,900,000** | 25,080,000 | 48,910,000 |
 | 38 | ☐ Mobile Large Warp Disruptor I | 21,960,000 | **21,950,000** | 17,920,000 | 21,960,000 |
 | 39 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,516,000** | 3,685,000 | 5,517,000 |
 | 40 | ☐ Shrapnel Bomb | 1,349,000 | **1,265,000** | 1,265,000 | 1,100,000 |

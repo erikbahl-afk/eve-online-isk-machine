@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.034,
- "buy_orders": 5691,
- "buy_orders_reaching_jita": 5624,
+ "buy_orders": 5688,
+ "buy_orders_reaching_jita": 5621,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6062,
- "sell_orders": 371,
- "share_ask_below_jita": 0.327,
+ "orders": 6057,
+ "sell_orders": 369,
+ "share_ask_below_jita": 0.3333,
  "structure_id": 1042508032148,
- "t": 1796276334.883525,
+ "t": 1796277657.1102388,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -15,6 +15,13 @@
    "name": "",
    "s_ask": 998.6,
    "type_id": 84403
+  },
+  {
+   "best_ask": 173.5,
+   "gap": 0.9386,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
   },
   {
    "best_ask": 8996000.0,
@@ -106,17 +113,39 @@
    "name": "",
    "s_ask": 400000000.0,
    "type_id": 45665
-  },
-  {
-   "best_ask": 34800000.0,
-   "gap": 0.4253,
-   "name": "",
-   "s_ask": 20000000.0,
-   "type_id": 47638
   }
  ],
- "top_bid_over_jita": [],
- "types": 3749,
- "types_also_in_jita": 3749,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 1161000000.0,
+   "gap": 0.0017,
+   "name": "",
+   "s_bid_reach": 1163000000.0,
+   "type_id": 53895
+  },
+  {
+   "best_bid": 1021000000.0,
+   "gap": 0.001,
+   "name": "",
+   "s_bid_reach": 1022000000.0,
+   "type_id": 27535
+  },
+  {
+   "best_bid": 186800000.0,
+   "gap": 0.0005,
+   "name": "Core B-Type Thermal Armor Hardener",
+   "s_bid_reach": 186900000.0,
+   "type_id": 18963
+  },
+  {
+   "best_bid": 726700.0,
+   "gap": 0.0003,
+   "name": "Drone Damage Amplifier II",
+   "s_bid_reach": 726900.0,
+   "type_id": 4405
+  }
+ ],
+ "types": 3745,
+ "types_also_in_jita": 3745,
+ "types_bid_over_jita_reaching": 4
 }
