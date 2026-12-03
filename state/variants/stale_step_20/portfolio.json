@@ -37,7 +37,7 @@
    },
    "96517": {
     "cost": 16520000.0,
-    "qty": 2,
+    "qty": 3,
     "since": 1795932000.0,
     "tag": "station"
    },
@@ -50,7 +50,7 @@
   }
  },
  "last_jump": null,
- "last_t": 1796256036.1684535,
+ "last_t": 1796263233.083385,
  "location": "jita",
  "next_oid": 21,
  "orders": [
@@ -144,7 +144,7 @@
    "oid": 8,
    "price": 16520000.0,
    "qty": 4,
-   "remain": 2,
+   "remain": 1,
    "side": "buy",
    "tag": "station",
    "type_id": 96517,
@@ -261,7 +261,7 @@
  ],
  "per_strategy": {
   "station": {
-   "buys": 461304660.0,
+   "buys": 477824660.0,
    "fees": 25814956.8,
    "realized": -25814956.8,
    "sales": 0.0
@@ -381,8 +381,8 @@
    "sold_units": 0
   },
   "jita:96517": {
-   "bought_isk": 33040000.0,
-   "bought_units": 2,
+   "bought_isk": 49560000.0,
+   "bought_units": 3,
    "fees": 991200.0,
    "realized": -991200.0,
    "sold_net": 0.0,
@@ -431,7 +431,7 @@
  },
  "pnl": {
   "broker": 25814956.8,
-  "buys": 461304660.0,
+  "buys": 477824660.0,
   "courier": 0.0,
   "realized": -25814956.8,
   "relist": 0.0,

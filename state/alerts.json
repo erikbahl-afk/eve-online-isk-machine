@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 55% of net worth (2.85B of 5.16B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 54% of net worth (2.80B of 5.16B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:77169",
@@ -70,12 +70,6 @@
   "severity": "info",
   "since": 1795363233.5435922,
   "text": "Buy order for Compressed Fullerite-C540 in jita hasn't filled at all in 15 days (11.22M tied up)."
- },
- {
-  "key": "idle_buy:65",
-  "severity": "info",
-  "since": 1795802434.0793839,
-  "text": "Buy order for Low-grade Nomad Gamma in jita hasn't filled at all in 10 days (92.46M tied up)."
  },
  {
   "key": "idle_buy:68",

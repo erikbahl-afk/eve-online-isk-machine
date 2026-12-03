@@ -1505,6 +1505,7 @@ type_id,name,volume,group_id
 25603,,0.01,754
 25604,,0.01,
 25605,Armor Plates,0.01,754
+25606,,0.01,754
 25607,,0.01,754
 25608,Intact Shield Emitter,0.01,754
 25609,Nanite Compound,0.01,754
@@ -2121,7 +2122,7 @@ type_id,name,volume,group_id
 35825,,8000,1404
 35826,Azbel,80000,1404
 35832,Astrahus,8000,1657
-35833,Fortizar,,
+35833,Fortizar,80000,1657
 35835,Athanor,8000,1406
 35878,Standup Manufacturing Plant I,4000,1415
 35886,Standup Invention Lab I,,
