@@ -38,6 +38,7 @@ type_id,name,volume,group_id
 628,,10000,26
 629,Rupture,10000,26
 630,Bellicose,10000,26
+631,Scythe,10000,26
 632,,10000,26
 633,,10000,26
 638,Raven,50000,27
@@ -1252,7 +1253,7 @@ type_id,name,volume,group_id
 20498,High-grade Halo Alpha,,
 20499,,1,
 20500,,1,300
-20501,High-grade Amulet Beta,,
+20501,High-grade Amulet Beta,1,300
 20503,High-grade Amulet Delta,1,300
 20504,High-grade Halo Epsilon,,
 20505,High-grade Amulet Epsilon,1,300
@@ -1509,6 +1510,7 @@ type_id,name,volume,group_id
 25609,Nanite Compound,0.01,754
 25610,,0.01,754
 25611,Current Pump,0.01,754
+25612,,0.01,754
 25613,,0.01,754
 25616,,0.01,754
 25617,Power Circuit,0.01,754
@@ -1766,7 +1768,7 @@ type_id,name,volume,group_id
 29988,Proteus,5000,963
 29990,Loki,5000,963
 29992,Optimized Nano-Engines,,
-30018,,0.01,966
+30018,Fused Nanomechanical Engines,0.01,966
 30019,Powdered C-540 Graphite,0.01,966
 30021,Modified Fluid Router,0.01,966
 30022,,0.01,966
@@ -1962,6 +1964,7 @@ type_id,name,volume,group_id
 32414,Domination Target Painter,5,379
 32772,,10,1156
 32780,X-Large Ancillary Shield Booster,50,1156
+32876,,5000,420
 32881,Venture Blueprint,0.01,105
 32947,Unit P-343554's Modified Drone Navigation Computer,,
 33003,Enormous Freight Container,,
@@ -2593,6 +2596,7 @@ type_id,name,volume,group_id
 53894,High-grade Savior Epsilon,,
 53983,Signal-25 'Needlejack' Filament,0.1,4041
 53984,Signal-5 'Needlejack' Filament,0.1,4041
+53986,,0.1,4041
 54162,Bouquet of Flowers,1,1194
 54394,,1,300
 54398,Mid-grade Hydra Alpha,,
@@ -2916,6 +2920,7 @@ type_id,name,volume,group_id
 85230,Mercenary Den,50,4810
 85316,,0.1,4821
 85390,Armor Mutaplasmid Residue,0.01,1996
+85391,Astronautic Mutaplasmid Residue,0.01,1996
 85392,Damage Control Mutaplasmid Residue,0.01,1996
 85393,,0.01,1996
 85394,Warp Disruption Mutaplasmid Residue,0.01,1996

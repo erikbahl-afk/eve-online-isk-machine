@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0322,
- "buy_orders": 5748,
- "buy_orders_reaching_jita": 5681,
+ "ask_ratio_median": 1.04,
+ "buy_orders": 5708,
+ "buy_orders_reaching_jita": 5641,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6117,
- "sell_orders": 369,
- "share_ask_below_jita": 0.3218,
+ "orders": 6076,
+ "sell_orders": 368,
+ "share_ask_below_jita": 0.2997,
  "structure_id": 1042508032148,
- "t": 1796248861.6021037,
+ "t": 1796256057.7695653,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -15,13 +15,6 @@
    "name": "",
    "s_ask": 998.6,
    "type_id": 84403
-  },
-  {
-   "best_ask": 173.6,
-   "gap": 0.9386,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
   },
   {
    "best_ask": 8996000.0,
@@ -45,20 +38,6 @@
    "type_id": 47809
   },
   {
-   "best_ask": 74.0,
-   "gap": 0.5942,
-   "name": "",
-   "s_ask": 30.03,
-   "type_id": 23164
-  },
-  {
-   "best_ask": 54.0,
-   "gap": 0.578,
-   "name": "",
-   "s_ask": 22.79,
-   "type_id": 21593
-  },
-  {
    "best_ask": 76500000.0,
    "gap": 0.5425,
    "name": "",
@@ -80,8 +59,8 @@
    "type_id": 48220
   },
   {
-   "best_ask": 1363000.0,
-   "gap": 0.4864,
+   "best_ask": 1365000.0,
+   "gap": 0.4872,
    "name": "",
    "s_ask": 700000.0,
    "type_id": 46940
@@ -94,8 +73,8 @@
    "type_id": 47304
   },
   {
-   "best_ask": 54570000.0,
-   "gap": 0.4777,
+   "best_ask": 54580000.0,
+   "gap": 0.4778,
    "name": "",
    "s_ask": 28500000.0,
    "type_id": 54440
@@ -113,25 +92,88 @@
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 13235
+  },
+  {
+   "best_ask": 699900000.0,
+   "gap": 0.4285,
+   "name": "",
+   "s_ask": 400000000.0,
+   "type_id": 45665
+  },
+  {
+   "best_ask": 17800000.0,
+   "gap": 0.4169,
+   "name": "",
+   "s_ask": 10380000.0,
+   "type_id": 44939
+  },
+  {
+   "best_ask": 128500000.0,
+   "gap": 0.4163,
+   "name": "",
+   "s_ask": 75000000.0,
+   "type_id": 48232
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 32150000.0,
-   "gap": 0.0003,
-   "name": "Tengu Propulsion - Fuel Catalyst",
-   "s_bid_reach": 32160000.0,
-   "type_id": 45615
+   "best_bid": 1272000.0,
+   "gap": 0.0024,
+   "name": "",
+   "s_bid_reach": 1275000.0,
+   "type_id": 40358
   },
   {
-   "best_bid": 7006000.0,
+   "best_bid": 156000000.0,
+   "gap": 0.0006,
+   "name": "Mid-grade Snake Epsilon",
+   "s_bid_reach": 156100000.0,
+   "type_id": 22128
+  },
+  {
+   "best_bid": 234500000.0,
+   "gap": 0.0004,
+   "name": "",
+   "s_bid_reach": 234600000.0,
+   "type_id": 33404
+  },
+  {
+   "best_bid": 52180000.0,
+   "gap": 0.0002,
+   "name": "Large Low Friction Nozzle Joints II",
+   "s_bid_reach": 52190000.0,
+   "type_id": 26310
+  },
+  {
+   "best_bid": 69250000.0,
    "gap": 0.0001,
-   "name": "Proximity-5 'Extraction' Filament",
-   "s_bid_reach": 7007000.0,
-   "type_id": 56068
+   "name": "Capital Flex Armor Hardener II",
+   "s_bid_reach": 69260000.0,
+   "type_id": 41525
+  },
+  {
+   "best_bid": 861000000.0,
+   "gap": 0.0001,
+   "name": "",
+   "s_bid_reach": 861100000.0,
+   "type_id": 54733
+  },
+  {
+   "best_bid": 87020000.0,
+   "gap": 0.0001,
+   "name": "",
+   "s_bid_reach": 87030000.0,
+   "type_id": 19317
+  },
+  {
+   "best_bid": 92300000.0,
+   "gap": 0.0001,
+   "name": "",
+   "s_bid_reach": 92310000.0,
+   "type_id": 86262
   }
  ],
- "types": 3772,
- "types_also_in_jita": 3772,
- "types_bid_over_jita_reaching": 2
+ "types": 3763,
+ "types_also_in_jita": 3763,
+ "types_bid_over_jita_reaching": 8
 }
