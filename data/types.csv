@@ -117,7 +117,7 @@ type_id,name,volume,group_id
 2333,,5,49
 2344,,3,1040
 2345,Camera Drones,3,1040
-2346,,3,1040
+2346,Synthetic Synapses,3,1040
 2348,Gel-Matrix Biopaste,3,1040
 2349,Supercomputers,3,1040
 2352,Nuclear Reactors,3,
@@ -1289,6 +1289,7 @@ type_id,name,volume,group_id
 20855,True Sanshas Standard S,,
 20865,True Sanshas Radio M,,
 21009,Capital Propulsion Engine,2000,
+21011,,2000,873
 21013,Capital Sensor Cluster,2000,
 21017,,2000,873
 21018,Capital Armor Plates Blueprint,0.01,
@@ -1867,7 +1868,7 @@ type_id,name,volume,group_id
 31358,Small Ancillary Current Router I,5,781
 31360,Medium Ancillary Current Router I,10,781
 31364,Small Ancillary Current Router II,5,
-31366,Medium Ancillary Current Router II,,
+31366,Medium Ancillary Current Router II,10,781
 31370,Small Capacitor Control Circuit I,5,
 31372,,10,781
 31374,Capital Capacitor Control Circuit I,,
@@ -1955,6 +1956,7 @@ type_id,name,volume,group_id
 32006,Navy Cap Booster 400,12,87
 32014,Navy Cap Booster 800,24,87
 32039,Medium Drone Durability Enhancer II,10,778
+32047,,10,778
 32063,Medium Drone Speed Augmentor II,10,
 32101,Low-grade Grail Alpha,1,
 32102,,1,
@@ -2997,7 +2999,7 @@ type_id,name,volume,group_id
 89658,Hurricane Arkombine Arisen SKIN,,
 89660,,0.01,1950
 89661,,0.01,1950
-89663,Huginn Arkombine Arisen SKIN,,
+89663,Huginn Arkombine Arisen SKIN,0.01,1950
 89664,,0.01,1950
 89665,,0.01,1950
 89689,Advanced Armor Layering,,

@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0349,
- "buy_orders": 5650,
- "buy_orders_reaching_jita": 5584,
+ "ask_ratio_median": 1.0335,
+ "buy_orders": 5674,
+ "buy_orders_reaching_jita": 5608,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6016,
- "sell_orders": 366,
- "share_ask_below_jita": 0.3003,
+ "orders": 6038,
+ "sell_orders": 364,
+ "share_ask_below_jita": 0.3151,
  "structure_id": 1042508032148,
- "t": 1796306457.2840617,
+ "t": 1796313656.9759648,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -38,11 +38,11 @@
    "type_id": 47809
   },
   {
-   "best_ask": 250000.0,
-   "gap": 0.558,
+   "best_ask": 486.0,
+   "gap": 0.6163,
    "name": "",
-   "s_ask": 110500.0,
-   "type_id": 2444
+   "s_ask": 186.5,
+   "type_id": 90484
   },
   {
    "best_ask": 76500000.0,
@@ -94,51 +94,44 @@
    "type_id": 54440
   },
   {
-   "best_ask": 9000000.0,
-   "gap": 0.469,
-   "name": "",
-   "s_ask": 4779000.0,
-   "type_id": 14296
-  },
-  {
-   "best_ask": 46730.0,
-   "gap": 0.4652,
+   "best_ask": 46720.0,
+   "gap": 0.4651,
    "name": "",
    "s_ask": 24990.0,
    "type_id": 22576
   },
   {
-   "best_ask": 17980000.0,
-   "gap": 0.4438,
+   "best_ask": 17970000.0,
+   "gap": 0.4435,
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 13235
+  },
+  {
+   "best_ask": 699900000.0,
+   "gap": 0.4285,
+   "name": "",
+   "s_ask": 400000000.0,
+   "type_id": 45665
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 14440000.0,
-   "gap": 0.0007,
-   "name": "Polarized Neutron Blaster Cannon",
-   "s_bid_reach": 14450000.0,
-   "type_id": 34282
-  },
-  {
-   "best_bid": 278300000.0,
+   "best_bid": 25840000.0,
    "gap": 0.0004,
-   "name": "Radical Drone Damage Amplifier Mutaplasmid",
-   "s_bid_reach": 278400000.0,
-   "type_id": 60476
+   "name": "Shadow Serpentis Thermal Armor Hardener",
+   "s_bid_reach": 25850000.0,
+   "type_id": 14065
   },
   {
-   "best_bid": 9437.0,
+   "best_bid": 8038000.0,
    "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 9438.0,
-   "type_id": 41033
+   "name": "Raging Gamma Filament",
+   "s_bid_reach": 8039000.0,
+   "type_id": 47902
   }
  ],
- "types": 3731,
- "types_also_in_jita": 3731,
- "types_bid_over_jita_reaching": 3
+ "types": 3740,
+ "types_also_in_jita": 3740,
+ "types_bid_over_jita_reaching": 2
 }
