@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0335,
- "buy_orders": 5674,
- "buy_orders_reaching_jita": 5608,
+ "ask_ratio_median": 1.0316,
+ "buy_orders": 5691,
+ "buy_orders_reaching_jita": 5625,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6038,
- "sell_orders": 364,
- "share_ask_below_jita": 0.3151,
+ "orders": 6054,
+ "sell_orders": 363,
+ "share_ask_below_jita": 0.3065,
  "structure_id": 1042508032148,
- "t": 1796313656.9759648,
+ "t": 1796315751.8208404,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -22,13 +22,6 @@
    "name": "",
    "s_ask": 1390000.0,
    "type_id": 53053
-  },
-  {
-   "best_ask": 169800.0,
-   "gap": 0.8233,
-   "name": "",
-   "s_ask": 30000.0,
-   "type_id": 3301
   },
   {
    "best_ask": 99940.0,
@@ -113,25 +106,32 @@
    "name": "",
    "s_ask": 400000000.0,
    "type_id": 45665
+  },
+  {
+   "best_ask": 34800000.0,
+   "gap": 0.4253,
+   "name": "",
+   "s_ask": 20000000.0,
+   "type_id": 47638
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 25840000.0,
-   "gap": 0.0004,
-   "name": "Shadow Serpentis Thermal Armor Hardener",
-   "s_bid_reach": 25850000.0,
-   "type_id": 14065
+   "best_bid": 30500000.0,
+   "gap": 0.0003,
+   "name": "Vorton Tuning System II",
+   "s_bid_reach": 30510000.0,
+   "type_id": 54975
   },
   {
-   "best_bid": 8038000.0,
+   "best_bid": 75060.0,
    "gap": 0.0001,
-   "name": "Raging Gamma Filament",
-   "s_bid_reach": 8039000.0,
-   "type_id": 47902
+   "name": "",
+   "s_bid_reach": 75070.0,
+   "type_id": 7367
   }
  ],
- "types": 3740,
- "types_also_in_jita": 3740,
+ "types": 3749,
+ "types_also_in_jita": 3749,
  "types_bid_over_jita_reaching": 2
 }

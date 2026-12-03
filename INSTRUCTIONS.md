@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Thu 03 Dec 08:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Thu 03 Dec 08:35 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 40 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -22,7 +22,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 1 | ☐ Scorch Bomb | 1,580,000 | **1,697,000** | 1,214,000 | 1,698,000 |
+| 1 | ☐ Scorch Bomb | 1,580,000 | **1,696,000** | 1,214,000 | 1,697,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -50,10 +50,10 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 5 | ☐ Centus C-Type Thermal Armor Hardener | 2 | **77,120,000** | 99,810,000 | 77,110,000 |
-| 6 | ☐ Federation Hardpoint Booster III | 4 | **40,070,000** | 48,530,000 | 40,060,000 |
-| 7 | ☐ Imperial Defense Booster II | 13 | **8,030,000** | 10,550,000 | 8,029,000 |
-| 8 | ☐ Low-grade Amulet Epsilon | 1 | **110,500,000** | 141,800,000 | 110,400,000 |
+| 5 | ☐ Capital Turret Hardpoint | 23 | **7,667,000** | 8,859,000 | 7,666,000 |
+| 6 | ☐ Centus C-Type Large Armor Repairer | 1 | **172,100,000** | 214,600,000 | 172,000,000 |
+| 7 | ☐ Federation Hardpoint Booster III | 4 | **40,070,000** | 48,530,000 | 40,060,000 |
+| 8 | ☐ Imperial Defense Booster II | 13 | **8,030,000** | 10,550,000 | 8,029,000 |
 
 ### Block 2 · should do · about 4 min
 _Short on time? Skip to the jump (step 22): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -64,7 +64,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 9 | ☐ Compressed Glistening Zeolites | 2,886 | **2,597** | 2,537 | 2,958 |
-| 10 | ☐ State Security Token | 28,630,000 | **14,500,000** | 12,700,000 | 14,510,000 |
+| 10 | ☐ State Security Token | 28,630,000 | **14,490,000** | 12,700,000 | 14,500,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -73,8 +73,8 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 |---|---|---|---|---|---|
 | 11 | ☐ Cartesian Temporal Coordinator | 156 | **187,100** | 165,400 | 187,200 |
 | 12 | ☐ Compressed Hezorime III-Grade | 12,450 | **988.70** | 781.20 | 988.80 |
-| 13 | ☐ Low-grade Nomad Gamma | 1 | **96,170,000** | 96,170,000 | 89,000,000 |
-| 14 | ☐ Scorch Bomb | 4 | **1,697,000** | 1,214,000 | 1,698,000 |
+| 13 | ☐ Low-grade Nomad Gamma | 1 | **96,170,000** | 96,170,000 | 90,440,000 |
+| 14 | ☐ Scorch Bomb | 4 | **1,696,000** | 1,214,000 | 1,697,000 |
 
 #### Cancel buy orders
 _My Orders → Buying. Right-click → Cancel Order._
@@ -92,7 +92,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 17 | ☐ State Defense Booster III | 23,440,000 | **19,890,000** | 0.01 | 19,900,000 |
+| 17 | ☐ State Defense Booster III | 23,440,000 | **19,790,000** | 0.01 | 19,800,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -100,7 +100,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 18 | ☐ Bomb Launcher II | 3 | **2,699,000** | 2,341,000 | 2,700,000 |
-| 19 | ☐ State Security Token | 1 | **17,190,000** | 17,190,000 | 14,510,000 |
+| 19 | ☐ State Security Token | 1 | **17,190,000** | 17,190,000 | 14,500,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -108,7 +108,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 20 | ☐ Bomb Launcher II | 2,250,000 | **2,195,000** | 2,386,000 | 2,194,000 |
-| 21 | ☐ Compressed Hezorime III-Grade | 778.10 | **550.20** | 874.10 | 550.10 |
+| 21 | ☐ Compressed Hezorime III-Grade | 778.10 | **550.30** | 874.10 | 550.20 |
 
 ## 22. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
@@ -160,7 +160,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 37 | ☐ Limited Expanded 'Archiver' Cargo | 49,360,000 | **48,810,000** | 25,080,000 | 48,820,000 |
 | 38 | ☐ Mobile Large Warp Disruptor I | 21,960,000 | **21,950,000** | 17,920,000 | 21,960,000 |
-| 39 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,516,000** | 3,685,000 | 5,517,000 |
+| 39 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,515,000** | 3,685,000 | 5,516,000 |
 | 40 | ☐ Shrapnel Bomb | 1,349,000 | **1,265,000** | 1,265,000 | 1,100,000 |
 
 ---

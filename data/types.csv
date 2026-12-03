@@ -1093,7 +1093,7 @@ type_id,name,volume,group_id
 19037,Core A-Type Large Armor Repairer,50,
 19038,Core X-Type Large Armor Repairer,50,62
 19039,Corpus C-Type Large Armor Repairer,50,
-19040,,50,62
+19040,Centus C-Type Large Armor Repairer,50,62
 19042,,50,62
 19045,Corpus X-Type Large Armor Repairer,50,62
 19046,Centus X-Type Large Armor Repairer,50,62
@@ -1289,7 +1289,7 @@ type_id,name,volume,group_id
 20855,True Sanshas Standard S,,
 20865,True Sanshas Radio M,,
 21009,Capital Propulsion Engine,2000,
-21011,,2000,873
+21011,Capital Turret Hardpoint,2000,873
 21013,Capital Sensor Cluster,2000,
 21017,,2000,873
 21018,Capital Armor Plates Blueprint,0.01,
