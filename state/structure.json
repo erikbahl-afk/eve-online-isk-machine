@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0332,
- "buy_orders": 5670,
- "buy_orders_reaching_jita": 5604,
+ "ask_ratio_median": 1.0341,
+ "buy_orders": 5637,
+ "buy_orders_reaching_jita": 5570,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6036,
+ "orders": 6003,
  "sell_orders": 366,
- "share_ask_below_jita": 0.3301,
+ "share_ask_below_jita": 0.3183,
  "structure_id": 1042508032148,
- "t": 1796328048.4653635,
+ "t": 1796335250.2919466,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -24,25 +24,11 @@
    "type_id": 53053
   },
   {
-   "best_ask": 99940.0,
+   "best_ask": 99930.0,
    "gap": 0.681,
    "name": "",
    "s_ask": 31880.0,
    "type_id": 47809
-  },
-  {
-   "best_ask": 979.0,
-   "gap": 0.6322,
-   "name": "",
-   "s_ask": 360.1,
-   "type_id": 3446
-  },
-  {
-   "best_ask": 486.0,
-   "gap": 0.6163,
-   "name": "",
-   "s_ask": 186.5,
-   "type_id": 90484
   },
   {
    "best_ask": 76500000.0,
@@ -59,13 +45,6 @@
    "type_id": 46997
   },
   {
-   "best_ask": 440000.0,
-   "gap": 0.5005,
-   "name": "",
-   "s_ask": 219800.0,
-   "type_id": 18795
-  },
-  {
    "best_ask": 500.0,
    "gap": 0.5,
    "name": "",
@@ -78,6 +57,13 @@
    "name": "",
    "s_ask": 35000000.0,
    "type_id": 48220
+  },
+  {
+   "best_ask": 429900.0,
+   "gap": 0.4887,
+   "name": "",
+   "s_ask": 219800.0,
+   "type_id": 18795
   },
   {
    "best_ask": 1365000.0,
@@ -108,44 +94,37 @@
    "type_id": 22576
   },
   {
-   "best_ask": 17970000.0,
-   "gap": 0.4435,
+   "best_ask": 17950000.0,
+   "gap": 0.4429,
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 13235
+  },
+  {
+   "best_ask": 699900000.0,
+   "gap": 0.4285,
+   "name": "",
+   "s_ask": 400000000.0,
+   "type_id": 45665
+  },
+  {
+   "best_ask": 34800000.0,
+   "gap": 0.4253,
+   "name": "",
+   "s_ask": 20000000.0,
+   "type_id": 47638
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 24230000.0,
-   "gap": 0.0004,
-   "name": "Sisters Expanded Probe Launcher",
-   "s_bid_reach": 24240000.0,
-   "type_id": 28756
-  },
-  {
-   "best_bid": 71350000.0,
+   "best_bid": 6800000.0,
    "gap": 0.0001,
-   "name": "Pithum A-Type Medium Remote Shield Booster",
-   "s_bid_reach": 71360000.0,
-   "type_id": 19151
-  },
-  {
-   "best_bid": 7604000.0,
-   "gap": 0.0001,
-   "name": "Agency 'Pyrolancea' DB5 Dose II",
-   "s_bid_reach": 7605000.0,
-   "type_id": 45999
-  },
-  {
-   "best_bid": 85460000.0,
-   "gap": 0.0001,
-   "name": "Zor's Custom Navigation Hyper-Link",
-   "s_bid_reach": 85470000.0,
-   "type_id": 24663
+   "name": "Raging Electrical Filament",
+   "s_bid_reach": 6801000.0,
+   "type_id": 47906
   }
  ],
- "types": 3747,
- "types_also_in_jita": 3747,
- "types_bid_over_jita_reaching": 4
+ "types": 3729,
+ "types_also_in_jita": 3729,
+ "types_bid_over_jita_reaching": 1
 }

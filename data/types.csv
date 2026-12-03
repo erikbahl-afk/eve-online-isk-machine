@@ -124,7 +124,7 @@ type_id,name,volume,group_id
 2358,Biotech Research Reports,3,1040
 2360,,3,1040
 2361,Hermetic Membranes,3,1040
-2366,,3,1040
+2366,Hazmat Detection Systems,3,1040
 2389,Plasmoids,0.19,1042
 2390,Electrolytes,0.19,1042
 2392,Oxidizing Compound,0.19,1042
@@ -1519,7 +1519,7 @@ type_id,name,volume,group_id
 25609,Nanite Compound,0.01,754
 25610,,0.01,754
 25611,Current Pump,0.01,754
-25612,,0.01,754
+25612,Trigger Unit,0.01,754
 25613,,0.01,754
 25616,,0.01,754
 25617,Power Circuit,0.01,754
