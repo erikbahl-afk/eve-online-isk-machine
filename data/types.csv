@@ -350,7 +350,7 @@ type_id,name,volume,group_id
 9842,,0.75,1034
 9846,Planetary Vehicles,3,1040
 9848,,3,1040
-9899,,1,745
+9899,Ocular Filter - Basic,1,745
 9941,Memory Augmentation - Basic,1,745
 9942,,1,745
 9943,Cybernetic Subprocessor - Basic,1,745
@@ -844,6 +844,7 @@ type_id,name,volume,group_id
 16067,Caldari Navy Torpedo Launcher,20,508
 16068,Caldari Navy Light Missile Launcher,5,509
 16213,Caldari Control Tower,8000,365
+16227,,15000,419
 16229,Brutix,15000,419
 16231,,15000,419
 16233,Prophecy,15000,419
@@ -2102,7 +2103,7 @@ type_id,name,volume,group_id
 34412,,20,997
 34481,Domination Inertial Stabilizers,5,762
 34483,Shadow Serpentis Inertial Stabilizers,5,762
-34485,,5,78
+34485,ORE Reinforced Bulkheads,5,78
 34489,,5,765
 34496,Council Diplomatic Shuttle,500,31
 34562,Svipul,5000,1305
@@ -2119,7 +2120,7 @@ type_id,name,volume,group_id
 35789,Astro-Inertial Compact Missile Guidance Computer,5,1396
 35790,Missile Guidance Computer II,5,1396
 35795,Missile Precision Script,1,1400
-35825,,8000,1404
+35825,Raitaru,8000,1404
 35826,Azbel,80000,1404
 35832,Astrahus,8000,1657
 35833,Fortizar,80000,1657
