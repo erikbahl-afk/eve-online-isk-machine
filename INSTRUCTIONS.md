@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Thu 03 Dec 10:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Thu 03 Dec 12:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 40 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -36,7 +36,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 3 | ☐ 50MN Microwarpdrive II | 3,793,000 | **4,114,000** | 4,114,000 | 4,114,000 |
+| 3 | ☐ 50MN Microwarpdrive II | 3,793,000 | **4,111,000** | 4,111,000 | 4,114,000 |
 
 #### Cancel buy orders
 _My Orders → Buying. Right-click → Cancel Order._
@@ -50,10 +50,10 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 5 | ☐ Capital Turret Hardpoint | 23 | **7,667,000** | 8,859,000 | 7,666,000 |
-| 6 | ☐ Centus C-Type Thermal Armor Hardener | 2 | **77,230,000** | 100,500,000 | 77,220,000 |
-| 7 | ☐ Hydrogen Batteries | 123,501 | **496.20** | 768.40 | 496.10 |
-| 8 | ☐ Naga | 5 | **54,480,000** | 60,070,000 | 54,470,000 |
+| 5 | ☐ Algos Navy Issue | 17 | **15,070,000** | 16,620,000 | 15,060,000 |
+| 6 | ☐ Capital Turret Hardpoint | 22 | **7,668,000** | 8,859,000 | 7,667,000 |
+| 7 | ☐ Hydrogen Batteries | 120,827 | **496.40** | 768.40 | 496.30 |
+| 8 | ☐ Tabanida EV-900-I | 58 | **1,814,000** | 2,378,000 | 1,813,000 |
 
 ### Block 2 · should do · about 4 min
 _Short on time? Skip to the jump (step 22): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -64,16 +64,16 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 9 | ☐ Compressed Glistening Zeolites | 2,886 | **2,597** | 2,537 | 2,955 |
-| 10 | ☐ State Security Token | 28,630,000 | **14,370,000** | 12,700,000 | 14,380,000 |
+| 10 | ☐ State Security Token | 28,630,000 | **14,360,000** | 12,700,000 | 14,370,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Cartesian Temporal Coordinator | 156 | **186,700** | 165,400 | 186,800 |
+| 11 | ☐ Cartesian Temporal Coordinator | 156 | **185,700** | 165,400 | 185,800 |
 | 12 | ☐ Compressed Hezorime III-Grade | 12,450 | **988.70** | 781.20 | 988.80 |
-| 13 | ☐ Low-grade Nomad Gamma | 1 | **96,170,000** | 96,170,000 | 90,440,000 |
+| 13 | ☐ Low-grade Nomad Gamma | 1 | **96,170,000** | 96,170,000 | 90,420,000 |
 | 14 | ☐ Scorch Bomb | 4 | **1,693,000** | 1,214,000 | 1,694,000 |
 
 #### Cancel buy orders
@@ -92,22 +92,22 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 17 | ☐ State Defense Booster III | 23,440,000 | **19,890,000** | 0.01 | 19,900,000 |
+| 17 | ☐ State Defense Booster III | 23,440,000 | **19,780,000** | 0.01 | 19,790,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 18 | ☐ Bomb Launcher II | 3 | **2,699,000** | 2,341,000 | 2,700,000 |
-| 19 | ☐ State Security Token | 1 | **17,190,000** | 17,190,000 | 14,380,000 |
+| 18 | ☐ Bomb Launcher II | 3 | **2,698,000** | 2,341,000 | 2,699,000 |
+| 19 | ☐ State Security Token | 1 | **17,190,000** | 17,190,000 | 14,370,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 20 | ☐ Bomb Launcher II | 2,250,000 | **2,195,000** | 2,386,000 | 2,194,000 |
+| 20 | ☐ Bomb Launcher II | 2,250,000 | **2,195,000** | 2,385,000 | 2,194,000 |
 | 21 | ☐ Compressed Hezorime III-Grade | 778.10 | **550.60** | 874.10 | 550.50 |
 
 ## 22. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
@@ -139,7 +139,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 31 | ☐ Caesium | 5,971 | **6,604** | 5,951 | 6,605 |
-| 32 | ☐ Caldari Drone Specialization | 2,110,000 | **1,899,000** | 1,099,000 | 8,999,000 |
+| 32 | ☐ Caldari Drone Specialization | 2,110,000 | **1,899,000** | 1,099,000 | 8,500,000 |
 | 33 | ☐ Gravid Vorton Tuning System Mutaplasmid | 67,670,000 | **60,900,000** | 54,540,000 | - |
 | 34 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,309 | **2,303** | 1,098 | 2,304 |
 | 35 | ☐ Zero-Point Mass Entangler | 8,875,000 | **8,566,000** | 8,566,000 | 9,753,000 |
@@ -149,7 +149,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 36 | ☐ Hyperspherical Housing | 54 | **128,700** | 52,020 | 128,800 |
+| 36 | ☐ Hyperspherical Housing | 54 | **127,900** | 52,020 | 128,000 |
 
 ### Block 3 · if there's time · about 2 min
 
@@ -160,7 +160,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 37 | ☐ Limited Expanded 'Archiver' Cargo | 49,360,000 | **48,780,000** | 25,080,000 | 48,790,000 |
 | 38 | ☐ Mobile Large Warp Disruptor I | 21,960,000 | **21,950,000** | 17,920,000 | 21,960,000 |
-| 39 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,515,000** | 3,685,000 | 5,516,000 |
+| 39 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,514,000** | 3,685,000 | 5,515,000 |
 | 40 | ☐ Shrapnel Bomb | 1,349,000 | **1,265,000** | 1,265,000 | 1,100,000 |
 
 ---

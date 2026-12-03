@@ -141,7 +141,7 @@ type_id,name,volume,group_id
 2420,Torpedo Launcher II,20,508
 2436,,25,100
 2444,,25,100
-2446,,25,100
+2446,Ogre II,25,100
 2456,Hobgoblin II,5,100
 2463,Nanites,0.75,1034
 2478,Berserker II,25,100
@@ -196,6 +196,7 @@ type_id,name,volume,group_id
 3084,,1,749
 3090,425mm Railgun II,20,74
 3092,Zainou 'Gnome' Shield Operation SP-906,1,749
+3094,Eifyr and Co. 'Rogue' Evasive Maneuvering EM-704,,
 3095,Eifyr and Co. 'Rogue' Evasive Maneuvering EM-706,1,747
 3096,Eifyr and Co. 'Rogue' Navigation NN-602,,
 3106,,10,74
@@ -457,7 +458,7 @@ type_id,name,volume,group_id
 11644,Kinetic Armor Hardener II,5,328
 11646,Explosive Armor Hardener II,5,328
 11648,,5,328
-11688,,1,
+11688,,1,334
 11689,Laser Focusing Crystals,1,334
 11690,,1,334
 11693,Graviton Pulse Generator,1,334
@@ -2346,6 +2347,7 @@ type_id,name,volume,group_id
 45009,Standup Moon Drill I,8000,1887
 45482,Capsule YC119 Capsuleer Day SKIN,,
 45534,Monitor,10000,1972
+45537,,4000,1322
 45586,Legion Defensive - Covert Reconfiguration,40,954
 45587,Legion Defensive - Augmented Plating,40,
 45588,Legion Defensive - Nanobot Injector,40,954
@@ -2366,6 +2368,7 @@ type_id,name,volume,group_id
 45607,Loki Offensive - Projectile Scoping Array,40,956
 45608,Loki Offensive - Launcher Efficiency Configuration,40,956
 45609,Loki Offensive - Support Processor,40,956
+45610,,40,957
 45611,Legion Propulsion - Intercalated Nanofibers,40,957
 45612,Legion Propulsion - Wake Limiter,40,957
 45613,Tengu Propulsion - Interdiction Nullifier,40,957
@@ -2608,6 +2611,7 @@ type_id,name,volume,group_id
 53857,,1,300
 53893,High-grade Savior Delta,,
 53894,High-grade Savior Epsilon,,
+53898,Mid-grade Savior Gamma,,
 53983,Signal-25 'Needlejack' Filament,0.1,4041
 53984,Signal-5 'Needlejack' Filament,0.1,4041
 53986,Signal-15 'Needlejack' Filament,0.1,4041
