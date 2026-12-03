@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Wed 02 Dec 22:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Thu 03 Dec 00:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 40 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -17,30 +17,30 @@ Each hub's steps come in **priority blocks**: finish Block 1 before anything els
 
 ### Block 1 · must do · about 6 min
 
-#### Fix undercut sell orders
-_My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
-
-| # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
-|---|---|---|---|---|---|
-| 1 | ☐ State Security Token | 28,630,000 | **17,330,000** | 12,700,000 | 17,340,000 |
-
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 2 | ☐ Low-grade Virtue Epsilon | 211,300,000 | **210,700,000** | 235,800,000 | 210,600,000 |
+| 1 | ☐ Low-grade Virtue Epsilon | 211,300,000 | **210,700,000** | 235,800,000 | 210,600,000 |
+
+#### Cancel buy orders
+_My Orders → Buying. Right-click → Cancel Order._
+
+| # | Item | Your price |
+|---|---|---|
+| 2 | ☐ Low-grade Nomad Delta | 122,300,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 3 | ☐ Compact Conductors | 1,242 | **52,410** | 77,530 | 52,400 |
-| 4 | ☐ Dark Blood Medium Energy Neutralizer | 2 | **99,810,000** | 124,600,000 | 99,800,000 |
-| 5 | ☐ Domination 10MN Afterburner | 4 | **30,070,000** | 37,970,000 | 30,060,000 |
-| 6 | ☐ Imperial Mobility Booster III | 2 | **42,340,000** | 64,860,000 | 42,330,000 |
-| 7 | ☐ Imperial Navy Sergeant Insignia I | 285 | **281,400** | 386,300 | 281,300 |
+| 3 | ☐ Compact Conductors | 1,230 | **52,410** | 77,540 | 52,400 |
+| 4 | ☐ Corelum A-Type Medium Remote Armor Repairer | 1 | **231,900,000** | 256,300,000 | 231,800,000 |
+| 5 | ☐ Domination 10MN Afterburner | 4 | **30,080,000** | 37,970,000 | 30,070,000 |
+| 6 | ☐ Imperial Mobility Booster III | 2 | **42,380,000** | 64,930,000 | 42,370,000 |
+| 7 | ☐ Modified Fluid Router | 57,772 | **3,140** | 3,578 | 3,139 |
 
 ### Block 2 · should do · about 5 min
 _Short on time? Skip to the jump (step 22): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -52,31 +52,31 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 8 | ☐ Compressed Glistening Zeolites | 2,886 | **2,597** | 2,537 | 2,961 |
 | 9 | ☐ Scorch Bomb | 1,580,000 | **1,697,000** | 1,214,000 | 1,698,000 |
+| 10 | ☐ State Security Token | 28,630,000 | **14,970,000** | 12,700,000 | 14,980,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 10 | ☐ Cartesian Temporal Coordinator | 156 | **189,000** | 165,400 | 189,100 |
-| 11 | ☐ Low-grade Nomad Gamma | 1 | **96,170,000** | 96,170,000 | 85,850,000 |
-| 12 | ☐ Scorch Bomb | 4 | **1,697,000** | 1,214,000 | 1,698,000 |
+| 11 | ☐ Cartesian Temporal Coordinator | 156 | **188,900** | 165,400 | 189,000 |
+| 12 | ☐ Low-grade Nomad Gamma | 1 | **96,170,000** | 96,170,000 | 90,450,000 |
+| 13 | ☐ Scorch Bomb | 4 | **1,697,000** | 1,214,000 | 1,698,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 13 | ☐ 50MN Microwarpdrive II | 3,793,000 | **4,082,000** | 4,082,000 | 4,113,000 |
-| 14 | ☐ Compressed Hezorime III-Grade | 778.10 | **820.10** | 874.10 | 820.00 |
+| 14 | ☐ 50MN Microwarpdrive II | 3,793,000 | **4,114,000** | 4,116,000 | 4,113,000 |
+| 15 | ☐ Compressed Hezorime III-Grade | 778.10 | **820.10** | 874.10 | 820.00 |
 
 #### Cancel buy orders
 _My Orders → Buying. Right-click → Cancel Order._
 
 | # | Item | Your price |
 |---|---|---|
-| 15 | ☐ Cartesian Temporal Coordinator | 159,000 |
-| 16 | ☐ Low-grade Nomad Delta | 122,300,000 |
+| 16 | ☐ Cartesian Temporal Coordinator | 159,000 |
 | 17 | ☐ Republic Mobility Booster III | 36,140,000 |
 
 ### Block 3 · if there's time · about 2 min
@@ -87,7 +87,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 18 | ☐ State Defense Booster III | 23,440,000 | **19,980,000** | 0.01 | 19,990,000 |
+| 18 | ☐ State Defense Booster III | 23,440,000 | **19,990,000** | 0.01 | 20,000,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -95,7 +95,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 19 | ☐ Bomb Launcher II | 3 | **2,893,000** | 2,341,000 | 2,894,000 |
-| 20 | ☐ State Security Token | 1 | **17,330,000** | 17,190,000 | 17,340,000 |
+| 20 | ☐ State Security Token | 1 | **17,190,000** | 17,190,000 | 14,980,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -143,7 +143,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 36 | ☐ Hyperspherical Housing | 54 | **157,900** | 52,020 | 158,000 |
+| 36 | ☐ Hyperspherical Housing | 54 | **157,700** | 52,020 | 157,800 |
 
 ### Block 3 · if there's time · about 2 min
 

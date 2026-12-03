@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.034,
- "buy_orders": 5688,
- "buy_orders_reaching_jita": 5621,
+ "ask_ratio_median": 1.0366,
+ "buy_orders": 5701,
+ "buy_orders_reaching_jita": 5633,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6057,
- "sell_orders": 369,
- "share_ask_below_jita": 0.3333,
+ "orders": 6069,
+ "sell_orders": 368,
+ "share_ask_below_jita": 0.3057,
  "structure_id": 1042508032148,
- "t": 1796277657.1102388,
+ "t": 1796284857.5365658,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -17,8 +17,8 @@
    "type_id": 84403
   },
   {
-   "best_ask": 173.5,
-   "gap": 0.9386,
+   "best_ask": 173.4,
+   "gap": 0.9385,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
@@ -117,35 +117,21 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 1161000000.0,
-   "gap": 0.0017,
-   "name": "",
-   "s_bid_reach": 1163000000.0,
-   "type_id": 53895
-  },
-  {
-   "best_bid": 1021000000.0,
-   "gap": 0.001,
-   "name": "",
-   "s_bid_reach": 1022000000.0,
-   "type_id": 27535
-  },
-  {
-   "best_bid": 186800000.0,
+   "best_bid": 195.4,
    "gap": 0.0005,
-   "name": "Core B-Type Thermal Armor Hardener",
-   "s_bid_reach": 186900000.0,
-   "type_id": 18963
+   "name": "Isogen",
+   "s_bid_reach": 195.5,
+   "type_id": 37
   },
   {
-   "best_bid": 726700.0,
-   "gap": 0.0003,
-   "name": "Drone Damage Amplifier II",
-   "s_bid_reach": 726900.0,
-   "type_id": 4405
+   "best_bid": 516300.0,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 516400.0,
+   "type_id": 902
   }
  ],
- "types": 3745,
- "types_also_in_jita": 3745,
- "types_bid_over_jita_reaching": 4
+ "types": 3747,
+ "types_also_in_jita": 3747,
+ "types_bid_over_jita_reaching": 2
 }

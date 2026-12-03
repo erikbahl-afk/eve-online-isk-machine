@@ -994,7 +994,7 @@ type_id,name,volume,group_id
 18688,Corelum B-Type 10MN Afterburner,5,46
 18692,Coreli A-Type 1MN Afterburner,5,46
 18696,,5,46
-18698,Core X-Type 100MN Afterburner,,
+18698,Core X-Type 100MN Afterburner,5,46
 18700,Corpii C-Type Multispectrum Coating,5,98
 18704,Corpii B-Type Multispectrum Coating,5,98
 18706,,5,98
@@ -1046,6 +1046,7 @@ type_id,name,volume,group_id
 18905,Corpus B-Type Explosive Armor Hardener,5,328
 18909,Corpus B-Type Kinetic Armor Hardener,,
 18913,Corpus B-Type Thermal Armor Hardener,5,328
+18915,,5,328
 18917,Corpus A-Type Thermal Armor Hardener,5,328
 18923,Centus A-Type Kinetic Armor Hardener,,
 18931,Centus A-Type EM Armor Hardener,5,328
@@ -1759,6 +1760,7 @@ type_id,name,volume,group_id
 28812,Mid-grade Virtue Gamma,1,300
 28813,Mid-grade Virtue Omega,1,300
 28844,Rhea,,
+28848,,1300000,902
 28850,,1300000,902
 28974,Vaccines,3,1040
 29015,Targeting Range Dampening Script,,
@@ -2291,6 +2293,7 @@ type_id,name,volume,group_id
 42146,Low-grade Asklepian Beta,,
 42200,,1,300
 42201,Low-grade Asklepian Epsilon,1,300
+42202,,1,300
 42203,Low-grade Asklepian Omega,1,300
 42204,Mid-grade Asklepian Alpha,1,300
 42205,Mid-grade Asklepian Beta,1,300
@@ -3049,6 +3052,7 @@ type_id,name,volume,group_id
 92039,Inshore EC-300-I,5,5239
 92040,Nertic EC-600-I,10,5239
 92041,Humboldt EC-900-I,25,5239
+92282,,10000,5087
 92283,Moreau YC128 Campaign Bus,10000,5087
 92284,Roden YC128 Campaign Bus,10000,5087
 92453,,5,481
