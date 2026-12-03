@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Thu 03 Dec 02:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Thu 03 Dec 04:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 40 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -37,9 +37,9 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 3 | ☐ Breacher Pod Launcher Operation | 4 | **41,130,000** | 47,780,000 | 41,120,000 |
-| 4 | ☐ Compact Conductors | 1,223 | **52,410** | 77,560 | 52,400 |
-| 5 | ☐ Corelum A-Type Medium Remote Armor Repairer | 1 | **232,000,000** | 256,300,000 | 231,900,000 |
-| 6 | ☐ Domination 10MN Afterburner | 4 | **30,080,000** | 37,970,000 | 30,070,000 |
+| 4 | ☐ Capital Shield Emitter | 17 | **10,520,000** | 11,980,000 | 10,510,000 |
+| 5 | ☐ Centus C-Type Thermal Armor Hardener | 2 | **77,000,000** | 100,700,000 | 76,990,000 |
+| 6 | ☐ Federation Hardpoint Booster III | 4 | **40,070,000** | 48,590,000 | 40,060,000 |
 | 7 | ☐ Low-grade Amulet Epsilon | 1 | **110,500,000** | 141,900,000 | 110,400,000 |
 
 ### Block 2 · should do · about 5 min
@@ -52,15 +52,15 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 8 | ☐ Compressed Glistening Zeolites | 2,886 | **2,597** | 2,537 | 2,961 |
 | 9 | ☐ Scorch Bomb | 1,580,000 | **1,697,000** | 1,214,000 | 1,698,000 |
-| 10 | ☐ State Security Token | 28,630,000 | **14,970,000** | 12,700,000 | 14,980,000 |
+| 10 | ☐ State Security Token | 28,630,000 | **14,990,000** | 12,700,000 | 15,000,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Cartesian Temporal Coordinator | 156 | **188,400** | 165,400 | 188,500 |
-| 12 | ☐ Low-grade Nomad Gamma | 1 | **96,170,000** | 96,170,000 | 90,450,000 |
+| 11 | ☐ Cartesian Temporal Coordinator | 156 | **188,000** | 165,400 | 188,100 |
+| 12 | ☐ Low-grade Nomad Gamma | 1 | **96,170,000** | 96,170,000 | 90,440,000 |
 | 13 | ☐ Scorch Bomb | 4 | **1,697,000** | 1,214,000 | 1,698,000 |
 
 #### Fix outbid buy orders
@@ -68,7 +68,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 14 | ☐ 50MN Microwarpdrive II | 3,793,000 | **4,114,000** | 4,116,000 | 4,113,000 |
+| 14 | ☐ 50MN Microwarpdrive II | 3,793,000 | **4,115,000** | 4,116,000 | 4,114,000 |
 | 15 | ☐ Compressed Hezorime III-Grade | 778.10 | **820.10** | 874.10 | 820.00 |
 
 #### Cancel buy orders
@@ -94,15 +94,15 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 19 | ☐ Bomb Launcher II | 3 | **2,893,000** | 2,341,000 | 2,894,000 |
-| 20 | ☐ State Security Token | 1 | **17,190,000** | 17,190,000 | 14,980,000 |
+| 19 | ☐ Bomb Launcher II | 3 | **2,699,000** | 2,341,000 | 2,700,000 |
+| 20 | ☐ State Security Token | 1 | **17,190,000** | 17,190,000 | 15,000,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 21 | ☐ Bomb Launcher II | 2,250,000 | **2,195,000** | 2,557,000 | 2,194,000 |
+| 21 | ☐ Bomb Launcher II | 2,250,000 | **2,195,000** | 2,386,000 | 2,194,000 |
 
 ## 22. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
@@ -136,14 +136,9 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 32 | ☐ Caldari Drone Specialization | 2,110,000 | **1,899,000** | 1,099,000 | 8,999,000 |
 | 33 | ☐ Gravid Vorton Tuning System Mutaplasmid | 67,670,000 | **60,900,000** | 54,540,000 | - |
 | 34 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,309 | **2,305** | 1,098 | 2,306 |
-| 35 | ☐ Zero-Point Mass Entangler | 8,875,000 | **8,566,000** | 8,566,000 | 9,753,000 |
-
-#### List new stock
-_Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
-
-| # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
-|---|---|---|---|---|---|
-| 36 | ☐ Hyperspherical Housing | 54 | **128,700** | 52,020 | 128,800 |
+| 35 | ☐ Limited Expanded 'Archiver' Cargo | 49,360,000 | **48,890,000** | 25,080,000 | 48,900,000 |
+| 36 | ☐ Mobile Large Warp Disruptor I | 21,960,000 | **21,950,000** | 17,920,000 | 21,960,000 |
+| 37 | ☐ Zero-Point Mass Entangler | 8,875,000 | **8,566,000** | 8,566,000 | 9,753,000 |
 
 ### Block 3 · if there's time · about 2 min
 
@@ -152,10 +147,15 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 37 | ☐ Limited Expanded 'Archiver' Cargo | 49,360,000 | **48,890,000** | 25,080,000 | 48,900,000 |
-| 38 | ☐ Mobile Large Warp Disruptor I | 21,960,000 | **21,950,000** | 17,920,000 | 21,960,000 |
-| 39 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,516,000** | 3,685,000 | 5,517,000 |
-| 40 | ☐ Shrapnel Bomb | 1,349,000 | **1,265,000** | 1,265,000 | 1,100,000 |
+| 38 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,516,000** | 3,685,000 | 5,517,000 |
+| 39 | ☐ Shrapnel Bomb | 1,349,000 | **1,265,000** | 1,265,000 | 1,100,000 |
+
+#### List new stock
+_Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
+
+| # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
+|---|---|---|---|---|---|
+| 40 | ☐ Hyperspherical Housing | 54 | **75,510** | 52,020 | 75,520 |
 
 ---
 Wallet 1.22B · escrow 570.16M · stock 3.36B · in transit 0.00 · net worth 5.16B (liquidation 2.81B)

@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0295,
- "buy_orders": 5668,
- "buy_orders_reaching_jita": 5602,
+ "buy_orders": 5677,
+ "buy_orders_reaching_jita": 5611,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6037,
- "sell_orders": 369,
- "share_ask_below_jita": 0.3302,
+ "orders": 6045,
+ "sell_orders": 368,
+ "share_ask_below_jita": 0.327,
  "structure_id": 1042508032148,
- "t": 1796292058.569913,
+ "t": 1796299252.3528633,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -15,13 +15,6 @@
    "name": "",
    "s_ask": 998.6,
    "type_id": 84403
-  },
-  {
-   "best_ask": 173.1,
-   "gap": 0.9384,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
   },
   {
    "best_ask": 8996000.0,
@@ -43,6 +36,13 @@
    "name": "",
    "s_ask": 31880.0,
    "type_id": 47809
+  },
+  {
+   "best_ask": 300000.0,
+   "gap": 0.6317,
+   "name": "",
+   "s_ask": 110500.0,
+   "type_id": 2444
   },
   {
    "best_ask": 76500000.0,
@@ -117,28 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 17500.0,
-   "gap": 0.0006,
-   "name": "",
-   "s_bid_reach": 17510.0,
-   "type_id": 15992
-  },
-  {
-   "best_bid": 37810.0,
-   "gap": 0.0003,
-   "name": "",
-   "s_bid_reach": 37820.0,
-   "type_id": 15672
-  },
-  {
-   "best_bid": 9036.0,
-   "gap": 0.0002,
-   "name": "",
-   "s_bid_reach": 9038.0,
-   "type_id": 15619
+   "best_bid": 127900000.0,
+   "gap": 0.0008,
+   "name": "Caldari Navy Ballistic Control System",
+   "s_bid_reach": 128000000.0,
+   "type_id": 15681
   }
  ],
- "types": 3738,
- "types_also_in_jita": 3738,
- "types_bid_over_jita_reaching": 3
+ "types": 3744,
+ "types_also_in_jita": 3744,
+ "types_bid_over_jita_reaching": 1
 }

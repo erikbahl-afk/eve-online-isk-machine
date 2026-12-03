@@ -68,6 +68,7 @@ type_id,name,volume,group_id
 1355,Reactor Control Unit II,5,769
 1405,Inertial Stabilizers II,5,762
 1436,Auto Targeting System II,,
+1447,Capacitor Power Relay II,5,767
 1541,Power Diagnostic System II,5,766
 1565,Small EMP Smartbomb II,,
 1818,Scourge Auto-Targeting Heavy Missile I,0.03,395
@@ -1669,7 +1670,7 @@ type_id,name,volume,group_id
 27922,Lockbreaker Bomb,,
 27924,Void Bomb,75,
 28201,Light Armor Maintenance Bot II,5,
-28209,,25,100
+28209,Warden II,25,100
 28211,Garde II,25,100
 28213,Curator II,25,100
 28262,'Integrated' Acolyte,,
@@ -3258,7 +3259,7 @@ type_id,name,volume,group_id
 98452,Republic Mobility Booster III,1,303
 98453,,1,303
 98454,Republic Hardpoint Booster II,,
-98455,Republic Hardpoint Booster III,,
+98455,Republic Hardpoint Booster III,1,303
 98484,,0.01,1950
 98650,Oracle Navy Issue Mandate of Faith SKIN,0.01,1950
 98651,,0.01,1950

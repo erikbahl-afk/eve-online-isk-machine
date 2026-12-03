@@ -129,19 +129,19 @@
   "key": "stale_sell:28",
   "severity": "info",
   "since": 1795219233.463793,
-  "text": "Sell order for Infomorph Decryption Key in amarr still has 3,642 left after 19 days (small: under the dust line)."
+  "text": "Sell order for Infomorph Decryption Key in amarr still has 3,642 left after 20 days (small: under the dust line)."
  },
  {
   "key": "stale_sell:30",
   "severity": "info",
   "since": 1795219233.463793,
-  "text": "Sell order for Void XL in amarr still has 2,257 left after 19 days (repriced 4 d ago: step-down working)."
+  "text": "Sell order for Void XL in amarr still has 2,257 left after 20 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_sell:34",
   "severity": "info",
   "since": 1795219233.463793,
-  "text": "Sell order for Compressed Mordunium IV-Grade in jita still has 5 left after 19 days (small: under the dust line)."
+  "text": "Sell order for Compressed Mordunium IV-Grade in jita still has 5 left after 20 days (small: under the dust line)."
  },
  {
   "key": "stale_sell:46",
@@ -195,7 +195,7 @@
   "key": "stale_stock:jita:82312",
   "severity": "info",
   "since": 1796083233.3753543,
-  "text": "8 \u00d7 Compressed Hezorime unsold in the jita hangar for 9 days."
+  "text": "8 \u00d7 Compressed Hezorime unsold in the jita hangar for 10 days."
  },
  {
   "key": "stale_stock:jita:82314",
