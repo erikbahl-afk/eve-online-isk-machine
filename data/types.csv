@@ -646,6 +646,7 @@ type_id,name,volume,group_id
 13959,True Sansha Medium Armor Repairer,10,62
 13960,Dark Blood Medium Armor Repairer,10,62
 13963,True Sansha Small Armor Repairer,,
+13964,,5,62
 13965,Dread Guristas EM Shield Hardener,5,77
 13969,Dread Guristas Multispectrum Shield Hardener,5,77
 13970,True Sansha EM Armor Hardener,5,328
@@ -1139,7 +1140,7 @@ type_id,name,volume,group_id
 19189,Pithum B-Type Medium Shield Booster,10,40
 19191,Pithum A-Type Medium Shield Booster,10,40
 19193,Gist C-Type Large Shield Booster,,
-19194,Gist B-Type Large Shield Booster,25,
+19194,Gist B-Type Large Shield Booster,25,40
 19195,,50,40
 19196,Gist B-Type X-Large Shield Booster,50,40
 19197,Gist A-Type X-Large Shield Booster,50,40
@@ -1654,7 +1655,7 @@ type_id,name,volume,group_id
 27395,Caldari Navy Scourge Cruise Missile,0.05,386
 27399,Dread Guristas Scourge Cruise Missile,0.05,386
 27401,Caldari Navy Nova Heavy Assault Missile,0.015,772
-27405,,0.015,772
+27405,Caldari Navy Inferno Heavy Assault Missile,0.015,772
 27409,Guristas Inferno Cruise Missile,,
 27413,Caldari Navy Scourge Heavy Assault Missile,0.015,772
 27415,Dread Guristas Scourge Heavy Assault Missile,0.015,772
@@ -1963,6 +1964,7 @@ type_id,name,volume,group_id
 31944,Republic Fleet Target Painter,5,379
 31946,Imperial Navy Large Remote Capacitor Transmitter,25,67
 31952,Caldari Navy Power Diagnostic System,5,766
+31957,High-grade Grail Epsilon,,
 31959,,1,
 31965,High-grade Talon Epsilon,,
 31990,,4.5,87
@@ -2161,7 +2163,7 @@ type_id,name,volume,group_id
 35941,,4000,1719
 35944,,4000,1331
 35947,Standup Target Painter I,4000,1719
-35949,,4000,1442
+35949,Standup Focused Warp Disruptor I,4000,1442
 35959,Standup Ballistic Control System I,4000,1429
 35962,Standup Missile Guidance Enhancer I,4000,1429
 36908,Antipharmakon Thureo,1,303
@@ -3043,6 +3045,7 @@ type_id,name,volume,group_id
 90396,Blood Raider Crate,,
 90411,,0.01,1950
 90416,Squall Shattered Paradigm SKIN,0.01,1950
+90459,,1,1964
 90468,Gravid Modulated Strip Miner Mutaplasmid,1,1964
 90469,Unstable Modulated Strip Miner Mutaplasmid,1,1964
 90491,Unstable Strip Miner Mutaplasmid,1,1964
@@ -3149,7 +3152,7 @@ type_id,name,volume,group_id
 95275,,0.1,5082
 95292,,0.01,1950
 95413,Harmonius Bridge - Unlimited,,
-95452,,1,4091
+95452,Gallente Pilot,1,4091
 95458,,0.1,5082
 95556,Lorharyth’s Modified Inertial Stabilizer,5,762
 95629,Oracle Navy Issue,15000,1201
