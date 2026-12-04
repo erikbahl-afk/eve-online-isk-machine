@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0386,
- "buy_orders": 5690,
- "buy_orders_reaching_jita": 5623,
+ "ask_ratio_median": 1.0388,
+ "buy_orders": 5685,
+ "buy_orders_reaching_jita": 5618,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6055,
- "sell_orders": 365,
- "share_ask_below_jita": 0.3248,
+ "orders": 6049,
+ "sell_orders": 364,
+ "share_ask_below_jita": 0.3194,
  "structure_id": 1042508032148,
- "t": 1796364051.466581,
+ "t": 1796365379.2369108,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -115,8 +115,16 @@
    "type_id": 44939
   }
  ],
- "top_bid_over_jita": [],
- "types": 3741,
- "types_also_in_jita": 3741,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 221200000.0,
+   "gap": 0.0023,
+   "name": "Shadow Serpentis Damage Control",
+   "s_bid_reach": 221700000.0,
+   "type_id": 41200
+  }
+ ],
+ "types": 3739,
+ "types_also_in_jita": 3739,
+ "types_bid_over_jita_reaching": 1
 }

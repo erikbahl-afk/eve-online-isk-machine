@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Thu 03 Dec 22:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Thu 03 Dec 22:22 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 40 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -36,7 +36,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 3 | ☐ 50MN Microwarpdrive II | 3,793,000 | **4,114,000** | 4,114,000 | 4,114,000 |
+| 3 | ☐ 50MN Microwarpdrive II | 3,793,000 | **4,113,000** | 4,113,000 | 4,114,000 |
 
 #### Cancel buy orders
 _My Orders → Buying. Right-click → Cancel Order._
@@ -50,9 +50,9 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 5 | ☐ Algos Navy Issue | 17 | **15,090,000** | 16,630,000 | 15,080,000 |
-| 6 | ☐ Dromi II | 11 | **24,020,000** | 26,450,000 | 24,010,000 |
-| 7 | ☐ Federation Hardpoint Booster III | 4 | **40,080,000** | 47,590,000 | 40,070,000 |
+| 5 | ☐ Dromi II | 11 | **24,020,000** | 26,450,000 | 24,010,000 |
+| 6 | ☐ Federation Hardpoint Booster III | 4 | **40,080,000** | 47,590,000 | 40,070,000 |
+| 7 | ☐ Low-grade Amulet Epsilon | 2 | **110,500,000** | 140,600,000 | 110,400,000 |
 | 8 | ☐ Standup Composite Reactor I | 2 | **122,900,000** | 149,100,000 | 122,800,000 |
 
 ### Block 2 · should do · about 4 min
@@ -99,7 +99,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 18 | ☐ Bomb Launcher II | 3 | **2,893,000** | 2,341,000 | 2,894,000 |
+| 18 | ☐ Bomb Launcher II | 3 | **2,892,000** | 2,341,000 | 2,893,000 |
 | 19 | ☐ State Security Token | 1 | **17,190,000** | 17,190,000 | 13,980,000 |
 
 #### Fix outbid buy orders
@@ -107,7 +107,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 20 | ☐ Bomb Launcher II | 2,250,000 | **2,195,000** | 2,557,000 | 2,194,000 |
+| 20 | ☐ Bomb Launcher II | 2,250,000 | **2,195,000** | 2,556,000 | 2,194,000 |
 | 21 | ☐ Compressed Hezorime III-Grade | 778.10 | **551.50** | 874.00 | 551.40 |
 
 ## 22. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
@@ -141,27 +141,27 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 31 | ☐ Caldari Drone Specialization | 2,110,000 | **1,899,000** | 1,099,000 | 8,500,000 |
 | 32 | ☐ Gravid Vorton Tuning System Mutaplasmid | 67,670,000 | **60,900,000** | 54,540,000 | - |
 | 33 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,309 | **2,303** | 1,098 | 2,304 |
-| 34 | ☐ Men's 'Precision' Boots | 59,040,000 | **53,130,000** | 49,760,000 | 100,000,000 |
-| 35 | ☐ Zero-Point Mass Entangler | 8,875,000 | **8,566,000** | 8,566,000 | - |
+| 34 | ☐ Limited Expanded 'Archiver' Cargo | 49,360,000 | **48,720,000** | 25,080,000 | 48,730,000 |
+| 35 | ☐ Men's 'Precision' Boots | 59,040,000 | **53,130,000** | 49,760,000 | 100,000,000 |
+| 36 | ☐ Zero-Point Mass Entangler | 8,875,000 | **8,566,000** | 8,566,000 | - |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 36 | ☐ Hyperspherical Housing | 54 | **157,000** | 52,020 | 157,100 |
+| 37 | ☐ Hyperspherical Housing | 54 | **99,990** | 52,020 | 100,000 |
 
-### Block 3 · if there's time · about 2 min
+### Block 3 · if there's time · about 1 min
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 37 | ☐ Limited Expanded 'Archiver' Cargo | 49,360,000 | **48,760,000** | 25,080,000 | 48,770,000 |
 | 38 | ☐ Mobile Large Warp Disruptor I | 21,960,000 | **21,940,000** | 17,920,000 | 21,950,000 |
 | 39 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,511,000** | 3,685,000 | 5,512,000 |
 | 40 | ☐ Shrapnel Bomb | 1,349,000 | **1,265,000** | 1,265,000 | 1,100,000 |
 
 ---
-Wallet 1.24B · escrow 349.33M · stock 3.56B · in transit 0.00 · net worth 5.16B (liquidation 2.80B)
+Wallet 1.25B · escrow 349.33M · stock 3.56B · in transit 0.00 · net worth 5.16B (liquidation 2.80B)
