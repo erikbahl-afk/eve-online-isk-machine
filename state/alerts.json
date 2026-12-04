@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 54% of net worth (2.77B of 5.12B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 54% of net worth (2.78B of 5.13B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:77169",
@@ -39,19 +39,19 @@
   "key": "idle_buy:68",
   "severity": "info",
   "since": 1795852198.7536807,
-  "text": "Buy order for Compressed Glistening Zeolites in jita hasn't filled at all in 11 days (4.24M tied up)."
+  "text": "Buy order for Compressed Glistening Zeolites in jita hasn't filled at all in 12 days (4.24M tied up)."
  },
  {
   "key": "idle_buy:69",
   "severity": "info",
   "since": 1795852198.7536807,
-  "text": "Buy order for Compressed Ytirium IV-Grade in jita hasn't filled at all in 11 days (1.50k tied up)."
+  "text": "Buy order for Compressed Ytirium IV-Grade in jita hasn't filled at all in 12 days (1.50k tied up)."
  },
  {
   "key": "idle_buy:76",
   "severity": "info",
   "since": 1795932032.9447649,
-  "text": "Buy order for Neurotoxin Control in jita hasn't filled at all in 10 days (8.90M tied up)."
+  "text": "Buy order for Neurotoxin Control in jita hasn't filled at all in 11 days (8.90M tied up)."
  },
  {
   "key": "stale_sell:11",
@@ -141,13 +141,13 @@
   "key": "stale_sell:50",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 2,900 left after 17 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 2,095 left after 17 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:51",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Mobile Large Warp Disruptor I in amarr still has 2 left after 17 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Mobile Large Warp Disruptor I in amarr still has 1 left after 17 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:52",
@@ -159,7 +159,7 @@
   "key": "stale_sell:53",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Zero-Point Mass Entangler in amarr still has 12 left after 17 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Zero-Point Mass Entangler in amarr still has 10 left after 17 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:55",
@@ -171,7 +171,7 @@
   "key": "stale_sell:66",
   "severity": "info",
   "since": 1796018434.4248078,
-  "text": "Sell order for Compressed Glistening Zeolites in jita still has 36,778 left after 11 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Compressed Glistening Zeolites in jita still has 36,778 left after 12 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:9",

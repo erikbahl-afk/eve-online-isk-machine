@@ -1534,6 +1534,7 @@ type_id,name,volume,group_id
 25618,,0.01,754
 25619,Logic Circuit,0.01,754
 25620,Interface Circuit,0.01,754
+25622,,0.01,754
 25624,Intact Armor Plates,0.01,754
 25625,,0.01,754
 25715,Heavy Assault Missile Launcher II,10,771
@@ -2410,6 +2411,7 @@ type_id,name,volume,group_id
 45663,Synthetic Aperture Ladar Receiver,0.01,966
 45856,Golem Exoplanets Hunter SKIN,0.01,
 45866,Bustard Exoplanets Hunter SKIN,,
+45915,Kronos Exoplanets Hunter SKIN,,
 45998,Agency 'Pyrolancea' DB3 Dose I,1,303
 45999,Agency 'Pyrolancea' DB5 Dose II,1,303
 46000,Agency 'Pyrolancea' DB7 Dose III,1,303
