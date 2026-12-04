@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0326,
- "buy_orders": 5675,
- "buy_orders_reaching_jita": 5607,
+ "ask_ratio_median": 1.0341,
+ "buy_orders": 5670,
+ "buy_orders_reaching_jita": 5602,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6040,
+ "orders": 6035,
  "sell_orders": 365,
- "share_ask_below_jita": 0.3119,
+ "share_ask_below_jita": 0.3215,
  "structure_id": 1042508032148,
- "t": 1796349645.9812167,
+ "t": 1796356859.0984075,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -115,51 +115,8 @@
    "type_id": 44939
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 800600000.0,
-   "gap": 0.0992,
-   "name": "",
-   "s_bid_reach": 880000000.0,
-   "type_id": 54733
-  },
-  {
-   "best_bid": 81580000.0,
-   "gap": 0.0027,
-   "name": "Astero",
-   "s_bid_reach": 81800000.0,
-   "type_id": 33468
-  },
-  {
-   "best_bid": 846100000.0,
-   "gap": 0.0011,
-   "name": "Kronos",
-   "s_bid_reach": 847000000.0,
-   "type_id": 28661
-  },
-  {
-   "best_bid": 639600.0,
-   "gap": 0.0002,
-   "name": "",
-   "s_bid_reach": 639700.0,
-   "type_id": 16124
-  },
-  {
-   "best_bid": 931600.0,
-   "gap": 0.0001,
-   "name": "Tetrimonic Warclone Blanks",
-   "s_bid_reach": 931700.0,
-   "type_id": 85178
-  },
-  {
-   "best_bid": 95900.0,
-   "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 95910.0,
-   "type_id": 48121
-  }
- ],
- "types": 3744,
- "types_also_in_jita": 3744,
- "types_bid_over_jita_reaching": 6
+ "top_bid_over_jita": [],
+ "types": 3742,
+ "types_also_in_jita": 3742,
+ "types_bid_over_jita_reaching": 0
 }

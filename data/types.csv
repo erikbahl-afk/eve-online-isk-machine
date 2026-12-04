@@ -2316,6 +2316,7 @@ type_id,name,volume,group_id
 42694,Active Shielding Charge,0.01,1769
 42696,Shield Extension Charge,0.01,1769
 42787,,0.01,
+42788,Paladin Cold Iron SKIN,,
 42789,,0.01,
 42829,Mining Laser Field Enhancement Charge,0.01,1771
 42830,Mining Laser Optimization Charge,,
@@ -2992,6 +2993,7 @@ type_id,name,volume,group_id
 88147,Triplot Scan Acquisition Array,5,1238
 88711,,10,1189
 88716,Xarasier Medium Ancillary Shield Booster,,
+88721,,5,1199
 89156,Vigilance Resonance Key,0.1,474
 89219,Stability Telemetry,,
 89485,,0.01,
