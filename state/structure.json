@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0395,
- "buy_orders": 5672,
- "buy_orders_reaching_jita": 5604,
+ "ask_ratio_median": 1.0398,
+ "buy_orders": 5643,
+ "buy_orders_reaching_jita": 5576,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6038,
- "sell_orders": 366,
- "share_ask_below_jita": 0.288,
+ "orders": 6011,
+ "sell_orders": 368,
+ "share_ask_below_jita": 0.2935,
  "structure_id": 1042508032148,
- "t": 1796392859.1773145,
+ "t": 1796400059.9382243,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -38,18 +38,18 @@
    "type_id": 53053
   },
   {
+   "best_ask": 1000000.0,
+   "gap": 0.7802,
+   "name": "",
+   "s_ask": 219800.0,
+   "type_id": 18795
+  },
+  {
    "best_ask": 99930.0,
    "gap": 0.681,
    "name": "",
    "s_ask": 31880.0,
    "type_id": 47809
-  },
-  {
-   "best_ask": 486.0,
-   "gap": 0.6163,
-   "name": "",
-   "s_ask": 186.5,
-   "type_id": 90484
   },
   {
    "best_ask": 76500000.0,
@@ -64,13 +64,6 @@
    "name": "",
    "s_ask": 3500000.0,
    "type_id": 46997
-  },
-  {
-   "best_ask": 500.0,
-   "gap": 0.5,
-   "name": "",
-   "s_ask": 250.0,
-   "type_id": 90480
   },
   {
    "best_ask": 69390000.0,
@@ -101,30 +94,51 @@
    "type_id": 54440
   },
   {
-   "best_ask": 420000.0,
-   "gap": 0.4767,
-   "name": "",
-   "s_ask": 219800.0,
-   "type_id": 18795
-  },
-  {
    "best_ask": 46700.0,
    "gap": 0.4649,
    "name": "",
    "s_ask": 24990.0,
    "type_id": 22576
+  },
+  {
+   "best_ask": 17950000.0,
+   "gap": 0.4429,
+   "name": "",
+   "s_ask": 10000000.0,
+   "type_id": 13235
+  },
+  {
+   "best_ask": 699900000.0,
+   "gap": 0.4285,
+   "name": "",
+   "s_ask": 400000000.0,
+   "type_id": 45665
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 1872000.0,
+   "best_bid": 18920000.0,
    "gap": 0.0005,
-   "name": "Entropic Radiation Sink II",
-   "s_bid_reach": 1873000.0,
-   "type_id": 47911
+   "name": "Medium Core Defense Field Extender II",
+   "s_bid_reach": 18930000.0,
+   "type_id": 31796
+  },
+  {
+   "best_bid": 32820000.0,
+   "gap": 0.0003,
+   "name": "Tengu Propulsion - Fuel Catalyst",
+   "s_bid_reach": 32830000.0,
+   "type_id": 45615
+  },
+  {
+   "best_bid": 81800000.0,
+   "gap": 0.0001,
+   "name": "Astero",
+   "s_bid_reach": 81810000.0,
+   "type_id": 33468
   }
  ],
- "types": 3740,
- "types_also_in_jita": 3740,
- "types_bid_over_jita_reaching": 1
+ "types": 3734,
+ "types_also_in_jita": 3734,
+ "types_bid_over_jita_reaching": 3
 }

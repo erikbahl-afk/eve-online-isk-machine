@@ -1,5 +1,5 @@
 {
- "cash": 298886394.4988125,
+ "cash": 355496083.2488125,
  "created": 1793854970.3735604,
  "import_hub": "amarr",
  "in_transit": [],
@@ -88,7 +88,7 @@
   }
  },
  "last_jump": 1796276314.2053375,
- "last_t": 1796392837.7712932,
+ "last_t": 1796400033.4882982,
  "location": "jita",
  "next_oid": 175,
  "orders": [
@@ -273,20 +273,6 @@
    "type_id": 8635,
    "unit_cost": 518800.0,
    "updated": 1795901029.7249444
-  },
-  {
-   "created": 1795154423.6279857,
-   "hub": "jita",
-   "oid": 86,
-   "price": 49490000.0,
-   "qty": 1,
-   "remain": 1,
-   "side": "sell",
-   "since": 1795125454.0,
-   "tag": "station",
-   "type_id": 33942,
-   "unit_cost": 41700000.0,
-   "updated": 1796276314.2053375
   },
   {
    "created": 1795154423.6279857,
@@ -489,20 +475,6 @@
    "updated": 1796276314.2053375
   },
   {
-   "created": 1795924838.9653518,
-   "hub": "amarr",
-   "oid": 154,
-   "price": 9097000.0,
-   "qty": 1,
-   "remain": 1,
-   "side": "sell",
-   "since": 1795917572.0,
-   "tag": "station",
-   "type_id": 12532,
-   "unit_cost": 6856000.0,
-   "updated": 1796276314.2053375
-  },
-  {
    "created": 1796276314.2053375,
    "hub": "amarr",
    "oid": 155,
@@ -697,8 +669,8 @@
   "station": {
    "buys": 928204133.44,
    "fees": 67845949.37980002,
-   "realized": 87138481.49881248,
-   "sales": 698024032.93
+   "realized": 95192170.24881248,
+   "sales": 756611032.93
   }
  },
  "per_type": {
@@ -706,9 +678,9 @@
    "bought_isk": 20544000.0,
    "bought_units": 3,
    "fees": 1312314.0,
-   "realized": 3724644.75,
-   "sold_net": 18724958.75,
-   "sold_units": 2
+   "realized": 5658621.0,
+   "sold_net": 27514935.0,
+   "sold_units": 3
   },
   "amarr:14130": {
    "bought_isk": 6204000.0,
@@ -1058,9 +1030,9 @@
    "bought_isk": 41700000.0,
    "bought_units": 1,
    "fees": 2269680.0,
-   "realized": -2269680.0,
-   "sold_net": 0.0,
-   "sold_units": 0
+   "realized": 3850032.5,
+   "sold_net": 47819712.5,
+   "sold_units": 1
   },
   "jita:33957": {
    "bought_isk": 21360000.0,
@@ -1531,10 +1503,10 @@
   "broker": 53088941.32659999,
   "buys": 928204133.44,
   "courier": 0.0,
-  "realized": 87138481.49881248,
+  "realized": 95192170.24881248,
   "relist": 14757008.053199997,
-  "sales": 698024032.93,
-  "tax": 23558311.111387502
+  "sales": 756611032.93,
+  "tax": 25535622.361387502
  },
  "start_isk": 1000000000,
  "version": 2,

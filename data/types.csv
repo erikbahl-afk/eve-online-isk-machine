@@ -245,6 +245,7 @@ type_id,name,volume,group_id
 3481,Inherent Implants 'Noble' Hull Upgrades HG-1004,,
 3482,Inherent Implants 'Noble' Hull Upgrades HG-1006,1,738
 3488,Small Cap Battery II,5,61
+3504,,15,61
 3512,Focused Medium Pulse Laser II,10,53
 3520,Heavy Pulse Laser II,10,53
 3530,,10,62
@@ -366,7 +367,7 @@ type_id,name,volume,group_id
 10155,Improved Blue Pill Booster,1,303
 10156,Strong Blue Pill Booster,1,303
 10165,Improved Sooth Sayer Booster,1,
-10190,,5,302
+10190,Magnetic Field Stabilizer II,5,302
 10204,Zainou 'Deadeye' Sharpshooter ST-903,1,742
 10208,Memory Augmentation - Standard,1,745
 10209,Memory Augmentation - Improved,1,745
@@ -1037,6 +1038,7 @@ type_id,name,volume,group_id
 18867,Centum A-Type Thermal Energized Membrane,5,326
 18869,Corpum A-Type EM Energized Membrane,5,326
 18871,Centum A-Type EM Energized Membrane,5,326
+18873,,5,326
 18875,,5,326
 18877,Corpum A-Type Kinetic Energized Membrane,5,326
 18879,Centum A-Type Kinetic Energized Membrane,5,326
@@ -1067,6 +1069,7 @@ type_id,name,volume,group_id
 18951,Core C-Type Explosive Armor Hardener,5,328
 18955,Core C-Type Thermal Armor Hardener,5,328
 18963,Core B-Type Thermal Armor Hardener,5,328
+18967,,5,328
 18973,Core X-Type EM Armor Hardener,5,328
 18975,Core X-Type Explosive Armor Hardener,5,328
 18977,Core X-Type Kinetic Armor Hardener,5,328
@@ -1256,6 +1259,7 @@ type_id,name,volume,group_id
 20419,Datacore - Graviton Physics,0.1,333
 20420,,0.1,333
 20421,Datacore - Amarrian Starship Engineering,0.1,333
+20423,,0.1,333
 20424,Datacore - Mechanical Engineering,0.1,333
 20443,Ogdin's Eye Coordination Enhancer,1,
 20445,Dual Giga Pulse Laser I Blueprint,,
@@ -1737,7 +1741,7 @@ type_id,name,volume,group_id
 28701,Viridian Mykoserocin,10,711
 28710,Golem,50000,900
 28739,,5,766
-28744,,20,38
+28744,Thukker Large Shield Extender,20,38
 28746,Thukker Medium Shield Extender,10,38
 28750,ORE Miner,5,54
 28752,ORE Ice Harvester,5,464
@@ -1791,6 +1795,7 @@ type_id,name,volume,group_id
 30252,Thermoelectric Catalysts,0.01,966
 30254,Electromechanical Hull Sheeting,0.01,966
 30259,,0.01,966
+30270,,0.01,966
 30271,,0.01,966
 30303,,0.1,974
 30304,PPD Fullerene Fibers,0.5,974
@@ -1867,7 +1872,7 @@ type_id,name,volume,group_id
 31292,Small Particle Dispersion Augmentor II,,
 31298,Small Particle Dispersion Projector I,,
 31316,,5,1233
-31330,Medium Targeting System Subcontroller II,10,
+31330,Medium Targeting System Subcontroller II,10,1234
 31340,Small Targeting Systems Stabilizer II,5,786
 31342,Medium Targeting Systems Stabilizer II,10,786
 31358,Small Ancillary Current Router I,5,781
@@ -2489,12 +2494,12 @@ type_id,name,volume,group_id
 47822,Unstable Small Energy Neutralizer Mutaplasmid,1,1964
 47823,,1,1964
 47826,Unstable Medium Energy Neutralizer Mutaplasmid,1,1964
-47827,,1,1964
+47827,Gravid Medium Energy Neutralizer Mutaplasmid,1,1964
 47830,Unstable Heavy Energy Neutralizer Mutaplasmid,1,1964
 47831,,1,1964
 47837,,1,1964
 47839,,1,1964
-47841,,1,1964
+47841,Unstable Small Ancillary Armor Repairer Mutaplasmid,1,1964
 47845,,1,
 47869,Precursor Battleship,,
 47873,Small Disintegrator Specialization,0.01,255
@@ -2954,7 +2959,7 @@ type_id,name,volume,group_id
 85392,Damage Control Mutaplasmid Residue,0.01,1996
 85393,,0.01,1996
 85394,Warp Disruption Mutaplasmid Residue,0.01,1996
-85395,,0.01,1996
+85395,Weapon Upgrade Mutaplasmid Residue,0.01,1996
 85400,X-Large Mutaplasmid Residue,0.01,1996
 85401,Engineering Mutaplasmid Residue,0.01,1996
 85447,Glorified Gravid Medium Armor Plate Mutaplasmid,,
