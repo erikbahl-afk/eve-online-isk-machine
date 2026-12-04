@@ -944,6 +944,7 @@ type_id,name,volume,group_id
 17526,Imperial Navy Cap Recharger,5,
 17528,Imperial Navy Capacitor Power Relay,5,767
 17546,Imperial Navy Large Armor Repairer,50,62
+17547,Imperial Navy Medium Armor Repairer,,
 17548,Imperial Navy Small Armor Repairer,5,62
 17549,Federation Navy Multispectrum Coating,5,98
 17559,Federation Navy Stasis Webifier,5,65
@@ -1790,7 +1791,7 @@ type_id,name,volume,group_id
 30018,Fused Nanomechanical Engines,0.01,966
 30019,Powdered C-540 Graphite,0.01,966
 30021,Modified Fluid Router,0.01,966
-30022,,0.01,966
+30022,Heuristic Selfassemblers,0.01,966
 30024,Cartesian Temporal Coordinator,0.01,966
 30187,Intact Thruster Sections,10,971
 30248,Emergent Combat Analyzer,0.01,966
