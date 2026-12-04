@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Thu 03 Dec 20:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Thu 03 Dec 22:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 40 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -50,10 +50,10 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 5 | ☐ Centus C-Type Thermal Armor Hardener | 2 | **77,420,000** | 100,500,000 | 77,410,000 |
-| 6 | ☐ Federation Hardpoint Booster III | 4 | **40,080,000** | 47,590,000 | 40,070,000 |
-| 7 | ☐ Standup Composite Reactor I | 2 | **122,900,000** | 149,100,000 | 122,800,000 |
-| 8 | ☐ Tabanida EV-900-I | 56 | **1,822,000** | 2,380,000 | 1,821,000 |
+| 5 | ☐ Algos Navy Issue | 17 | **15,090,000** | 16,630,000 | 15,080,000 |
+| 6 | ☐ Dromi II | 11 | **24,020,000** | 26,450,000 | 24,010,000 |
+| 7 | ☐ Federation Hardpoint Booster III | 4 | **40,080,000** | 47,590,000 | 40,070,000 |
+| 8 | ☐ Standup Composite Reactor I | 2 | **122,900,000** | 149,100,000 | 122,800,000 |
 
 ### Block 2 · should do · about 4 min
 _Short on time? Skip to the jump (step 22): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -63,8 +63,8 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 9 | ☐ Compressed Glistening Zeolites | 2,886 | **2,597** | 2,537 | 2,944 |
-| 10 | ☐ State Security Token | 28,630,000 | **13,930,000** | 12,700,000 | 13,940,000 |
+| 9 | ☐ Compressed Glistening Zeolites | 2,886 | **2,597** | 2,537 | 2,939 |
+| 10 | ☐ State Security Token | 28,630,000 | **13,970,000** | 12,700,000 | 13,980,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -72,8 +72,8 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 11 | ☐ Cartesian Temporal Coordinator | 156 | **184,100** | 165,400 | 184,200 |
-| 12 | ☐ Compressed Hezorime III-Grade | 12,450 | **988.70** | 781.20 | 988.80 |
-| 13 | ☐ Low-grade Nomad Gamma | 1 | **96,170,000** | 96,170,000 | 87,990,000 |
+| 12 | ☐ Compressed Hezorime III-Grade | 12,450 | **988.60** | 781.20 | 988.70 |
+| 13 | ☐ Low-grade Nomad Gamma | 1 | **96,170,000** | 96,170,000 | 88,000,000 |
 | 14 | ☐ Scorch Bomb | 4 | **1,687,000** | 1,214,000 | 1,688,000 |
 
 #### Cancel buy orders
@@ -92,7 +92,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 17 | ☐ State Defense Booster III | 23,440,000 | **19,770,000** | 0.01 | 19,780,000 |
+| 17 | ☐ State Defense Booster III | 23,440,000 | **19,780,000** | 0.01 | 19,790,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -100,7 +100,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 18 | ☐ Bomb Launcher II | 3 | **2,893,000** | 2,341,000 | 2,894,000 |
-| 19 | ☐ State Security Token | 1 | **17,190,000** | 17,190,000 | 13,940,000 |
+| 19 | ☐ State Security Token | 1 | **17,190,000** | 17,190,000 | 13,980,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -108,7 +108,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 20 | ☐ Bomb Launcher II | 2,250,000 | **2,195,000** | 2,557,000 | 2,194,000 |
-| 21 | ☐ Compressed Hezorime III-Grade | 778.10 | **550.80** | 874.10 | 550.70 |
+| 21 | ☐ Compressed Hezorime III-Grade | 778.10 | **551.50** | 874.00 | 551.40 |
 
 ## 22. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
@@ -142,14 +142,14 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 32 | ☐ Gravid Vorton Tuning System Mutaplasmid | 67,670,000 | **60,900,000** | 54,540,000 | - |
 | 33 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,309 | **2,303** | 1,098 | 2,304 |
 | 34 | ☐ Men's 'Precision' Boots | 59,040,000 | **53,130,000** | 49,760,000 | 100,000,000 |
-| 35 | ☐ Zero-Point Mass Entangler | 8,875,000 | **8,566,000** | 8,566,000 | 9,753,000 |
+| 35 | ☐ Zero-Point Mass Entangler | 8,875,000 | **8,566,000** | 8,566,000 | - |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 36 | ☐ Hyperspherical Housing | 54 | **159,800** | 52,020 | 159,900 |
+| 36 | ☐ Hyperspherical Housing | 54 | **157,000** | 52,020 | 157,100 |
 
 ### Block 3 · if there's time · about 2 min
 
@@ -158,10 +158,10 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 37 | ☐ Limited Expanded 'Archiver' Cargo | 49,360,000 | **48,780,000** | 25,080,000 | 48,790,000 |
+| 37 | ☐ Limited Expanded 'Archiver' Cargo | 49,360,000 | **48,760,000** | 25,080,000 | 48,770,000 |
 | 38 | ☐ Mobile Large Warp Disruptor I | 21,960,000 | **21,940,000** | 17,920,000 | 21,950,000 |
-| 39 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,512,000** | 3,685,000 | 5,513,000 |
+| 39 | ☐ Polarized Light Neutron Blaster | 5,879,000 | **5,511,000** | 3,685,000 | 5,512,000 |
 | 40 | ☐ Shrapnel Bomb | 1,349,000 | **1,265,000** | 1,265,000 | 1,100,000 |
 
 ---
-Wallet 1.23B · escrow 349.33M · stock 3.57B · in transit 0.00 · net worth 5.16B (liquidation 2.80B)
+Wallet 1.24B · escrow 349.33M · stock 3.56B · in transit 0.00 · net worth 5.16B (liquidation 2.80B)

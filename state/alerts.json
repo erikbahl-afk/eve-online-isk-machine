@@ -33,7 +33,7 @@
   "key": "stale_sell:53",
   "severity": "medium",
   "since": 1795536033.3301058,
-  "text": "Sell order for Zero-Point Mass Entangler in amarr still has 13 left after 17 days."
+  "text": "Sell order for Zero-Point Mass Entangler in amarr still has 12 left after 17 days."
  },
  {
   "key": "stale_sell:66",
@@ -94,6 +94,12 @@
   "severity": "info",
   "since": 1795932032.9447649,
   "text": "Buy order for Neurotoxin Control in jita hasn't filled at all in 10 days (8.90M tied up)."
+ },
+ {
+  "key": "idle_buy:87",
+  "severity": "info",
+  "since": 1796364034.7718537,
+  "text": "Buy order for Republic Mobility Booster III in jita hasn't filled at all in 5 days (36.14M tied up)."
  },
  {
   "key": "stale_sell:11",

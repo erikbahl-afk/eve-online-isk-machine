@@ -1173,7 +1173,7 @@ type_id,name,volume,group_id
 19297,Gist C-Type Shield Boost Amplifier,5,338
 19299,,5,338
 19301,Gist X-Type Shield Boost Amplifier,5,338
-19303,Pith B-Type Shield Boost Amplifier,,
+19303,Pith B-Type Shield Boost Amplifier,5,338
 19311,,5,
 19313,,10,46
 19315,Corelum C-Type 50MN Microwarpdrive,10,46
@@ -2222,7 +2222,7 @@ type_id,name,volume,group_id
 40568,,3000,1537
 40569,Scarab II,3000,1537
 40570,Siren II,3000,1537
-40571,,3000,1537
+40571,Dromi II,3000,1537
 40661,Capital Infectious Scoped Energy Neutralizer,1000,71
 40690,Sentient Burst Jammer,5,80
 40696,,2000,842
