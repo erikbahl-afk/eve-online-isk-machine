@@ -893,7 +893,7 @@ type_id,name,volume,group_id
 16655,,0.2,428
 16660,,0.2,428
 16661,,0.2,428
-16666,,0.2,428
+16666,Hyperflurite,0.2,428
 16667,Neo Mercurite,0.2,428
 16668,Dysporite,0.2,428
 16669,Ferrofluid,0.2,428
@@ -2096,7 +2096,7 @@ type_id,name,volume,group_id
 34132,Pilot's Body Resculpt Certificate,0.01,1301
 34201,,0.1,1304
 34202,Attainment Decryptor,0.1,1304
-34203,,0.1,1304
+34203,Augmentation Decryptor,0.1,1304
 34204,Parity Decryptor,0.1,1304
 34205,Process Decryptor,0.1,1304
 34206,,0.1,1304
@@ -2351,6 +2351,7 @@ type_id,name,volume,group_id
 44102,Defender Launcher I,5,512
 44109,,20,501
 44993,Pacifier,2500,830
+44995,,10000,833
 45009,Standup Moon Drill I,8000,1887
 45482,Capsule YC119 Capsuleer Day SKIN,,
 45534,Monitor,10000,1972
@@ -2587,6 +2588,7 @@ type_id,name,volume,group_id
 52250,Nergal,2500,324
 52252,Ikitursa,10000,358
 52278,Praxis Capsuleer Day XVI SKIN,0.01,
+52311,,1,334
 52312,Zero-Point Field Manipulator,1,334
 52313,Trinary State Processor,1,334
 52562,,0.01,
