@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0367,
- "buy_orders": 5602,
- "buy_orders_reaching_jita": 5526,
+ "ask_ratio_median": 1.0363,
+ "buy_orders": 5643,
+ "buy_orders_reaching_jita": 5567,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5970,
- "sell_orders": 368,
- "share_ask_below_jita": 0.2894,
+ "orders": 6007,
+ "sell_orders": 364,
+ "share_ask_below_jita": 0.3029,
  "structure_id": 1042508032148,
- "t": 1796411066.1612208,
+ "t": 1796414462.1793356,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -17,8 +17,8 @@
    "type_id": 84403
   },
   {
-   "best_ask": 159.0,
-   "gap": 0.933,
+   "best_ask": 158.9,
+   "gap": 0.9329,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
@@ -38,8 +38,8 @@
    "type_id": 53053
   },
   {
-   "best_ask": 1000000.0,
-   "gap": 0.7802,
+   "best_ask": 998000.0,
+   "gap": 0.7798,
    "name": "",
    "s_ask": 219800.0,
    "type_id": 18795
@@ -117,35 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 217400.0,
-   "gap": 0.0005,
-   "name": "Neurovisual Input Matrix",
-   "s_bid_reach": 217500.0,
-   "type_id": 30251
+   "best_bid": 12340000.0,
+   "gap": 0.0008,
+   "name": "Chaotic Dark Filament",
+   "s_bid_reach": 12350000.0,
+   "type_id": 47895
   },
   {
-   "best_bid": 3182.0,
-   "gap": 0.0003,
-   "name": "Modified Fluid Router",
-   "s_bid_reach": 3183.0,
-   "type_id": 30021
+   "best_bid": 15560000.0,
+   "gap": 0.0006,
+   "name": "Chaotic Gamma Filament",
+   "s_bid_reach": 15570000.0,
+   "type_id": 47903
   },
   {
-   "best_bid": 6518.0,
-   "gap": 0.0002,
-   "name": "Powdered C-540 Graphite",
-   "s_bid_reach": 6519.0,
-   "type_id": 30019
-  },
-  {
-   "best_bid": 82230000.0,
+   "best_bid": 694400000.0,
    "gap": 0.0001,
-   "name": "Imperial Navy Stasis Webifier",
-   "s_bid_reach": 82240000.0,
-   "type_id": 98845
+   "name": "Large Skill Injector",
+   "s_bid_reach": 694500000.0,
+   "type_id": 40520
   }
  ],
- "types": 3713,
- "types_also_in_jita": 3713,
- "types_bid_over_jita_reaching": 4
+ "types": 3722,
+ "types_also_in_jita": 3722,
+ "types_bid_over_jita_reaching": 3
 }
