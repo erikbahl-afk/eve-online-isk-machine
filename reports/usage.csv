@@ -28,3 +28,4 @@ date,topic,tool_calls,notes
 2026-12-01,competition,30,beat≈upd (87-93%); ToT floor fit 0.35 third week -> top_floor 0.3 adopted in main; fill_floor killed; 107 Jita bot books (3 of main's)
 2026-12-02,open questions + time,24,Q1 hub ranking flips with top_floor (Dodixie 7/7 days before, tie after) -> re-judge 12-16; Q4 parked; list exhausted -> time efficiency; aged_min_frac 0.0002 (dust no longer forced)
 2026-12-03,experiments,31,imports_only 0 trades: 2-contract fill cliff in ship_bundle fixed (trim to n-1); no_imports killed; control_fresh started
+2026-12-04,weekly review,21,memo; ship_bundle capped at free cash (main dropped ~3B loads > 1.1B cash, no courier 3 wks); imports_only first courier

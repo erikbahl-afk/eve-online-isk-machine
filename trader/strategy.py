@@ -380,8 +380,10 @@ class Planner:
         return n
 
     # ---- shipments: imports (home -> hub), exports (hub -> home), seeding rides with imports ---------
-    def ship_bundle(self, src, dst, cands, tag):
-        """Market buys at src plus the courier contract(s) to dst, or None if not worth a contract."""
+    def ship_bundle(self, src, dst, cands, tag, cash=None):
+        """Market buys at src plus the courier contract(s) to dst, or None if not worth a contract.
+        `cash` caps the load at what's free (less contract fees), so a load bigger than the cash is
+        sized down instead of dropped (12-04: main's ~3B load never fit its ~1.1B free cash)."""
         far = dst if dst != self.home else src
         if src not in self.books or dst not in self.tops or far not in self.cfg["routes"]:
             return None
@@ -393,6 +395,8 @@ class Planner:
         parts = []  # (cost, m3, profit) per buy step, for trimming to fewer contracts
         limit = self.s["max_type_frac"] * self.nw
         max_val, max_m3 = route["max_collateral"] * self.s["max_contracts"], route["max_m3"] * self.s["max_contracts"]
+        if cash is not None:
+            max_val = min(max_val, cash - route["contract_fee"] * self.s["max_contracts"])
         inv = self.pf["inventory"].get(src, {})
         waiting = [int(k) for k, it in inv.items() if it.get("dest") == dst
                    or (tag == "import" and src == self.home and it.get("tag") == "import" and not it.get("dest"))]
@@ -606,7 +610,7 @@ class Planner:
             - sum(s["kind"] == "cancel" for s in chosen)
         bundles = []
         if self.home in (L, O):
-            bundles += [self.ship_bundle(self.home, h, self.imports.get(h), "import") for h in self.import_hubs]
+            bundles += [self.ship_bundle(self.home, h, self.imports.get(h), "import", cash) for h in self.import_hubs]
         for h in (L, O):
             if h and h != self.home and h in self.exports:
                 bundles.append(self.ship_bundle(h, self.home, self.exports.get(h), "export"))

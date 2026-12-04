@@ -674,3 +674,16 @@
   step to the floor on the next Amarr leg. Idle Jita bids: dust, or the Nomad/Neurotoxin bot books cancelled next Jita session. Thresholds kept.
 - Projection 1B: start_1b +2.67%/36 d ≈ 0.5%/wk → 4B is out of reach at this pace; start_1b_more_time ≈ 1.5%/wk ≈ 93 wks. Not a plan yet.
 - Next: Fri check imports_only ships a courier; Sat whether main's import load now ships more often.
+
+## 2026-12-04 · weekly review and memo (Friday, first of the month: step-back)
+- Week (book NW 11-27→12-04 14:00): main 5.121→5.165B (+0.86%, realized +44M, liq 54%); start_1b_more_time +6.2%, start_1b +2.0%,
+  stale_step_20 −0.4%, control_fresh −0.5%, imports_only 0% (first courier today, 2.99B / 48M fee: Thu's trim fix works).
+- **Bug: main shipped no courier at Fri 07:08 Jita→Amarr with 1.25B cash.** Bundle sized to 2 full contracts (~3B, like imports_only)
+  > free cash ~1.14B (cash − 2% reserve), so `b["cash"] <= cash` dropped it whole and 0.7B went to new Jita bids (escrow 0.34→1.05B).
+  **Fixed:** `ship_bundle(..., cash)` caps load value at free cash − max_contracts × contract_fee, so it sizes down to 1 contract
+  (≥0.9B fill) instead. Test added, 45 pass. Applies to main and all variants. Explains much of "imports cash-gated" since 11-20.
+- Alerts (33): same set as Thu. Liquidation 54% / Typhoon 8.1%: legacy 10-31 lot, accepted (push lines 50%/15%). 10k unallocated SP:
+  a user action, asked in the memo. Stale Amarr sells: step-down acting. Idle Jita bids / hangar dust: info. Thresholds kept.
+- Step-back (memo): fills 0.80 Jita calib, fees 547M vs 165M realized, 107 Jita bot books; go-live not ready (skills 1.1%, broker 2.7%).
+- Grades: all 6 days changed something; no reassignment. Usage week avg 27 calls (+21% vs baseline), under the 50% line.
+- Next: Sat confirm main ships a courier at its next Jita login (load ≈ free cash, 1 contract); Thu flex probe.
