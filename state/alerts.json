@@ -111,7 +111,7 @@
   "key": "stale_sell:30",
   "severity": "info",
   "since": 1795219233.463793,
-  "text": "Sell order for Void XL in amarr still has 2,257 left after 21 days (repriced 5 d ago: step-down working)."
+  "text": "Sell order for Void XL in amarr still has 2,257 left after 21 days (repriced 6 d ago: step-down working)."
  },
  {
   "key": "stale_sell:34",
@@ -129,7 +129,7 @@
   "key": "stale_sell:48",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Caesium in amarr still has 8,679 left after 17 days (repriced 5 d ago: step-down working)."
+  "text": "Sell order for Caesium in amarr still has 8,679 left after 17 days (repriced 6 d ago: step-down working)."
  },
  {
   "key": "stale_sell:49",

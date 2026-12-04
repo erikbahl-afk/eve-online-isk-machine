@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0398,
- "buy_orders": 5643,
- "buy_orders_reaching_jita": 5576,
+ "ask_ratio_median": 1.0397,
+ "buy_orders": 5619,
+ "buy_orders_reaching_jita": 5552,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6011,
- "sell_orders": 368,
+ "orders": 5986,
+ "sell_orders": 367,
  "share_ask_below_jita": 0.2935,
  "structure_id": 1042508032148,
- "t": 1796400059.9382243,
+ "t": 1796401605.0545883,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -52,6 +52,13 @@
    "type_id": 47809
   },
   {
+   "best_ask": 486.0,
+   "gap": 0.6163,
+   "name": "",
+   "s_ask": 186.5,
+   "type_id": 90484
+  },
+  {
    "best_ask": 76500000.0,
    "gap": 0.5425,
    "name": "",
@@ -64,6 +71,13 @@
    "name": "",
    "s_ask": 3500000.0,
    "type_id": 46997
+  },
+  {
+   "best_ask": 500.0,
+   "gap": 0.5,
+   "name": "",
+   "s_ask": 250.0,
+   "type_id": 90480
   },
   {
    "best_ask": 69390000.0,
@@ -94,51 +108,58 @@
    "type_id": 54440
   },
   {
-   "best_ask": 46700.0,
-   "gap": 0.4649,
+   "best_ask": 46710.0,
+   "gap": 0.465,
    "name": "",
    "s_ask": 24990.0,
    "type_id": 22576
-  },
-  {
-   "best_ask": 17950000.0,
-   "gap": 0.4429,
-   "name": "",
-   "s_ask": 10000000.0,
-   "type_id": 13235
-  },
-  {
-   "best_ask": 699900000.0,
-   "gap": 0.4285,
-   "name": "",
-   "s_ask": 400000000.0,
-   "type_id": 45665
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 18920000.0,
-   "gap": 0.0005,
-   "name": "Medium Core Defense Field Extender II",
-   "s_bid_reach": 18930000.0,
-   "type_id": 31796
+   "best_bid": 138600000.0,
+   "gap": 0.0101,
+   "name": "Dread Guristas Large Graviton Smartbomb",
+   "s_bid_reach": 140000000.0,
+   "type_id": 14204
   },
   {
-   "best_bid": 32820000.0,
+   "best_bid": 135900000.0,
+   "gap": 0.0007,
+   "name": "Inherent Implants 'Highwall' Mining MX-1005",
+   "s_bid_reach": 136000000.0,
+   "type_id": 22535
+  },
+  {
+   "best_bid": 25980000.0,
+   "gap": 0.0004,
+   "name": "Shadow Serpentis Thermal Armor Hardener",
+   "s_bid_reach": 25990000.0,
+   "type_id": 14065
+  },
+  {
+   "best_bid": 35900000.0,
    "gap": 0.0003,
-   "name": "Tengu Propulsion - Fuel Catalyst",
-   "s_bid_reach": 32830000.0,
-   "type_id": 45615
+   "name": "Caracal Navy Issue",
+   "s_bid_reach": 35910000.0,
+   "type_id": 17634
   },
   {
-   "best_bid": 81800000.0,
+   "best_bid": 6729000.0,
    "gap": 0.0001,
-   "name": "Astero",
-   "s_bid_reach": 81810000.0,
-   "type_id": 33468
+   "name": "Raging Electrical Filament",
+   "s_bid_reach": 6730000.0,
+   "type_id": 47906
+  },
+  {
+   "best_bid": 872600000.0,
+   "gap": 0.0001,
+   "name": "Vargur",
+   "s_bid_reach": 872700000.0,
+   "type_id": 28665
   }
  ],
- "types": 3734,
- "types_also_in_jita": 3734,
- "types_bid_over_jita_reaching": 3
+ "types": 3724,
+ "types_also_in_jita": 3724,
+ "types_bid_over_jita_reaching": 6
 }

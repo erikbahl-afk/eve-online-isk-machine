@@ -153,6 +153,7 @@ type_id,name,volume,group_id
 2567,Multispectral ECM II,5,201
 2571,Gravimetric ECM II,5,201
 2575,,5,201
+2589,,1,1730
 2605,Nanofiber Internal Structure II,5,763
 2613,Mjolnir Fury Light Missile,0.015,653
 2621,,0.05,656
@@ -400,6 +401,7 @@ type_id,name,volume,group_id
 11200,,2500,
 11202,,2500,831
 11229,Explosive Energized Membrane II,,
+11269,,5,326
 11285,,8,87
 11297,400mm Steel Plates I,,
 11309,400mm Rolled Tungsten Compact Plates,10,329
