@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Fri 04 Dec 00:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Fri 04 Dec 01:41 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 40 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -22,14 +22,14 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 1 | ☐ Scorch Bomb | 1,580,000 | **1,687,000** | 1,214,000 | 1,688,000 |
+| 1 | ☐ Scorch Bomb | 1,580,000 | **1,683,000** | 1,214,000 | 1,684,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 2 | ☐ Low-grade Virtue Epsilon | 1 | **265,800,000** | 219,800,000 | 265,900,000 |
+| 2 | ☐ Low-grade Virtue Epsilon | 1 | **265,700,000** | 219,800,000 | 265,800,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -50,8 +50,8 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 5 | ☐ Algos Navy Issue | 16 | **15,110,000** | 16,620,000 | 15,100,000 |
-| 6 | ☐ Federation Hardpoint Booster III | 4 | **40,100,000** | 47,570,000 | 40,090,000 |
+| 5 | ☐ Dromi II | 10 | **24,050,000** | 26,450,000 | 24,040,000 |
+| 6 | ☐ Federation Hardpoint Booster III | 4 | **40,100,000** | 47,550,000 | 40,090,000 |
 | 7 | ☐ Low-grade Amulet Epsilon | 1 | **110,500,000** | 140,500,000 | 110,400,000 |
 | 8 | ☐ Standup Composite Reactor I | 2 | **122,900,000** | 149,100,000 | 122,800,000 |
 
@@ -63,18 +63,18 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 9 | ☐ Compressed Glistening Zeolites | 2,886 | **2,597** | 2,537 | 2,935 |
-| 10 | ☐ State Security Token | 28,630,000 | **13,960,000** | 12,700,000 | 13,970,000 |
+| 9 | ☐ Compressed Glistening Zeolites | 2,886 | **2,597** | 2,537 | 2,934 |
+| 10 | ☐ State Security Token | 28,630,000 | **13,940,000** | 12,700,000 | 13,950,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Cartesian Temporal Coordinator | 160 | **184,100** | 165,400 | 184,200 |
+| 11 | ☐ Cartesian Temporal Coordinator | 173 | **183,800** | 165,400 | 183,900 |
 | 12 | ☐ Compressed Hezorime III-Grade | 12,450 | **988.60** | 781.20 | 988.70 |
 | 13 | ☐ Low-grade Nomad Gamma | 1 | **96,170,000** | 96,170,000 | 87,990,000 |
-| 14 | ☐ Scorch Bomb | 4 | **1,687,000** | 1,214,000 | 1,688,000 |
+| 14 | ☐ Scorch Bomb | 4 | **1,683,000** | 1,214,000 | 1,684,000 |
 
 #### Cancel buy orders
 _My Orders → Buying. Right-click → Cancel Order._
@@ -92,7 +92,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 17 | ☐ State Defense Booster III | 23,440,000 | **19,780,000** | 0.01 | 19,790,000 |
+| 17 | ☐ State Defense Booster III | 23,440,000 | **19,770,000** | 0.01 | 19,780,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -100,14 +100,14 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 18 | ☐ Bomb Launcher II | 3 | **2,891,000** | 2,341,000 | 2,892,000 |
-| 19 | ☐ State Security Token | 1 | **17,190,000** | 17,190,000 | 13,970,000 |
+| 19 | ☐ State Security Token | 1 | **17,190,000** | 17,190,000 | 13,950,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 20 | ☐ Bomb Launcher II | 2,250,000 | **2,195,000** | 2,556,000 | 2,194,000 |
+| 20 | ☐ Bomb Launcher II | 2,250,000 | **2,196,000** | 2,556,000 | 2,195,000 |
 | 21 | ☐ Compressed Hezorime III-Grade | 778.10 | **551.50** | 874.00 | 551.40 |
 
 ## 22. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
@@ -126,7 +126,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 24 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 | 134,800,000 | **126,600,000** | 126,600,000 | 199,900,000 |
 | 25 | ☐ Caesium | 5,971 | **6,699** | 5,951 | 6,700 |
 | 26 | ☐ Dread Guristas Rocket Launcher | 72,210,000 | **64,980,000** | 47,280,000 | 98,820,000 |
-| 27 | ☐ Golem Exoplanets Hunter SKIN | 142,000,000 | **130,200,000** | 130,200,000 | - |
+| 27 | ☐ Golem Exoplanets Hunter SKIN | 142,000,000 | **130,200,000** | 130,200,000 | 1,200,000,000 |
 | 28 | ☐ Low-grade Crystal Epsilon | 134,900,000 | **133,800,000** | 0.01 | 133,900,000 |
 | 29 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I | 413,000,000 | **371,700,000** | 335,200,000 | 715,000,000 |
 | 30 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 481,600,000 | **433,400,000** | 420,200,000 | 1,359,000,000 |
@@ -150,7 +150,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 37 | ☐ Hyperspherical Housing | 54 | **99,990** | 52,020 | 100,000 |
+| 37 | ☐ Hyperspherical Housing | 54 | **99,890** | 52,020 | 99,900 |
 
 ### Block 3 · if there's time · about 1 min
 
@@ -164,4 +164,4 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 40 | ☐ Shrapnel Bomb | 1,349,000 | **1,265,000** | 1,265,000 | 1,100,000 |
 
 ---
-Wallet 1.25B · escrow 348.69M · stock 3.56B · in transit 0.00 · net worth 5.16B (liquidation 2.80B)
+Wallet 1.25B · escrow 346.63M · stock 3.56B · in transit 0.00 · net worth 5.16B (liquidation 2.80B)

@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0401,
- "buy_orders": 5675,
- "buy_orders_reaching_jita": 5608,
+ "ask_ratio_median": 1.0391,
+ "buy_orders": 5670,
+ "buy_orders_reaching_jita": 5603,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6039,
- "sell_orders": 364,
- "share_ask_below_jita": 0.3129,
+ "orders": 6033,
+ "sell_orders": 363,
+ "share_ask_below_jita": 0.3194,
  "structure_id": 1042508032148,
- "t": 1796371254.291946,
+ "t": 1796377305.879696,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -15,6 +15,13 @@
    "name": "",
    "s_ask": 998.6,
    "type_id": 84403
+  },
+  {
+   "best_ask": 2000.0,
+   "gap": 0.8848,
+   "name": "",
+   "s_ask": 230.5,
+   "type_id": 90495
   },
   {
    "best_ask": 8996000.0,
@@ -29,6 +36,13 @@
    "name": "",
    "s_ask": 31880.0,
    "type_id": 47809
+  },
+  {
+   "best_ask": 979.0,
+   "gap": 0.6322,
+   "name": "",
+   "s_ask": 360.1,
+   "type_id": 3446
   },
   {
    "best_ask": 76500000.0,
@@ -57,6 +71,13 @@
    "name": "",
    "s_ask": 35000000.0,
    "type_id": 48220
+  },
+  {
+   "best_ask": 430000.0,
+   "gap": 0.4888,
+   "name": "",
+   "s_ask": 219800.0,
+   "type_id": 18795
   },
   {
    "best_ask": 1365000.0,
@@ -92,46 +113,10 @@
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 13235
-  },
-  {
-   "best_ask": 699900000.0,
-   "gap": 0.4285,
-   "name": "",
-   "s_ask": 400000000.0,
-   "type_id": 45665
-  },
-  {
-   "best_ask": 34800000.0,
-   "gap": 0.4253,
-   "name": "",
-   "s_ask": 20000000.0,
-   "type_id": 47638
-  },
-  {
-   "best_ask": 17800000.0,
-   "gap": 0.4169,
-   "name": "",
-   "s_ask": 10380000.0,
-   "type_id": 44939
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 28560000.0,
-   "gap": 0.0004,
-   "name": "Federation Navy 1600mm Steel Plates",
-   "s_bid_reach": 28570000.0,
-   "type_id": 31902
-  },
-  {
-   "best_bid": 90220000.0,
-   "gap": 0.0001,
-   "name": "Shadow Serpentis Tracking Computer",
-   "s_bid_reach": 90230000.0,
-   "type_id": 14238
-  }
- ],
- "types": 3733,
- "types_also_in_jita": 3733,
- "types_bid_over_jita_reaching": 2
+ "top_bid_over_jita": [],
+ "types": 3728,
+ "types_also_in_jita": 3728,
+ "types_bid_over_jita_reaching": 0
 }
