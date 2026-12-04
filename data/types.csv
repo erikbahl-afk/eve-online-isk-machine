@@ -175,7 +175,7 @@ type_id,name,volume,group_id
 2905,250mm Light Artillery Cannon II,5,55
 2913,425mm AutoCannon II,10,55
 2929,800mm Repeating Cannon II,20,55
-2937,,10,55
+2937,Dual 180mm AutoCannon II,10,55
 2945,Dual 425mm AutoCannon II,20,55
 2953,,20,
 2961,1400mm Howitzer Artillery II,20,55
@@ -853,7 +853,7 @@ type_id,name,volume,group_id
 16233,Prophecy,15000,419
 16243,Thrasher Blueprint,,
 16246,Zainou 'Gnome' Shield Management SM-705,1,749
-16247,,1,
+16247,Zainou 'Gnome' Shield Emission Systems SE-805,1,
 16248,Zainou 'Gnome' Shield Operation SP-905,1,749
 16249,,1,742
 16272,Heavy Water,0.4,423
@@ -1577,7 +1577,7 @@ type_id,name,volume,group_id
 26434,Large Projectile Metastasis Adjuster II,20,
 26436,Large EM Shield Reinforcer II,20,
 26440,Large Kinetic Shield Reinforcer II,,
-26442,,20,
+26442,,20,774
 26444,,20,
 26448,Large Core Defense Field Extender II,20,774
 26450,Large Core Defense Field Purger II,20,774
@@ -1957,7 +1957,7 @@ type_id,name,volume,group_id
 32006,Navy Cap Booster 400,12,87
 32014,Navy Cap Booster 800,24,87
 32039,Medium Drone Durability Enhancer II,10,778
-32047,,10,778
+32047,Medium Drone Mining Augmentor II,10,778
 32063,Medium Drone Speed Augmentor II,10,
 32101,Low-grade Grail Alpha,1,
 32102,,1,
@@ -1997,7 +1997,7 @@ type_id,name,volume,group_id
 33362,Nonlinear Metamaterials,1,429
 33393,Genolution Core Augmentation CA-3,1,
 33394,,1,1730
-33400,,200,
+33400,,200,515
 33403,,1,744
 33404,,1,744
 33405,Republic Fleet Command Mindlink,1,744
@@ -2347,7 +2347,7 @@ type_id,name,volume,group_id
 45009,Standup Moon Drill I,8000,1887
 45482,Capsule YC119 Capsuleer Day SKIN,,
 45534,Monitor,10000,1972
-45537,,4000,1322
+45537,Standup Composite Reactor I,4000,1322
 45586,Legion Defensive - Covert Reconfiguration,40,954
 45587,Legion Defensive - Augmented Plating,40,
 45588,Legion Defensive - Nanobot Injector,40,954
@@ -2480,6 +2480,7 @@ type_id,name,volume,group_id
 47822,Unstable Small Energy Neutralizer Mutaplasmid,1,1964
 47823,,1,1964
 47826,Unstable Medium Energy Neutralizer Mutaplasmid,1,1964
+47827,,1,1964
 47830,Unstable Heavy Energy Neutralizer Mutaplasmid,1,1964
 47831,,1,1964
 47837,,1,1964
@@ -2801,7 +2802,7 @@ type_id,name,volume,group_id
 62529,Compressed Plagioclase II-Grade,0.0035,458
 62532,Compressed Omber,0.006,469
 62533,Compressed Omber II-Grade,0.006,469
-62534,,0.006,469
+62534,Compressed Omber III-Grade,0.006,469
 62535,Compressed Omber IV-Grade,0.006,469
 62536,Compressed Kernite,0.012,457
 62537,Compressed Kernite II-Grade,0.012,457
@@ -2936,7 +2937,7 @@ type_id,name,volume,group_id
 85178,Tetrimonic Warclone Blanks,0.1,314
 85179,Overseer Sabik Vial,,
 85230,Mercenary Den,50,4810
-85316,,0.1,4821
+85316,Atavum,0.1,4821
 85390,Armor Mutaplasmid Residue,0.01,1996
 85391,Astronautic Mutaplasmid Residue,0.01,1996
 85392,Damage Control Mutaplasmid Residue,0.01,1996
