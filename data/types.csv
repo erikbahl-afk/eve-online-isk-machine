@@ -2092,6 +2092,7 @@ type_id,name,volume,group_id
 34132,Pilot's Body Resculpt Certificate,0.01,1301
 34201,,0.1,1304
 34202,Attainment Decryptor,0.1,1304
+34203,,0.1,1304
 34204,Parity Decryptor,0.1,1304
 34205,Process Decryptor,0.1,1304
 34206,,0.1,1304
@@ -2253,6 +2254,7 @@ type_id,name,volume,group_id
 41218,Republic Fleet Large Cap Battery,15,61
 41219,Domination Large Cap Battery,15,61
 41220,Thukker Large Cap Battery,15,61
+41236,,1000,46
 41238,10000MN Monopropellant Enduring Afterburner,1000,46
 41239,10000MN Afterburner II,1000,46
 41249,50000MN Microwarpdrive I,1000,
@@ -2989,6 +2991,7 @@ type_id,name,volume,group_id
 88001,Babaroga,50000,900
 88119,Low-grade Wedge Alpha,,
 88120,Low-grade Wedge Beta,,
+88125,Mid-grade Wedge Alpha,,
 88133,Historic Capsuleer Day SKIN Crate,0,
 88147,Triplot Scan Acquisition Array,5,1238
 88711,,10,1189
@@ -3035,6 +3038,7 @@ type_id,name,volume,group_id
 90734,,0.01,
 90739,,1,1194
 91174,Perseverance,5000,420
+91283,Hulk Refined Resourcer SKIN,,
 91619,,0.01,1950
 91636,,0.01,1950
 91773,Rampancy Data Dump,0.01,5067
@@ -3110,6 +3114,7 @@ type_id,name,volume,group_id
 94008,Republic Fleet Bastion Module,200,515
 94009,Federation Navy Bastion Module,200,515
 94010,Caldari Navy Bastion Module,,
+94020,Federation Navy 'Khryseos' Magnetic Field Stabilizer,5,302
 94034,Harpy State Regulator SKIN,0.01,
 94035,,0.01,1950
 94056,,0.01,1950

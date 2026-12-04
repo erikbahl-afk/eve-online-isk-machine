@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Thu 03 Dec 22:22 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Fri 04 Dec 00:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 40 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -36,7 +36,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 3 | ☐ 50MN Microwarpdrive II | 3,793,000 | **4,113,000** | 4,113,000 | 4,114,000 |
+| 3 | ☐ 50MN Microwarpdrive II | 3,793,000 | **4,115,000** | 4,118,000 | 4,114,000 |
 
 #### Cancel buy orders
 _My Orders → Buying. Right-click → Cancel Order._
@@ -50,9 +50,9 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 5 | ☐ Dromi II | 11 | **24,020,000** | 26,450,000 | 24,010,000 |
-| 6 | ☐ Federation Hardpoint Booster III | 4 | **40,080,000** | 47,590,000 | 40,070,000 |
-| 7 | ☐ Low-grade Amulet Epsilon | 2 | **110,500,000** | 140,600,000 | 110,400,000 |
+| 5 | ☐ Algos Navy Issue | 16 | **15,110,000** | 16,620,000 | 15,100,000 |
+| 6 | ☐ Federation Hardpoint Booster III | 4 | **40,100,000** | 47,570,000 | 40,090,000 |
+| 7 | ☐ Low-grade Amulet Epsilon | 1 | **110,500,000** | 140,500,000 | 110,400,000 |
 | 8 | ☐ Standup Composite Reactor I | 2 | **122,900,000** | 149,100,000 | 122,800,000 |
 
 ### Block 2 · should do · about 4 min
@@ -63,17 +63,17 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 9 | ☐ Compressed Glistening Zeolites | 2,886 | **2,597** | 2,537 | 2,939 |
-| 10 | ☐ State Security Token | 28,630,000 | **13,970,000** | 12,700,000 | 13,980,000 |
+| 9 | ☐ Compressed Glistening Zeolites | 2,886 | **2,597** | 2,537 | 2,935 |
+| 10 | ☐ State Security Token | 28,630,000 | **13,960,000** | 12,700,000 | 13,970,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Cartesian Temporal Coordinator | 156 | **184,100** | 165,400 | 184,200 |
+| 11 | ☐ Cartesian Temporal Coordinator | 160 | **184,100** | 165,400 | 184,200 |
 | 12 | ☐ Compressed Hezorime III-Grade | 12,450 | **988.60** | 781.20 | 988.70 |
-| 13 | ☐ Low-grade Nomad Gamma | 1 | **96,170,000** | 96,170,000 | 88,000,000 |
+| 13 | ☐ Low-grade Nomad Gamma | 1 | **96,170,000** | 96,170,000 | 87,990,000 |
 | 14 | ☐ Scorch Bomb | 4 | **1,687,000** | 1,214,000 | 1,688,000 |
 
 #### Cancel buy orders
@@ -99,8 +99,8 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 18 | ☐ Bomb Launcher II | 3 | **2,892,000** | 2,341,000 | 2,893,000 |
-| 19 | ☐ State Security Token | 1 | **17,190,000** | 17,190,000 | 13,980,000 |
+| 18 | ☐ Bomb Launcher II | 3 | **2,891,000** | 2,341,000 | 2,892,000 |
+| 19 | ☐ State Security Token | 1 | **17,190,000** | 17,190,000 | 13,970,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -164,4 +164,4 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 40 | ☐ Shrapnel Bomb | 1,349,000 | **1,265,000** | 1,265,000 | 1,100,000 |
 
 ---
-Wallet 1.25B · escrow 349.33M · stock 3.56B · in transit 0.00 · net worth 5.16B (liquidation 2.80B)
+Wallet 1.25B · escrow 348.69M · stock 3.56B · in transit 0.00 · net worth 5.16B (liquidation 2.80B)

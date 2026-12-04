@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0388,
- "buy_orders": 5685,
- "buy_orders_reaching_jita": 5618,
+ "ask_ratio_median": 1.0401,
+ "buy_orders": 5675,
+ "buy_orders_reaching_jita": 5608,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6049,
+ "orders": 6039,
  "sell_orders": 364,
- "share_ask_below_jita": 0.3194,
+ "share_ask_below_jita": 0.3129,
  "structure_id": 1042508032148,
- "t": 1796365379.2369108,
+ "t": 1796371254.291946,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -117,14 +117,21 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 221200000.0,
-   "gap": 0.0023,
-   "name": "Shadow Serpentis Damage Control",
-   "s_bid_reach": 221700000.0,
-   "type_id": 41200
+   "best_bid": 28560000.0,
+   "gap": 0.0004,
+   "name": "Federation Navy 1600mm Steel Plates",
+   "s_bid_reach": 28570000.0,
+   "type_id": 31902
+  },
+  {
+   "best_bid": 90220000.0,
+   "gap": 0.0001,
+   "name": "Shadow Serpentis Tracking Computer",
+   "s_bid_reach": 90230000.0,
+   "type_id": 14238
   }
  ],
- "types": 3739,
- "types_also_in_jita": 3739,
- "types_bid_over_jita_reaching": 1
+ "types": 3733,
+ "types_also_in_jita": 3733,
+ "types_bid_over_jita_reaching": 2
 }
