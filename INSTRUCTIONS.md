@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Fri 04 Dec 01:41 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Fri 04 Dec 02:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 40 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -50,8 +50,8 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 5 | ☐ Dromi II | 10 | **24,050,000** | 26,450,000 | 24,040,000 |
-| 6 | ☐ Federation Hardpoint Booster III | 4 | **40,100,000** | 47,550,000 | 40,090,000 |
+| 5 | ☐ Federation Hardpoint Booster III | 4 | **40,100,000** | 47,540,000 | 40,090,000 |
+| 6 | ☐ Glorified Unstable Gyrostabilizer Mutaplasmid | 1 | **201,700,000** | 248,700,000 | 201,600,000 |
 | 7 | ☐ Low-grade Amulet Epsilon | 1 | **110,500,000** | 140,500,000 | 110,400,000 |
 | 8 | ☐ Standup Composite Reactor I | 2 | **122,900,000** | 149,100,000 | 122,800,000 |
 
@@ -64,15 +64,15 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 9 | ☐ Compressed Glistening Zeolites | 2,886 | **2,597** | 2,537 | 2,934 |
-| 10 | ☐ State Security Token | 28,630,000 | **13,940,000** | 12,700,000 | 13,950,000 |
+| 10 | ☐ State Security Token | 28,630,000 | **13,940,000** | 12,260,000 | 13,950,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Cartesian Temporal Coordinator | 173 | **183,800** | 165,400 | 183,900 |
-| 12 | ☐ Compressed Hezorime III-Grade | 12,450 | **988.60** | 781.20 | 988.70 |
+| 11 | ☐ Cartesian Temporal Coordinator | 216 | **183,800** | 165,400 | 183,900 |
+| 12 | ☐ Compressed Hezorime III-Grade | 12,450 | **988.70** | 781.20 | 988.80 |
 | 13 | ☐ Low-grade Nomad Gamma | 1 | **96,170,000** | 96,170,000 | 87,990,000 |
 | 14 | ☐ Scorch Bomb | 4 | **1,683,000** | 1,214,000 | 1,684,000 |
 
@@ -108,7 +108,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 20 | ☐ Bomb Launcher II | 2,250,000 | **2,196,000** | 2,556,000 | 2,195,000 |
-| 21 | ☐ Compressed Hezorime III-Grade | 778.10 | **551.50** | 874.00 | 551.40 |
+| 21 | ☐ Compressed Hezorime III-Grade | 778.10 | **551.50** | 874.10 | 551.40 |
 
 ## 22. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
@@ -164,4 +164,4 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 40 | ☐ Shrapnel Bomb | 1,349,000 | **1,265,000** | 1,265,000 | 1,100,000 |
 
 ---
-Wallet 1.25B · escrow 346.63M · stock 3.56B · in transit 0.00 · net worth 5.16B (liquidation 2.80B)
+Wallet 1.25B · escrow 339.79M · stock 3.57B · in transit 0.00 · net worth 5.16B (liquidation 2.80B)
