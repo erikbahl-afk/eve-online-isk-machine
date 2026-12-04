@@ -676,6 +676,7 @@ type_id,name,volume,group_id
 14074,Shadow Serpentis Multispectrum Energized Membrane,5,326
 14094,Dark Blood Thermal Energized Membrane,,
 14100,Domination Tracking Enhancer,5,
+14102,,5,46
 14104,Shadow Serpentis 100MN Afterburner,5,46
 14106,Domination 10MN Afterburner,5,46
 14108,Shadow Serpentis 10MN Afterburner,5,46
@@ -892,6 +893,7 @@ type_id,name,volume,group_id
 16655,,0.2,428
 16660,,0.2,428
 16661,,0.2,428
+16666,,0.2,428
 16667,Neo Mercurite,0.2,428
 16668,Dysporite,0.2,428
 16669,Ferrofluid,0.2,428
@@ -1814,6 +1816,8 @@ type_id,name,volume,group_id
 30628,,10,991
 30632,,10,991
 30752,Intact Hull Section,,
+30832,Relic Analyzer II,5,538
+30834,Data Analyzer II,5,538
 30836,Salvager II,5,1122
 30987,Small Trimark Armor Pump I,5,773
 30993,Capital Trimark Armor Pump I,40,773
@@ -2426,6 +2430,7 @@ type_id,name,volume,group_id
 47028,Neural Lace 'Blackglass' Net Intrusion 920-40,1,1230
 47029,Rattlesnake King's Ransom Luecin SKIN,,
 47037,Standup Siren I,6000,4778
+47073,Standup Warp Disruption Burst Projector,,
 47123,,3600,4779
 47133,Standup Dromi I,,
 47136,Standup Siren II,6000,4778
