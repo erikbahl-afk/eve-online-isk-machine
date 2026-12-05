@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0427,
- "buy_orders": 5583,
- "buy_orders_reaching_jita": 5507,
+ "ask_ratio_median": 1.0485,
+ "buy_orders": 5575,
+ "buy_orders_reaching_jita": 5499,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5933,
+ "orders": 5925,
  "sell_orders": 350,
  "share_ask_below_jita": 0.2847,
  "structure_id": 1042508032148,
- "t": 1796476887.916648,
+ "t": 1796479267.081062,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -117,21 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 212000.0,
+   "best_bid": 2016000.0,
    "gap": 0.0005,
-   "name": "Neurovisual Input Matrix",
-   "s_bid_reach": 212100.0,
-   "type_id": 30251
-  },
-  {
-   "best_bid": 64200000.0,
-   "gap": 0.0002,
-   "name": "True Sansha Capacitor Power Relay",
-   "s_bid_reach": 64210000.0,
-   "type_id": 14146
+   "name": "",
+   "s_bid_reach": 2017000.0,
+   "type_id": 81026
   }
  ],
- "types": 3716,
- "types_also_in_jita": 3716,
- "types_bid_over_jita_reaching": 2
+ "types": 3712,
+ "types_also_in_jita": 3712,
+ "types_bid_over_jita_reaching": 1
 }
