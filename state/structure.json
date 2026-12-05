@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.051,
- "buy_orders": 5583,
- "buy_orders_reaching_jita": 5509,
+ "ask_ratio_median": 1.0529,
+ "buy_orders": 5576,
+ "buy_orders_reaching_jita": 5499,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5928,
- "sell_orders": 345,
- "share_ask_below_jita": 0.2768,
+ "orders": 5922,
+ "sell_orders": 346,
+ "share_ask_below_jita": 0.2699,
  "structure_id": 1042508032148,
- "t": 1796500852.3023858,
+ "t": 1796507726.951102,
  "top_ask_below_jita": [
   {
    "best_ask": 91010.0,
@@ -24,18 +24,11 @@
    "type_id": 84408
   },
   {
-   "best_ask": 113.0,
-   "gap": 0.9057,
+   "best_ask": 128.3,
+   "gap": 0.8354,
    "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
-  },
-  {
-   "best_ask": 2000.0,
-   "gap": 0.8921,
-   "name": "",
-   "s_ask": 215.8,
-   "type_id": 3446
+   "s_ask": 21.12,
+   "type_id": 21587
   },
   {
    "best_ask": 169800.0,
@@ -45,8 +38,8 @@
    "type_id": 3301
   },
   {
-   "best_ask": 888000.0,
-   "gap": 0.7525,
+   "best_ask": 887800.0,
+   "gap": 0.7524,
    "name": "",
    "s_ask": 219800.0,
    "type_id": 18795
@@ -94,8 +87,8 @@
    "type_id": 54440
   },
   {
-   "best_ask": 46670.0,
-   "gap": 0.4645,
+   "best_ask": 46680.0,
+   "gap": 0.4647,
    "name": "",
    "s_ask": 24990.0,
    "type_id": 22576
@@ -108,6 +101,13 @@
    "type_id": 13235
   },
   {
+   "best_ask": 18.89,
+   "gap": 0.4357,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
+  {
    "best_ask": 699900000.0,
    "gap": 0.4285,
    "name": "",
@@ -117,42 +117,56 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 133100000.0,
+   "best_bid": 13100000.0,
    "gap": 0.0008,
-   "name": "Caldari Navy Ballistic Control System",
-   "s_bid_reach": 133200000.0,
-   "type_id": 15681
+   "name": "'Augmented' Vespa",
+   "s_bid_reach": 13110000.0,
+   "type_id": 28300
   },
   {
-   "best_bid": 265600000.0,
-   "gap": 0.0004,
+   "best_bid": 1339000.0,
+   "gap": 0.0007,
    "name": "",
-   "s_bid_reach": 265700000.0,
-   "type_id": 19021
+   "s_bid_reach": 1340000.0,
+   "type_id": 49735
   },
   {
-   "best_bid": 2733000.0,
+   "best_bid": 262400.0,
    "gap": 0.0004,
-   "name": "Synth Crash Booster",
-   "s_bid_reach": 2734000.0,
-   "type_id": 28672
+   "name": "Exigent Light Drone Firepower Mutaplasmid",
+   "s_bid_reach": 262500.0,
+   "type_id": 60461
   },
   {
-   "best_bid": 45530000.0,
+   "best_bid": 35550000.0,
+   "gap": 0.0003,
+   "name": "Loki Defensive - Covert Reconfiguration",
+   "s_bid_reach": 35560000.0,
+   "type_id": 45595
+  },
+  {
+   "best_bid": 454300.0,
+   "gap": 0.0002,
+   "name": "Border-5 'Pochven' Filament",
+   "s_bid_reach": 454400.0,
+   "type_id": 56076
+  },
+  {
+   "best_bid": 45590000.0,
    "gap": 0.0002,
    "name": "Thukker Large Cap Battery",
-   "s_bid_reach": 45540000.0,
+   "s_bid_reach": 45600000.0,
    "type_id": 41220
   },
   {
-   "best_bid": 85240.0,
+   "best_bid": 8604.0,
    "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 85250.0,
-   "type_id": 20423
+   "name": "Fullerite-C70",
+   "s_bid_reach": 8605.0,
+   "type_id": 30372
   }
  ],
- "types": 3717,
- "types_also_in_jita": 3717,
- "types_bid_over_jita_reaching": 5
+ "types": 3713,
+ "types_also_in_jita": 3713,
+ "types_bid_over_jita_reaching": 7
 }
