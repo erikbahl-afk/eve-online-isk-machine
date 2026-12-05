@@ -1,5 +1,5 @@
 {
- "cash": 197702511.10575014,
+ "cash": 201013028.54325014,
  "created": 1793854970.3735604,
  "import_hub": "amarr",
  "in_transit": [],
@@ -57,14 +57,14 @@
    },
    "98447": {
     "cost": 950300.0,
-    "qty": 9,
+    "qty": 10,
     "since": 1796410806.0,
     "tag": "station"
    }
   }
  },
  "last_jump": 1796400033.4882982,
- "last_t": 1796450432.9882612,
+ "last_t": 1796457641.3774931,
  "location": "jita",
  "next_oid": 112,
  "orders": [
@@ -402,7 +402,7 @@
    "oid": 106,
    "price": 950300.0,
    "qty": 26,
-   "remain": 17,
+   "remain": 16,
    "side": "buy",
    "tag": "station",
    "type_id": 98447,
@@ -466,7 +466,7 @@
    "oid": 111,
    "price": 97890.0,
    "qty": 57,
-   "remain": 57,
+   "remain": 22,
    "side": "sell",
    "since": 1795932000.0,
    "tag": "station",
@@ -477,10 +477,10 @@
  ],
  "per_strategy": {
   "station": {
-   "buys": 730786559.0000001,
+   "buys": 731736859.0000001,
    "fees": 53430670.275749974,
-   "realized": 44651419.45575,
-   "sales": 523325652.40000004
+   "realized": 45330636.89325,
+   "sales": 526751802.40000004
   }
  },
  "per_type": {
@@ -952,9 +952,9 @@
    "bought_isk": 18732860.0,
    "bought_units": 247,
    "fees": 417612.69,
-   "realized": -417612.69,
-   "sold_net": 0.0,
-   "sold_units": 0
+   "realized": 261604.7475,
+   "sold_net": 3310517.4375,
+   "sold_units": 35
   },
   "jita:98413": {
    "bought_isk": 0.0,
@@ -997,8 +997,8 @@
    "sold_units": 0
   },
   "jita:98447": {
-   "bought_isk": 8552700.0,
-   "bought_units": 9,
+   "bought_isk": 9503000.0,
+   "bought_units": 10,
    "fees": 370617.0,
    "realized": -370617.0,
    "sold_net": 0.0,
@@ -1023,12 +1023,12 @@
  },
  "pnl": {
   "broker": 44539436.88225,
-  "buys": 730786559.0000001,
+  "buys": 731736859.0000001,
   "courier": 0.0,
-  "realized": 44651419.45575,
+  "realized": 45330636.89325,
   "relist": 8891233.393499998,
-  "sales": 523325652.40000004,
-  "tax": 17662240.768499997
+  "sales": 526751802.40000004,
+  "tax": 17777873.330999997
  },
  "start_isk": 1000000000,
  "version": 2,
