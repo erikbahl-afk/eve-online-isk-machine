@@ -742,6 +742,7 @@ type_id,name,volume,group_id
 14252,Dark Blood Warp Scrambler,5,52
 14254,Domination Warp Scrambler,5,52
 14256,Dread Guristas Warp Scrambler,5,52
+14258,,5,52
 14260,Shadow Serpentis Warp Scrambler,5,52
 14262,Dark Blood Stasis Webifier,5,65
 14264,Domination Stasis Webifier,5,65
@@ -1928,7 +1929,7 @@ type_id,name,volume,group_id
 31748,,10,
 31760,Medium Thermal Shield Reinforcer II,10,774
 31770,,5,
-31774,Capital Core Defense Capacitor Safeguard II,40,
+31774,Capital Core Defense Capacitor Safeguard II,40,774
 31790,Medium Core Defense Field Extender I,10,774
 31792,,40,
 31794,Small Core Defense Field Extender II,5,774
@@ -2045,6 +2046,7 @@ type_id,name,volume,group_id
 33561,,1,300
 33618,,0.1,314
 33619,Rogue Drone 43-X Nexus Chip,0.1,314
+33620,,0.1,314
 33681,Gecko,50,100
 33697,Prospect,2500,1283
 33700,'Packrat' Mobile Tractor Unit,125,1250
@@ -2374,7 +2376,7 @@ type_id,name,volume,group_id
 45534,Monitor,10000,1972
 45537,Standup Composite Reactor I,4000,1322
 45586,Legion Defensive - Covert Reconfiguration,40,954
-45587,Legion Defensive - Augmented Plating,40,
+45587,Legion Defensive - Augmented Plating,40,954
 45588,Legion Defensive - Nanobot Injector,40,954
 45589,Tengu Defensive - Covert Reconfiguration,40,954
 45590,Tengu Defensive - Supplemental Screening,40,954
@@ -2933,6 +2935,7 @@ type_id,name,volume,group_id
 81143,Magmatic Gas,0.01,4729
 81144,Superionic Ice,1.5,4729
 81350,Kerr Sequencer,0.001,4725
+81826,,6000,4744
 81920,Integrated Moon Drill Armature,3000,4086
 81948,Consortium Small Tractor Beam,50,650
 81951,Consortium Mobile Tractor Unit,80,1250

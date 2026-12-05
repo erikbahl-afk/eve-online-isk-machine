@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0391,
- "buy_orders": 5647,
- "buy_orders_reaching_jita": 5571,
+ "ask_ratio_median": 1.0423,
+ "buy_orders": 5631,
+ "buy_orders_reaching_jita": 5555,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6008,
- "sell_orders": 361,
- "share_ask_below_jita": 0.3257,
+ "orders": 5985,
+ "sell_orders": 354,
+ "share_ask_below_jita": 0.302,
  "structure_id": 1042508032148,
- "t": 1796457667.9880104,
+ "t": 1796464116.4576747,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -24,18 +24,11 @@
    "type_id": 84408
   },
   {
-   "best_ask": 114.9,
-   "gap": 0.9072,
+   "best_ask": 114.0,
+   "gap": 0.9065,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
-  },
-  {
-   "best_ask": 1336.0,
-   "gap": 0.8385,
-   "name": "",
-   "s_ask": 215.8,
-   "type_id": 3446
   },
   {
    "best_ask": 169800.0,
@@ -57,13 +50,6 @@
    "name": "",
    "s_ask": 186.5,
    "type_id": 90484
-  },
-  {
-   "best_ask": 399000.0,
-   "gap": 0.5657,
-   "name": "",
-   "s_ask": 173300.0,
-   "type_id": 98339
   },
   {
    "best_ask": 76400000.0,
@@ -101,22 +87,58 @@
    "type_id": 46940
   },
   {
-   "best_ask": 11570000.0,
-   "gap": 0.4862,
-   "name": "",
-   "s_ask": 5945000.0,
-   "type_id": 47304
-  },
-  {
    "best_ask": 54580000.0,
    "gap": 0.4778,
    "name": "",
    "s_ask": 28500000.0,
    "type_id": 54440
+  },
+  {
+   "best_ask": 46680.0,
+   "gap": 0.4647,
+   "name": "",
+   "s_ask": 24990.0,
+   "type_id": 22576
+  },
+  {
+   "best_ask": 17950000.0,
+   "gap": 0.4429,
+   "name": "",
+   "s_ask": 10000000.0,
+   "type_id": 13235
+  },
+  {
+   "best_ask": 699900000.0,
+   "gap": 0.4285,
+   "name": "",
+   "s_ask": 400000000.0,
+   "type_id": 45665
   }
  ],
- "top_bid_over_jita": [],
- "types": 3746,
- "types_also_in_jita": 3746,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 200100000.0,
+   "gap": 0.001,
+   "name": "Core B-Type Thermal Armor Hardener",
+   "s_bid_reach": 200300000.0,
+   "type_id": 18963
+  },
+  {
+   "best_bid": 14.96,
+   "gap": 0.0007,
+   "name": "Pyerite",
+   "s_bid_reach": 14.97,
+   "type_id": 35
+  },
+  {
+   "best_bid": 55.24,
+   "gap": 0.0002,
+   "name": "Mexallon",
+   "s_bid_reach": 55.25,
+   "type_id": 36
+  }
+ ],
+ "types": 3727,
+ "types_also_in_jita": 3727,
+ "types_bid_over_jita_reaching": 3
 }

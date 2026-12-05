@@ -1,5 +1,5 @@
 {
- "cash": 69778741.77281249,
+ "cash": 71454103.32281248,
  "created": 1793854970.3735604,
  "import_hub": "amarr",
  "in_transit": [],
@@ -20,7 +20,7 @@
    },
    "30270": {
     "cost": 9852.0,
-    "qty": 376,
+    "qty": 471,
     "since": 1796450408.0,
     "tag": "station"
    },
@@ -32,7 +32,7 @@
    },
    "7127": {
     "cost": 416600.0,
-    "qty": 4,
+    "qty": 5,
     "since": 1796450408.0,
     "tag": "station"
    },
@@ -50,8 +50,14 @@
    },
    "83709": {
     "cost": 160200.0,
-    "qty": 21,
+    "qty": 24,
     "since": 1796450408.0,
+    "tag": "station"
+   },
+   "85755": {
+    "cost": 729800.0,
+    "qty": 2,
+    "since": 1796463909.0,
     "tag": "station"
    },
    "98447": {
@@ -63,7 +69,7 @@
   }
  },
  "last_jump": 1796443229.2183795,
- "last_t": 1796457641.3774931,
+ "last_t": 1796464100.441767,
  "location": "amarr",
  "next_oid": 197,
  "orders": [
@@ -399,7 +405,7 @@
    "oid": 152,
    "price": 52990.0,
    "qty": 314,
-   "remain": 293,
+   "remain": 281,
    "side": "sell",
    "since": 1795903170.0,
    "tag": "station",
@@ -475,7 +481,7 @@
    "oid": 160,
    "price": 416600.0,
    "qty": 36,
-   "remain": 30,
+   "remain": 29,
    "side": "buy",
    "tag": "station",
    "type_id": 7127,
@@ -487,7 +493,7 @@
    "oid": 161,
    "price": 160200.0,
    "qty": 188,
-   "remain": 138,
+   "remain": 135,
    "side": "buy",
    "tag": "station",
    "type_id": 83709,
@@ -499,7 +505,7 @@
    "oid": 162,
    "price": 729800.0,
    "qty": 29,
-   "remain": 21,
+   "remain": 19,
    "side": "buy",
    "tag": "station",
    "type_id": 85755,
@@ -631,7 +637,7 @@
    "oid": 177,
    "price": 9852.0,
    "qty": 2464,
-   "remain": 2088,
+   "remain": 1993,
    "side": "buy",
    "tag": "station",
    "type_id": 30270,
@@ -857,7 +863,7 @@
    "oid": 195,
    "price": 1098000.0,
    "qty": 2,
-   "remain": 2,
+   "remain": 1,
    "side": "sell",
    "since": 1796277453.0,
    "tag": "station",
@@ -882,10 +888,10 @@
  ],
  "per_strategy": {
   "station": {
-   "buys": 941060285.44,
+   "buys": 944353025.44,
    "fees": 75716391.73580003,
-   "realized": 89417877.89281248,
-   "sales": 858651032.93
+   "realized": 90160379.44281247,
+   "sales": 860384912.93
   }
  },
  "per_type": {
@@ -989,9 +995,9 @@
    "bought_isk": 13589920.0,
    "bought_units": 314,
    "fees": 620702.5199999999,
-   "realized": -194621.18250000005,
-   "sold_net": 1334961.3375,
-   "sold_units": 21
+   "realized": -99562.1325,
+   "sold_net": 1949380.3875,
+   "sold_units": 33
   },
   "amarr:98147": {
    "bought_isk": 46820000.0,
@@ -1234,8 +1240,8 @@
    "sold_units": 25
   },
   "jita:30270": {
-   "bought_isk": 3704352.0,
-   "bought_units": 376,
+   "bought_isk": 4640292.0,
+   "bought_units": 471,
    "fees": 364129.92,
    "realized": -364129.92,
    "sold_net": 0.0,
@@ -1522,12 +1528,12 @@
    "sold_units": 0
   },
   "jita:7127": {
-   "bought_isk": 2493400.0,
-   "bought_units": 6,
+   "bought_isk": 2910000.0,
+   "bought_units": 7,
    "fees": 300304.2,
-   "realized": -300304.2,
-   "sold_net": 0.0,
-   "sold_units": 0
+   "realized": 347138.3,
+   "sold_net": 1060942.5,
+   "sold_units": 1
   },
   "jita:75282": {
    "bought_isk": 0.0,
@@ -1578,8 +1584,8 @@
    "sold_units": 7043
   },
   "jita:83709": {
-   "bought_isk": 7957800.0,
-   "bought_units": 50,
+   "bought_isk": 8438400.0,
+   "bought_units": 53,
    "fees": 626967.9,
    "realized": -626967.9,
    "sold_net": 0.0,
@@ -1602,8 +1608,8 @@
    "sold_units": 0
   },
   "jita:85755": {
-   "bought_isk": 5770400.0,
-   "bought_units": 8,
+   "bought_isk": 7230000.0,
+   "bought_units": 10,
    "fees": 602060.4,
    "realized": -602060.4,
    "sold_net": 0.0,
@@ -1788,12 +1794,12 @@
  },
  "pnl": {
   "broker": 59999216.191099994,
-  "buys": 941060285.44,
+  "buys": 944353025.44,
   "courier": 0.0,
-  "realized": 89417877.89281248,
+  "realized": 90160379.44281247,
   "relist": 15717175.544699997,
-  "sales": 858651032.93,
-  "tax": 28979472.361387502
+  "sales": 860384912.93,
+  "tax": 29037990.8113875
  },
  "start_isk": 1000000000,
  "version": 2,
