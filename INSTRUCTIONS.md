@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sat 05 Dec 04:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Sat 05 Dec 05:21 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 36 · **Est. time:** 23 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -40,9 +40,9 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 8 | ☐ 'Cartel' Power Diagnostic System I | 67,670,000 | **67,650,000** | 30,280,000 | 67,660,000 |
 | 9 | ☐ Caesium | 5,971 | **6,699** | 5,951 | 6,700 |
-| 10 | ☐ Hyperspherical Housing | 121,900 | **99,990** | 52,020 | 100,000 |
+| 10 | ☐ Hyperspherical Housing | 121,900 | **99,970** | 52,020 | 99,980 |
 | 11 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,304 | **2,303** | 1,098 | 2,304 |
-| 12 | ☐ Limited Expanded 'Archiver' Cargo | 48,760,000 | **48,680,000** | 25,080,000 | 48,690,000 |
+| 12 | ☐ Limited Expanded 'Archiver' Cargo | 48,760,000 | **48,670,000** | 25,080,000 | 48,680,000 |
 | 13 | ☐ Men's 'Precision' Boots | 53,130,000 | **99,990,000** | 49,760,000 | 100,000,000 |
 
 ### Block 3 · if there's time · about 1 min
@@ -62,52 +62,46 @@ _Clone Bay → Jump Clone → Jita IV - Moon 4 - Caldari Navy Assembly Plant. Ne
 
 ## At Jita IV - Moon 4 - Caldari Navy Assembly Plant
 
-### Block 1 · must do · about 5 min
+### Block 1 · must do · about 6 min
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 18 | ☐ Federation Hardpoint Booster III | 40,100,000 | **40,120,000** | 46,050,000 | 40,110,000 |
-| 19 | ☐ Hyperflurite | 21,600 | **23,020** | 23,380 | 23,010 |
-| 20 | ☐ Standup Composite Reactor I | 123,100,000 | **135,100,000** | 149,000,000 | 135,000,000 |
+| 18 | ☐ Dromi II | 24,070,000 | **24,190,000** | 26,500,000 | 24,180,000 |
+| 19 | ☐ Federation Hardpoint Booster III | 40,100,000 | **40,120,000** | 46,040,000 | 40,110,000 |
+| 20 | ☐ Hyperflurite | 21,600 | **23,020** | 23,380 | 23,010 |
+| 21 | ☐ Standup Composite Reactor I | 123,100,000 | **135,100,000** | 149,000,000 | 135,000,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 21 | ☐ Antipharmakon Kosybo | 28 | **6,901,000** | 8,034,000 | 6,900,000 |
-| 22 | ☐ Breacher Pod Rapid Firing | 2 | **71,510,000** | 94,690,000 | 71,500,000 |
-| 23 | ☐ Compressed Arkonor IV-Grade | 75,688 | **3,038** | 3,430 | 3,037 |
-| 24 | ☐ Imperial Navy Large Remote Capacitor Transmitter | 4 | **36,080,000** | 40,920,000 | 36,070,000 |
+| 22 | ☐ Breacher Pod Rapid Firing | 2 | **71,520,000** | 94,690,000 | 71,510,000 |
+| 23 | ☐ Compressed Arkonor IV-Grade | 155 | **3,038** | 3,429 | 3,037 |
+| 24 | ☐ Glorified Unstable Gyrostabilizer Mutaplasmid | 1 | **206,000,000** | 249,200,000 | 205,900,000 |
+| 25 | ☐ Mid-grade Nomad Alpha | 4 | **71,190,000** | 78,980,000 | 71,180,000 |
 
-### Block 2 · should do · about 5 min
+### Block 2 · should do · about 4 min
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 25 | ☐ Scorch Bomb | 1,580,000 | **1,655,000** | 1,214,000 | 1,656,000 |
-
-#### Fix outbid buy orders
-_My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
-
-| # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
-|---|---|---|---|---|---|
-| 26 | ☐ Dromi II | 24,070,000 | **26,500,000** | 26,500,000 | 28,000,000 |
+| 26 | ☐ Scorch Bomb | 1,580,000 | **1,649,000** | 1,214,000 | 1,650,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 27 | ☐ Compressed Mordunium IV-Grade | 1 | **20.50** | 22.81 | 20.49 |
-| 28 | ☐ Compressed Pyroxeres II-Grade | 1,062 | **25.90** | 29.07 | 25.89 |
-| 29 | ☐ Federation Navy 'Khryseos' Magnetic Field Stabilizer | 1 | **110,300,000** | 151,900,000 | 110,200,000 |
-| 30 | ☐ Heuristic Selfassemblers | 584 | **38,010** | 45,780 | 38,000 |
+| 27 | ☐ 25000mm Crystalline Carbonide Restrained Plates | 2 | **49,230,000** | 55,400,000 | 49,220,000 |
+| 28 | ☐ Autotrophs | 1 | **3.63** | 6.03 | 3.62 |
+| 29 | ☐ Compressed Pyroxeres II-Grade | 101 | **25.90** | 29.07 | 25.89 |
+| 30 | ☐ Federation Navy 'Khryseos' Magnetic Field Stabilizer | 1 | **110,300,000** | 151,900,000 | 110,200,000 |
 
 ### Block 3 · if there's time · about 2 min
 
@@ -116,17 +110,17 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 31 | ☐ Low-grade Nomad Gamma | 96,170,000 | **96,170,000** | 96,170,000 | 90,450,000 |
-| 32 | ☐ Scorch Bomb | 1,680,000 | **1,655,000** | 1,214,000 | 1,656,000 |
-| 33 | ☐ State Defense Booster III | 19,580,000 | **16,890,000** | 0.01 | 16,900,000 |
-| 34 | ☐ State Security Token | 17,190,000 | **17,190,000** | 17,190,000 | 16,000,000 |
+| 31 | ☐ Low-grade Nomad Gamma | 96,170,000 | **96,170,000** | 96,170,000 | 90,460,000 |
+| 32 | ☐ Scorch Bomb | 1,680,000 | **1,649,000** | 1,214,000 | 1,650,000 |
+| 33 | ☐ State Defense Booster III | 19,580,000 | **16,830,000** | 0.01 | 16,840,000 |
+| 34 | ☐ State Security Token | 17,190,000 | **17,190,000** | 17,190,000 | 15,990,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 35 | ☐ 50MN Microwarpdrive II | 4,117,000 | **4,117,000** | 4,117,000 | 4,117,000 |
+| 35 | ☐ 50MN Microwarpdrive II | 4,117,000 | **4,116,000** | 4,116,000 | 4,117,000 |
 | 36 | ☐ Bomb Launcher II | 2,250,000 | **2,196,000** | 2,556,000 | 2,195,000 |
 
 ---
