@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0357,
- "buy_orders": 5623,
- "buy_orders_reaching_jita": 5547,
+ "ask_ratio_median": 1.0298,
+ "buy_orders": 5607,
+ "buy_orders_reaching_jita": 5531,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5984,
- "sell_orders": 361,
- "share_ask_below_jita": 0.3125,
+ "orders": 5972,
+ "sell_orders": 365,
+ "share_ask_below_jita": 0.3322,
  "structure_id": 1042508032148,
- "t": 1796421664.3546531,
+ "t": 1796428867.9466693,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -15,6 +15,13 @@
    "name": "",
    "s_ask": 998.6,
    "type_id": 84403
+  },
+  {
+   "best_ask": 44000.0,
+   "gap": 0.9237,
+   "name": "",
+   "s_ask": 3356.0,
+   "type_id": 84408
   },
   {
    "best_ask": 2000.0,
@@ -31,8 +38,8 @@
    "type_id": 53053
   },
   {
-   "best_ask": 99930.0,
-   "gap": 0.681,
+   "best_ask": 99920.0,
+   "gap": 0.6809,
    "name": "",
    "s_ask": 31880.0,
    "type_id": 47809
@@ -59,8 +66,8 @@
    "type_id": 46997
   },
   {
-   "best_ask": 499.9,
-   "gap": 0.4999,
+   "best_ask": 499.8,
+   "gap": 0.4998,
    "name": "",
    "s_ask": 250.0,
    "type_id": 90480
@@ -94,8 +101,8 @@
    "type_id": 54440
   },
   {
-   "best_ask": 46690.0,
-   "gap": 0.4648,
+   "best_ask": 46680.0,
+   "gap": 0.4647,
    "name": "",
    "s_ask": 24990.0,
    "type_id": 22576
@@ -106,39 +113,25 @@
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 13235
-  },
-  {
-   "best_ask": 699900000.0,
-   "gap": 0.4285,
-   "name": "",
-   "s_ask": 400000000.0,
-   "type_id": 45665
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 541000000.0,
-   "gap": 0.0054,
-   "name": "",
-   "s_bid_reach": 543900000.0,
-   "type_id": 42214
+   "best_bid": 690700000.0,
+   "gap": 0.0014,
+   "name": "Large Skill Injector",
+   "s_bid_reach": 691700000.0,
+   "type_id": 40520
   },
   {
-   "best_bid": 20910000.0,
-   "gap": 0.0005,
-   "name": "Chaotic Exotic Filament",
-   "s_bid_reach": 20920000.0,
-   "type_id": 47891
-  },
-  {
-   "best_bid": 22320000.0,
-   "gap": 0.0004,
-   "name": "Cataclysmic Gamma Filament",
-   "s_bid_reach": 22330000.0,
-   "type_id": 56143
+   "best_bid": 32860000.0,
+   "gap": 0.0003,
+   "name": "Tengu Propulsion - Chassis Optimization",
+   "s_bid_reach": 32870000.0,
+   "type_id": 45614
   }
  ],
- "types": 3719,
- "types_also_in_jita": 3719,
- "types_bid_over_jita_reaching": 3
+ "types": 3715,
+ "types_also_in_jita": 3715,
+ "types_bid_over_jita_reaching": 2
 }

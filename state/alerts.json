@@ -168,12 +168,6 @@
   "text": "Sell order for Polarized Light Neutron Blaster in amarr still has 7 left after 17 days (repriced 0 d ago: step-down working)."
  },
  {
-  "key": "stale_sell:66",
-  "severity": "info",
-  "since": 1796018434.4248078,
-  "text": "Sell order for Compressed Glistening Zeolites in jita still has 36,778 left after 12 days (repriced 0 d ago: step-down working)."
- },
- {
   "key": "stale_sell:9",
   "severity": "info",
   "since": 1794613405.4287903,

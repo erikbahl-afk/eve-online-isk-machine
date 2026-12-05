@@ -161,7 +161,7 @@ type_id,name,volume,group_id
 2637,,0.05,656
 2655,,0.03,655
 2679,,0.015,654
-2801,Nova Javelin Torpedo,0.05,
+2801,Nova Javelin Torpedo,0.05,657
 2811,Inferno Rage Torpedo,0.05,657
 2867,Broadcast Node,50,1041
 2868,Integrity Response Drones,50,1041
@@ -228,7 +228,7 @@ type_id,name,volume,group_id
 3194,,1,742
 3195,,1,742
 3203,,1,
-3214,,1,
+3214,,1,742
 3218,Harvester Mining Drone,10,101
 3237,Inherent Implants 'Squire' Capacitor Management EM-802,,
 3238,Inherent Implants 'Squire' Capacitor Management EM-804,1,741
@@ -246,7 +246,7 @@ type_id,name,volume,group_id
 3481,Inherent Implants 'Noble' Hull Upgrades HG-1004,,
 3482,Inherent Implants 'Noble' Hull Upgrades HG-1006,1,738
 3488,Small Cap Battery II,5,61
-3504,,15,61
+3504,Large Cap Battery II,15,61
 3512,Focused Medium Pulse Laser II,10,53
 3520,Heavy Pulse Laser II,10,53
 3530,,10,62
@@ -402,6 +402,7 @@ type_id,name,volume,group_id
 11202,,2500,831
 11229,Explosive Energized Membrane II,,
 11269,,5,326
+11279,,20,329
 11285,,8,87
 11297,400mm Steel Plates I,,
 11309,400mm Rolled Tungsten Compact Plates,10,329
@@ -528,7 +529,7 @@ type_id,name,volume,group_id
 12532,Blood Bronze Tag,0.1,370
 12533,Blood Silver Tag,0.1,370
 12537,Serpentis Bronze Tag,0.1,370
-12542,,0.1,370
+12542,Guristas Bronze Tag,0.1,370
 12548,Sansha Silver Tag,,
 12563,Scorch S,1,375
 12565,,1,375
@@ -858,7 +859,7 @@ type_id,name,volume,group_id
 16233,Prophecy,15000,419
 16243,Thrasher Blueprint,,
 16246,Zainou 'Gnome' Shield Management SM-705,1,749
-16247,Zainou 'Gnome' Shield Emission Systems SE-805,1,
+16247,Zainou 'Gnome' Shield Emission Systems SE-805,1,749
 16248,Zainou 'Gnome' Shield Operation SP-905,1,749
 16249,,1,742
 16272,Heavy Water,0.4,423
@@ -2507,6 +2508,7 @@ type_id,name,volume,group_id
 47837,,1,1964
 47839,,1,1964
 47841,Unstable Small Ancillary Armor Repairer Mutaplasmid,1,1964
+47843,,1,1964
 47845,,1,
 47869,Precursor Battleship,,
 47873,Small Disintegrator Specialization,0.01,255
@@ -2583,6 +2585,7 @@ type_id,name,volume,group_id
 49739,Decayed Ballistic Control System Mutaplasmid,1,1964
 49740,Gravid Ballistic Control System Mutaplasmid,1,1964
 49741,Unstable Ballistic Control System Mutaplasmid,1,1964
+49773,Heavy Mutadaptive Remote Armor Repairer II,10,2018
 49774,Perun Heavy Mutadaptive Remote Armor Repairer,10,2018
 49790,ML-EKP 'Polybolos' Ballistic Control System,5,367
 49791,Frostline 'Clavicula' Integrated Analyzer,5,538
@@ -2618,7 +2621,7 @@ type_id,name,volume,group_id
 53302,Meson Exotic Plasma XL,0.01,1987
 53374,,0.01,
 53704,Mid-grade Nirvana Alpha,1,300
-53706,Mid-grade Nirvana Delta,1,
+53706,Mid-grade Nirvana Delta,1,300
 53707,Mid-grade Nirvana Epsilon,,
 53708,Mid-grade Nirvana Gamma,1,300
 53709,Mid-grade Nirvana Omega,1,300
@@ -2640,6 +2643,7 @@ type_id,name,volume,group_id
 53986,Signal-15 'Needlejack' Filament,0.1,4041
 54162,Bouquet of Flowers,1,1194
 54394,,1,300
+54395,,1,300
 54398,Mid-grade Hydra Alpha,1,300
 54399,Mid-grade Hydra Beta,,
 54400,Mid-grade Hydra Gamma,1,300
@@ -2723,6 +2727,7 @@ type_id,name,volume,group_id
 57455,Thermosetting Polymer,0.2,428
 57456,Pressurized Oxidizers,0.1,429
 57457,Reinforced Carbon Fiber,0.1,429
+57458,,16,4096
 57459,Hypnagogic Neurolink Enhancer,4,4096
 57460,Axosomatic Neurolink Enhancer,4,4096
 57461,,4,4096
@@ -3140,6 +3145,7 @@ type_id,name,volume,group_id
 94035,,0.01,1950
 94056,,0.01,1950
 94058,Imperial Navy 'Neophyte' Heat Sink,5,205
+94060,,5,205
 94063,Caldari Navy Missile Guidance Computer,5,1396
 94064,Republic Fleet Missile Guidance Computer,5,1396
 94065,Republic Fleet Mining Survey Chipset,5,49
