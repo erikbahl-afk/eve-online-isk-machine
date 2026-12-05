@@ -464,7 +464,7 @@ type_id,name,volume,group_id
 11642,,5,328
 11644,Kinetic Armor Hardener II,5,328
 11646,Explosive Armor Hardener II,5,328
-11648,,5,328
+11648,Thermal Armor Hardener II,5,328
 11688,,1,334
 11689,Laser Focusing Crystals,1,334
 11690,,1,334
@@ -957,7 +957,7 @@ type_id,name,volume,group_id
 17548,Imperial Navy Small Armor Repairer,5,62
 17549,Federation Navy Multispectrum Coating,5,98
 17559,Federation Navy Stasis Webifier,5,65
-17619,,2500,
+17619,,2500,25
 17621,,4000,
 17634,Caracal Navy Issue,10000,26
 17636,Raven Navy Issue,50000,27
@@ -1706,7 +1706,7 @@ type_id,name,volume,group_id
 28282,'Integrated' Infiltrator,10,100
 28284,'Augmented' Infiltrator,10,100
 28288,'Augmented' Ogre,25,100
-28292,'Augmented' Praetor,25,
+28292,'Augmented' Praetor,25,100
 28296,'Augmented' Valkyrie,10,100
 28298,'Integrated' Vespa,,
 28300,'Augmented' Vespa,10,100
@@ -2071,7 +2071,7 @@ type_id,name,volume,group_id
 33850,Federation Navy Drone Navigation Computer,25,644
 33852,Sentient Drone Navigation Computer,25,644
 33890,Small Transverse Bulkhead I,5,773
-33892,,5,773
+33892,Small Transverse Bulkhead II,5,773
 33894,Medium Transverse Bulkhead I,10,
 33896,Medium Transverse Bulkhead II,10,773
 33898,Large Transverse Bulkhead I,20,773
@@ -2249,6 +2249,7 @@ type_id,name,volume,group_id
 40559,Einherji II,1000,1652
 40560,Ametat II,2000,1653
 40561,Malleus II,1800,1653
+40567,,1800,1653
 40568,,3000,1537
 40569,Scarab II,3000,1537
 40570,Siren II,3000,1537
@@ -2768,7 +2769,7 @@ type_id,name,volume,group_id
 58950,Large Industrial Core II,3500,515
 58966,,5,
 58972,,5,
-59633,,1,303
+59633,Strong Veilguard Booster,1,303
 60032,Golem State Police SKIN,0.01,
 60244,,100,4137
 60279,Simple Asteroid Mining Crystal Type B I,6,482
@@ -2872,6 +2873,7 @@ type_id,name,volume,group_id
 62571,Compressed Arkonor IV-Grade,0.16,450
 62572,Compressed Spodumain,0.16,461
 62573,Compressed Spodumain II-Grade,0.16,
+62586,,0.4,468
 62587,Compressed Mercoxit II-Grade,0.4,468
 62588,,0.4,468
 62590,Medium Industrial Core I,3500,515

@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.051,
+ "ask_ratio_median": 1.0498,
  "buy_orders": 5590,
  "buy_orders_reaching_jita": 5516,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5937,
- "sell_orders": 347,
- "share_ask_below_jita": 0.2852,
+ "orders": 5935,
+ "sell_orders": 345,
+ "share_ask_below_jita": 0.2837,
  "structure_id": 1042508032148,
- "t": 1796493653.847077,
+ "t": 1796499094.5081394,
  "top_ask_below_jita": [
   {
    "best_ask": 91010.0,
@@ -22,6 +22,20 @@
    "name": "",
    "s_ask": 3356.0,
    "type_id": 84408
+  },
+  {
+   "best_ask": 113.0,
+   "gap": 0.9057,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
+  {
+   "best_ask": 2000.0,
+   "gap": 0.8921,
+   "name": "",
+   "s_ask": 215.8,
+   "type_id": 3446
   },
   {
    "best_ask": 169800.0,
@@ -99,53 +113,18 @@
    "name": "",
    "s_ask": 20000000.0,
    "type_id": 47638
-  },
-  {
-   "best_ask": 128500000.0,
-   "gap": 0.4163,
-   "name": "",
-   "s_ask": 75000000.0,
-   "type_id": 48232
-  },
-  {
-   "best_ask": 99000000.0,
-   "gap": 0.3939,
-   "name": "",
-   "s_ask": 60000000.0,
-   "type_id": 47320
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 28510000.0,
-   "gap": 0.0351,
-   "name": "Sisters Core Probe Launcher",
-   "s_bid_reach": 29510000.0,
-   "type_id": 28758
-  },
-  {
-   "best_bid": 212300.0,
-   "gap": 0.0057,
-   "name": "Neurovisual Input Matrix",
-   "s_bid_reach": 213500.0,
-   "type_id": 30251
-  },
-  {
-   "best_bid": 12390000.0,
-   "gap": 0.0008,
-   "name": "Agency 'Overclocker' SB7 Dose III",
-   "s_bid_reach": 12400000.0,
-   "type_id": 46006
-  },
-  {
-   "best_bid": 429900000.0,
-   "gap": 0.0002,
-   "name": "Skill Extractor",
-   "s_bid_reach": 430000000.0,
-   "type_id": 40519
+   "best_bid": 10680000.0,
+   "gap": 0.0009,
+   "name": "Gravid Ballistic Control System Mutaplasmid",
+   "s_bid_reach": 10690000.0,
+   "type_id": 49740
   }
  ],
- "types": 3714,
- "types_also_in_jita": 3714,
- "types_bid_over_jita_reaching": 4
+ "types": 3717,
+ "types_also_in_jita": 3717,
+ "types_bid_over_jita_reaching": 1
 }
