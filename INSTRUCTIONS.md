@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Fri 04 Dec 16:13 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Fri 04 Dec 18:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 33 · **Est. time:** 23 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -50,7 +50,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Hyperspherical Housing | 121,900 | **68,890** | 52,020 | 68,900 |
+| 11 | ☐ Hyperspherical Housing | 121,900 | **68,880** | 52,020 | 68,890 |
 | 12 | ☐ Polarized Light Neutron Blaster | 5,509,000 | **5,507,000** | 3,685,000 | 5,508,000 |
 | 13 | ☐ Shrapnel Bomb | 1,265,000 | **1,265,000** | 1,265,000 | 1,100,000 |
 
@@ -66,7 +66,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 15 | ☐ Dromi II | 24,070,000 | **24,070,000** | 26,510,000 | 24,060,000 |
+| 15 | ☐ Dromi II | 24,070,000 | **24,080,000** | 27,420,000 | 24,070,000 |
 | 16 | ☐ Federation Hardpoint Booster III | 40,100,000 | **40,120,000** | 46,840,000 | 40,110,000 |
 | 17 | ☐ Hyperflurite | 21,600 | **23,020** | 23,370 | 23,010 |
 
@@ -75,11 +75,11 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 18 | ☐ Dark Blood Cap Recharger | 11 | **22,070,000** | 24,290,000 | 22,060,000 |
-| 19 | ☐ Heuristic Selfassemblers | 4,044 | **38,010** | 45,210 | 38,000 |
-| 20 | ☐ Hydrogen Batteries | 124,004 | **496.40** | 774.40 | 496.30 |
-| 21 | ☐ Mid-grade Nomad Alpha | 4 | **71,150,000** | 79,060,000 | 71,140,000 |
-| 22 | ☐ Naga | 1 | **55,430,000** | 59,720,000 | 55,420,000 |
+| 18 | ☐ Breacher Pod Launcher Operation | 1 | **42,290,000** | 49,330,000 | 42,280,000 |
+| 19 | ☐ Dark Blood Cap Recharger | 11 | **22,090,000** | 24,290,000 | 22,080,000 |
+| 20 | ☐ Hydrogen Batteries | 123,007 | **496.40** | 774.40 | 496.30 |
+| 21 | ☐ Modified Fluid Router | 62,042 | **3,194** | 3,592 | 3,193 |
+| 22 | ☐ Naga | 5 | **55,460,000** | 59,720,000 | 55,450,000 |
 
 ### Block 2 · should do · about 4 min
 
@@ -88,49 +88,37 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 23 | ☐ Low-grade Nomad Gamma | 96,170,000 | **96,170,000** | 96,170,000 | 87,990,000 |
-| 24 | ☐ Scorch Bomb | 1,580,000 | **1,682,000** | 1,214,000 | 1,683,000 |
-
-#### Fix outbid buy orders
-_My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
-
-| # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
-|---|---|---|---|---|---|
-| 25 | ☐ 50MN Microwarpdrive II | 4,117,000 | **4,117,000** | 4,117,000 | 4,116,000 |
+| 23 | ☐ Scorch Bomb | 1,580,000 | **1,682,000** | 1,214,000 | 1,683,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 26 | ☐ Compressed Mordunium IV-Grade | 114 | **20.49** | 22.91 | 20.48 |
-| 27 | ☐ Modified Fluid Router | 922 | **3,191** | 3,593 | 3,190 |
-| 28 | ☐ Shadow Serpentis Multispectrum Coating | 3 | **7,594,000** | 8,387,000 | 7,593,000 |
+| 24 | ☐ Autotrophs | 3 | **3.62** | 6.03 | 3.61 |
+| 25 | ☐ Compressed Mordunium IV-Grade | 554 | **20.49** | 22.91 | 20.48 |
+| 26 | ☐ Industrial Explosives | 2 | **73,140** | 77,990 | 73,130 |
+| 27 | ☐ Tabanida EV-900-I | 1 | **1,834,000** | 2,361,000 | 1,833,000 |
 
-### Block 3 · if there's time · about 3 min
+### Block 3 · if there's time · about 2 min
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
+| 28 | ☐ Low-grade Nomad Gamma | 96,170,000 | **96,170,000** | 96,170,000 | 87,990,000 |
 | 29 | ☐ Scorch Bomb | 1,680,000 | **1,682,000** | 1,214,000 | 1,683,000 |
 | 30 | ☐ State Defense Booster III | 19,580,000 | **17,490,000** | 0.01 | 17,500,000 |
-| 31 | ☐ State Security Token | 17,190,000 | **17,190,000** | 17,190,000 | 14,400,000 |
+| 31 | ☐ State Security Token | 17,190,000 | **17,190,000** | 17,190,000 | 14,300,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 32 | ☐ Bomb Launcher II | 2,250,000 | **2,196,000** | 2,556,000 | 2,195,000 |
-
-#### New buy orders
-_Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
-
-| # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
-|---|---|---|---|---|---|
-| 33 | ☐ Ionic Solutions | 1 | **2.87** | 3.67 | 2.86 |
+| 32 | ☐ 50MN Microwarpdrive II | 4,117,000 | **4,110,000** | 4,110,000 | 4,116,000 |
+| 33 | ☐ Bomb Launcher II | 2,250,000 | **2,196,000** | 2,556,000 | 2,195,000 |
 
 ---
 Wallet 939.43M · escrow 1.05B · stock 3.18B · in transit 0.00 · net worth 5.16B (liquidation 2.79B)

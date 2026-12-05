@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0335,
- "buy_orders": 5610,
- "buy_orders_reaching_jita": 5534,
+ "ask_ratio_median": 1.0344,
+ "buy_orders": 5626,
+ "buy_orders_reaching_jita": 5550,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5975,
- "sell_orders": 365,
- "share_ask_below_jita": 0.329,
+ "orders": 5987,
+ "sell_orders": 361,
+ "share_ask_below_jita": 0.3355,
  "structure_id": 1042508032148,
- "t": 1796429609.758332,
+ "t": 1796436060.5488973,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -24,13 +24,6 @@
    "type_id": 84408
   },
   {
-   "best_ask": 2000.0,
-   "gap": 0.8848,
-   "name": "",
-   "s_ask": 230.5,
-   "type_id": 90495
-  },
-  {
    "best_ask": 8996000.0,
    "gap": 0.8455,
    "name": "",
@@ -38,8 +31,15 @@
    "type_id": 53053
   },
   {
-   "best_ask": 99920.0,
-   "gap": 0.6809,
+   "best_ask": 169800.0,
+   "gap": 0.8233,
+   "name": "",
+   "s_ask": 30000.0,
+   "type_id": 3301
+  },
+  {
+   "best_ask": 95000.0,
+   "gap": 0.6644,
    "name": "",
    "s_ask": 31880.0,
    "type_id": 47809
@@ -52,15 +52,15 @@
    "type_id": 90484
   },
   {
-   "best_ask": 73.99,
+   "best_ask": 73.98,
    "gap": 0.5941,
    "name": "",
    "s_ask": 30.03,
    "type_id": 23164
   },
   {
-   "best_ask": 76500000.0,
-   "gap": 0.5425,
+   "best_ask": 76400000.0,
+   "gap": 0.5419,
    "name": "",
    "s_ask": 35000000.0,
    "type_id": 47621
@@ -108,23 +108,30 @@
    "type_id": 54440
   },
   {
-   "best_ask": 46680.0,
-   "gap": 0.4647,
+   "best_ask": 17950000.0,
+   "gap": 0.4429,
    "name": "",
-   "s_ask": 24990.0,
-   "type_id": 22576
+   "s_ask": 10000000.0,
+   "type_id": 13235
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 14.96,
-   "gap": 0.0007,
-   "name": "Pyerite",
-   "s_bid_reach": 14.97,
-   "type_id": 35
+   "best_bid": 288600.0,
+   "gap": 0.0003,
+   "name": "Inertial Stabilizers II",
+   "s_bid_reach": 288700.0,
+   "type_id": 1405
+  },
+  {
+   "best_bid": 30380000.0,
+   "gap": 0.0003,
+   "name": "Medium Ancillary Current Router II",
+   "s_bid_reach": 30390000.0,
+   "type_id": 31366
   }
  ],
- "types": 3714,
- "types_also_in_jita": 3714,
- "types_bid_over_jita_reaching": 1
+ "types": 3722,
+ "types_also_in_jita": 3722,
+ "types_bid_over_jita_reaching": 2
 }
