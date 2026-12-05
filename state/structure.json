@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0423,
- "buy_orders": 5631,
- "buy_orders_reaching_jita": 5555,
+ "ask_ratio_median": 1.042,
+ "buy_orders": 5629,
+ "buy_orders_reaching_jita": 5553,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5985,
+ "orders": 5983,
  "sell_orders": 354,
  "share_ask_below_jita": 0.302,
  "structure_id": 1042508032148,
- "t": 1796464116.4576747,
+ "t": 1796464861.9992921,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -117,28 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 200100000.0,
-   "gap": 0.001,
-   "name": "Core B-Type Thermal Armor Hardener",
-   "s_bid_reach": 200300000.0,
-   "type_id": 18963
+   "best_bid": 3500000.0,
+   "gap": 0.1143,
+   "name": "",
+   "s_bid_reach": 3900000.0,
+   "type_id": 97429
   },
   {
-   "best_bid": 14.96,
-   "gap": 0.0007,
-   "name": "Pyerite",
-   "s_bid_reach": 14.97,
-   "type_id": 35
+   "best_bid": 7047.0,
+   "gap": 0.0009,
+   "name": "Platinum",
+   "s_bid_reach": 7053.0,
+   "type_id": 16644
   },
   {
-   "best_bid": 55.24,
+   "best_bid": 4920.0,
    "gap": 0.0002,
-   "name": "Mexallon",
-   "s_bid_reach": 55.25,
-   "type_id": 36
+   "name": "Cadmium",
+   "s_bid_reach": 4921.0,
+   "type_id": 16643
   }
  ],
- "types": 3727,
- "types_also_in_jita": 3727,
+ "types": 3726,
+ "types_also_in_jita": 3726,
  "types_bid_over_jita_reaching": 3
 }
