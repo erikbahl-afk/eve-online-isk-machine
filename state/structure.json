@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0346,
- "buy_orders": 5629,
- "buy_orders_reaching_jita": 5553,
+ "ask_ratio_median": 1.0384,
+ "buy_orders": 5623,
+ "buy_orders_reaching_jita": 5545,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5990,
+ "orders": 5984,
  "sell_orders": 361,
- "share_ask_below_jita": 0.3289,
+ "share_ask_below_jita": 0.3322,
  "structure_id": 1042508032148,
- "t": 1796443259.621605,
+ "t": 1796450462.8795218,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -17,11 +17,18 @@
    "type_id": 84403
   },
   {
-   "best_ask": 44000.0,
-   "gap": 0.9237,
+   "best_ask": 44990.0,
+   "gap": 0.9254,
    "name": "",
    "s_ask": 3356.0,
    "type_id": 84408
+  },
+  {
+   "best_ask": 115.0,
+   "gap": 0.9073,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
   },
   {
    "best_ask": 8996000.0,
@@ -38,7 +45,7 @@
    "type_id": 3301
   },
   {
-   "best_ask": 95000.0,
+   "best_ask": 94990.0,
    "gap": 0.6644,
    "name": "",
    "s_ask": 31880.0,
@@ -59,8 +66,8 @@
    "type_id": 47621
   },
   {
-   "best_ask": 7097000.0,
-   "gap": 0.5068,
+   "best_ask": 7095000.0,
+   "gap": 0.5067,
    "name": "",
    "s_ask": 3500000.0,
    "type_id": 46997
@@ -101,22 +108,23 @@
    "type_id": 54440
   },
   {
-   "best_ask": 46670.0,
-   "gap": 0.4645,
+   "best_ask": 46680.0,
+   "gap": 0.4647,
    "name": "",
    "s_ask": 24990.0,
    "type_id": 22576
-  },
-  {
-   "best_ask": 17950000.0,
-   "gap": 0.4429,
-   "name": "",
-   "s_ask": 10000000.0,
-   "type_id": 13235
   }
  ],
- "top_bid_over_jita": [],
- "types": 3731,
- "types_also_in_jita": 3731,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 364100.0,
+   "gap": 0.1563,
+   "name": "Medium Shield Extender II",
+   "s_bid_reach": 421000.0,
+   "type_id": 3831
+  }
+ ],
+ "types": 3735,
+ "types_also_in_jita": 3735,
+ "types_bid_over_jita_reaching": 1
 }

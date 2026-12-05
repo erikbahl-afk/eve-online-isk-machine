@@ -229,7 +229,7 @@ type_id,name,volume,group_id
 3194,,1,742
 3195,,1,742
 3203,,1,
-3214,,1,742
+3214,Inherent Implants 'Lancer' Gunnery RF-906,1,742
 3218,Harvester Mining Drone,10,101
 3237,Inherent Implants 'Squire' Capacitor Management EM-802,,
 3238,Inherent Implants 'Squire' Capacitor Management EM-804,1,741
@@ -2996,7 +2996,7 @@ type_id,name,volume,group_id
 85664,Glorified Unstable Heat Sink Mutaplasmid,1,1964
 85665,Glorified Gravid Heat Sink Mutaplasmid,1,1964
 85667,Glorified Gravid Magnetic Field Stabilizer Mutaplasmid,,
-85668,Glorified Unstable Magnetic Field Stabilizer Mutaplasmid,,
+85668,Glorified Unstable Magnetic Field Stabilizer Mutaplasmid,1,1964
 85746,Infomorph Decryption Key,,
 85747,Satori-Horigu Combat Scanner Probe,1,479
 85750,Deathless Circle Relic Analyzer,5,538
@@ -3319,3 +3319,4 @@ type_id,name,volume,group_id
 98659,,0.01,1950
 98845,Imperial Navy Stasis Webifier,5,65
 99268,,0.01,1950
+99273,,0.01,1950
