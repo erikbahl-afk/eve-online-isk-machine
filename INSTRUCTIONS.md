@@ -3,8 +3,8 @@
 
 # Session checklist
 
-**Updated:** Sat 05 Dec 13:54 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
-**Steps:** 37 · **Est. time:** 24 min. Work top to bottom; stop any time.  
+**Updated:** Sat 05 Dec 14:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Steps:** 38 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
 **Prices:** "Type this" was correct when written. If the market moved since then, apply the rule instead (4 significant digits: 1 tick below 12,340,000 is 12,330,000). "Lowest/highest" means other people's orders; yours are highlighted.
@@ -60,7 +60,7 @@ _Clone Bay → Jump Clone → Jita IV - Moon 4 - Caldari Navy Assembly Plant. Ne
 
 ## At Jita IV - Moon 4 - Caldari Navy Assembly Plant
 
-### Block 1 · must do · about 8 min
+### Block 1 · must do · about 9 min
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -76,29 +76,31 @@ _Market → search item → Buy. Only take sell orders in this station, never ab
 **Fast way:** Market → **Multibuy** → import from clipboard, paste the list below, check that no line costs more than its max price, then buy all at once.
 
 ```
-Caldari Navy Scourge Rocket	8
+Compressed Raspite X-Grade	1
 Dual Heavy Pulse Laser II	13
 Exigent Medium Drone Firepower Mutaplasmid	5
 Huntsman SW-600-I	2
 Naga Navy Issue	2
-Quantum Microprocessor	10
+Photonic Metamaterials	2
+Quantum Microprocessor	13
 Torrent	1
 ```
 
 | # | Item | Qty | Max price per unit | Lowest when written |
 |---|---|---|---|---|
-| 18 | ☐ Caldari Navy Scourge Rocket | 8 | **763.50** | 598.00 |
+| 18 | ☐ Compressed Raspite X-Grade | 1 | **202.90** | 180.00 |
 | 19 | ☐ Dual Heavy Pulse Laser II | 13 | **6,350,000** | 3,194,000 |
 | 20 | ☐ Exigent Medium Drone Firepower Mutaplasmid | 5 | **30,300,000** | 25,840,000 |
-| 21 | ☐ Huntsman SW-600-I | 2 | **8,211,000** | 6,896,000 |
+| 21 | ☐ Huntsman SW-600-I | 2 | **8,211,000** | 6,883,000 |
 | 22 | ☐ Naga Navy Issue | 2 | **191,200,000** | 171,300,000 |
-| 23 | ☐ Quantum Microprocessor | 10 | **38,040** | 37,400 |
-| 24 | ☐ Torrent | 1 | **227,000,000** | 220,500,000 |
+| 23 | ☐ Photonic Metamaterials | 2 | **9,373** | 9,221 |
+| 24 | ☐ Quantum Microprocessor | 13 | **38,040** | 37,400 |
+| 25 | ☐ Torrent | 1 | **226,900,000** | 220,400,000 |
 
 #### Ship to the other hub
 
 
-25. ☐ **1 courier contract via PushX** → Amarr VIII (Oris) - Emperor Family Academy. Items: everything bought above plus any import stock already in the hangar (Naga Navy Issue, Dual Heavy Pulse Laser II, Torrent, Exigent Medium Drone Firepower Mutaplasmid, Huntsman SW-600-I, Quantum Microprocessor, Caldari Navy Scourge Rocket); total about 748.02M, 50,295 m³. Split it so each contract's collateral is at most 1.5B. Get the reward from the PushX quote page (about 69.00M each), then Contracts → Create Contract → Courier, assign to PushX's corporation, expiration 7 days, 7 days to complete.
+26. ☐ **1 courier contract via PushX** → Amarr VIII (Oris) - Emperor Family Academy. Items: everything bought above plus any import stock already in the hangar (Naga Navy Issue, Dual Heavy Pulse Laser II, Torrent, Exigent Medium Drone Firepower Mutaplasmid, Huntsman SW-600-I, Quantum Microprocessor, Photonic Metamaterials, Compressed Raspite X-Grade); total about 748.02M, 50,300 m³. Split it so each contract's collateral is at most 1.5B. Get the reward from the PushX quote page (about 69.00M each), then Contracts → Create Contract → Courier, assign to PushX's corporation, expiration 7 days, 7 days to complete.
 
 ### Block 2 · should do · about 3 min
 
@@ -107,29 +109,29 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 26 | ☐ Scorch Bomb | 1,580,000 | **1,649,000** | 1,214,000 | 1,650,000 |
+| 27 | ☐ Scorch Bomb | 1,580,000 | **1,649,000** | 1,214,000 | 1,650,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 27 | ☐ Federation Hardpoint Booster III | 1 | **48,990,000** | 41,710,000 | 49,000,000 |
+| 28 | ☐ Federation Hardpoint Booster III | 1 | **48,990,000** | 41,710,000 | 49,000,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 28 | ☐ Hyperflurite | 21,600 | **23,060** | 23,360 | 23,050 |
-| 29 | ☐ Standup Composite Reactor I | 123,100,000 | **135,100,000** | 149,000,000 | 135,000,000 |
+| 29 | ☐ Hyperflurite | 21,600 | **23,060** | 23,360 | 23,050 |
+| 30 | ☐ Standup Composite Reactor I | 123,100,000 | **135,100,000** | 149,000,000 | 135,000,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 30 | ☐ Astronautic Mutaplasmid Residue | 1,965 | **17,110** | 37,360 | 17,100 |
+| 31 | ☐ Dark Blood Cap Recharger | 3 | **22,220,000** | 24,640,000 | 22,210,000 |
 
 ### Block 3 · if there's time · about 3 min
 
@@ -138,19 +140,19 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 31 | ☐ Compressed Hezorime III-Grade | 988.70 | **988.70** | 781.20 | 988.80 |
-| 32 | ☐ Low-grade Nomad Gamma | 96,170,000 | **96,170,000** | 96,170,000 | 86,990,000 |
-| 33 | ☐ Scorch Bomb | 1,680,000 | **1,649,000** | 1,214,000 | 1,650,000 |
-| 34 | ☐ State Defense Booster III | 19,580,000 | **15,890,000** | 0.01 | 15,900,000 |
-| 35 | ☐ State Security Token | 17,190,000 | **17,190,000** | 17,190,000 | 15,500,000 |
+| 32 | ☐ Compressed Hezorime III-Grade | 988.70 | **988.70** | 781.20 | 988.80 |
+| 33 | ☐ Low-grade Nomad Gamma | 96,170,000 | **96,170,000** | 96,170,000 | 86,990,000 |
+| 34 | ☐ Scorch Bomb | 1,680,000 | **1,649,000** | 1,214,000 | 1,650,000 |
+| 35 | ☐ State Defense Booster III | 19,580,000 | **15,890,000** | 0.01 | 15,900,000 |
+| 36 | ☐ State Security Token | 17,190,000 | **17,190,000** | 17,190,000 | 15,500,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 36 | ☐ 50MN Microwarpdrive II | 4,117,000 | **4,117,000** | 4,117,000 | 4,123,000 |
-| 37 | ☐ Bomb Launcher II | 2,250,000 | **2,196,000** | 2,556,000 | 2,195,000 |
+| 37 | ☐ 50MN Microwarpdrive II | 4,117,000 | **4,117,000** | 4,117,000 | 4,123,000 |
+| 38 | ☐ Bomb Launcher II | 2,250,000 | **2,196,000** | 2,556,000 | 2,195,000 |
 
 ---
 Wallet 989.42M · escrow 1.01B · stock 3.17B · in transit 0.00 · net worth 5.17B (liquidation 2.79B)
