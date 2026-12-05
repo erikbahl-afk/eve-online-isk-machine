@@ -81,7 +81,7 @@ type_id,name,volume,group_id
 1969,Remote Sensor Dampener II,5,208
 1978,Tracking Computer II,5,213
 1987,Signal Amplifier II,,
-1999,Tracking Enhancer II,,
+1999,Tracking Enhancer II,5,211
 2006,Omen,10000,26
 2024,,10,76
 2032,Cap Recharger II,5,43
@@ -880,7 +880,7 @@ type_id,name,volume,group_id
 16537,Vigor Compact Micro Auxiliary Power Core,5,339
 16631,Small Artillery Battery,500,426
 16633,Hydrocarbons,0.05,427
-16634,,0.05,427
+16634,Atmospheric Gases,0.05,427
 16635,,0.05,427
 16636,Silicates,0.05,427
 16637,Tungsten,0.05,427
@@ -1001,7 +1001,7 @@ type_id,name,volume,group_id
 18660,Gistum C-Type 10MN Afterburner,5,46
 18666,Gistum B-Type 10MN Afterburner,5,46
 18670,Gistii A-Type 1MN Afterburner,5,46
-18672,,5,46
+18672,Gistum A-Type 10MN Afterburner,5,46
 18676,Gist X-Type 100MN Afterburner,5,46
 18682,,5,46
 18684,Core C-Type 100MN Afterburner,5,46
@@ -1107,7 +1107,7 @@ type_id,name,volume,group_id
 19036,Core B-Type Large Armor Repairer,50,62
 19037,Core A-Type Large Armor Repairer,50,
 19038,Core X-Type Large Armor Repairer,50,62
-19039,Corpus C-Type Large Armor Repairer,50,
+19039,Corpus C-Type Large Armor Repairer,50,62
 19040,Centus C-Type Large Armor Repairer,50,62
 19042,,50,62
 19045,Corpus X-Type Large Armor Repairer,50,62
@@ -1507,6 +1507,7 @@ type_id,name,volume,group_id
 24698,Drake,15000,419
 24700,Myrmidon,15000,419
 24702,Hurricane,15000,419
+25239,,0.1,370
 25252,Pure Standard Frentix Booster,1,712
 25266,Gas Cloud Scoop I,5,737
 25267,,0.01,
@@ -2513,7 +2514,7 @@ type_id,name,volume,group_id
 47830,Unstable Heavy Energy Neutralizer Mutaplasmid,1,1964
 47831,,1,1964
 47837,,1,1964
-47839,,1,1964
+47839,Unstable X-Large Ancillary Shield Booster Mutaplasmid,1,1964
 47841,Unstable Small Ancillary Armor Repairer Mutaplasmid,1,1964
 47843,,1,1964
 47845,,1,
@@ -2926,7 +2927,7 @@ type_id,name,volume,group_id
 81023,,0.01,1950
 81024,Corax Arkombine Arisen SKIN,,
 81025,,0.01,1950
-81040,,1300000,513
+81040,Avalanche,1300000,513
 81046,Deluge,20000,1202
 81047,Torrent,20000,380
 81050,Upwell Starship Engineering,0.01,270

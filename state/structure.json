@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.042,
- "buy_orders": 5629,
- "buy_orders_reaching_jita": 5553,
+ "ask_ratio_median": 1.049,
+ "buy_orders": 5613,
+ "buy_orders_reaching_jita": 5537,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5983,
- "sell_orders": 354,
- "share_ask_below_jita": 0.302,
+ "orders": 5963,
+ "sell_orders": 350,
+ "share_ask_below_jita": 0.2881,
  "structure_id": 1042508032148,
- "t": 1796464861.9992921,
+ "t": 1796472067.990617,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -24,11 +24,18 @@
    "type_id": 84408
   },
   {
-   "best_ask": 114.0,
-   "gap": 0.9065,
+   "best_ask": 110.0,
+   "gap": 0.9031,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
+  },
+  {
+   "best_ask": 128.5,
+   "gap": 0.8356,
+   "name": "",
+   "s_ask": 21.12,
+   "type_id": 21587
   },
   {
    "best_ask": 169800.0,
@@ -36,6 +43,13 @@
    "name": "",
    "s_ask": 30000.0,
    "type_id": 3301
+  },
+  {
+   "best_ask": 898900.0,
+   "gap": 0.7555,
+   "name": "",
+   "s_ask": 219800.0,
+   "type_id": 18795
   },
   {
    "best_ask": 94990.0,
@@ -52,25 +66,11 @@
    "type_id": 90484
   },
   {
-   "best_ask": 76400000.0,
-   "gap": 0.5419,
+   "best_ask": 76370000.0,
+   "gap": 0.5417,
    "name": "",
    "s_ask": 35000000.0,
    "type_id": 47621
-  },
-  {
-   "best_ask": 7094000.0,
-   "gap": 0.5066,
-   "name": "",
-   "s_ask": 3500000.0,
-   "type_id": 46997
-  },
-  {
-   "best_ask": 499.8,
-   "gap": 0.4998,
-   "name": "",
-   "s_ask": 250.0,
-   "type_id": 90480
   },
   {
    "best_ask": 69390000.0,
@@ -117,28 +117,35 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 3500000.0,
-   "gap": 0.1143,
-   "name": "",
-   "s_bid_reach": 3900000.0,
-   "type_id": 97429
+   "best_bid": 61690000.0,
+   "gap": 0.001,
+   "name": "Unstable Modulated Strip Miner Mutaplasmid",
+   "s_bid_reach": 61750000.0,
+   "type_id": 90469
   },
   {
-   "best_bid": 7047.0,
-   "gap": 0.0009,
-   "name": "Platinum",
-   "s_bid_reach": 7053.0,
-   "type_id": 16644
+   "best_bid": 6436000000.0,
+   "gap": 0.0006,
+   "name": "Rhea",
+   "s_bid_reach": 6440000000.0,
+   "type_id": 28844
   },
   {
-   "best_bid": 4920.0,
+   "best_bid": 49220000.0,
    "gap": 0.0002,
-   "name": "Cadmium",
-   "s_bid_reach": 4921.0,
-   "type_id": 16643
+   "name": "Dark Blood Multispectrum Energized Membrane",
+   "s_bid_reach": 49230000.0,
+   "type_id": 14070
+  },
+  {
+   "best_bid": 52130000.0,
+   "gap": 0.0002,
+   "name": "Unstable Ballistic Control System Mutaplasmid",
+   "s_bid_reach": 52140000.0,
+   "type_id": 49741
   }
  ],
- "types": 3726,
- "types_also_in_jita": 3726,
- "types_bid_over_jita_reaching": 3
+ "types": 3720,
+ "types_also_in_jita": 3720,
+ "types_bid_over_jita_reaching": 4
 }
