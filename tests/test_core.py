@@ -613,3 +613,31 @@ def test_import_bundle_sized_to_free_cash():
     b = pl.ship_bundle("jita", "dodixie", cands, "import", cash=1.0e9)
     assert b is not None and b["cash"] <= 1.0e9
     assert b["steps"][-1]["contracts"] == 1
+
+
+def test_move_override_cancels_sell_and_ships_it_back():
+    from trader.strategy import Planner
+    pl = Planner.__new__(Planner)
+    pl.cfg = {**CFG, "strategy": {**CFG["strategy"], "stale_step": 0.1, "stale_days": 10}}
+    pl.t, pl.specs, pl.exits, pl.fees, pl.home, pl.s = 12 * 86400, {}, {}, Fees(CFG), "jita", pl.cfg["strategy"]
+    pl.c, pl.station, pl.moves, pl.nw = CFG["sim"], {}, {7: "jita"}, 5e9
+    pl.pf = {"orders": [{"oid": 1, "hub": "amarr", "side": "sell", "type_id": 7, "price": 130.0e6, "qty": 3,
+                         "remain": 3, "since": 0, "updated": 0, "unit_cost": 126.0e6, "tag": "import"}],
+             "inventory": {"amarr": {}}, "in_transit": []}
+    pl.best = lambda hub, ty, col: float("nan")
+    pl.lam = lambda hub, ty, side: 1.0
+    out = pl.maintenance("amarr")
+    steps = [s for tier in (out if isinstance(out, tuple) else (out,)) for s in tier if isinstance(s, dict)]
+    assert [s["kind"] for s in steps if s.get("oid") == 1] == ["cancel"] and pl.forced(steps[0])
+    pl.books, pl.tops = {"amarr": pd.DataFrame()}, {"jita": pd.DataFrame()}
+    b = pl.ship_bundle("amarr", "jita", None, "export")
+    cour = b["steps"][-1]
+    assert cour["kind"] == "courier" and cour["type_ids"] == [7] and cour["est_value"] == 3 * 126.0e6
+    assert pl.forced(cour)  # worth 0 ISK by the benefit estimate, but the analysis ordered it
+    # once it lands in jita (home, import tag, no dest) it is sold, not left waiting for a courier
+    pl.pf = {"orders": [], "in_transit": [],
+             "inventory": {"jita": {"7": {"qty": 3, "cost": 150.0e6, "since": 11 * 86400, "tag": "import"}}}}
+    pl.best = lambda hub, ty, col: 160.0e6 if col == "best_ask" else 60.0e6
+    out = pl.maintenance("jita")
+    steps = [s for tier in (out if isinstance(out, tuple) else (out,)) for s in tier if isinstance(s, dict)]
+    assert any(s["kind"] == "new_sell" and s["type_id"] == 7 for s in steps)

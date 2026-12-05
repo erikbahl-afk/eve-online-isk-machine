@@ -246,6 +246,7 @@ class Planner:
         self.specs = active_spec(self.spec, self.t)
         self.exits = getattr(self, "exits", {}) or {}
         self.avoid = getattr(self, "avoid", set()) or set()
+        self.moves = getattr(self, "moves", {}) or {}  # type_id -> hub: pull stock off this market, ship it there
         self.station = {h: add_density(df, self.cfg, self.nw) for h, df in self.station.items()}
         hubs = getattr(self, "import_hubs", None) or ([self.import_hub] if self.import_hub else [])
         self.import_hubs = [h for h in hubs if h in self.tops]
@@ -285,7 +286,14 @@ class Planner:
     # ---- per-hub maintenance -------------------------------------------------
     def maintenance(self, hub):
         t, tier1, tier2 = self.t, [], []
+        moves = getattr(self, "moves", {}) or {}
         for o in [o for o in self.pf["orders"] if o["hub"] == hub and o["side"] == "sell"]:
+            if moves.get(o["type_id"], hub) != hub:
+                # move override (12-05: legacy Amarr imports with no Amarr market but a Jita ask above cost):
+                # take the order down; the courier step ships the stock to the other hub the same session
+                tier1.append(self.step("cancel", hub, o["remain"] * o["unit_cost"], oid=o["oid"],
+                                       type_id=o["type_id"], ref=float("nan"), move_to=moves[o["type_id"]]))
+                continue
             ba = self.best(hub, o["type_id"], "best_ask")
             stale = self.lam(hub, o["type_id"], "a") * (t - o["updated"]) / 3600 > 0.7
             sp = self.specs.get((hub, o["type_id"]), {})
@@ -315,7 +323,9 @@ class Planner:
                 continue  # speculation: hold until sell_after
             if it.get("dest") and it["dest"] != hub:
                 continue  # bought here to ship elsewhere: waits for its courier
-            if it.get("tag") == "import" and not it.get("dest") and hub == self.home:
+            if moves.get(ty, hub) != hub:
+                continue  # move override: waits for its courier
+            if it.get("tag") == "import" and not it.get("dest") and hub == self.home and moves.get(ty) != hub:
                 continue  # (older stock without a destination) waiting for the courier step
             fl = floor_price(self.fees, self.cfg, it["cost"], it.get("since"), t, (sp or {}).get("min_sell", 0.0))
             ba, bb = self.best(hub, ty, "best_ask"), self.best(hub, ty, "best_bid")
@@ -400,6 +410,12 @@ class Planner:
         inv = self.pf["inventory"].get(src, {})
         waiting = [int(k) for k, it in inv.items() if it.get("dest") == dst
                    or (tag == "import" and src == self.home and it.get("tag") == "import" and not it.get("dest"))]
+        # move overrides: hangar stock plus sell orders the same plan cancels (they're back in the hangar by then)
+        moves = getattr(self, "moves", {}) or {}
+        mv_orders = [o for o in self.pf["orders"] if o["side"] == "sell" and o["hub"] == src
+                     and moves.get(o["type_id"]) == dst]
+        waiting += [int(k) for k in inv if moves.get(int(k)) == dst and int(k) not in waiting]
+        waiting += sorted({o["type_id"] for o in mv_orders} - set(waiting))
         for ty, r in (cands.iterrows() if cands is not None and len(cands) else []):
             if len(steps) >= self.s["max_import_types"]:
                 break
@@ -423,7 +439,8 @@ class Planner:
             m3 += vol * got
             profit += r.profit_day
             parts.append((avg * got, vol * got, r.profit_day))
-        waiting_val = sum(inv[str(t)]["qty"] * inv[str(t)]["cost"] for t in waiting)
+        waiting_val = sum(inv[str(t)]["qty"] * inv[str(t)]["cost"] for t in waiting if str(t) in inv) \
+            + sum(o["remain"] * o["unit_cost"] for o in mv_orders)
         if not steps and not waiting:
             return None
         n = contracts(route, value + waiting_val, m3)
@@ -501,6 +518,8 @@ class Planner:
         (Jita, on the list since 11-21) sat untouched through two Jita sessions. They always run."""
         ty, k = st.get("type_id"), st["kind"]
         if ty in self.exits and k in ("modify_sell", "new_sell", "instant_sell", "cancel"):
+            return True
+        if (k == "cancel" and st.get("move_to")) or (k == "courier" and set(st.get("type_ids", [])) & set(self.moves)):
             return True
         return k == "cancel" and ty in self.avoid
 
@@ -612,7 +631,7 @@ class Planner:
         if self.home in (L, O):
             bundles += [self.ship_bundle(self.home, h, self.imports.get(h), "import", cash) for h in self.import_hubs]
         for h in (L, O):
-            if h and h != self.home and h in self.exports:
+            if h and h != self.home and (h in self.exports or self.home in self.moves.values()):
                 bundles.append(self.ship_bundle(h, self.home, self.exports.get(h), "export"))
         shipped = []
         for b in sorted([b for b in bundles if b], key=lambda b: -b["value"]):

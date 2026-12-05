@@ -21,6 +21,24 @@
    "type_id": 98425,
    "reason": "11-28 risk: Jita stock 1 unit, cost 26.2M; trade price -46% and best bid -81% in 6 d (bid 0.19x, ask 0.90x cost), 1.8 units/day. Sell at ask-1 tick, take ~3M loss before it falls further",
    "mode": "fast"
+  },
+  {
+   "type_id": 54534,
+   "mode": "move",
+   "to": "jita",
+   "reason": "12-05 risk: legacy 10-31 Amarr import (3 units, cost 126.1M), 31 d unsold at floor, no Amarr market (no asks/bids in data); Jita ask 149.9M, bid 63.2M. Ship back with the other two (one 69M contract ~870M), sell in Jita"
+  },
+  {
+   "type_id": 37154,
+   "mode": "move",
+   "to": "jita",
+   "reason": "12-05 risk: legacy Amarr import (1 unit, cost 333.8M), 31 d unsold, no Amarr market; Jita ask 397.5M, bid 311.6M (0.93x cost). Move to Jita"
+  },
+  {
+   "type_id": 78622,
+   "mode": "move",
+   "to": "jita",
+   "reason": "12-05 risk: legacy Amarr import (3 units, cost 54.3M), 31 d unsold, no Amarr market; Jita ask 84.8M, bid 57.8M (above cost), ~6.5 ask updates/day. Move to Jita"
   }
  ]
 }

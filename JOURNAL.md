@@ -687,3 +687,21 @@
 - Step-back (memo): fills 0.80 Jita calib, fees 547M vs 165M realized, 107 Jita bot books; go-live not ready (skills 1.1%, broker 2.7%).
 - Grades: all 6 days changed something; no reassignment. Usage week avg 27 calls (+21% vs baseline), under the 50% line.
 - Next: Sat confirm main ships a courier at its next Jita login (load ≈ free cash, 1 contract); Thu flex probe.
+
+## 2026-12-05 · risk and concentration (Saturday)
+- Exit value (best bid ÷ cost, 12-04 daily, 31 holdings): 11 under 50% for 2.98B at cost, almost all from the 10-31 legacy lot in Amarr.
+  8 of them have **no Amarr bids or asks at all** (Typhoon/Golem SKIN, Valdimar, Standup M-Set, Dread RL, Boots, Gravid, Crystal ε).
+  They've been at their floor (≈1.00× cost) for days, so the step-down is finished. Liquidation 50.1% (11-21) → 53.6% (11-28) → 54.0% today.
+- Concentration: top 5 = 35.1% of NW (Typhoon SKIN 8.1%, Golem 7.5%, Valdimar 7.3%, Standup 6.5%, Crystal 5.7%). Amarr 57.5%, Jita 3.9%;
+  import 57%. Age: 3.02B of 3.17B stock is over 7 d old, 2.98B over 14 d. Stress test: top 3 −30% = 6.9% of NW. Push lines (50% / 15%) not hit.
+- Falling asks (11-28→12-04): Nomad γ −16% (92M, Jita), Shrapnel Bomb −20%, State Defense Booster III −23%, State Security Token −44% (16.5M).
+  All small and already on the step-down; no exits added.
+- Jita check on the lot: 3 items trade in Jita above cost. Valdimar ask 149.9M vs cost 126.1M, Standup ask 397.5M (bid 311.6M) vs 333.8M,
+  Gravid Vorton ask 84.8M / bid 57.8M vs 54.3M. **Built `exit` mode "move"** (`"to": "jita"`): cancel the sell order and courier the stock
+  to the other hub in the same session; it lands as normal stock and sells there. Test added. **Moved all 3** (~870M at cost, one 69M
+  contract). Estimated +80M after fees, and the Jita bids lift liquidation by ~0.4B. The rest (SKINs, Dread, Boots) are below cost in Jita: they stay.
+- Guard review: none of this got past today's guards. The lot predates exclude_categories and the audit filters (10-31).
+- Alerts (31): liquidation 54% / Typhoon 8.1%: legacy lot, partly acted on above. Push lines not hit. Stale Amarr sells sit at their floor.
+  Idle Jita bids are either dust or bot books the next Jita session cancels. 10k SP: waiting on the user. Thresholds kept.
+- Next: at main's next Amarr session, check the cancel+courier ran (ledger "courier amarr->jita"). Remove the 3 entries once they've sold in Jita.
+  Fri: decide whether to take the loss on the SKINs and Dread RL (Jita asks 0.75–0.93× cost) instead of holding at 0 return.

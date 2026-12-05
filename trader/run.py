@@ -246,8 +246,10 @@ def load_overrides(now):
     today = dt.datetime.fromtimestamp(now, dt.timezone.utc).date().isoformat()
     o = load_json(STATE / "overrides.json", {})
     live = [e for e in o.get("avoid", []) if e.get("until", "9999") >= today]
+    ex = [e for e in o.get("exit", []) if e.get("until", "9999") >= today]
     return ({int(e["type_id"]) for e in live},
-            {int(e["type_id"]): e.get("mode", "fast") for e in o.get("exit", []) if e.get("until", "9999") >= today})
+            {int(e["type_id"]): e.get("mode", "fast") for e in ex if e.get("mode") != "move"},
+            {int(e["type_id"]): e["to"] for e in ex if e.get("mode") == "move"})  # move: ship stock to e["to"]
 
 
 def skip_run(now, why):
@@ -307,7 +309,7 @@ def run_portfolio(cfg, sdir, sh):
     val = sim.valuation(tops)
     spec = load_json(STATE / "spec.json", [])
     spec_types = {int(e["type_id"]) for e in spec if e.get("active", True)}
-    avoid, exits = load_overrides(now)
+    avoid, exits, moves = load_overrides(now)
     types = sh["types"]
     station = {h: candidates(cfg, fees, stats[h], tops[h], sh["start_w"], spec_types) for h in tops}
     pool = {int(i) for df in station.values() for i in df.index[:300]}
@@ -322,7 +324,7 @@ def run_portfolio(cfg, sdir, sh):
     lookup(sh["esi"], types, [], pool)
     # cosmetics (SKINs, clothing) are too thin and unpredictable to stock
     banned = {ty for ty in pool if types.category(ty) in cfg["strategy"]["exclude_categories"]}
-    skip = spec_types | banned | avoid | set(exits)
+    skip = spec_types | banned | avoid | set(exits) | set(moves)
     station = {h: candidates(cfg, fees, stats[h], tops[h], sh["start_w"], skip) for h in tops}
     if not cfg["strategy"].get("station_enabled", True):
         station = {h: pd.DataFrame() for h in tops}
@@ -367,7 +369,7 @@ def run_portfolio(cfg, sdir, sh):
                     "tops": tops, "stats": stats, "books": books, "vols": vols, "start_w": sh["start_w"],
                     "station": station, "imports": imports, "import_hub": pf["import_hub"],
                     "import_hubs": import_hubs, "exports": exports,
-                    "spec": spec, "exits": exits, "avoid": avoid}).plan()
+                    "spec": spec, "exits": exits, "avoid": avoid, "moves": moves}).plan()
     pf["last_t"] = now
     save_json(sdir / "portfolio.json", pf)
     save_json(sdir / "plan.json", plan)
