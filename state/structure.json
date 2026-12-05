@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0344,
- "buy_orders": 5626,
- "buy_orders_reaching_jita": 5550,
+ "ask_ratio_median": 1.0341,
+ "buy_orders": 5627,
+ "buy_orders_reaching_jita": 5551,
  "name": "Perimeter - Tranquility Trading Tower",
  "orders": 5987,
- "sell_orders": 361,
- "share_ask_below_jita": 0.3355,
+ "sell_orders": 360,
+ "share_ask_below_jita": 0.3333,
  "structure_id": 1042508032148,
- "t": 1796436060.5488973,
+ "t": 1796437648.7767146,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -50,13 +50,6 @@
    "name": "",
    "s_ask": 186.5,
    "type_id": 90484
-  },
-  {
-   "best_ask": 73.98,
-   "gap": 0.5941,
-   "name": "",
-   "s_ask": 30.03,
-   "type_id": 23164
   },
   {
    "best_ask": 76400000.0,
@@ -108,6 +101,13 @@
    "type_id": 54440
   },
   {
+   "best_ask": 46670.0,
+   "gap": 0.4645,
+   "name": "",
+   "s_ask": 24990.0,
+   "type_id": 22576
+  },
+  {
    "best_ask": 17950000.0,
    "gap": 0.4429,
    "name": "",
@@ -117,21 +117,70 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 288600.0,
-   "gap": 0.0003,
-   "name": "Inertial Stabilizers II",
-   "s_bid_reach": 288700.0,
-   "type_id": 1405
+   "best_bid": 8023.0,
+   "gap": 0.2477,
+   "name": "",
+   "s_bid_reach": 10010.0,
+   "type_id": 29001
   },
   {
-   "best_bid": 30380000.0,
+   "best_bid": 19890000.0,
+   "gap": 0.001,
+   "name": "Standup Variable Spectrum ECM I",
+   "s_bid_reach": 19910000.0,
+   "type_id": 35940
+  },
+  {
+   "best_bid": 10330.0,
+   "gap": 0.001,
+   "name": "",
+   "s_bid_reach": 10340.0,
+   "type_id": 29009
+  },
+  {
+   "best_bid": 111700000.0,
+   "gap": 0.0009,
+   "name": "Eifyr and Co. 'Gunslinger' Surgical Strike SS-905",
+   "s_bid_reach": 111800000.0,
+   "type_id": 19687
+  },
+  {
+   "best_bid": 13030000.0,
+   "gap": 0.0008,
+   "name": "",
+   "s_bid_reach": 13040000.0,
+   "type_id": 11202
+  },
+  {
+   "best_bid": 220500.0,
+   "gap": 0.0005,
+   "name": "",
+   "s_bid_reach": 220600.0,
+   "type_id": 31179
+  },
+  {
+   "best_bid": 30560000.0,
    "gap": 0.0003,
-   "name": "Medium Ancillary Current Router II",
-   "s_bid_reach": 30390000.0,
-   "type_id": 31366
+   "name": "Standup Heavy Energy Neutralizer I",
+   "s_bid_reach": 30570000.0,
+   "type_id": 35925
+  },
+  {
+   "best_bid": 5237000.0,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 5238000.0,
+   "type_id": 3093
+  },
+  {
+   "best_bid": 816600.0,
+   "gap": 0.0001,
+   "name": "",
+   "s_bid_reach": 816700.0,
+   "type_id": 2024
   }
  ],
- "types": 3722,
- "types_also_in_jita": 3722,
- "types_bid_over_jita_reaching": 2
+ "types": 3720,
+ "types_also_in_jita": 3720,
+ "types_bid_over_jita_reaching": 9
 }

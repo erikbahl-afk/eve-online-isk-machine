@@ -93,6 +93,7 @@ type_id,name,volume,group_id
 2185,Hammerhead II,10,100
 2195,Praetor II,25,100
 2205,Acolyte II,5,100
+2268,Aqueous Liquids,,
 2270,,0.005,1032
 2272,,0.005,1032
 2281,Multispectrum Shield Hardener II,5,77
@@ -2180,7 +2181,7 @@ type_id,name,volume,group_id
 37228,Standup M-Set Electronic Warfare Projection I,,
 37230,Standup M-Set Electronic Warfare Economy I,10,1620
 37234,Standup M-Set Enhanced Targeting System I,10,1622
-37292,Rapid Torpedo Launcher II,1000,
+37292,Rapid Torpedo Launcher II,1000,1673
 37294,XL Torpedo Launcher II,1000,524
 37296,Quad Mega Pulse Laser II,1000,53
 37298,Dual Giga Pulse Laser II,1000,53
@@ -2644,6 +2645,7 @@ type_id,name,volume,group_id
 54162,Bouquet of Flowers,1,1194
 54394,,1,300
 54395,,1,300
+54397,,1,300
 54398,Mid-grade Hydra Alpha,1,300
 54399,Mid-grade Hydra Beta,,
 54400,Mid-grade Hydra Gamma,1,300
