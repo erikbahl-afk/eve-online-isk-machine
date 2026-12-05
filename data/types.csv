@@ -529,6 +529,7 @@ type_id,name,volume,group_id
 12529,,0.1,370
 12532,Blood Bronze Tag,0.1,370
 12533,Blood Silver Tag,0.1,370
+12536,Blood Crystal Tag,,
 12537,Serpentis Bronze Tag,0.1,370
 12542,Guristas Bronze Tag,0.1,370
 12548,Sansha Silver Tag,,
@@ -648,7 +649,7 @@ type_id,name,volume,group_id
 13959,True Sansha Medium Armor Repairer,10,62
 13960,Dark Blood Medium Armor Repairer,10,62
 13963,True Sansha Small Armor Repairer,,
-13964,,5,62
+13964,Dark Blood Small Armor Repairer,5,62
 13965,Dread Guristas EM Shield Hardener,5,77
 13969,Dread Guristas Multispectrum Shield Hardener,5,77
 13970,True Sansha EM Armor Hardener,5,328
@@ -1021,7 +1022,7 @@ type_id,name,volume,group_id
 18799,Corelum C-Type Multispectrum Energized Membrane,5,326
 18807,Corelum C-Type Thermal Energized Membrane,5,326
 18809,Corelum B-Type Multispectrum Energized Membrane,5,326
-18813,,5,326
+18813,Corelum B-Type Explosive Energized Membrane,5,326
 18817,Corelum B-Type Thermal Energized Membrane,5,326
 18819,Corelum A-Type Multispectrum Energized Membrane,5,326
 18821,,5,326
@@ -1420,6 +1421,7 @@ type_id,name,volume,group_id
 23025,Caldari Navy Antimatter Charge M,0.0125,85
 23031,,0.0125,85
 23035,,0.0125,85
+23041,Caldari Navy Plutonium Charge L,,
 23045,,0.025,85
 23047,Caldari Navy Lead Charge L,,
 23053,,0.025,85
@@ -1802,7 +1804,7 @@ type_id,name,volume,group_id
 30252,Thermoelectric Catalysts,0.01,966
 30254,Electromechanical Hull Sheeting,0.01,966
 30259,,0.01,966
-30270,,0.01,966
+30270,Central System Controller,0.01,966
 30271,,0.01,966
 30303,,0.1,974
 30304,PPD Fullerene Fibers,0.5,974
@@ -2163,6 +2165,7 @@ type_id,name,volume,group_id
 35925,Standup Heavy Energy Neutralizer I,8000,1329
 35940,Standup Variable Spectrum ECM I,4000,1332
 35941,,4000,1719
+35943,,4000,1441
 35944,,4000,1331
 35947,Standup Target Painter I,4000,1719
 35949,Standup Focused Warp Disruptor I,4000,1442
@@ -2748,7 +2751,7 @@ type_id,name,volume,group_id
 57488,Neurolink Protection Cell,5500,873
 57490,,0.01,1888
 57492,,0.01,1888
-57733,,0.01,1950
+57733,Golem GalNet StreamCast Unit SKIN,0.01,1950
 58876,,0.01,1950
 58904,Mobile Observatory,100,4107
 58945,Large Industrial Core I,3500,515
@@ -3005,7 +3008,7 @@ type_id,name,volume,group_id
 85932,,0.01,1950
 86260,Breacher Pod Launcher Operation,0.01,256
 86261,Breacher Pod Clone Efficacity,0.01,256
-86262,,0.01,
+86262,Breacher Pod Clone Longevity,0.01,256
 86263,Breacher Pod Projection,0.01,256
 86264,Breacher Pod Rapid Firing,0.01,256
 87323,Navy Scan Rangefinding Array,5,1223

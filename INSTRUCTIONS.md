@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Fri 04 Dec 18:27 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Fri 04 Dec 20:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 32 · **Est. time:** 22 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -39,8 +39,8 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 7 | ☐ Caesium | 5,971 | **6,699** | 5,951 | 6,700 |
 | 8 | ☐ Gravid Vorton Tuning System Mutaplasmid | 60,900,000 | **60,900,000** | 54,540,000 | - |
-| 9 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,304 | **2,303** | 1,098 | 2,304 |
-| 10 | ☐ Limited Expanded 'Archiver' Cargo | 48,760,000 | **48,730,000** | 25,080,000 | 48,740,000 |
+| 9 | ☐ Hyperspherical Housing | 121,900 | **120,800** | 52,020 | 120,900 |
+| 10 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,304 | **2,303** | 1,098 | 2,304 |
 
 ### Block 3 · if there's time · about 1 min
 _Short on time? Skip to the jump (step 14): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -50,7 +50,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Hyperspherical Housing | 121,900 | **68,860** | 52,020 | 68,870 |
+| 11 | ☐ Limited Expanded 'Archiver' Cargo | 48,760,000 | **48,730,000** | 25,080,000 | 48,740,000 |
 | 12 | ☐ Polarized Light Neutron Blaster | 5,509,000 | **5,506,000** | 3,685,000 | 5,507,000 |
 | 13 | ☐ Shrapnel Bomb | 1,265,000 | **1,265,000** | 1,265,000 | 1,100,000 |
 
@@ -67,7 +67,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 15 | ☐ Dromi II | 24,070,000 | **24,080,000** | 27,420,000 | 24,070,000 |
-| 16 | ☐ Federation Hardpoint Booster III | 40,100,000 | **40,120,000** | 46,840,000 | 40,110,000 |
+| 16 | ☐ Federation Hardpoint Booster III | 40,100,000 | **40,120,000** | 46,800,000 | 40,110,000 |
 | 17 | ☐ Hyperflurite | 21,600 | **23,020** | 23,370 | 23,010 |
 
 #### New buy orders
@@ -75,10 +75,10 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 18 | ☐ Distribution Connections | 7 | **24,440,000** | 28,770,000 | 24,430,000 |
-| 19 | ☐ Federation Hardpoint Booster II | 12 | **8,765,000** | 11,690,000 | 8,764,000 |
-| 20 | ☐ Hydrogen Batteries | 122,780 | **496.40** | 774.40 | 496.30 |
-| 21 | ☐ Mid-grade Nomad Alpha | 4 | **71,160,000** | 79,060,000 | 71,150,000 |
+| 18 | ☐ Breacher Pod Rapid Firing | 2 | **71,470,000** | 95,040,000 | 71,460,000 |
+| 19 | ☐ Distribution Connections | 7 | **24,450,000** | 28,770,000 | 24,440,000 |
+| 20 | ☐ Federation Hardpoint Booster II | 12 | **8,772,000** | 11,690,000 | 8,771,000 |
+| 21 | ☐ Mid-grade Nomad Alpha | 4 | **71,170,000** | 79,060,000 | 71,160,000 |
 
 ### Block 2 · should do · about 4 min
 
@@ -87,17 +87,17 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 22 | ☐ Scorch Bomb | 1,580,000 | **1,682,000** | 1,214,000 | 1,683,000 |
+| 22 | ☐ Scorch Bomb | 1,580,000 | **1,655,000** | 1,214,000 | 1,656,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 23 | ☐ Autotrophs | 2 | **3.62** | 6.03 | 3.61 |
-| 24 | ☐ Compressed Mordunium IV-Grade | 106 | **20.49** | 22.91 | 20.48 |
-| 25 | ☐ Dark Blood Cap Recharger | 9 | **22,090,000** | 24,290,000 | 22,080,000 |
-| 26 | ☐ Modified Fluid Router | 981 | **3,195** | 3,591 | 3,194 |
+| 23 | ☐ Autotrophs | 4 | **3.62** | 6.03 | 3.61 |
+| 24 | ☐ Compressed Mordunium IV-Grade | 34 | **20.49** | 22.91 | 20.48 |
+| 25 | ☐ Hydrogen Batteries | 120,505 | **496.50** | 774.40 | 496.40 |
+| 26 | ☐ Modified Fluid Router | 18,763 | **3,194** | 3,591 | 3,193 |
 
 ### Block 3 · if there's time · about 2 min
 
@@ -107,7 +107,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 27 | ☐ Low-grade Nomad Gamma | 96,170,000 | **96,170,000** | 96,170,000 | 87,990,000 |
-| 28 | ☐ Scorch Bomb | 1,680,000 | **1,682,000** | 1,214,000 | 1,683,000 |
+| 28 | ☐ Scorch Bomb | 1,680,000 | **1,655,000** | 1,214,000 | 1,656,000 |
 | 29 | ☐ State Defense Booster III | 19,580,000 | **17,490,000** | 0.01 | 17,500,000 |
 | 30 | ☐ State Security Token | 17,190,000 | **17,190,000** | 17,190,000 | 14,300,000 |
 
@@ -116,7 +116,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 31 | ☐ 50MN Microwarpdrive II | 4,117,000 | **4,110,000** | 4,110,000 | 4,116,000 |
+| 31 | ☐ 50MN Microwarpdrive II | 4,117,000 | **4,117,000** | 4,117,000 | 4,167,000 |
 | 32 | ☐ Bomb Launcher II | 2,250,000 | **2,196,000** | 2,556,000 | 2,195,000 |
 
 ---
