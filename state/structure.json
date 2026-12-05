@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0298,
- "buy_orders": 5607,
- "buy_orders_reaching_jita": 5531,
+ "ask_ratio_median": 1.0335,
+ "buy_orders": 5610,
+ "buy_orders_reaching_jita": 5534,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5972,
+ "orders": 5975,
  "sell_orders": 365,
- "share_ask_below_jita": 0.3322,
+ "share_ask_below_jita": 0.329,
  "structure_id": 1042508032148,
- "t": 1796428867.9466693,
+ "t": 1796429609.758332,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -50,6 +50,13 @@
    "name": "",
    "s_ask": 186.5,
    "type_id": 90484
+  },
+  {
+   "best_ask": 73.99,
+   "gap": 0.5941,
+   "name": "",
+   "s_ask": 30.03,
+   "type_id": 23164
   },
   {
    "best_ask": 76500000.0,
@@ -106,32 +113,18 @@
    "name": "",
    "s_ask": 24990.0,
    "type_id": 22576
-  },
-  {
-   "best_ask": 17950000.0,
-   "gap": 0.4429,
-   "name": "",
-   "s_ask": 10000000.0,
-   "type_id": 13235
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 690700000.0,
-   "gap": 0.0014,
-   "name": "Large Skill Injector",
-   "s_bid_reach": 691700000.0,
-   "type_id": 40520
-  },
-  {
-   "best_bid": 32860000.0,
-   "gap": 0.0003,
-   "name": "Tengu Propulsion - Chassis Optimization",
-   "s_bid_reach": 32870000.0,
-   "type_id": 45614
+   "best_bid": 14.96,
+   "gap": 0.0007,
+   "name": "Pyerite",
+   "s_bid_reach": 14.97,
+   "type_id": 35
   }
  ],
- "types": 3715,
- "types_also_in_jita": 3715,
- "types_bid_over_jita_reaching": 2
+ "types": 3714,
+ "types_also_in_jita": 3714,
+ "types_bid_over_jita_reaching": 1
 }
