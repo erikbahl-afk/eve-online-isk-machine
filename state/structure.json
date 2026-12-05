@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0498,
- "buy_orders": 5590,
- "buy_orders_reaching_jita": 5516,
+ "ask_ratio_median": 1.051,
+ "buy_orders": 5583,
+ "buy_orders_reaching_jita": 5509,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5935,
+ "orders": 5928,
  "sell_orders": 345,
- "share_ask_below_jita": 0.2837,
+ "share_ask_below_jita": 0.2768,
  "structure_id": 1042508032148,
- "t": 1796499094.5081394,
+ "t": 1796500852.3023858,
  "top_ask_below_jita": [
   {
    "best_ask": 91010.0,
@@ -45,8 +45,8 @@
    "type_id": 3301
   },
   {
-   "best_ask": 890000.0,
-   "gap": 0.753,
+   "best_ask": 888000.0,
+   "gap": 0.7525,
    "name": "",
    "s_ask": 219800.0,
    "type_id": 18795
@@ -87,8 +87,15 @@
    "type_id": 46940
   },
   {
-   "best_ask": 46660.0,
-   "gap": 0.4644,
+   "best_ask": 54580000.0,
+   "gap": 0.4778,
+   "name": "",
+   "s_ask": 28500000.0,
+   "type_id": 54440
+  },
+  {
+   "best_ask": 46670.0,
+   "gap": 0.4645,
    "name": "",
    "s_ask": 24990.0,
    "type_id": 22576
@@ -106,25 +113,46 @@
    "name": "",
    "s_ask": 400000000.0,
    "type_id": 45665
-  },
-  {
-   "best_ask": 34800000.0,
-   "gap": 0.4253,
-   "name": "",
-   "s_ask": 20000000.0,
-   "type_id": 47638
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 10680000.0,
-   "gap": 0.0009,
-   "name": "Gravid Ballistic Control System Mutaplasmid",
-   "s_bid_reach": 10690000.0,
-   "type_id": 49740
+   "best_bid": 133100000.0,
+   "gap": 0.0008,
+   "name": "Caldari Navy Ballistic Control System",
+   "s_bid_reach": 133200000.0,
+   "type_id": 15681
+  },
+  {
+   "best_bid": 265600000.0,
+   "gap": 0.0004,
+   "name": "",
+   "s_bid_reach": 265700000.0,
+   "type_id": 19021
+  },
+  {
+   "best_bid": 2733000.0,
+   "gap": 0.0004,
+   "name": "Synth Crash Booster",
+   "s_bid_reach": 2734000.0,
+   "type_id": 28672
+  },
+  {
+   "best_bid": 45530000.0,
+   "gap": 0.0002,
+   "name": "Thukker Large Cap Battery",
+   "s_bid_reach": 45540000.0,
+   "type_id": 41220
+  },
+  {
+   "best_bid": 85240.0,
+   "gap": 0.0001,
+   "name": "",
+   "s_bid_reach": 85250.0,
+   "type_id": 20423
   }
  ],
  "types": 3717,
  "types_also_in_jita": 3717,
- "types_bid_over_jita_reaching": 1
+ "types_bid_over_jita_reaching": 5
 }

@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sat 05 Dec 11:31 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Sat 05 Dec 12:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 39 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -39,7 +39,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 8 | ☐ Caesium | 5,971 | **6,699** | 5,951 | 6,700 |
-| 9 | ☐ Hyperspherical Housing | 121,900 | **99,970** | 52,020 | 99,980 |
+| 9 | ☐ Hyperspherical Housing | 121,900 | **98,000** | 52,020 | 98,010 |
 | 10 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,304 | **2,301** | 1,098 | 2,302 |
 | 11 | ☐ Limited Expanded 'Archiver' Cargo | 48,760,000 | **48,640,000** | 25,080,000 | 48,650,000 |
 | 12 | ☐ Men's 'Precision' Boots | 53,130,000 | **49,760,000** | 49,760,000 | 100,000,000 |
@@ -69,7 +69,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 17 | ☐ Dromi II | 24,070,000 | **24,220,000** | 27,390,000 | 24,210,000 |
-| 18 | ☐ Federation Hardpoint Booster III | 40,100,000 | **40,010,000** | 43,610,000 | 40,000,000 |
+| 18 | ☐ Federation Hardpoint Booster III | 40,100,000 | **40,010,000** | 43,570,000 | 40,000,000 |
 
 #### Buy for import
 _Market → search item → Buy. Only take sell orders in this station, never above the max._
@@ -77,33 +77,33 @@ _Market → search item → Buy. Only take sell orders in this station, never ab
 **Fast way:** Market → **Multibuy** → import from clipboard, paste the list below, check that no line costs more than its max price, then buy all at once.
 
 ```
-Caldari Navy Scourge Rocket	2
+Agency 'Pyrolancea' DB5 Dose II	2
+Caldari Navy Scourge Rocket	10
 Dual Heavy Pulse Laser II	13
 Exigent Medium Drone Firepower Mutaplasmid	2
-Huntsman SW-600-I	3
 Large Mercoxit Compressor I	1
 Naga Navy Issue	2
-Photonic Metamaterials	3
-Quantum Microprocessor	119
+Photonic Metamaterials	1
+Quantum Microprocessor	28
 Torrent	1
 ```
 
 | # | Item | Qty | Max price per unit | Lowest when written |
 |---|---|---|---|---|
-| 19 | ☐ Caldari Navy Scourge Rocket | 2 | **765.00** | 597.80 |
-| 20 | ☐ Dual Heavy Pulse Laser II | 13 | **6,354,000** | 3,194,000 |
-| 21 | ☐ Exigent Medium Drone Firepower Mutaplasmid | 2 | **30,270,000** | 25,840,000 |
-| 22 | ☐ Huntsman SW-600-I | 3 | **8,211,000** | 6,896,000 |
+| 19 | ☐ Agency 'Pyrolancea' DB5 Dose II | 2 | **8,075,000** | 7,502,000 |
+| 20 | ☐ Caldari Navy Scourge Rocket | 10 | **765.00** | 598.00 |
+| 21 | ☐ Dual Heavy Pulse Laser II | 13 | **6,354,000** | 3,194,000 |
+| 22 | ☐ Exigent Medium Drone Firepower Mutaplasmid | 2 | **30,270,000** | 25,840,000 |
 | 23 | ☐ Large Mercoxit Compressor I | 1 | **92,630,000** | 45,950,000 |
-| 24 | ☐ Naga Navy Issue | 2 | **191,200,000** | 171,500,000 |
-| 25 | ☐ Photonic Metamaterials | 3 | **9,373** | 9,224 |
-| 26 | ☐ Quantum Microprocessor | 119 | **38,060** | 37,390 |
-| 27 | ☐ Torrent | 1 | **227,000,000** | 211,200,000 |
+| 24 | ☐ Naga Navy Issue | 2 | **191,200,000** | 171,400,000 |
+| 25 | ☐ Photonic Metamaterials | 1 | **9,373** | 9,224 |
+| 26 | ☐ Quantum Microprocessor | 28 | **38,050** | 37,390 |
+| 27 | ☐ Torrent | 1 | **227,000,000** | 220,600,000 |
 
 #### Ship to the other hub
 
 
-28. ☐ **1 courier contract via PushX** → Amarr VIII (Oris) - Emperor Family Academy. Items: everything bought above plus any import stock already in the hangar (Naga Navy Issue, Torrent, Dual Heavy Pulse Laser II, Large Mercoxit Compressor I, Exigent Medium Drone Firepower Mutaplasmid, Huntsman SW-600-I, Quantum Microprocessor, Photonic Metamaterials, Caldari Navy Scourge Rocket); total about 718.64M, 51,414 m³. Split it so each contract's collateral is at most 1.5B. Get the reward from the PushX quote page (about 69.00M each), then Contracts → Create Contract → Courier, assign to PushX's corporation, expiration 7 days, 7 days to complete.
+28. ☐ **1 courier contract via PushX** → Amarr VIII (Oris) - Emperor Family Academy. Items: everything bought above plus any import stock already in the hangar (Naga Navy Issue, Dual Heavy Pulse Laser II, Torrent, Large Mercoxit Compressor I, Exigent Medium Drone Firepower Mutaplasmid, Agency 'Pyrolancea' DB5 Dose II, Quantum Microprocessor, Photonic Metamaterials, Caldari Navy Scourge Rocket); total about 718.64M, 51,293 m³. Split it so each contract's collateral is at most 1.5B. Get the reward from the PushX quote page (about 69.00M each), then Contracts → Create Contract → Courier, assign to PushX's corporation, expiration 7 days, 7 days to complete.
 
 ### Block 2 · should do · about 2 min
 
@@ -119,7 +119,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 30 | ☐ Federation Hardpoint Booster III | 1 | **49,330,000** | 41,710,000 | 49,340,000 |
+| 30 | ☐ Federation Hardpoint Booster III | 1 | **49,290,000** | 41,710,000 | 49,300,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -139,8 +139,8 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 33 | ☐ Compressed Hezorime III-Grade | 988.70 | **988.70** | 781.20 | 988.80 |
 | 34 | ☐ Low-grade Nomad Gamma | 96,170,000 | **96,170,000** | 96,170,000 | 87,000,000 |
 | 35 | ☐ Scorch Bomb | 1,680,000 | **1,648,000** | 1,214,000 | 1,649,000 |
-| 36 | ☐ State Defense Booster III | 19,580,000 | **15,980,000** | 0.01 | 15,990,000 |
-| 37 | ☐ State Security Token | 17,190,000 | **17,190,000** | 17,190,000 | 15,700,000 |
+| 36 | ☐ State Defense Booster III | 19,580,000 | **15,890,000** | 0.01 | 15,900,000 |
+| 37 | ☐ State Security Token | 17,190,000 | **17,190,000** | 17,190,000 | 15,600,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
