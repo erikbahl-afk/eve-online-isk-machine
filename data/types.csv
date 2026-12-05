@@ -1991,7 +1991,7 @@ type_id,name,volume,group_id
 32254,Imperial Navy Modified 'Noble' Implant,1,738
 32262,Black Eagle Drone Link Augmentor,25,647
 32305,Armageddon Navy Issue,50000,27
-32307,,50000,27
+32307,Dominix Navy Issue,50000,27
 32309,Scorpion Navy Issue,50000,27
 32311,Typhoon Fleet Issue,50000,27
 32414,Domination Target Painter,5,379
@@ -3036,6 +3036,7 @@ type_id,name,volume,group_id
 89156,Vigilance Resonance Key,0.1,474
 89219,Stability Telemetry,,
 89485,,0.01,
+89508,Svipul Hrada-Oki Offender SKIN,,
 89607,Odysseus,50000,4902
 89615,Expedition Command Burst II,60,
 89647,Pioneer Consortium Issue,5000,420
@@ -3166,6 +3167,7 @@ type_id,name,volume,group_id
 94155,Cerberus State Regulator SKIN,0.01,1950
 95228,Manifest Homecoming Background,0.1,5082
 95268,Corax Navy Issue Penumbral Shadows SKIN,,
+95269,Algos Navy Issue Penumbral Shadows SKIN,,
 95275,,0.1,5082
 95292,,0.01,1950
 95413,Harmonius Bridge - Unlimited,,
@@ -3312,7 +3314,7 @@ type_id,name,volume,group_id
 98451,Republic Mobility Booster II,1,303
 98452,Republic Mobility Booster III,1,303
 98453,,1,303
-98454,Republic Hardpoint Booster II,,
+98454,Republic Hardpoint Booster II,1,303
 98455,Republic Hardpoint Booster III,1,303
 98484,,0.01,1950
 98650,Oracle Navy Issue Mandate of Faith SKIN,0.01,1950

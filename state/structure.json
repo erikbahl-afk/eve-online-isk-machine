@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0485,
- "buy_orders": 5575,
- "buy_orders_reaching_jita": 5499,
+ "ask_ratio_median": 1.0512,
+ "buy_orders": 5571,
+ "buy_orders_reaching_jita": 5498,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5925,
- "sell_orders": 350,
- "share_ask_below_jita": 0.2847,
+ "orders": 5924,
+ "sell_orders": 353,
+ "share_ask_below_jita": 0.277,
  "structure_id": 1042508032148,
- "t": 1796479267.081062,
+ "t": 1796486457.4020956,
  "top_ask_below_jita": [
   {
    "best_ask": 99990.0,
@@ -31,11 +31,11 @@
    "type_id": 3301
   },
   {
-   "best_ask": 94990.0,
-   "gap": 0.6644,
+   "best_ask": 889900.0,
+   "gap": 0.753,
    "name": "",
-   "s_ask": 31880.0,
-   "type_id": 47809
+   "s_ask": 219800.0,
+   "type_id": 18795
   },
   {
    "best_ask": 485.9,
@@ -73,15 +73,8 @@
    "type_id": 46940
   },
   {
-   "best_ask": 54580000.0,
-   "gap": 0.4778,
-   "name": "",
-   "s_ask": 28500000.0,
-   "type_id": 54440
-  },
-  {
-   "best_ask": 46680.0,
-   "gap": 0.4647,
+   "best_ask": 46670.0,
+   "gap": 0.4645,
    "name": "",
    "s_ask": 24990.0,
    "type_id": 22576
@@ -113,18 +106,39 @@
    "name": "",
    "s_ask": 75000000.0,
    "type_id": 48232
+  },
+  {
+   "best_ask": 99000000.0,
+   "gap": 0.3939,
+   "name": "",
+   "s_ask": 60000000.0,
+   "type_id": 47320
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 2016000.0,
-   "gap": 0.0005,
-   "name": "",
-   "s_bid_reach": 2017000.0,
-   "type_id": 81026
+   "best_bid": 28020000.0,
+   "gap": 0.0368,
+   "name": "Unstable Small Remote Armor Repairer Mutaplasmid",
+   "s_bid_reach": 29050000.0,
+   "type_id": 97670
+  },
+  {
+   "best_bid": 12340000.0,
+   "gap": 0.0008,
+   "name": "Dark Blood Explosive Armor Hardener",
+   "s_bid_reach": 12350000.0,
+   "type_id": 13976
+  },
+  {
+   "best_bid": 7105000.0,
+   "gap": 0.0001,
+   "name": "Agency 'Pyrolancea' DB5 Dose II",
+   "s_bid_reach": 7106000.0,
+   "type_id": 45999
   }
  ],
- "types": 3712,
- "types_also_in_jita": 3712,
- "types_bid_over_jita_reaching": 1
+ "types": 3710,
+ "types_also_in_jita": 3710,
+ "types_bid_over_jita_reaching": 3
 }
