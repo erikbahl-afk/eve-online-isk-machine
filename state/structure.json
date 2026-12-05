@@ -1,17 +1,17 @@
 {
- "ask_ratio_median": 1.0512,
- "buy_orders": 5571,
- "buy_orders_reaching_jita": 5498,
+ "ask_ratio_median": 1.051,
+ "buy_orders": 5590,
+ "buy_orders_reaching_jita": 5516,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5924,
- "sell_orders": 353,
- "share_ask_below_jita": 0.277,
+ "orders": 5937,
+ "sell_orders": 347,
+ "share_ask_below_jita": 0.2852,
  "structure_id": 1042508032148,
- "t": 1796486457.4020956,
+ "t": 1796493653.847077,
  "top_ask_below_jita": [
   {
-   "best_ask": 99990.0,
-   "gap": 0.99,
+   "best_ask": 91010.0,
+   "gap": 0.989,
    "name": "",
    "s_ask": 998.6,
    "type_id": 84403
@@ -31,15 +31,15 @@
    "type_id": 3301
   },
   {
-   "best_ask": 889900.0,
+   "best_ask": 890000.0,
    "gap": 0.753,
    "name": "",
    "s_ask": 219800.0,
    "type_id": 18795
   },
   {
-   "best_ask": 485.9,
-   "gap": 0.6162,
+   "best_ask": 484.0,
+   "gap": 0.6147,
    "name": "",
    "s_ask": 186.5,
    "type_id": 90484
@@ -73,8 +73,8 @@
    "type_id": 46940
   },
   {
-   "best_ask": 46670.0,
-   "gap": 0.4645,
+   "best_ask": 46660.0,
+   "gap": 0.4644,
    "name": "",
    "s_ask": 24990.0,
    "type_id": 22576
@@ -117,28 +117,35 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 28020000.0,
-   "gap": 0.0368,
-   "name": "Unstable Small Remote Armor Repairer Mutaplasmid",
-   "s_bid_reach": 29050000.0,
-   "type_id": 97670
+   "best_bid": 28510000.0,
+   "gap": 0.0351,
+   "name": "Sisters Core Probe Launcher",
+   "s_bid_reach": 29510000.0,
+   "type_id": 28758
   },
   {
-   "best_bid": 12340000.0,
+   "best_bid": 212300.0,
+   "gap": 0.0057,
+   "name": "Neurovisual Input Matrix",
+   "s_bid_reach": 213500.0,
+   "type_id": 30251
+  },
+  {
+   "best_bid": 12390000.0,
    "gap": 0.0008,
-   "name": "Dark Blood Explosive Armor Hardener",
-   "s_bid_reach": 12350000.0,
-   "type_id": 13976
+   "name": "Agency 'Overclocker' SB7 Dose III",
+   "s_bid_reach": 12400000.0,
+   "type_id": 46006
   },
   {
-   "best_bid": 7105000.0,
-   "gap": 0.0001,
-   "name": "Agency 'Pyrolancea' DB5 Dose II",
-   "s_bid_reach": 7106000.0,
-   "type_id": 45999
+   "best_bid": 429900000.0,
+   "gap": 0.0002,
+   "name": "Skill Extractor",
+   "s_bid_reach": 430000000.0,
+   "type_id": 40519
   }
  ],
- "types": 3710,
- "types_also_in_jita": 3710,
- "types_bid_over_jita_reaching": 3
+ "types": 3714,
+ "types_also_in_jita": 3714,
+ "types_bid_over_jita_reaching": 4
 }

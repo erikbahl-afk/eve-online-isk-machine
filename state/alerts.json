@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 54% of net worth (2.80B of 5.17B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 54% of net worth (2.78B of 5.17B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:77169",
@@ -21,7 +21,7 @@
   "key": "idle_buy:21",
   "severity": "info",
   "since": 1794376824.645961,
-  "text": "Buy order for Compressed Gneiss III-Grade in jita hasn't filled at all in 29 days (2.33k tied up)."
+  "text": "Buy order for Compressed Gneiss III-Grade in jita hasn't filled at all in 30 days (2.33k tied up)."
  },
  {
   "key": "idle_buy:22",
@@ -51,55 +51,55 @@
   "key": "idle_buy:76",
   "severity": "info",
   "since": 1795932032.9447649,
-  "text": "Buy order for Neurotoxin Control in jita hasn't filled at all in 11 days (8.90M tied up)."
+  "text": "Buy order for Neurotoxin Control in jita hasn't filled at all in 12 days (8.90M tied up)."
  },
  {
   "key": "stale_sell:11",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Dread Guristas Rocket Launcher in amarr still has 6 left after 29 days (repriced 1 d ago: step-down working)."
+  "text": "Sell order for Dread Guristas Rocket Launcher in amarr still has 6 left after 30 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:12",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Standup M-Set Basic Small Ship Manufacturing Material Efficiency I in amarr still has 1 left after 29 days (repriced 1 d ago: step-down working)."
+  "text": "Sell order for Standup M-Set Basic Small Ship Manufacturing Material Efficiency I in amarr still has 1 left after 30 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:13",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Typhoon Fleet Issue Capsuleer Elite XX SKIN in amarr still has 1 left after 29 days (repriced 1 d ago: step-down working)."
+  "text": "Sell order for Typhoon Fleet Issue Capsuleer Elite XX SKIN in amarr still has 1 left after 30 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:14",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Golem Exoplanets Hunter SKIN in amarr still has 3 left after 29 days (repriced 1 d ago: step-down working)."
+  "text": "Sell order for Golem Exoplanets Hunter SKIN in amarr still has 3 left after 30 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:15",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Low-grade Crystal Epsilon in amarr still has 2 left after 29 days (repriced 1 d ago: step-down working)."
+  "text": "Sell order for Low-grade Crystal Epsilon in amarr still has 2 left after 30 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:16",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Men's 'Precision' Boots in amarr still has 5 left after 29 days (repriced 1 d ago: step-down working)."
+  "text": "Sell order for Men's 'Precision' Boots in amarr still has 5 left after 30 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:17",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 29 days (repriced 1 d ago: step-down working)."
+  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 30 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:18",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Gravid Vorton Tuning System Mutaplasmid in amarr still has 3 left after 29 days (repriced 1 d ago: step-down working)."
+  "text": "Sell order for Gravid Vorton Tuning System Mutaplasmid in amarr still has 3 left after 30 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:28",
@@ -111,7 +111,7 @@
   "key": "stale_sell:30",
   "severity": "info",
   "since": 1795219233.463793,
-  "text": "Sell order for Void XL in amarr still has 2,257 left after 22 days (repriced 6 d ago: step-down working)."
+  "text": "Sell order for Void XL in amarr still has 2,257 left after 22 days (repriced 7 d ago: step-down working)."
  },
  {
   "key": "stale_sell:34",
@@ -129,7 +129,7 @@
   "key": "stale_sell:48",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Caesium in amarr still has 7,097 left after 18 days (repriced 6 d ago: step-down working)."
+  "text": "Sell order for Caesium in amarr still has 7,097 left after 18 days (repriced 7 d ago: step-down working)."
  },
  {
   "key": "stale_sell:49",
@@ -171,7 +171,7 @@
   "key": "stale_sell:9",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Black Market 'Valdimar' Drone Navigation DN-701 in amarr still has 3 left after 29 days (repriced 1 d ago: step-down working)."
+  "text": "Sell order for Black Market 'Valdimar' Drone Navigation DN-701 in amarr still has 3 left after 30 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_stock:jita:62587",

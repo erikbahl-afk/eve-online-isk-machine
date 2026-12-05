@@ -182,6 +182,7 @@ type_id,name,volume,group_id
 2953,,20,
 2961,1400mm Howitzer Artillery II,20,55
 2969,720mm Howitzer Artillery II,10,55
+2977,280mm Howitzer Artillery II,5,55
 2993,Dual Light Beam Laser II,5,53
 2998,Noctis,20000,28
 3001,Dual Light Pulse Laser II,5,53
@@ -698,16 +699,17 @@ type_id,name,volume,group_id
 14124,Shadow Serpentis 5MN Microwarpdrive,10,46
 14126,Domination Overdrive Injector,5,
 14127,Domination Nanofiber Structure,5,763
-14128,,5,
+14128,,5,769
 14130,True Sansha Reactor Control Unit,5,769
 14134,Dark Blood Power Diagnostic System,5,766
 14136,True Sansha Power Diagnostic System,5,766
+14138,Shadow Serpentis Power Diagnostic System,,
 14140,True Sansha Cap Recharger,5,43
 14142,Dark Blood Cap Recharger,5,43
 14144,Dark Blood Capacitor Power Relay,5,767
 14146,True Sansha Capacitor Power Relay,5,767
 14148,Dark Blood Small Energy Nosferatu,5,68
-14152,,5,
+14152,,5,68
 14156,Dark Blood Medium Energy Nosferatu,5,68
 14158,True Sansha Medium Energy Nosferatu,5,68
 14160,,5,71
@@ -742,7 +744,7 @@ type_id,name,volume,group_id
 14252,Dark Blood Warp Scrambler,5,52
 14254,Domination Warp Scrambler,5,52
 14256,Dread Guristas Warp Scrambler,5,52
-14258,,5,52
+14258,True Sansha Warp Scrambler,5,52
 14260,Shadow Serpentis Warp Scrambler,5,52
 14262,Dark Blood Stasis Webifier,5,65
 14264,Domination Stasis Webifier,5,65
@@ -837,6 +839,7 @@ type_id,name,volume,group_id
 15909,Caldari Navy EM Shield Amplifier,5,295
 15931,Caldari Navy Large Graviton Smartbomb,50,72
 15935,Republic Fleet Small Proton Smartbomb,5,72
+15937,Republic Fleet Medium Proton Smartbomb,,
 15949,Federation Navy Small Plasma Smartbomb,5,72
 15955,Federation Navy Large Plasma Smartbomb,50,72
 15957,,5,72
@@ -1490,6 +1493,7 @@ type_id,name,volume,group_id
 24521,,0.05,657
 24523,Mjolnir Rage Torpedo,0.05,657
 24525,,0.05,657
+24527,,0.05,657
 24531,Nova Fury Cruise Missile,0.05,656
 24533,,0.05,656
 24535,Mjolnir Fury Cruise Missile,0.05,656
@@ -2010,7 +2014,7 @@ type_id,name,volume,group_id
 33155,Harbinger Navy Issue,15000,419
 33157,Hurricane Fleet Issue,15000,419
 33201,,5,
-33332,,1.5,87
+33332,Navy Cap Booster 50,1.5,87
 33336,,0.2,428
 33337,,0.2,428
 33359,Photonic Metamaterials,1,429
@@ -2233,6 +2237,7 @@ type_id,name,volume,group_id
 40349,25000mm Crystalline Carbonide Restrained Plates,1000,329
 40350,25000mm Rolled Tungsten Compact Plates,1000,329
 40351,25000mm Steel Plates II,1000,329
+40354,,1000,38
 40356,Capital F-S9 Regolith Compact Shield Extender,1000,38
 40357,Capital Shield Extender II,1000,38
 40361,,800,1652
@@ -3151,7 +3156,7 @@ type_id,name,volume,group_id
 93999,,200,515
 94008,Republic Fleet Bastion Module,200,515
 94009,Federation Navy Bastion Module,200,515
-94010,Caldari Navy Bastion Module,,
+94010,Caldari Navy Bastion Module,200,515
 94020,Federation Navy 'Khryseos' Magnetic Field Stabilizer,5,302
 94034,Harpy State Regulator SKIN,0.01,
 94035,,0.01,1950
