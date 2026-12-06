@@ -189,7 +189,8 @@ def main():
                              names if isinstance(names, dict) else None)
         except Exception as e:
             health["structure"] = {"note": f"structure market read failed: {type(e).__name__}"}
-    levels = (market.PriceLevels(esi, {h: HUBS[h]["region"] for h in HUBS}, cfg["sim"].get("history_days", 14))
+    levels = (market.PriceLevels(esi, {h: HUBS[h]["region"] for h in HUBS}, cfg["sim"].get("history_days", 14),
+                                    reach_days=cfg["sim"].get("reach_days"))
               if cfg["sim"].get("history_gate", True) else None)
     shared = {"levels": levels, "esi": esi, "now": now, "tops": tops, "books": books, "prints": prints, "intervals": intervals,
               "stats": stats, "start_w": start_w, "names": names, "vols": vols, "types": types}

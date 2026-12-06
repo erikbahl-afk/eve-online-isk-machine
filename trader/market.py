@@ -261,8 +261,12 @@ class PriceLevels:
     highest (for our sells) price reached p. Unknown history (ESI error) leaves fills unchanged.
     """
 
-    def __init__(self, esi, regions, days=14, tol=0.002, fetch=None):
+    def __init__(self, esi, regions, days=14, tol=0.002, fetch=None, reach_days=None):
+        # reach_days: shorter look-back for the price check only (day_volume keeps `days`). 2026-12-06: of 344 paper
+        # fills 11-29..12-05, those at prices no official trade reached (±1 d) kept 77% of their ISK with 7 days,
+        # 40% with 5, vs 100% / 100% for in-range fills: a 14-day range lets fills follow prices the market has left.
         self.esi, self.regions, self.days, self.tol = esi, regions, days, tol
+        self.reach_days = reach_days or days
         self.cache = {}
         self._fetch = fetch or self._esi_fetch
 
@@ -274,7 +278,7 @@ class PriceLevels:
             return None
         return pd.DataFrame(r.json(), columns=["date", "lowest", "highest", "volume"])
 
-    def history(self, hub, type_id, now):
+    def history(self, hub, type_id, now, days=None):
         key = (hub, int(type_id))
         if key not in self.cache:
             try:
@@ -284,7 +288,7 @@ class PriceLevels:
         h = self.cache[key]
         if h is None:
             return None
-        start = (dt.datetime.fromtimestamp(now, dt.timezone.utc).date() - dt.timedelta(days=self.days)).isoformat()
+        start = (dt.datetime.fromtimestamp(now, dt.timezone.utc).date() - dt.timedelta(days=days or self.days)).isoformat()
         return h[(h.date >= start) & (h.volume > 0)]
 
     def prefetch(self, hub, type_ids, workers=8):
@@ -309,7 +313,7 @@ class PriceLevels:
 
     def reach(self, hub, type_id, side, price, now):
         """Share of recent trading days on which trades happened at our price or better for the counterparty."""
-        h = self.history(hub, type_id, now)
+        h = self.history(hub, type_id, now, self.reach_days)
         if h is None:
             return 1.0
         if not len(h):

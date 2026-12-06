@@ -112,6 +112,10 @@ def test_history_gate_blocks_fills_nobody_traded_at():
     assert lv.reach("jita", 7, "sell", 130.0, t) == 0.0   # ask above every official trade
     assert lv.reach("jita", 7, "sell", 110.0, t) == 1.0
     assert PriceLevels(None, {}, fetch=lambda h, ty: None).reach("jita", 7, "buy", 1.0, t) == 1.0  # unknown: no change
+    short = PriceLevels(None, {}, days=14, reach_days=2, fetch=lambda hub, ty: hist)
+    assert short.reach("jita", 7, "buy", 90.0, t) == 0.5  # only the last 2 days (one traded down to 80)
+    assert short.reach("jita", 7, "buy", 90.0, 9 * 86400) == 0.0  # the dip to 80 has left the window
+    assert short.day_volume("jita", 7, t) == 5.0  # volume still uses the 14-day look-back
     pf = new_portfolio(CFG, 0)
     sim = Sim(CFG, pf, Fees(CFG), np.random.default_rng(1), [])
     sim.place_buy("jita", 7, 10, 60.0, 0)

@@ -32,7 +32,8 @@ alpha = 0.6                  # share of eligible observed trades we assume we'd 
 top_floor = 0.3              # share of orders rivals never contest (fits 11-17 0.33, 11-24 0.28, 12-01 0.35; adopted 12-01; 0 = plain exp model)
 hazard_scale = 1.0           # multiplier on rival update rates in time-on-top survival (fit 11-17: 1.4 with the floor)
 history_gate = true          # scale fills by how often official daily trades reached our price (phantom-fill guard)
-history_days = 14            # trading days looked back for that check
+history_days = 14            # days looked back for official day volume (max_day_share)
+reach_days = 5               # days looked back for the price-reached check (12-06: 14 d let ~3% of fill ISK be phantom)
 max_day_share = 0.3          # one paper fill takes at most this share of the median official day volume (0 = off)
 logon_gap_hours = 48         # typical time between sessions (planning assumption)
 session_seconds = 1800

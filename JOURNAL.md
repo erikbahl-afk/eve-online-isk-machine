@@ -705,3 +705,21 @@
   Idle Jita bids are either dust or bot books the next Jita session cancels. 10k SP: waiting on the user. Thresholds kept.
 - Next: at main's next Amarr session, check the cancel+courier ran (ledger "courier amarr->jita"). Remove the 3 entries once they've sold in Jita.
   Fri: decide whether to take the loss on the SKINs and Dread RL (Jita asks 0.75–0.93× cost) instead of holding at 0 return.
+
+## 2026-12-06 · is the fill model realistic? (Sunday)
+- Calibration (6 days to 12-04): Jita median **0.808** (0.796 last Sun), Amarr **0.811** (0.712); Jita 90th pct 0.97, max 1.46; Amarr
+  max 1.97 (one item, 2 under 0.3). Jita steady since the Perimeter merge; Amarr's rise is new: watch that it stays < 0.9. alpha/gone_weight kept.
+- Own fills 11-29..12-05, all portfolios (344, 5.49B), vs region history ±1 d: ISK 78.6% in range, 10.6% conservative, 10.7% optimistic
+  (last Sun 90/9/1, but then the latest days had no history yet). Most "optimistic" ISK is within a tick or two (30024 159k vs low 160k).
+  Over 2% outside the official range: 45 fills, 148M = **2.7% of fill ISK**: main 1.9%, start_1b 2.6%, **start_1b_more_time 7.3%** (~7M overstated,
+  ~0.7 pt of its lead). Worst: bids at 496/607 when nothing traded under 869/1097 (3685, 23041); asks 15–60% above the day's high (97549, 97555, 27369).
+- Cause: the history gate looks back 14 days, so a price reached 10 days ago still counts after the market has moved (3685 reach 0.29, 23041 0.5).
+  Replayed on the same fills: 7 d keeps 77% of phantom ISK, **5 d keeps 40%**, 3 d 15%; in-range fills keep 100% / 100% / 108%.
+- **Changed:** `[sim] reach_days = 5` (new; `PriceLevels(reach_days=)`), used by the price check in fills and picks; day volume
+  (max_day_share) still uses history_days 14. Test added, 46 pass. Applies to main and every variant from the next run.
+- Time on top since 11-29 (20.6k checks): observed 0.41; plain pred 0.088 (logged without the floor) → with floor 0.3 ≈ 0.36. By age: 0–6 h 0.66
+  vs 0.68, 6–24 h 0.42 vs 0.42, 3–7 d 0.32 vs 0.41: floor still slightly conservative (old orders fit ~0.38). Keep 0.3. No time-of-day effect (0.40–0.43).
+- Alerts (31): same set as Sat. Liquidation 54% / Typhoon 8.1%: legacy lot, accepted (push lines 50%/15%). Stale Amarr sells at their floor;
+  3 being moved to Jita. Idle Jita bids: dust or bot books. 10k SP: waiting on the user. Thresholds kept.
+- Sat's move (54534 etc.): no main session since, so no courier amarr->jita yet. Check at the next one.
+- Next: Thu judge start_1b_more_time's lead after reach_days (phantom share was 3x main's); next Sun re-run this check, want < 1% of fill ISK > 2% outside.
