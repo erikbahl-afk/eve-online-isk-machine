@@ -645,3 +645,14 @@ def test_move_override_cancels_sell_and_ships_it_back():
     out = pl.maintenance("jita")
     steps = [s for tier in (out if isinstance(out, tuple) else (out,)) for s in tier if isinstance(s, dict)]
     assert any(s["kind"] == "new_sell" and s["type_id"] == 7 for s in steps)
+
+
+def test_render_sell_cancel_step_from_move_override():
+    # 12-07: the move override's sell-order cancel had no 'mine' and crashed render (bot down 12-05 22:00 -> 12-07)
+    from trader.render import _hub_section
+    st = {"kind": "cancel", "hub": "amarr", "group": 5, "n": 1, "type_id": 7, "oid": 1, "secs": 20, "value": 1.0,
+          "ref": float("nan"), "mine": 130.0e6, "side": "sell", "move_to": "jita"}
+    out = "\n".join(_hub_section(CFG, [st], {7: "Thing"}, "amarr"))
+    assert "130" in out and "sell order: ships to" in out
+    st.pop("mine")
+    assert "Thing" in "\n".join(_hub_section(CFG, [st], {7: "Thing"}, "amarr"))

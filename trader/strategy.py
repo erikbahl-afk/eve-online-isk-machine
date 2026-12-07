@@ -292,7 +292,8 @@ class Planner:
                 # move override (12-05: legacy Amarr imports with no Amarr market but a Jita ask above cost):
                 # take the order down; the courier step ships the stock to the other hub the same session
                 tier1.append(self.step("cancel", hub, o["remain"] * o["unit_cost"], oid=o["oid"],
-                                       type_id=o["type_id"], ref=float("nan"), move_to=moves[o["type_id"]]))
+                                       type_id=o["type_id"], ref=float("nan"), mine=o["price"], side="sell",
+                                       move_to=moves[o["type_id"]]))
                 continue
             ba = self.best(hub, o["type_id"], "best_ask")
             stale = self.lam(hub, o["type_id"], "a") * (t - o["updated"]) / 3600 > 0.7

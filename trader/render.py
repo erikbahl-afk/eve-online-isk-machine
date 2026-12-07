@@ -23,7 +23,7 @@ GROUPS = {
         "hangar → right-click → Sell This Item (Immediate). Only fill buy orders at or above the minimum."),
     4: ("Fix outbid buy orders", "My Orders → Buying, sorted by Type. Right-click → Modify Order. "
         "If yours is already the highest, skip."),
-    5: ("Cancel buy orders", "My Orders → Buying. Right-click → Cancel Order."),
+    5: ("Cancel orders", "My Orders → Buying (or Selling, where marked). Right-click → Cancel Order."),
     6: ("New buy orders", "Market → search item → Place Buy Order. Range: Station. Duration: 3 months. "
         "Skip if the highest buy is already at or above the cap."),
     7: ("Buy for import", "Market → search item → Buy. Only take sell orders in this station, never above the max."),
@@ -67,7 +67,9 @@ def _hub_section(cfg, steps, names, hub, level="###"):
                     f"{_p(s['cap'])} | {_p(s['ref'])} |" for s in gs]
         elif g == 5:
             out += ["| # | Item | Your price |", "|---|---|---|"]
-            out += [f"| {s['n']} | ☐ {_item(names, s['type_id'])} | {_p(s['mine'])} |" for s in gs]
+            out += [f"| {s['n']} | ☐ {_item(names, s['type_id'])}"
+                    f"{' (sell order: ships to ' + HUBS[s['move_to']]['name'] + ')' if s.get('move_to') else ''} | "
+                    f"{_p(s.get('mine', float('nan')))} |" for s in gs]
         elif g == 6:
             out += ["| # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |",
                     "|---|---|---|---|---|---|"]
