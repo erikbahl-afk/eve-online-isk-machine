@@ -723,3 +723,19 @@
   3 being moved to Jita. Idle Jita bids: dust or bot books. 10k SP: waiting on the user. Thresholds kept.
 - Sat's move (54534 etc.): no main session since, so no courier amarr->jita yet. Check at the next one.
 - Next: Thu judge start_1b_more_time's lead after reach_days (phantom share was 3x main's); next Sun re-run this check, want < 1% of fill ISK > 2% outside.
+
+## 2026-12-07 · audit the picks (Monday)
+- **Bot down 12-05 22:01 → 12-07 ~00:00 UTC (every run failed, ~24 runs).** Cause: Sat's `exit` mode "move" emits a sell-order
+  `cancel` step without `mine`; render's "Cancel buy orders" table did `s['mine']` → KeyError after the plan was built. Sat's test
+  covered the planner, not the render. **Fixed:** the step carries `mine`/`side`, group 5 is now "Cancel orders" and marks moved sells
+  "(sell order: ships to …)", render tolerates a missing price. Render test added, 47 pass. The run handles the 48 h snapshot gap
+  (max_gap_hours restart), so no inferred-volume spike. Lesson: a new step shape needs a render test too.
+- Gap: nothing alerts when the bot itself stops (alerts are written by the bot). Idea for Wed: a check in this session (last "run" commit > 6 h).
+- Candidates (summary from 12-05, 12 station + 12 import) vs 90 d region history: 21/24 have 90 d of history and real repeat demand
+  (Jita 1.9–90 trades/d; Amarr imports 1.1–8.7). Flags: **Sver's Modified Salvager** (Jita, 513M → 888M, 63%): only 14 d of history,
+  7 d avg 0.72× its own avg, one unit ≈10% of NW → **avoid to 12-21**. **Dual Heavy Pulse Laser II** (Amarr import, 123%): 1.72× spike → **avoid to 12-21**.
+  Republic/Federation Hardpoint Booster II: 24–25 d old, 0.75× but 33–42 trades/d, cheap: kept (max_trend_drop guards new buys).
+  Corpus C-Type Thermal Hardener 98.7% at 1.9 trades/d, 1.17×: kept, thin; watch. Holdings: unchanged since Sat (no data), not re-audited.
+- Idea (needs code, Thu flex): a min-history guard (skip items with < 30 d of official history, or < 0.8× own avg), the mirror of the spike guard.
+- Alerts (30): stale since Sat (no bot runs). Liquidation 54% / Typhoon 8.1%: legacy lot, accepted (push lines 50%/15%). Rest as Sun. Thresholds kept.
+- Next: confirm the 00:00 UTC run succeeds and main's next Amarr session runs the move cancel + courier (ledger "courier amarr->jita").
