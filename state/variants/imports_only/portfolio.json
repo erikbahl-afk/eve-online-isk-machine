@@ -162,7 +162,7 @@
   "jita": {}
  },
  "last_jump": null,
- "last_t": 1796695232.541254,
+ "last_t": 1796702444.189164,
  "location": "jita",
  "next_oid": 1,
  "orders": [],
@@ -348,6 +348,6 @@
  "start_isk": 5000000000,
  "version": 2,
  "visits": {
-  "jita": 1796688032.8351166
+  "jita": 1796702444.189164
  }
 }

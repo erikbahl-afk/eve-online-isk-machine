@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 53% of net worth (2.73B of 5.16B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 53% of net worth (2.73B of 5.15B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:77169",
@@ -15,7 +15,7 @@
   "key": "stale_sell:48",
   "severity": "medium",
   "since": 1795536033.3301058,
-  "text": "Sell order for Caesium in amarr still has 5,517 left after 20 days."
+  "text": "Sell order for Caesium in amarr still has 4,780 left after 21 days."
  },
  {
   "key": "char_unallocated",
@@ -39,7 +39,7 @@
   "key": "idle_buy:59",
   "severity": "info",
   "since": 1795363233.5435922,
-  "text": "Buy order for Compressed Fullerite-C540 in jita hasn't filled at all in 20 days (11.22M tied up)."
+  "text": "Buy order for Compressed Fullerite-C540 in jita hasn't filled at all in 21 days (11.22M tied up)."
  },
  {
   "key": "idle_buy:68",
@@ -81,7 +81,7 @@
   "key": "stale_sell:14",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Golem Exoplanets Hunter SKIN in amarr still has 3 left after 32 days (repriced 3 d ago: step-down working)."
+  "text": "Sell order for Golem Exoplanets Hunter SKIN in amarr still has 3 left after 32 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_sell:15",
@@ -105,7 +105,7 @@
   "key": "stale_sell:18",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Gravid Vorton Tuning System Mutaplasmid in amarr still has 3 left after 32 days (repriced 3 d ago: step-down working)."
+  "text": "Sell order for Gravid Vorton Tuning System Mutaplasmid in amarr still has 3 left after 32 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_sell:28",
@@ -129,37 +129,37 @@
   "key": "stale_sell:46",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Limited Expanded 'Archiver' Cargo in amarr still has 2 left after 20 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Limited Expanded 'Archiver' Cargo in amarr still has 2 left after 21 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:49",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Caldari Drone Specialization in amarr still has 6 left after 20 days (repriced 3 d ago: step-down working)."
+  "text": "Sell order for Caldari Drone Specialization in amarr still has 6 left after 21 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_sell:50",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 2,095 left after 20 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 2,095 left after 21 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:52",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Shrapnel Bomb in amarr still has 29 left after 20 days (repriced 3 d ago: step-down working)."
+  "text": "Sell order for Shrapnel Bomb in amarr still has 29 left after 21 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_sell:53",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Zero-Point Mass Entangler in amarr still has 10 left after 20 days (repriced 3 d ago: step-down working)."
+  "text": "Sell order for Zero-Point Mass Entangler in amarr still has 10 left after 21 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_sell:55",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Polarized Light Neutron Blaster in amarr still has 5 left after 20 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Polarized Light Neutron Blaster in amarr still has 5 left after 21 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:88",
@@ -171,7 +171,7 @@
   "key": "stale_sell:9",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Black Market 'Valdimar' Drone Navigation DN-701 in amarr still has 3 left after 32 days (repriced 3 d ago: step-down working)."
+  "text": "Sell order for Black Market 'Valdimar' Drone Navigation DN-701 in amarr still has 3 left after 32 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_stock:jita:30024",
@@ -183,7 +183,7 @@
   "key": "stale_stock:jita:62587",
   "severity": "info",
   "since": 1796054433.6770391,
-  "text": "41 \u00d7 Compressed Mercoxit II-Grade unsold in the jita hangar for 14 days."
+  "text": "41 \u00d7 Compressed Mercoxit II-Grade unsold in the jita hangar for 15 days."
  },
  {
   "key": "stale_stock:jita:82312",

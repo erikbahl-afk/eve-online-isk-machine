@@ -764,6 +764,7 @@ type_id,name,volume,group_id
 14295,,1,745
 14296,,1,745
 14297,Limited Memory Augmentation - Beta,1,745
+14299,,1,745
 15317,Genetically Enhanced Livestock,0.75,1034
 15457,,1,
 15463,Standard Mindflood Booster,1,303
@@ -884,6 +885,7 @@ type_id,name,volume,group_id
 16275,Strontium Clathrates,3,423
 16278,Ice Harvester I,5,464
 16359,,5,328
+16383,,5,328
 16391,Compact Multispectrum Energized Membrane,5,326
 16457,Crosslink Compact Ballistic Control System,5,367
 16467,,5,71
@@ -898,6 +900,7 @@ type_id,name,volume,group_id
 16637,Tungsten,0.05,427
 16638,Titanium,0.05,427
 16639,Scandium,0.05,427
+16640,,0.05,427
 16641,Chromium,0.05,
 16642,Vanadium,0.05,427
 16643,Cadmium,0.05,427
@@ -2118,6 +2121,7 @@ type_id,name,volume,group_id
 33955,Low-grade Amulet Delta,1,300
 33956,Low-grade Amulet Epsilon,1,300
 33957,Low-grade Amulet Gamma,1,300
+33958,,1,300
 33960,Low-grade Snake Beta,1,300
 33961,Low-grade Snake Delta,1,300
 33962,,1,300
@@ -2344,6 +2348,7 @@ type_id,name,volume,group_id
 41503,Capital Ancillary Armor Repairer,,
 41504,,1000,1156
 41525,Capital Flex Armor Hardener II,1000,1699
+41528,,1000,1700
 41533,Ligature Integrated Analyzer,5,538
 41534,Zeugma Integrated Analyzer,5,538
 41565,Capital Radiative Scoped Remote Capacitor Transmitter,,
@@ -2749,6 +2754,7 @@ type_id,name,volume,group_id
 57119,Mid-grade Rapture Gamma,1,300
 57120,Mid-grade Rapture Delta,1,300
 57121,Mid-grade Rapture Epsilon,1,
+57123,,1,300
 57207,Mining Barge Operations,1,4091
 57319,Mobile Cynosural Beacon,400,4093
 57442,Counter-Subversion Sensor Array,2,526
@@ -3294,6 +3300,7 @@ type_id,name,volume,group_id
 97748,Potent Conquest Glamourex Booster,1,303
 97880,Navy Salvager,5,1122
 97897,Bloody Sunset Background,0.1,5082
+97898,,0.1,5082
 97955,Imperial Navy Stasis Webifier,5,65
 97956,,5,52
 97957,Imperial Navy Warp Disruptor,5,52
