@@ -140,7 +140,7 @@ type_id,name,volume,group_id
 2399,Precious Metals,0.19,1042
 2400,Toxic Metals,0.19,1042
 2401,Chiral Structures,0.19,1042
-2404,,5,509
+2404,Light Missile Launcher II,5,509
 2410,Heavy Missile Launcher II,10,510
 2420,Torpedo Launcher II,20,508
 2436,,25,100
@@ -1914,6 +1914,7 @@ type_id,name,volume,group_id
 31342,Medium Targeting Systems Stabilizer II,10,786
 31358,Small Ancillary Current Router I,5,781
 31360,Medium Ancillary Current Router I,10,781
+31362,Capital Ancillary Current Router I,,
 31364,Small Ancillary Current Router II,5,
 31366,Medium Ancillary Current Router II,10,781
 31370,Small Capacitor Control Circuit I,5,

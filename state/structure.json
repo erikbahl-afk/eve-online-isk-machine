@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0535,
- "buy_orders": 5646,
- "buy_orders_reaching_jita": 5576,
+ "ask_ratio_median": 1.0508,
+ "buy_orders": 5628,
+ "buy_orders_reaching_jita": 5559,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5989,
+ "orders": 5971,
  "sell_orders": 343,
- "share_ask_below_jita": 0.2857,
+ "share_ask_below_jita": 0.2929,
  "structure_id": 1042508032148,
- "t": 1796709645.542315,
+ "t": 1796716864.151179,
  "top_ask_below_jita": [
   {
    "best_ask": 44980.0,
@@ -24,6 +24,13 @@
    "type_id": 3321
   },
   {
+   "best_ask": 96.99,
+   "gap": 0.8901,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
+  {
    "best_ask": 169800.0,
    "gap": 0.8233,
    "name": "",
@@ -31,8 +38,15 @@
    "type_id": 3301
   },
   {
-   "best_ask": 74940.0,
-   "gap": 0.6665,
+   "best_ask": 99.97,
+   "gap": 0.7887,
+   "name": "",
+   "s_ask": 21.12,
+   "type_id": 21587
+  },
+  {
+   "best_ask": 74000.0,
+   "gap": 0.6623,
    "name": "",
    "s_ask": 24990.0,
    "type_id": 22576
@@ -45,8 +59,8 @@
    "type_id": 90484
   },
   {
-   "best_ask": 355000.0,
-   "gap": 0.5963,
+   "best_ask": 354000.0,
+   "gap": 0.5952,
    "name": "",
    "s_ask": 143300.0,
    "type_id": 47729
@@ -99,24 +113,60 @@
    "name": "",
    "s_ask": 75000000.0,
    "type_id": 48232
-  },
-  {
-   "best_ask": 99000000.0,
-   "gap": 0.3939,
-   "name": "",
-   "s_ask": 60000000.0,
-   "type_id": 47320
-  },
-  {
-   "best_ask": 8020000000.0,
-   "gap": 0.389,
-   "name": "",
-   "s_ask": 4900000000.0,
-   "type_id": 52643
   }
  ],
- "top_bid_over_jita": [],
- "types": 3796,
- "types_also_in_jita": 3796,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 450.1,
+   "gap": 0.0029,
+   "name": "",
+   "s_bid_reach": 451.4,
+   "type_id": 24509
+  },
+  {
+   "best_bid": 1194000.0,
+   "gap": 0.0008,
+   "name": "Intact Armor Plates",
+   "s_bid_reach": 1195000.0,
+   "type_id": 25624
+  },
+  {
+   "best_bid": 4667000.0,
+   "gap": 0.0006,
+   "name": "Mega Pulse Laser II",
+   "s_bid_reach": 4670000.0,
+   "type_id": 3057
+  },
+  {
+   "best_bid": 48320.0,
+   "gap": 0.0002,
+   "name": "Promethium",
+   "s_bid_reach": 48330.0,
+   "type_id": 16652
+  },
+  {
+   "best_bid": 6912.0,
+   "gap": 0.0001,
+   "name": "Platinum",
+   "s_bid_reach": 6913.0,
+   "type_id": 16644
+  },
+  {
+   "best_bid": 8190.0,
+   "gap": 0.0001,
+   "name": "Hafnium",
+   "s_bid_reach": 8191.0,
+   "type_id": 16648
+  },
+  {
+   "best_bid": 85220.0,
+   "gap": 0.0001,
+   "name": "",
+   "s_bid_reach": 85230.0,
+   "type_id": 11550
+  }
+ ],
+ "types": 3781,
+ "types_also_in_jita": 3781,
+ "types_bid_over_jita_reaching": 7
 }
