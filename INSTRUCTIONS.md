@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Tue 08 Dec 10:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Tue 08 Dec 10:27 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 31 · **Est. time:** 22 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -31,8 +31,8 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 4 | ☐ Breacher Pod Projection | 2 | **70,590,000** | 99,110,000 | 70,580,000 |
-| 5 | ☐ Compressed Kernite IV-Grade | 40 | **185.70** | 236.70 | 185.60 |
+| 4 | ☐ Breacher Pod Projection | 2 | **70,590,000** | 99,020,000 | 70,580,000 |
+| 5 | ☐ Compressed Kernite IV-Grade | 40 | **185.80** | 236.70 | 185.70 |
 | 6 | ☐ Imperial Strategic Intel | 330 | **80,020** | 132,500 | 80,010 |
 
 ### Block 2 · should do · about 4 min
@@ -43,7 +43,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 7 | ☐ Federation Hardpoint Booster III | 41,710,000 | **41,710,000** | 41,710,000 | 38,870,000 |
+| 7 | ☐ Federation Hardpoint Booster III | 41,710,000 | **41,710,000** | 41,710,000 | 38,860,000 |
 | 8 | ☐ Low-grade Nomad Gamma | 96,170,000 | **96,170,000** | 96,170,000 | 69,990,000 |
 
 #### List new stock
@@ -51,14 +51,14 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 9 | ☐ Republic Fleet Missile Guidance Enhancer | 1 | **45,020,000** | 34,290,000 | 45,030,000 |
+| 9 | ☐ Republic Fleet Missile Guidance Enhancer | 1 | **45,000,000** | 34,290,000 | 45,010,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 10 | ☐ type 2267 | 6 | **2.21** | 2.64 | 2.20 |
+| 10 | ☐ type 2267 | 4 | **2.21** | 2.64 | 2.20 |
 | 11 | ☐ Compressed Veldspar IV-Grade | 4 | **26.30** | 33.20 | 26.29 |
 
 ### Block 3 · if there's time · about 2 min
@@ -70,7 +70,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 12 | ☐ Scorch Bomb | 1,539,000 | **1,539,000** | 1,172,000 | 1,540,000 |
-| 13 | ☐ State Security Token | 17,190,000 | **17,190,000** | 17,190,000 | 12,880,000 |
+| 13 | ☐ State Security Token | 17,190,000 | **17,190,000** | 17,190,000 | 12,870,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._

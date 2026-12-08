@@ -1132,6 +1132,7 @@ type_id,name,volume,group_id
 19038,Core X-Type Large Armor Repairer,50,62
 19039,Corpus C-Type Large Armor Repairer,50,62
 19040,Centus C-Type Large Armor Repairer,50,62
+19041,Corpus B-Type Large Armor Repairer,50,62
 19042,,50,62
 19045,Corpus X-Type Large Armor Repairer,50,62
 19046,Centus X-Type Large Armor Repairer,50,62
@@ -2361,7 +2362,7 @@ type_id,name,volume,group_id
 41503,Capital Ancillary Armor Repairer,,
 41504,,1000,1156
 41525,Capital Flex Armor Hardener II,1000,1699
-41528,,1000,1700
+41528,Capital Flex Shield Hardener II,1000,1700
 41533,Ligature Integrated Analyzer,5,538
 41534,Zeugma Integrated Analyzer,5,538
 41565,Capital Radiative Scoped Remote Capacitor Transmitter,,
