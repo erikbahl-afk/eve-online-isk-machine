@@ -51,3 +51,4 @@ t,event,hub,type_id,qty,price,cash_delta,note
 1796702444,cancel,jita,14142,5,24530000.0,0.0,o10
 1796702444,cancel,jita,98443,3,40100000.0,0.0,o5
 1796702444,broker,jita,30022,0,0.0,-37719.0,list o17
+1796705842,buy_fill,jita,30021,916,3213.0,-2943108.0,o3

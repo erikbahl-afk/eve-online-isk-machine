@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0535,
- "buy_orders": 5669,
- "buy_orders_reaching_jita": 5599,
+ "buy_orders": 5656,
+ "buy_orders_reaching_jita": 5586,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6011,
+ "orders": 5998,
  "sell_orders": 342,
- "share_ask_below_jita": 0.2893,
+ "share_ask_below_jita": 0.2857,
  "structure_id": 1042508032148,
- "t": 1796702465.4850507,
+ "t": 1796706143.092183,
  "top_ask_below_jita": [
   {
    "best_ask": 44980.0,
@@ -45,8 +45,8 @@
    "type_id": 90484
   },
   {
-   "best_ask": 356400.0,
-   "gap": 0.5979,
+   "best_ask": 355000.0,
+   "gap": 0.5963,
    "name": "",
    "s_ask": 143300.0,
    "type_id": 47729
@@ -117,14 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 439000000.0,
-   "gap": 0.0002,
-   "name": "Skill Extractor",
-   "s_bid_reach": 439100000.0,
-   "type_id": 40519
+   "best_bid": 1239000.0,
+   "gap": 0.0008,
+   "name": "Intact Armor Plates",
+   "s_bid_reach": 1240000.0,
+   "type_id": 25624
   }
  ],
- "types": 3801,
- "types_also_in_jita": 3801,
+ "types": 3796,
+ "types_also_in_jita": 3796,
  "types_bid_over_jita_reaching": 1
 }
