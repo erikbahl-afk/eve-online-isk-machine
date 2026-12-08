@@ -480,6 +480,7 @@ type_id,name,volume,group_id
 11688,,1,334
 11689,Laser Focusing Crystals,1,334
 11690,,1,334
+11691,,1,334
 11693,Graviton Pulse Generator,1,334
 11694,EM Pulse Generator,1,334
 11695,Plasma Pulse Generator,1,334
@@ -909,7 +910,7 @@ type_id,name,volume,group_id
 16637,Tungsten,0.05,427
 16638,Titanium,0.05,427
 16639,Scandium,0.05,427
-16640,,0.05,427
+16640,Cobalt,0.05,427
 16641,Chromium,0.05,
 16642,Vanadium,0.05,427
 16643,Cadmium,0.05,427
@@ -2774,6 +2775,7 @@ type_id,name,volume,group_id
 57120,Mid-grade Rapture Delta,1,300
 57121,Mid-grade Rapture Epsilon,1,
 57123,,1,300
+57127,,1,300
 57207,Mining Barge Operations,1,4091
 57319,Mobile Cynosural Beacon,400,4093
 57442,Counter-Subversion Sensor Array,2,526

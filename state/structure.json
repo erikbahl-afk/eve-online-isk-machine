@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0469,
- "buy_orders": 5718,
- "buy_orders_reaching_jita": 5649,
+ "ask_ratio_median": 1.0477,
+ "buy_orders": 5694,
+ "buy_orders_reaching_jita": 5621,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6051,
- "sell_orders": 333,
- "share_ask_below_jita": 0.2731,
+ "orders": 6025,
+ "sell_orders": 331,
+ "share_ask_below_jita": 0.2915,
  "structure_id": 1042508032148,
- "t": 1796760068.0950496,
+ "t": 1796767265.4987674,
  "top_ask_below_jita": [
   {
    "best_ask": 44980.0,
@@ -117,21 +117,21 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 25140000.0,
-   "gap": 0.0004,
-   "name": "",
-   "s_bid_reach": 25150000.0,
-   "type_id": 42202
+   "best_bid": 12500000.0,
+   "gap": 0.0008,
+   "name": "Chaotic Gamma Filament",
+   "s_bid_reach": 12510000.0,
+   "type_id": 47903
   },
   {
-   "best_bid": 652800000.0,
-   "gap": 0.0003,
-   "name": "Large Skill Injector",
-   "s_bid_reach": 653000000.0,
-   "type_id": 40520
+   "best_bid": 8124000.0,
+   "gap": 0.0001,
+   "name": "Raging Gamma Filament",
+   "s_bid_reach": 8125000.0,
+   "type_id": 47902
   }
  ],
- "types": 3793,
- "types_also_in_jita": 3793,
+ "types": 3798,
+ "types_also_in_jita": 3798,
  "types_bid_over_jita_reaching": 2
 }
