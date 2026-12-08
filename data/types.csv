@@ -235,6 +235,7 @@ type_id,name,volume,group_id
 3195,,1,742
 3203,,1,
 3214,Inherent Implants 'Lancer' Gunnery RF-906,1,742
+3215,,1,742
 3218,Harvester Mining Drone,10,101
 3237,Inherent Implants 'Squire' Capacitor Management EM-802,,
 3238,Inherent Implants 'Squire' Capacitor Management EM-804,1,741
@@ -2776,6 +2777,7 @@ type_id,name,volume,group_id
 57459,Hypnagogic Neurolink Enhancer,4,4096
 57460,Axosomatic Neurolink Enhancer,4,4096
 57461,,4,4096
+57463,,8,4096
 57464,,8,4096
 57465,,8,4096
 57466,,10,
@@ -2898,7 +2900,7 @@ type_id,name,volume,group_id
 62564,Compressed Bistot,0.16,451
 62566,,0.16,
 62567,Compressed Bistot IV-Grade,0.16,451
-62568,,0.16,450
+62568,Compressed Arkonor,0.16,450
 62571,Compressed Arkonor IV-Grade,0.16,450
 62572,Compressed Spodumain,0.16,461
 62573,Compressed Spodumain II-Grade,0.16,

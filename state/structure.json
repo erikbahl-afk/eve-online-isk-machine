@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0535,
- "buy_orders": 5656,
- "buy_orders_reaching_jita": 5586,
+ "buy_orders": 5646,
+ "buy_orders_reaching_jita": 5576,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5998,
- "sell_orders": 342,
+ "orders": 5989,
+ "sell_orders": 343,
  "share_ask_below_jita": 0.2857,
  "structure_id": 1042508032148,
- "t": 1796706143.092183,
+ "t": 1796709645.542315,
  "top_ask_below_jita": [
   {
    "best_ask": 44980.0,
@@ -38,8 +38,8 @@
    "type_id": 22576
   },
   {
-   "best_ask": 480.0,
-   "gap": 0.6115,
+   "best_ask": 479.0,
+   "gap": 0.6106,
    "name": "",
    "s_ask": 186.5,
    "type_id": 90484
@@ -115,16 +115,8 @@
    "type_id": 52643
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 1239000.0,
-   "gap": 0.0008,
-   "name": "Intact Armor Plates",
-   "s_bid_reach": 1240000.0,
-   "type_id": 25624
-  }
- ],
+ "top_bid_over_jita": [],
  "types": 3796,
  "types_also_in_jita": 3796,
- "types_bid_over_jita_reaching": 1
+ "types_bid_over_jita_reaching": 0
 }
