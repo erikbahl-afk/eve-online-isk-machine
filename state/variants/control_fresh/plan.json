@@ -1,14 +1,14 @@
 {
  "est_secs": 390,
- "generated": 1796690901.4286659,
+ "generated": 1796695232.541254,
  "hub": "jita",
  "location": "jita",
  "min_isk_per_min": 993420,
  "other": "dodixie",
- "skipped_low_value": 1,
+ "skipped_low_value": 3,
  "steps": [
   {
-   "benefit": 14438084.79720214,
+   "benefit": 14319595.207300875,
    "block": 1,
    "cap": 26410000.0,
    "group": 4,
@@ -24,7 +24,7 @@
    "value": 246100000.0
   },
   {
-   "benefit": 27671890.031487826,
+   "benefit": 27217190.269420143,
    "block": 1,
    "cap": 247500000.0,
    "group": 4,
@@ -33,14 +33,14 @@
    "mine": 211000000.0,
    "n": 2,
    "oid": 7,
-   "ref": 210900000.0,
+   "ref": 211200000.0,
    "secs": 25,
-   "target": 211000000.0,
+   "target": 211300000.0,
    "type_id": 85662,
    "value": 211000000.0
   },
   {
-   "benefit": 6076724.194192774,
+   "benefit": 5883078.661877774,
    "block": 1,
    "cap": 22810.0,
    "group": 4,
@@ -49,16 +49,16 @@
    "mine": 23060.0,
    "n": 3,
    "oid": 8,
-   "ref": 23050.0,
+   "ref": 23060.0,
    "secs": 25,
    "target": 22810.0,
    "type_id": 16666,
    "value": 273353240.0
   },
   {
-   "benefit": 16321644.91302305,
+   "benefit": 16170030.507394457,
    "block": 1,
-   "cap": 3447.0,
+   "cap": 3446.0,
    "group": 4,
    "hub": "jita",
    "kind": "modify_buy",
@@ -69,10 +69,10 @@
    "secs": 25,
    "target": 3212.0,
    "type_id": 30021,
-   "value": 187811390.0
+   "value": 186979741.0
   },
   {
-   "benefit": 7772579.308390896,
+   "benefit": 7705749.644314131,
    "block": 1,
    "cap": 2290000.0,
    "group": 4,
@@ -104,7 +104,7 @@
    "value": 41710000.0
   },
   {
-   "benefit": 1699273.0724999998,
+   "benefit": 1860683.1425000008,
    "block": 2,
    "fallback": 4342.0,
    "floor": 3340.0,
@@ -112,12 +112,12 @@
    "hub": "jita",
    "kind": "new_sell",
    "n": 7,
-   "qty": 2678,
-   "ref": 3900.0,
+   "qty": 2937,
+   "ref": 3899.0,
    "secs": 45,
-   "target": 3899.0,
+   "target": 3898.0,
    "type_id": 30021,
-   "value": 8598678.0
+   "value": 9430327.0
   },
   {
    "benefit": 2453000.0,
@@ -148,7 +148,7 @@
    "value": 120300000.0
   },
   {
-   "benefit": 1078534.3499999999,
+   "benefit": 1077824.25,
    "block": 3,
    "fallback": 52676.0,
    "floor": 40520.0,
@@ -157,9 +157,9 @@
    "kind": "new_sell",
    "n": 10,
    "qty": 36,
-   "ref": 69880.0,
+   "ref": 69860.0,
    "secs": 45,
-   "target": 69870.0,
+   "target": 69850.0,
    "type_id": 30022,
    "value": 1402200.0
   }

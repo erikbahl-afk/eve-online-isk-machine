@@ -2244,6 +2244,7 @@ type_id,name,volume,group_id
 37627,Corpum A-Type Medium Energy Neutralizer,5,71
 37629,,5,71
 37631,Corpus X-Type Heavy Energy Neutralizer,5,71
+37805,Republic Fleet Shield Recharger,,
 37810,,0.1,1088
 37820,Caldari Navy Shield Power Relay,5,57
 37843,,0.5,
@@ -2686,7 +2687,7 @@ type_id,name,volume,group_id
 54399,Mid-grade Hydra Beta,,
 54400,Mid-grade Hydra Gamma,1,300
 54402,Mid-grade Hydra Epsilon,1,300
-54403,Mid-grade Hydra Omega,,
+54403,Mid-grade Hydra Omega,1,300
 54407,Low-grade Hydra Delta,,
 54534,Black Market 'Valdimar' Drone Navigation DN-701,1,
 54543,Black Market 'Valdimar' Drone Durability DD-1001,,
