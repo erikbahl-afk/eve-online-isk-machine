@@ -1,14 +1,21 @@
 {
- "ask_ratio_median": 1.0505,
- "buy_orders": 5675,
- "buy_orders_reaching_jita": 5607,
+ "ask_ratio_median": 1.0477,
+ "buy_orders": 5716,
+ "buy_orders_reaching_jita": 5647,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6013,
+ "orders": 6054,
  "sell_orders": 338,
- "share_ask_below_jita": 0.2816,
+ "share_ask_below_jita": 0.2852,
  "structure_id": 1042508032148,
- "t": 1796738498.289091,
+ "t": 1796745739.405598,
  "top_ask_below_jita": [
+  {
+   "best_ask": 894000.0,
+   "gap": 0.972,
+   "name": "",
+   "s_ask": 24990.0,
+   "type_id": 22576
+  },
   {
    "best_ask": 44980.0,
    "gap": 0.9254,
@@ -24,13 +31,6 @@
    "type_id": 3321
   },
   {
-   "best_ask": 96.0,
-   "gap": 0.889,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
-  },
-  {
    "best_ask": 169800.0,
    "gap": 0.8233,
    "name": "",
@@ -38,15 +38,8 @@
    "type_id": 3301
   },
   {
-   "best_ask": 74920.0,
-   "gap": 0.6664,
-   "name": "",
-   "s_ask": 24990.0,
-   "type_id": 22576
-  },
-  {
-   "best_ask": 479.0,
-   "gap": 0.6106,
+   "best_ask": 470.0,
+   "gap": 0.6032,
    "name": "",
    "s_ask": 186.5,
    "type_id": 90484
@@ -113,39 +106,17 @@
    "name": "",
    "s_ask": 60000000.0,
    "type_id": 47320
+  },
+  {
+   "best_ask": 8020000000.0,
+   "gap": 0.389,
+   "name": "",
+   "s_ask": 4900000000.0,
+   "type_id": 52643
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 194500000.0,
-   "gap": 0.0005,
-   "name": "Gila",
-   "s_bid_reach": 194600000.0,
-   "type_id": 17715
-  },
-  {
-   "best_bid": 27170000.0,
-   "gap": 0.0004,
-   "name": "Federation Navy 10MN Afterburner",
-   "s_bid_reach": 27180000.0,
-   "type_id": 15766
-  },
-  {
-   "best_bid": 5203000.0,
-   "gap": 0.0002,
-   "name": "Federation Navy Fleet Colonel Insignia I",
-   "s_bid_reach": 5204000.0,
-   "type_id": 15594
-  },
-  {
-   "best_bid": 90950000.0,
-   "gap": 0.0001,
-   "name": "Zor's Custom Navigation Hyper-Link",
-   "s_bid_reach": 90960000.0,
-   "type_id": 24663
-  }
- ],
- "types": 3796,
- "types_also_in_jita": 3796,
- "types_bid_over_jita_reaching": 4
+ "top_bid_over_jita": [],
+ "types": 3808,
+ "types_also_in_jita": 3808,
+ "types_bid_over_jita_reaching": 0
 }

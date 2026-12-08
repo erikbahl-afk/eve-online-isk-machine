@@ -8,6 +8,7 @@ type_id,name,volume,group_id
 39,Zydrine,0.01,18
 40,Megacyte,0.01,18
 44,Enriched Uranium,0.75,1034
+193,EMP M,,
 200,,0.025,83
 201,,0.025,83
 202,,0.05,386
@@ -809,7 +810,7 @@ type_id,name,volume,group_id
 15729,Imperial Navy Multispectrum Energized Membrane,5,326
 15739,Federation Navy Multispectrum Energized Membrane,5,326
 15743,Ammatar Navy Large Armor Repairer,,
-15747,,10,46
+15747,Republic Fleet 5MN Microwarpdrive,10,46
 15749,,5,
 15751,Republic Fleet 50MN Microwarpdrive,10,46
 15753,Republic Fleet 10MN Afterburner,5,46
@@ -1563,7 +1564,7 @@ type_id,name,volume,group_id
 25611,Current Pump,0.01,754
 25612,Trigger Unit,0.01,754
 25613,,0.01,754
-25616,,0.01,754
+25616,Artificial Neural Network,0.01,754
 25617,Power Circuit,0.01,754
 25618,,0.01,754
 25619,Logic Circuit,0.01,754
@@ -2399,7 +2400,7 @@ type_id,name,volume,group_id
 43555,Shield Command Burst II,60,1770
 43556,Skirmish Command Burst II,60,1770
 43662,Gallente Phenomena Generator,,
-43681,,1100,101
+43681,'Excavator' Ice Harvesting Drone,1100,101
 43688,Astral Mining Inc. Strong Box,,
 43694,'Augmented' Mining Drone,5,101
 43700,Ice Harvesting Drone II,50,101
@@ -2477,6 +2478,7 @@ type_id,name,volume,group_id
 46204,,0.01,1888
 46207,,0.01,1888
 46208,,0.01,1888
+46209,Fullerides Reaction Formula,,
 46210,,0.01,1888
 46213,Ferrogel Reaction Formula,,
 46218,,0.01,1888
@@ -2961,6 +2963,7 @@ type_id,name,volume,group_id
 78367,Mamba,5000,420
 78369,Khizriel,15000,419
 78622,Gravid Vorton Tuning System Mutaplasmid,1,1964
+78624,,1,1964
 78857,Guristas Insurgency Data Sequence,0.1,314
 78889,Mysterious GalNet Crate,0.1,1194
 79186,Mysterious GalNet Crate II,0.1,1194
@@ -3078,6 +3081,7 @@ type_id,name,volume,group_id
 88125,Mid-grade Wedge Alpha,,
 88133,Historic Capsuleer Day SKIN Crate,0,
 88147,Triplot Scan Acquisition Array,5,1238
+88710,,10,1189
 88711,,10,1189
 88716,Xarasier Medium Ancillary Shield Booster,,
 88721,,5,1199
