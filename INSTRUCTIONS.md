@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Tue 08 Dec 04:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Tue 08 Dec 04:23 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 28 · **Est. time:** 19 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -22,7 +22,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 1 | ☐ Dromi II | 24,620,000 | **24,630,000** | 27,410,000 | 24,620,000 |
+| 1 | ☐ Dromi II | 24,620,000 | **24,630,000** | 27,390,000 | 24,620,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
@@ -41,7 +41,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 5 | ☐ Federation Hardpoint Booster III | 41,710,000 | **41,710,000** | 41,710,000 | 30,900,000 |
+| 5 | ☐ Federation Hardpoint Booster III | 41,710,000 | **41,710,000** | 41,710,000 | 41,000,000 |
 | 6 | ☐ Low-grade Nomad Gamma | 96,170,000 | **96,170,000** | 96,170,000 | 69,990,000 |
 | 7 | ☐ Scorch Bomb | 1,539,000 | **1,497,000** | 1,172,000 | 1,498,000 |
 
@@ -50,7 +50,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 8 | ☐ Republic Fleet Missile Guidance Enhancer | 1 | **45,390,000** | 34,290,000 | 45,400,000 |
+| 8 | ☐ Republic Fleet Missile Guidance Enhancer | 1 | **45,380,000** | 34,290,000 | 45,390,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -68,7 +68,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 10 | ☐ Scorch Bomb | 1,539,000 | **1,497,000** | 1,214,000 | 1,498,000 |
-| 11 | ☐ State Security Token | 17,190,000 | **17,190,000** | 17,190,000 | 12,010,000 |
+| 11 | ☐ State Security Token | 17,190,000 | **17,190,000** | 17,190,000 | 13,230,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -95,7 +95,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 17 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,298 | **2,295** | 1,098 | 2,296 |
 | 18 | ☐ Men's 'Precision' Boots | 49,760,000 | **99,990,000** | 49,760,000 | 100,000,000 |
 | 19 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 420,200,000 | **1,358,000,000** | 420,200,000 | 1,359,000,000 |
-| 20 | ☐ Zero-Point Mass Entangler | 8,566,000 | **23,970,000** | 8,566,000 | 23,980,000 |
+| 20 | ☐ Zero-Point Mass Entangler | 8,566,000 | **23,980,000** | 8,566,000 | 23,990,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._

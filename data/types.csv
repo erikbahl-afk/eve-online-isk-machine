@@ -563,7 +563,7 @@ type_id,name,volume,group_id
 12773,Barrage M,0.0125,372
 12775,,0.025,372
 12777,Hail M,0.0125,372
-12779,,0.025,372
+12779,Hail L,0.025,372
 12787,Null L,0.025,377
 12791,Void L,0.025,377
 12807,,0.025,373
@@ -1266,7 +1266,7 @@ type_id,name,volume,group_id
 20171,Datacore - Hydromagnetic Physics,0.1,333
 20172,,0.1,
 20183,,1300000,513
-20185,Charon,1300000,
+20185,Charon,1300000,513
 20187,,1300000,513
 20189,,1300000,513
 20199,Dread Guristas Multispectral ECM,5,201
