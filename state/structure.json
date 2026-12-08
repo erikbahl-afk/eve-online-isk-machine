@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0503,
- "buy_orders": 5624,
- "buy_orders_reaching_jita": 5556,
+ "ask_ratio_median": 1.0505,
+ "buy_orders": 5675,
+ "buy_orders_reaching_jita": 5607,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5963,
- "sell_orders": 339,
- "share_ask_below_jita": 0.2914,
+ "orders": 6013,
+ "sell_orders": 338,
+ "share_ask_below_jita": 0.2816,
  "structure_id": 1042508032148,
- "t": 1796732635.0580328,
+ "t": 1796738498.289091,
  "top_ask_below_jita": [
   {
    "best_ask": 44980.0,
@@ -38,15 +38,8 @@
    "type_id": 3301
   },
   {
-   "best_ask": 99.0,
-   "gap": 0.7867,
-   "name": "",
-   "s_ask": 21.12,
-   "type_id": 21587
-  },
-  {
-   "best_ask": 74930.0,
-   "gap": 0.6665,
+   "best_ask": 74920.0,
+   "gap": 0.6664,
    "name": "",
    "s_ask": 24990.0,
    "type_id": 22576
@@ -113,18 +106,46 @@
    "name": "",
    "s_ask": 75000000.0,
    "type_id": 48232
+  },
+  {
+   "best_ask": 99000000.0,
+   "gap": 0.3939,
+   "name": "",
+   "s_ask": 60000000.0,
+   "type_id": 47320
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 114900000.0,
-   "gap": 0.0009,
-   "name": "",
-   "s_bid_reach": 115000000.0,
-   "type_id": 84131
+   "best_bid": 194500000.0,
+   "gap": 0.0005,
+   "name": "Gila",
+   "s_bid_reach": 194600000.0,
+   "type_id": 17715
+  },
+  {
+   "best_bid": 27170000.0,
+   "gap": 0.0004,
+   "name": "Federation Navy 10MN Afterburner",
+   "s_bid_reach": 27180000.0,
+   "type_id": 15766
+  },
+  {
+   "best_bid": 5203000.0,
+   "gap": 0.0002,
+   "name": "Federation Navy Fleet Colonel Insignia I",
+   "s_bid_reach": 5204000.0,
+   "type_id": 15594
+  },
+  {
+   "best_bid": 90950000.0,
+   "gap": 0.0001,
+   "name": "Zor's Custom Navigation Hyper-Link",
+   "s_bid_reach": 90960000.0,
+   "type_id": 24663
   }
  ],
- "types": 3777,
- "types_also_in_jita": 3777,
- "types_bid_over_jita_reaching": 1
+ "types": 3796,
+ "types_also_in_jita": 3796,
+ "types_bid_over_jita_reaching": 4
 }

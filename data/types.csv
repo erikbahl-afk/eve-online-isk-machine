@@ -184,7 +184,7 @@ type_id,name,volume,group_id
 2929,800mm Repeating Cannon II,20,55
 2937,Dual 180mm AutoCannon II,10,55
 2945,Dual 425mm AutoCannon II,20,55
-2953,,20,
+2953,,20,55
 2961,1400mm Howitzer Artillery II,20,55
 2969,720mm Howitzer Artillery II,10,55
 2977,280mm Howitzer Artillery II,5,55
@@ -1431,7 +1431,7 @@ type_id,name,volume,group_id
 22778,Warp Disrupt Probe,5,548
 22782,Interdiction Sphere Launcher I,,
 22875,'Aura' Warp Core Stabilizer I,5,315
-22895,,5,
+22895,,5,212
 22929,,5,
 22933,'Investor' Tracking Disruptor I,5,291
 22953,'Cartel' Power Diagnostic System I,5,
@@ -1717,6 +1717,7 @@ type_id,name,volume,group_id
 27920,Electron Bomb,75,90
 27922,Lockbreaker Bomb,,
 27924,Void Bomb,75,
+27951,,1000,515
 28201,Light Armor Maintenance Bot II,5,
 28209,Warden II,25,100
 28211,Garde II,25,100
@@ -1739,7 +1740,7 @@ type_id,name,volume,group_id
 28324,,0.025,
 28326,,0.0125,83
 28332,,0.025,83
-28334,,0.0125,83
+28334,Republic Fleet Depleted Uranium M,0.0125,83
 28336,Republic Fleet Depleted Uranium S,,
 28361,Drone Synaptic Relay Wiring,0.01,886
 28362,Drone Capillary Fluid,0.02,886
@@ -2303,7 +2304,7 @@ type_id,name,volume,group_id
 41191,Sentient Sensor Booster,5,212
 41193,Unit F-435454's Modified Sensor Booster,,
 41196,Sentient Signal Amplifier,5,210
-41197,,5,210
+41197,Syndicate Signal Amplifier,5,210
 41198,Sentient Remote Sensor Booster,,
 41199,,25,290
 41200,Shadow Serpentis Damage Control,5,60
@@ -2800,6 +2801,7 @@ type_id,name,volume,group_id
 57488,Neurolink Protection Cell,5500,873
 57490,,0.01,1888
 57492,,0.01,1888
+57497,Axosomatic Neurolink Enhancer Reaction Formula,,
 57733,Golem GalNet StreamCast Unit SKIN,0.01,1950
 58876,,0.01,1950
 58904,Mobile Observatory,100,4107
