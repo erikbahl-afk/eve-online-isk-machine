@@ -32,3 +32,4 @@ date,topic,tool_calls,notes
 2026-12-05,risk,27,liq 54%; 8 legacy Amarr items with no Amarr market at their floor; new exit mode 'move' (cancel + courier to Jita); moved Valdimar/Standup/Gravid (~870M)
 2026-12-06,fill model,21,Jita calib 0.81 Amarr 0.81 (0.71); 2.7% of fill ISK >2% outside official range (start_1b_more_time 7.3%); reach_days 5 (replay: phantom -60%, ok unchanged)
 2026-12-07,audit the picks,28,bot down ~48h (render KeyError on Sat's move-cancel step) fixed + test; avoid Sver's Salvager (new/falling) and DHPL II (1.72x spike)
+2026-12-08,competition,19,"rival timing unchanged (00-06 UTC quietest); 233 Jita bot books but main on 1 (0/9 new bids since top_floor); avoid State Security Token; move exits waiting on next Amarr session"

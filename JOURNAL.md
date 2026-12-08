@@ -739,3 +739,20 @@
 - Idea (needs code, Thu flex): a min-history guard (skip items with < 30 d of official history, or < 0.8× own avg), the mirror of the spike guard.
 - Alerts (30): stale since Sat (no bot runs). Liquidation 54% / Typhoon 8.1%: legacy lot, accepted (push lines 50%/15%). Rest as Sun. Thresholds kept.
 - Next: confirm the 00:00 UTC run succeeds and main's next Amarr session runs the move cancel + courier (ledger "courier amarr->jita").
+
+## 2026-12-08 · competition and timing (Tuesday)
+- Rival timing, 7 daily files (11-29..12-05; 12-06/07 lost to the bot outage): near-top updates/h per traded item by UTC block ask 0.21 / 0.23 /
+  0.32 / 0.30, bid 0.21 / 0.26 / 0.35 / 0.33 (00-06 quietest again, ~1.6x under 12-18). By weekday flat (ask 0.25–0.29, bid 0.28–0.31, Sun top).
+  Same shape as 11-24; the sim's per-block rates already carry it. Main's time on top since 12-01 (3.7k rows) flat by block 0.42–0.46.
+- Bots (≥1 real undercut/h on 5 of 7 days): Jita 91 ask + 142 bid books, Amarr 4 + 3. Per day ~250–340 Jita ask / 335–440 bid books cross 1/h
+  with no trend since 11-26, but the 5-of-N set churns (only ~87 of 241 also in the 11-26..12-01 window): books flicker around the line.
+- Exposure: 1 of main's 37 orders on a bot book (State Security Token sell, 17.2M, on top 2/51 checks since 12-04, 2nd week flagged).
+  New orders placed since top_floor (12-01): 1/9 asks, 0/9 bids on bot books (11-15..30: 1/21, 1/35), so the floor didn't push picks onto busy books.
+  Next plan's 6 new orders: none on bot books. **Changed:** avoid State Security Token (96517) to 12-31 (bot book, trade price −44%); the held unit steps down.
+- Rising competition (last 3 d ≥2x prior 4) on main's books: Hyperflurite bid 270M (0.02→0.31 beats/h, on top 0–20%) and Dromi II bid 246M
+  (0.10→0.46): the current plan already cancels both (outbid). Scorch Bomb ask, Hezorime bid: small. No time-on-top probe: top_floor covers it.
+- Follow-up: Sat's 3 "move" exits haven't run. Sun's Amarr session replayed a plan made before Mon's render fix, so it relisted o9/o12/o18
+  rather than cancelling them. Not a bug; the next Amarr session should cancel and courier them (check ledger "courier amarr->jita").
+- Alerts (32): liquidation 53% / Typhoon 8.1%: legacy 10-31 lot, accepted (push lines 50%/15% not hit). Caesium Amarr sell 21 d (medium) and the
+  info stale Amarr sells: step-down acting. Idle Jita bids: dust or outbid; the plan cancels the big ones. 10k SP: waiting on the user. Thresholds kept.
+- Next: Wed bot-down check (last "run" commit > 6 h); Fri decide on the SKINs/Dread RL loss; confirm the move courier.
