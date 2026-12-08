@@ -64,6 +64,7 @@ type_id,name,volume,group_id
 1183,,5,62
 1201,,25,100
 1224,Pyroxeres,,
+1227,,0.6,469
 1230,Veldspar,0.1,462
 1231,Hemorphite,,
 1319,Expanded Cargohold II,5,765
@@ -819,6 +820,7 @@ type_id,name,volume,group_id
 15770,Federation Navy 100MN Afterburner,5,46
 15780,,5,76
 15784,Imperial Navy Medium Capacitor Booster,10,76
+15786,,20,76
 15790,Caldari Navy Cloaking Device,100,330
 15792,Federation Navy Tracking Computer,5,213
 15800,Imperial Navy Small Energy Neutralizer,5,71
@@ -876,6 +878,7 @@ type_id,name,volume,group_id
 16229,Brutix,15000,419
 16231,,15000,419
 16233,Prophecy,15000,419
+16236,,5000,420
 16243,Thrasher Blueprint,,
 16246,Zainou 'Gnome' Shield Management SM-705,1,749
 16247,Zainou 'Gnome' Shield Emission Systems SE-805,1,749
@@ -994,7 +997,7 @@ type_id,name,volume,group_id
 17841,,2500,25
 17843,Vexor Navy Issue,10000,26
 17859,,0.3,476
-17871,,1,738
+17871,Inherent Implants 'Noble' Remote Armor Repair Systems RA-703,1,738
 17887,Oxygen Isotopes,0.03,423
 17888,Nitrogen Isotopes,0.03,423
 17889,Hydrogen Isotopes,0.03,423
@@ -1080,7 +1083,7 @@ type_id,name,volume,group_id
 18905,Corpus B-Type Explosive Armor Hardener,5,328
 18909,Corpus B-Type Kinetic Armor Hardener,,
 18913,Corpus B-Type Thermal Armor Hardener,5,328
-18915,,5,328
+18915,Centus B-Type Thermal Armor Hardener,5,328
 18917,Corpus A-Type Thermal Armor Hardener,5,328
 18923,Centus A-Type Kinetic Armor Hardener,,
 18931,Centus A-Type EM Armor Hardener,5,328
@@ -1324,6 +1327,7 @@ type_id,name,volume,group_id
 20847,,1,86
 20855,True Sanshas Standard S,,
 20865,True Sanshas Radio M,,
+20929,,0.125,85
 21009,Capital Propulsion Engine,2000,
 21011,Capital Turret Hardpoint,2000,873
 21013,Capital Sensor Cluster,2000,873
@@ -2114,7 +2118,7 @@ type_id,name,volume,group_id
 33942,Low-grade Harvest Beta,1,300
 33943,,1,300
 33944,Low-grade Harvest Epsilon,1,300
-33946,,1,300
+33946,Low-grade Harvest Omega,1,300
 33948,Low-grade Nomad Beta,1,300
 33949,Low-grade Nomad Delta,1,300
 33950,,1,300
@@ -2313,6 +2317,7 @@ type_id,name,volume,group_id
 41219,Domination Large Cap Battery,15,61
 41220,Thukker Large Cap Battery,15,61
 41236,,1000,46
+41237,10000MN Y-S8 Compact Afterburner,1000,46
 41238,10000MN Monopropellant Enduring Afterburner,1000,46
 41239,10000MN Afterburner II,1000,46
 41249,50000MN Microwarpdrive I,1000,
@@ -2977,7 +2982,7 @@ type_id,name,volume,group_id
 81143,Magmatic Gas,0.01,4729
 81144,Superionic Ice,1.5,4729
 81350,Kerr Sequencer,0.001,4725
-81826,,6000,4744
+81826,Metenox Moon Drill,6000,4744
 81920,Integrated Moon Drill Armature,3000,4086
 81948,Consortium Small Tractor Beam,50,650
 81951,Consortium Mobile Tractor Unit,80,1250

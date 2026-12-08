@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0502,
- "buy_orders": 5643,
- "buy_orders_reaching_jita": 5574,
+ "ask_ratio_median": 1.0503,
+ "buy_orders": 5629,
+ "buy_orders_reaching_jita": 5561,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5984,
- "sell_orders": 341,
- "share_ask_below_jita": 0.2903,
+ "orders": 5968,
+ "sell_orders": 339,
+ "share_ask_below_jita": 0.2914,
  "structure_id": 1042508032148,
- "t": 1796724047.8743422,
+ "t": 1796731271.9511075,
  "top_ask_below_jita": [
   {
    "best_ask": 44980.0,
@@ -24,8 +24,8 @@
    "type_id": 3321
   },
   {
-   "best_ask": 96.99,
-   "gap": 0.8901,
+   "best_ask": 96.0,
+   "gap": 0.889,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
@@ -38,8 +38,15 @@
    "type_id": 3301
   },
   {
-   "best_ask": 74000.0,
-   "gap": 0.6623,
+   "best_ask": 99.0,
+   "gap": 0.7867,
+   "name": "",
+   "s_ask": 21.12,
+   "type_id": 21587
+  },
+  {
+   "best_ask": 74930.0,
+   "gap": 0.6665,
    "name": "",
    "s_ask": 24990.0,
    "type_id": 22576
@@ -52,18 +59,18 @@
    "type_id": 90484
   },
   {
-   "best_ask": 354000.0,
-   "gap": 0.5952,
-   "name": "",
-   "s_ask": 143300.0,
-   "type_id": 47729
-  },
-  {
    "best_ask": 76370000.0,
    "gap": 0.5417,
    "name": "",
    "s_ask": 35000000.0,
    "type_id": 47621
+  },
+  {
+   "best_ask": 300000.0,
+   "gap": 0.5223,
+   "name": "",
+   "s_ask": 143300.0,
+   "type_id": 47729
   },
   {
    "best_ask": 69390000.0,
@@ -106,102 +113,10 @@
    "name": "",
    "s_ask": 75000000.0,
    "type_id": 48232
-  },
-  {
-   "best_ask": 99000000.0,
-   "gap": 0.3939,
-   "name": "",
-   "s_ask": 60000000.0,
-   "type_id": 47320
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 438600.0,
-   "gap": 0.0011,
-   "name": "Neutron Blaster Cannon II",
-   "s_bid_reach": 439100.0,
-   "type_id": 3186
-  },
-  {
-   "best_bid": 1206000.0,
-   "gap": 0.0008,
-   "name": "Intact Armor Plates",
-   "s_bid_reach": 1207000.0,
-   "type_id": 25624
-  },
-  {
-   "best_bid": 133000000.0,
-   "gap": 0.0008,
-   "name": "Caldari Navy Ballistic Control System",
-   "s_bid_reach": 133100000.0,
-   "type_id": 15681
-  },
-  {
-   "best_bid": 30440.0,
-   "gap": 0.0007,
-   "name": "Photon Microprocessor",
-   "s_bid_reach": 30460.0,
-   "type_id": 11541
-  },
-  {
-   "best_bid": 349500000.0,
-   "gap": 0.0003,
-   "name": "Mid-grade Virtue Epsilon",
-   "s_bid_reach": 349600000.0,
-   "type_id": 28811
-  },
-  {
-   "best_bid": 349900000.0,
-   "gap": 0.0003,
-   "name": "",
-   "s_bid_reach": 350000000.0,
-   "type_id": 33394
-  },
-  {
-   "best_bid": 387900000.0,
-   "gap": 0.0003,
-   "name": "Raven Navy Issue",
-   "s_bid_reach": 388000000.0,
-   "type_id": 17636
-  },
-  {
-   "best_bid": 4350000.0,
-   "gap": 0.0002,
-   "name": "",
-   "s_bid_reach": 4351000.0,
-   "type_id": 15461
-  },
-  {
-   "best_bid": 70480000.0,
-   "gap": 0.0001,
-   "name": "Breacher Pod Projection",
-   "s_bid_reach": 70490000.0,
-   "type_id": 86263
-  },
-  {
-   "best_bid": 742600000.0,
-   "gap": 0.0001,
-   "name": "Rattlesnake",
-   "s_bid_reach": 742700000.0,
-   "type_id": 17918
-  },
-  {
-   "best_bid": 746900000.0,
-   "gap": 0.0001,
-   "name": "Redeemer",
-   "s_bid_reach": 747000000.0,
-   "type_id": 22428
-  },
-  {
-   "best_bid": 875400000.0,
-   "gap": 0.0001,
-   "name": "Vargur",
-   "s_bid_reach": 875500000.0,
-   "type_id": 28665
-  }
- ],
- "types": 3785,
- "types_also_in_jita": 3785,
- "types_bid_over_jita_reaching": 12
+ "top_bid_over_jita": [],
+ "types": 3779,
+ "types_also_in_jita": 3779,
+ "types_bid_over_jita_reaching": 0
 }
