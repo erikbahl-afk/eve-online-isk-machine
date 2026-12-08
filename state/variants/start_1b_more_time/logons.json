@@ -133,14 +133,14 @@
   "week": "2026-11-30"
  },
  {
-  "done": false,
+  "done": true,
   "frac": 1.0,
   "local": "Sat 05 Dec 15:39",
   "t": 1796513940.0,
   "week": "2026-11-30"
  },
  {
-  "done": false,
+  "done": true,
   "frac": 1.0,
   "local": "Mon 07 Dec 06:50",
   "t": 1796655000.0,
@@ -173,5 +173,33 @@
   "local": "Sun 13 Dec 19:40",
   "t": 1797219600.0,
   "week": "2026-12-07"
+ },
+ {
+  "done": false,
+  "frac": 1.0,
+  "local": "Mon 14 Dec 18:42",
+  "t": 1797302520.0,
+  "week": "2026-12-14"
+ },
+ {
+  "done": false,
+  "frac": 0.58,
+  "local": "Tue 15 Dec 21:54",
+  "t": 1797400440.0,
+  "week": "2026-12-14"
+ },
+ {
+  "done": false,
+  "frac": 1.0,
+  "local": "Wed 16 Dec 06:28",
+  "t": 1797431280.0,
+  "week": "2026-12-14"
+ },
+ {
+  "done": false,
+  "frac": 1.0,
+  "local": "Sun 20 Dec 10:46",
+  "t": 1797792360.0,
+  "week": "2026-12-14"
  }
 ]

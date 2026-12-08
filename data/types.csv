@@ -67,6 +67,7 @@ type_id,name,volume,group_id
 1319,Expanded Cargohold II,5,765
 1355,Reactor Control Unit II,5,769
 1405,Inertial Stabilizers II,5,762
+1422,Shield Power Relay II,5,57
 1436,Auto Targeting System II,,
 1447,Capacitor Power Relay II,5,767
 1541,Power Diagnostic System II,5,766
@@ -125,6 +126,7 @@ type_id,name,volume,group_id
 2358,Biotech Research Reports,3,1040
 2360,Industrial Explosives,3,1040
 2361,Hermetic Membranes,3,1040
+2364,,5,205
 2366,Hazmat Detection Systems,3,1040
 2389,Plasmoids,0.19,1042
 2390,Electrolytes,0.19,1042
@@ -204,6 +206,7 @@ type_id,name,volume,group_id
 3096,Eifyr and Co. 'Rogue' Navigation NN-602,,
 3106,,10,74
 3113,Eifyr and Co. 'Rogue' High Speed Maneuvering HS-904,,
+3118,,1,747
 3119,Eifyr and Co. 'Rogue' Warp Drive Speed WS-618,1,747
 3122,Electron Blaster Cannon II,,
 3126,Zainou 'Deadeye' Guided Missile Precision GP-804,1,746
@@ -244,6 +247,7 @@ type_id,name,volume,group_id
 3266,Zainou 'Gypsy' CPU Management EE-604,1,741
 3334,Caldari Cruiser,,
 3430,Advanced Target Management,,
+3456,Jump Drive Operation,,
 3475,Inherent Implants 'Noble' Mechanic MC-806,1,738
 3481,Inherent Implants 'Noble' Hull Upgrades HG-1004,,
 3482,Inherent Implants 'Noble' Hull Upgrades HG-1006,1,738
@@ -273,6 +277,7 @@ type_id,name,volume,group_id
 3725,,0.75,1034
 3756,Gnosis,15000,419
 3775,Viral Agent,0.75,1034
+3779,,0.19,1042
 3828,,0.75,1034
 3831,Medium Shield Extender II,10,38
 3841,Large Shield Extender II,20,38
@@ -314,6 +319,7 @@ type_id,name,volume,group_id
 4395,Medium Processor Overclocking Unit I,,
 4397,Large Processor Overclocking Unit I,,
 4399,,5,781
+4401,Large Processor Overclocking Unit II,,
 4403,Reactive Armor Hardener,25,1150
 4405,Drone Damage Amplifier II,5,645
 4959,'Seed' Micro Capacitor Booster I,,
@@ -351,7 +357,7 @@ type_id,name,volume,group_id
 9772,,50,72
 9828,Silicon,0.19,1042
 9830,Rocket Fuel,0.75,1034
-9832,,0.75,1034
+9832,Coolant,0.75,1034
 9836,Consumer Electronics,0.75,1034
 9838,Superconductors,0.75,1034
 9840,Transmitter,0.75,1034
@@ -515,7 +521,7 @@ type_id,name,volume,group_id
 12215,Large Pulse Laser Specialization,0.01,255
 12221,Medium Remote Capacitor Transmitter II,10,
 12223,,1000,
-12235,,8000,365
+12235,Amarr Control Tower,8000,365
 12237,,8000,363
 12259,Medium Energy Nosferatu II,5,68
 12263,Heavy Energy Nosferatu II,5,68
@@ -524,7 +530,7 @@ type_id,name,volume,group_id
 12271,Heavy Energy Neutralizer II,5,71
 12304,Angel Copper Tag,0.1,370
 12356,350mm Railgun II,20,74
-12484,Amarr Drone Specialization,0.01,
+12484,Amarr Drone Specialization,0.01,273
 12486,Gallente Drone Specialization,0.01,273
 12487,Caldari Drone Specialization,0.01,273
 12528,,0.1,370
@@ -564,6 +570,7 @@ type_id,name,volume,group_id
 12822,,1,374
 12824,,1,374
 12826,,1,374
+12828,,1,374
 12836,Transcranial Microcontrollers,3,1040
 13003,Small Energy Neutralizer II,5,71
 13166,,1,742
@@ -590,7 +597,7 @@ type_id,name,volume,group_id
 13248,Zainou 'Deadeye' Missile Projection MP-703,1,
 13249,Zainou 'Deadeye' Rapid Launch RL-1003,1,746
 13250,,1,746
-13251,Inherent Implants 'Squire' Energy Pulse Weapons EP-703,,
+13251,Inherent Implants 'Squire' Energy Pulse Weapons EP-703,1,741
 13254,Zainou 'Gypsy' Electronics Upgrades EU-603,,
 13255,Inherent Implants 'Squire' Energy Grid Upgrades EU-703,1,741
 13256,Inherent Implants 'Noble' Hull Upgrades HG-1003,1,
@@ -642,6 +649,7 @@ type_id,name,volume,group_id
 13947,Dread Guristas Large Shield Booster,25,40
 13948,Domination Large Shield Booster,25,40
 13949,Dread Guristas Medium Shield Booster,10,40
+13950,,10,40
 13951,Dread Guristas Small Shield Booster,5,40
 13952,Domination Small Shield Booster,,
 13953,Dread Guristas X-Large Shield Booster,50,40
@@ -950,14 +958,14 @@ type_id,name,volume,group_id
 17498,Caldari Navy Multispectrum Shield Hardener,5,77
 17500,Caldari Navy Stasis Webifier,5,65
 17520,Federation Navy Sensor Booster,5,212
-17526,Imperial Navy Cap Recharger,5,
+17526,Imperial Navy Cap Recharger,5,43
 17528,Imperial Navy Capacitor Power Relay,5,767
 17546,Imperial Navy Large Armor Repairer,50,62
 17547,Imperial Navy Medium Armor Repairer,,
 17548,Imperial Navy Small Armor Repairer,5,62
 17549,Federation Navy Multispectrum Coating,5,98
 17559,Federation Navy Stasis Webifier,5,65
-17619,,2500,25
+17619,Caldari Navy Hookbill,2500,25
 17621,,4000,
 17634,Caracal Navy Issue,10000,26
 17636,Raven Navy Issue,50000,27
@@ -1185,7 +1193,7 @@ type_id,name,volume,group_id
 19286,Pith X-Type Explosive Shield Hardener,5,77
 19288,Pith X-Type Kinetic Shield Hardener,5,77
 19289,Pith C-Type Shield Boost Amplifier,5,338
-19293,Gist A-Type Shield Boost Amplifier,5,
+19293,Gist A-Type Shield Boost Amplifier,5,338
 19295,Pith X-Type Shield Boost Amplifier,5,338
 19297,Gist C-Type Shield Boost Amplifier,5,338
 19299,,5,338
@@ -1271,7 +1279,7 @@ type_id,name,volume,group_id
 20419,Datacore - Graviton Physics,0.1,333
 20420,,0.1,333
 20421,Datacore - Amarrian Starship Engineering,0.1,333
-20423,,0.1,333
+20423,Datacore - Nuclear Physics,0.1,333
 20424,Datacore - Mechanical Engineering,0.1,333
 20443,Ogdin's Eye Coordination Enhancer,1,
 20445,Dual Giga Pulse Laser I Blueprint,,
@@ -1288,6 +1296,8 @@ type_id,name,volume,group_id
 20527,Gallente Freighter,,
 20528,Minmatar Freighter,,
 20532,Minmatar Dreadnought,,
+20561,Prototype 'Poncho' Cloaking Device I,,
+20563,,100,330
 20565,Improved 'Guise' Cloaking Device II,100,330
 20567,'Dyad' Co-Processor I,5,
 20595,'Gallows' Light Missile Launcher,5,509
@@ -1309,7 +1319,7 @@ type_id,name,volume,group_id
 20865,True Sanshas Radio M,,
 21009,Capital Propulsion Engine,2000,
 21011,Capital Turret Hardpoint,2000,873
-21013,Capital Sensor Cluster,2000,
+21013,Capital Sensor Cluster,2000,873
 21017,,2000,873
 21018,Capital Armor Plates Blueprint,0.01,
 21019,Capital Capacitor Battery,2000,873
@@ -1327,7 +1337,7 @@ type_id,name,volume,group_id
 21284,Dark Blood Gamma M,,
 21368,Guristas Antimatter Charge XL,0.125,85
 21370,Guristas Iridium Charge XL,,
-21472,,5,
+21472,,5,46
 21474,,5,
 21478,50MN Digital Booster Microwarpdrive,10,46
 21486,,5,
@@ -1341,7 +1351,7 @@ type_id,name,volume,group_id
 21640,Valkyrie II,10,100
 21667,Capital Projectile Turret,,
 21720,Sleeper Thermal Regulator,,
-21721,,0.1,
+21721,,0.1,528
 21722,,0.1,528
 21725,Guristas Medium Weapon Console,0.1,528
 21733,,0.1,528
@@ -1426,13 +1436,13 @@ type_id,name,volume,group_id
 23025,Caldari Navy Antimatter Charge M,0.0125,85
 23031,,0.0125,85
 23035,,0.0125,85
-23041,Caldari Navy Plutonium Charge L,,
+23041,Caldari Navy Plutonium Charge L,0.025,85
 23045,,0.025,85
 23047,Caldari Navy Lead Charge L,,
 23053,,0.025,85
 23055,Templar I,1000,1652
 23057,,1000,1652
-23059,,1000,1652
+23059,Firbolg I,1000,1652
 23061,Einherji I,1000,1652
 23071,Imperial Navy Multifrequency S,1,86
 23073,Imperial Navy Gamma S,1,86
@@ -1511,7 +1521,7 @@ type_id,name,volume,group_id
 24698,Drake,15000,419
 24700,Myrmidon,15000,419
 24702,Hurricane,15000,419
-25239,,0.1,370
+25239,Blood Gold Tag,0.1,370
 25252,Pure Standard Frentix Booster,1,712
 25266,Gas Cloud Scoop I,5,737
 25267,,0.01,
@@ -1547,6 +1557,7 @@ type_id,name,volume,group_id
 25618,,0.01,754
 25619,Logic Circuit,0.01,754
 25620,Interface Circuit,0.01,754
+25621,,0.01,754
 25622,,0.01,754
 25624,Intact Armor Plates,0.01,754
 25625,,0.01,754
@@ -1565,6 +1576,7 @@ type_id,name,volume,group_id
 25948,Large Capacitor Control Circuit I,20,781
 25956,,20,
 26020,Large Warhead Rigor Catalyst I,20,
+26030,Large Warhead Calefaction Catalyst I,,
 26068,Large Hyperspatial Velocity Optimizer I,20,782
 26070,,20,
 26076,Large EM Shield Reinforcer I,,
@@ -1640,6 +1652,7 @@ type_id,name,volume,group_id
 27238,Eifyr and Co. 'Alchemist' Gas Harvesting GH-803,1,1229
 27239,Eifyr and Co. 'Alchemist' Gas Harvesting GH-805,1,1229
 27245,Zainou 'Snapshot' Heavy Assault Missiles AM-705,1,746
+27247,Zainou 'Snapshot' Auto-Targeting Explosion Radius FR-1005,,
 27250,Zainou 'Snapshot' Heavy Missiles HM-705,,
 27252,Zainou 'Snapshot' Light Missiles LM-905,,
 27258,Zainou 'Snapshot' Cruise Missiles CM-605,1,746
@@ -1728,7 +1741,7 @@ type_id,name,volume,group_id
 28433,Compressed Blue Ice,100,465
 28435,Compressed Dark Glitter,100,465
 28437,Compressed Gelidus,100,465
-28438,,100,465
+28438,Compressed Glacial Mass,100,465
 28439,Compressed Glare Crust,100,465
 28440,Compressed Krystallos,100,465
 28576,Mining Laser Upgrade II,5,546
@@ -1811,6 +1824,7 @@ type_id,name,volume,group_id
 30252,Thermoelectric Catalysts,0.01,966
 30254,Electromechanical Hull Sheeting,0.01,966
 30259,,0.01,966
+30269,Defensive Control Node,0.01,966
 30270,Central System Controller,0.01,966
 30271,,0.01,966
 30303,,0.1,974
@@ -1818,6 +1832,7 @@ type_id,name,volume,group_id
 30305,Fullerene Intercalated Graphite,0.8,974
 30306,Methanofullerene,0.75,974
 30307,,1,974
+30308,,0.65,974
 30309,,1.5,974
 30310,Carbon-86 Epoxy Resin,0.4,974
 30370,Fullerite-C50,1,711
@@ -1887,7 +1902,7 @@ type_id,name,volume,group_id
 31282,,10,1234
 31292,Small Particle Dispersion Augmentor II,,
 31298,Small Particle Dispersion Projector I,,
-31316,,5,1233
+31316,Small Signal Focusing Kit II,5,1233
 31330,Medium Targeting System Subcontroller II,10,1234
 31340,Small Targeting Systems Stabilizer II,5,786
 31342,Medium Targeting Systems Stabilizer II,10,786
@@ -1922,11 +1937,12 @@ type_id,name,volume,group_id
 31628,Medium Warhead Calefaction Catalyst II,10,779
 31636,Capital Warhead Flare Catalyst I,,
 31650,,5,
-31652,,10,
+31652,Medium Warhead Rigor Catalyst II,10,779
 31654,Capital Warhead Rigor Catalyst II,40,
 31662,,5,
 31674,Small Projectile Burst Aerator II,,
 31676,,10,
+31688,,10,777
 31720,Capital EM Shield Reinforcer I,,
 31722,Small EM Shield Reinforcer II,5,774
 31724,Medium EM Shield Reinforcer II,10,774
@@ -1952,7 +1968,7 @@ type_id,name,volume,group_id
 31876,Caldari Navy Wasp,25,100
 31878,Caldari Navy Warden,25,100
 31880,Federation Navy Hobgoblin,5,100
-31882,,10,100
+31882,Federation Navy Hammerhead,10,100
 31884,Federation Navy Ogre,25,100
 31888,Republic Fleet Warrior,5,100
 31890,Republic Fleet Valkyrie,10,100
@@ -2049,6 +2065,7 @@ type_id,name,volume,group_id
 33539,Shattered Villard Wheel,0.1,526
 33557,Mid-grade Ascendancy Beta,1,
 33561,,1,300
+33563,,1,300
 33618,,0.1,314
 33619,Rogue Drone 43-X Nexus Chip,0.1,314
 33620,,0.1,314
@@ -2173,7 +2190,7 @@ type_id,name,volume,group_id
 35925,Standup Heavy Energy Neutralizer I,8000,1329
 35940,Standup Variable Spectrum ECM I,4000,1332
 35941,,4000,1719
-35943,,4000,1441
+35943,Standup Stasis Webifier I,4000,1441
 35944,,4000,1331
 35947,Standup Target Painter I,4000,1719
 35949,Standup Focused Warp Disruptor I,4000,1442
@@ -2254,6 +2271,7 @@ type_id,name,volume,group_id
 40569,Scarab II,3000,1537
 40570,Siren II,3000,1537
 40571,Dromi II,3000,1537
+40659,,1000,71
 40661,Capital Infectious Scoped Energy Neutralizer,1000,71
 40690,Sentient Burst Jammer,5,80
 40696,,2000,842
@@ -2352,7 +2370,7 @@ type_id,name,volume,group_id
 42789,,0.01,
 42829,Mining Laser Field Enhancement Charge,0.01,1771
 42830,Mining Laser Optimization Charge,,
-42832,,0.01,1774
+42832,Armor Energizing Charge,0.01,1774
 42835,,0.01,1773
 42836,Electronic Superiority Charge,,
 42840,Rapid Deployment Charge,0.01,1772
@@ -2478,11 +2496,11 @@ type_id,name,volume,group_id
 47332,Standup Heavy Energy Neutralizer II,8000,1329
 47334,,4000,1442
 47340,Standup Missile Guidance Enhancer II,,
-47342,Standup Ballistic Control System II,4000,
+47342,Standup Ballistic Control System II,4000,1429
 47351,,4000,1441
 47352,Standup Cap Battery I,4000,1966
 47356,Standup Capacitor Power Relay I,4000,
-47358,Standup Capacitor Power Relay II,,
+47358,Standup Capacitor Power Relay II,4000,1967
 47448,C3-X 'Hivaa Saitsuo' Ballistic Control System,5,367
 47466,Praxis,50000,27
 47532,,0.01,1950
@@ -2523,7 +2541,7 @@ type_id,name,volume,group_id
 47837,,1,1964
 47839,Unstable X-Large Ancillary Shield Booster Mutaplasmid,1,1964
 47841,Unstable Small Ancillary Armor Repairer Mutaplasmid,1,1964
-47843,,1,1964
+47843,Unstable Medium Ancillary Armor Repairer Mutaplasmid,1,1964
 47845,,1,
 47869,Precursor Battleship,,
 47873,Small Disintegrator Specialization,0.01,255
@@ -2617,6 +2635,7 @@ type_id,name,volume,group_id
 52244,Veles Entropic Radiation Sink,5,1988
 52250,Nergal,2500,324
 52252,Ikitursa,10000,358
+52254,,5000,1534
 52278,Praxis Capsuleer Day XVI SKIN,0.01,
 52311,,1,334
 52312,Zero-Point Field Manipulator,1,334
@@ -2643,7 +2662,7 @@ type_id,name,volume,group_id
 53710,High-grade Nirvana Alpha,1,300
 53711,High-grade Nirvana Beta,1,
 53712,High-grade Nirvana Delta,1,300
-53713,High-grade Nirvana Epsilon,1,
+53713,High-grade Nirvana Epsilon,1,300
 53714,High-grade Nirvana Omega,1,300
 53715,High-grade Nirvana Gamma,1,300
 53839,Low-grade Nirvana Omega,1,300
@@ -2931,7 +2950,7 @@ type_id,name,volume,group_id
 81013,,0.01,1950
 81014,,0.01,1950
 81015,,0.01,1950
-81019,Scythe Fleet Issue Arkombine Arisen SKIN,,
+81019,Scythe Fleet Issue Arkombine Arisen SKIN,0.01,1950
 81023,,0.01,1950
 81024,Corax Arkombine Arisen SKIN,,
 81025,,0.01,1950
@@ -2990,6 +3009,7 @@ type_id,name,volume,group_id
 85393,,0.01,1996
 85394,Warp Disruption Mutaplasmid Residue,0.01,1996
 85395,Weapon Upgrade Mutaplasmid Residue,0.01,1996
+85396,,0.01,1996
 85400,X-Large Mutaplasmid Residue,0.01,1996
 85401,Engineering Mutaplasmid Residue,0.01,1996
 85447,Glorified Gravid Medium Armor Plate Mutaplasmid,,
@@ -3067,11 +3087,12 @@ type_id,name,volume,group_id
 90316,Sacrilege Sanguinary Savant SKIN,0.01,1950
 90318,Aeon Sanguinary Savant SKIN,0.01,1950
 90396,Blood Raider Crate,,
-90411,,0.01,1950
+90411,Curse Shattered Paradigm SKIN,0.01,1950
 90416,Squall Shattered Paradigm SKIN,0.01,1950
 90459,,1,1964
 90468,Gravid Modulated Strip Miner Mutaplasmid,1,1964
 90469,Unstable Modulated Strip Miner Mutaplasmid,1,1964
+90475,,1000,1706
 90491,Unstable Strip Miner Mutaplasmid,1,1964
 90501,,1,1964
 90523,Unstable Ice Harvester Mutaplasmid,1,1964
@@ -3186,8 +3207,9 @@ type_id,name,volume,group_id
 95631,Talos Navy Issue,15000,1201
 95632,Tornado Fleet Issue,15000,1201
 95672,Liberated Matar Background,0.1,
-95673,Foundation Wisdom Background,0.1,
+95673,Foundation Wisdom Background,0.1,5082
 95720,,0.01,1950
+95721,Bifrost Hrada-Oki Offender SKIN,,
 95741,Akoman,15000,1201
 96128,,5,5140
 96144,Medium Caldari Navy Synchronizer,5,5140
@@ -3315,6 +3337,7 @@ type_id,name,volume,group_id
 98441,,1,303
 98442,Federation Hardpoint Booster II,1,303
 98443,Federation Hardpoint Booster III,1,303
+98445,,1,303
 98446,Republic Electronics Booster III,,
 98447,Republic Defense Booster I,1,303
 98449,Republic Defense Booster III,1,303
