@@ -55,6 +55,7 @@ type_id,name,volume,group_id
 686,,0.01,
 687,Caracal Blueprint,0.01,
 969,Maller Blueprint,,
+970,Augoror Blueprint,,
 973,Arbitrator Blueprint,,
 974,Rupture Blueprint,,
 976,,0.01,
@@ -981,6 +982,7 @@ type_id,name,volume,group_id
 17732,Tempest Fleet Issue,50000,27
 17736,Nightmare,50000,27
 17738,Machariel,50000,27
+17765,,1,283
 17769,Fluxed Condensates,0.2,428
 17772,Small AutoCannon Battery,,
 17812,,2500,25
@@ -2501,6 +2503,7 @@ type_id,name,volume,group_id
 47352,Standup Cap Battery I,4000,1966
 47356,Standup Capacitor Power Relay I,4000,
 47358,Standup Capacitor Power Relay II,4000,1967
+47447,,5,367
 47448,C3-X 'Hivaa Saitsuo' Ballistic Control System,5,367
 47466,Praxis,50000,27
 47532,,0.01,1950
