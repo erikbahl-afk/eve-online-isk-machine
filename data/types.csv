@@ -537,6 +537,7 @@ type_id,name,volume,group_id
 12304,Angel Copper Tag,0.1,370
 12356,350mm Railgun II,20,74
 12484,Amarr Drone Specialization,0.01,273
+12485,,0.01,273
 12486,Gallente Drone Specialization,0.01,273
 12487,Caldari Drone Specialization,0.01,273
 12528,,0.1,370
@@ -823,6 +824,7 @@ type_id,name,volume,group_id
 15780,,5,76
 15784,Imperial Navy Medium Capacitor Booster,10,76
 15786,,20,76
+15788,,5,43
 15790,Caldari Navy Cloaking Device,100,330
 15792,Federation Navy Tracking Computer,5,213
 15800,Imperial Navy Small Energy Neutralizer,5,71
@@ -2513,7 +2515,7 @@ type_id,name,volume,group_id
 47272,,5,1986
 47286,,0.1,1088
 47297,Unstable 50MN Microwarpdrive Mutaplasmid,1,1964
-47298,Standup Multirole Missile Launcher II,4000,
+47298,Standup Multirole Missile Launcher II,4000,1562
 47323,Standup Anticapital Missile Launcher II,,
 47327,Standup Point Defense Battery II,8000,1330
 47330,,8000,1329
@@ -2525,7 +2527,7 @@ type_id,name,volume,group_id
 47352,Standup Cap Battery I,4000,1966
 47356,Standup Capacitor Power Relay I,4000,
 47358,Standup Capacitor Power Relay II,4000,1967
-47447,,5,367
+47447,C3-A 'Hivaa Saitsuo' Ballistic Control System,5,367
 47448,C3-X 'Hivaa Saitsuo' Ballistic Control System,5,367
 47466,Praxis,50000,27
 47532,,0.01,1950
@@ -3168,6 +3170,7 @@ type_id,name,volume,group_id
 92039,Inshore EC-300-I,5,5239
 92040,Nertic EC-600-I,10,5239
 92041,Humboldt EC-900-I,25,5239
+92183,,100,4137
 92282,,10000,5087
 92283,Moreau YC128 Campaign Bus,10000,5087
 92284,Roden YC128 Campaign Bus,10000,5087
@@ -3324,6 +3327,7 @@ type_id,name,volume,group_id
 97880,Navy Salvager,5,1122
 97897,Bloody Sunset Background,0.1,5082
 97898,,0.1,5082
+97899,Gila Penumbral Shadows SKIN,,
 97955,Imperial Navy Stasis Webifier,5,65
 97956,,5,52
 97957,Imperial Navy Warp Disruptor,5,52

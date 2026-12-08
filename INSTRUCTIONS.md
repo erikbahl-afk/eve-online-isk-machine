@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Tue 08 Dec 10:27 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Tue 08 Dec 12:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 31 · **Est. time:** 22 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -22,20 +22,19 @@ _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
 
 | # | Item | Your price |
 |---|---|---|
-| 1 | ☐ Dromi II | 24,620,000 |
-| 2 | ☐ Hyperflurite | 22,810 |
-| 3 | ☐ Standup Composite Reactor I | 123,300,000 |
+| 1 | ☐ Hyperflurite | 22,810 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 4 | ☐ Breacher Pod Projection | 2 | **70,590,000** | 99,020,000 | 70,580,000 |
-| 5 | ☐ Compressed Kernite IV-Grade | 40 | **185.80** | 236.70 | 185.70 |
-| 6 | ☐ Imperial Strategic Intel | 330 | **80,020** | 132,500 | 80,010 |
+| 2 | ☐ Breacher Pod Projection | 2 | **70,620,000** | 98,580,000 | 70,610,000 |
+| 3 | ☐ Hydrogen Batteries | 10 | **496.90** | 774.50 | 496.80 |
+| 4 | ☐ Imperial Strategic Intel | 394 | **80,030** | 123,600 | 80,020 |
+| 5 | ☐ Kerr Sequencer | 1 | **222.10** | 331.80 | 222.00 |
 
-### Block 2 · should do · about 4 min
+### Block 2 · should do · about 3 min
 _Short on time? Skip to the jump (step 16): the next hub's Block 1 is worth more per minute than the rest of this hub._
 
 #### Fix undercut sell orders
@@ -43,23 +42,30 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 7 | ☐ Federation Hardpoint Booster III | 41,710,000 | **41,710,000** | 41,710,000 | 38,860,000 |
-| 8 | ☐ Low-grade Nomad Gamma | 96,170,000 | **96,170,000** | 96,170,000 | 69,990,000 |
+| 6 | ☐ Federation Hardpoint Booster III | 41,710,000 | **41,710,000** | 41,710,000 | 38,840,000 |
+| 7 | ☐ Low-grade Nomad Gamma | 96,170,000 | **96,170,000** | 96,170,000 | 70,000,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 9 | ☐ Republic Fleet Missile Guidance Enhancer | 1 | **45,000,000** | 34,290,000 | 45,010,000 |
+| 8 | ☐ Republic Fleet Missile Guidance Enhancer | 1 | **44,970,000** | 34,290,000 | 44,980,000 |
+
+#### Cancel orders
+_My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
+
+| # | Item | Your price |
+|---|---|---|
+| 9 | ☐ Dromi II | 24,620,000 |
+| 10 | ☐ Standup Composite Reactor I | 123,300,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 10 | ☐ type 2267 | 4 | **2.21** | 2.64 | 2.20 |
-| 11 | ☐ Compressed Veldspar IV-Grade | 4 | **26.30** | 33.20 | 26.29 |
+| 11 | ☐ Compressed Mordunium IV-Grade | 3 | **19.80** | 24.53 | 19.79 |
 
 ### Block 3 · if there's time · about 2 min
 _Short on time? Skip to the jump (step 16): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -70,7 +76,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 12 | ☐ Scorch Bomb | 1,539,000 | **1,539,000** | 1,172,000 | 1,540,000 |
-| 13 | ☐ State Security Token | 17,190,000 | **17,190,000** | 17,190,000 | 12,870,000 |
+| 13 | ☐ State Security Token | 17,190,000 | **17,190,000** | 17,190,000 | 12,840,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -99,20 +105,20 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 17 | ☐ 'Cartel' Power Diagnostic System I | 67,590,000 | **67,550,000** | 30,280,000 | 67,560,000 |
-| 18 | ☐ Caldari Drone Specialization | 1,899,000 | **4,417,000** | 1,099,000 | 4,418,000 |
+| 18 | ☐ Caldari Drone Specialization | 1,899,000 | **4,409,000** | 1,099,000 | 4,410,000 |
 | 19 | ☐ Dread Guristas Rocket Launcher | 58,480,000 | **98,730,000** | 47,280,000 | 98,740,000 |
 | 20 | ☐ Limited Expanded 'Archiver' Cargo | 48,350,000 | **48,300,000** | 25,080,000 | 48,310,000 |
 | 21 | ☐ Men's 'Precision' Boots | 49,760,000 | **99,990,000** | 49,760,000 | 100,000,000 |
-| 22 | ☐ Polarized Light Neutron Blaster | 5,478,000 | **5,477,000** | 3,685,000 | 5,478,000 |
-| 23 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 420,200,000 | **1,358,000,000** | 420,200,000 | 1,359,000,000 |
-| 24 | ☐ Zero-Point Mass Entangler | 8,566,000 | **15,980,000** | 8,566,000 | 15,990,000 |
+| 22 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 420,200,000 | **1,358,000,000** | 420,200,000 | 1,359,000,000 |
+| 23 | ☐ Zero-Point Mass Entangler | 8,566,000 | **15,990,000** | 8,566,000 | 16,000,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
 
 | # | Item | Your price |
 |---|---|---|
-| 25 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 (sell order: ships to Jita IV - Moon 4 - Caldari Navy Assembly Plant) | 126,600,000 |
+| 24 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 (sell order: ships to Jita IV - Moon 4 - Caldari Navy Assembly Plant) | 126,600,000 |
+| 25 | ☐ Gravid Vorton Tuning System Mutaplasmid (sell order: ships to Jita IV - Moon 4 - Caldari Navy Assembly Plant) | 60,900,000 |
 | 26 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I (sell order: ships to Jita IV - Moon 4 - Caldari Navy Assembly Plant) | 335,200,000 |
 
 ### Block 2 · should do · about 2 min
@@ -123,15 +129,9 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 27 | ☐ Caesium | 5,971 | **6,527** | 5,951 | 6,528 |
-| 28 | ☐ Shrapnel Bomb | 1,265,000 | **1,265,000** | 1,265,000 | 1,100,000 |
-| 29 | ☐ Void XL | 4,170 | **4,166** | 3,174 | 4,167 |
-
-#### Cancel orders
-_My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
-
-| # | Item | Your price |
-|---|---|---|
-| 30 | ☐ Gravid Vorton Tuning System Mutaplasmid (sell order: ships to Jita IV - Moon 4 - Caldari Navy Assembly Plant) | 60,900,000 |
+| 28 | ☐ Polarized Light Neutron Blaster | 5,478,000 | **5,479,000** | 3,685,000 | 5,480,000 |
+| 29 | ☐ Shrapnel Bomb | 1,265,000 | **1,265,000** | 1,265,000 | 1,100,000 |
+| 30 | ☐ Void XL | 4,170 | **4,166** | 3,174 | 4,167 |
 
 ### Block 3 · if there's time · about 3 min
 
@@ -141,4 +141,4 @@ _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
 31. ☐ **1 courier contract via PushX** → Jita IV - Moon 4 - Caldari Navy Assembly Plant. Items: everything bought above plus any import stock already in the hangar (Standup M-Set Basic Small Ship Manufacturing Material Efficiency I, Black Market 'Valdimar' Drone Navigation DN-701, Gravid Vorton Tuning System Mutaplasmid); total about 875.16M, 0 m³. Split it so each contract's collateral is at most 1.5B. Get the reward from the PushX quote page (about 69.00M each), then Contracts → Create Contract → Courier, assign to PushX's corporation, expiration 7 days, 7 days to complete.
 
 ---
-Wallet 342.29M · escrow 860.97M · stock 3.15B · in transit 801.86M · net worth 5.16B (liquidation 2.74B)
+Wallet 347.58M · escrow 860.97M · stock 3.15B · in transit 801.86M · net worth 5.16B (liquidation 2.74B)
