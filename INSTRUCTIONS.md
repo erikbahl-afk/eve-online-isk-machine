@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Tue 08 Dec 00:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Tue 08 Dec 02:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 30 · **Est. time:** 21 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -31,8 +31,8 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 |---|---|---|---|---|---|
 | 2 | ☐ Breacher Pod Projection | 2 | **70,490,000** | 99,730,000 | 70,480,000 |
 | 3 | ☐ Compressed Mercoxit II-Grade | 15 | **18,050** | 21,050 | 18,040 |
-| 4 | ☐ Compressed Veldspar IV-Grade | 578 | **26.29** | 33.20 | 26.28 |
-| 5 | ☐ Large Remote Armor Repairer II | 5 | **1,551,000** | 1,717,000 | 1,550,000 |
+| 4 | ☐ Compressed Mordunium IV-Grade | 767 | **19.80** | 24.58 | 19.79 |
+| 5 | ☐ Large Remote Armor Repairer II | 5 | **1,551,000** | 1,715,000 | 1,550,000 |
 
 ### Block 2 · should do · about 3 min
 _Short on time? Skip to the jump (step 15): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -50,21 +50,21 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 8 | ☐ Republic Fleet Missile Guidance Enhancer | 1 | **45,510,000** | 34,290,000 | 45,520,000 |
+| 8 | ☐ Republic Fleet Missile Guidance Enhancer | 1 | **45,470,000** | 34,290,000 | 45,480,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 9 | ☐ Hyperflurite | 22,810 | **22,790** | 22,790 | 23,060 |
+| 9 | ☐ Hyperflurite | 22,810 | **22,790** | 22,790 | 23,070 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 10 | ☐ type 2073 | 3 | **1.97** | 2.41 | 1.96 |
+| 10 | ☐ Ionic Solutions | 5 | **2.73** | 3.62 | 2.72 |
 
 ### Block 3 · if there's time · about 2 min
 _Short on time? Skip to the jump (step 15): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -74,7 +74,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Federation Hardpoint Booster III | 41,710,000 | **41,710,000** | 41,710,000 | 40,990,000 |
+| 11 | ☐ Federation Hardpoint Booster III | 41,710,000 | **41,710,000** | 41,710,000 | 41,000,000 |
 | 12 | ☐ Scorch Bomb | 1,539,000 | **1,497,000** | 1,214,000 | 1,498,000 |
 | 13 | ☐ State Security Token | 17,190,000 | **17,190,000** | 17,190,000 | 13,000,000 |
 
@@ -83,7 +83,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 14 | ☐ Bomb Launcher II | 2,250,000 | **2,199,000** | 2,531,000 | 2,198,000 |
+| 14 | ☐ Bomb Launcher II | 2,250,000 | **2,198,000** | 2,531,000 | 2,197,000 |
 
 ## 15. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
@@ -97,10 +97,10 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 16 | ☐ 'Cartel' Power Diagnostic System I | 67,590,000 | **67,580,000** | 30,280,000 | 67,590,000 |
-| 17 | ☐ Caldari Drone Specialization | 1,899,000 | **4,419,000** | 1,099,000 | 4,420,000 |
+| 16 | ☐ 'Cartel' Power Diagnostic System I | 67,590,000 | **67,570,000** | 30,280,000 | 67,580,000 |
+| 17 | ☐ Caldari Drone Specialization | 1,899,000 | **4,417,000** | 1,099,000 | 4,418,000 |
 | 18 | ☐ Dread Guristas Rocket Launcher | 58,480,000 | **98,730,000** | 47,280,000 | 98,740,000 |
-| 19 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,298 | **2,294** | 1,098 | 2,295 |
+| 19 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,298 | **2,295** | 1,098 | 2,296 |
 | 20 | ☐ Men's 'Precision' Boots | 49,760,000 | **99,990,000** | 49,760,000 | 100,000,000 |
 | 21 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 420,200,000 | **1,358,000,000** | 420,200,000 | 1,359,000,000 |
 | 22 | ☐ Zero-Point Mass Entangler | 8,566,000 | **23,970,000** | 8,566,000 | 23,980,000 |
