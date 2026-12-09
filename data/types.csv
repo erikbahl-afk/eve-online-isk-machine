@@ -918,7 +918,7 @@ type_id,name,volume,group_id
 16646,Mercury,0.05,427
 16647,Caesium,0.05,427
 16648,Hafnium,0.05,427
-16649,,0.05,427
+16649,Technetium,0.05,427
 16650,Dysprosium,0.05,427
 16651,Neodymium,0.05,427
 16652,Promethium,0.05,427
@@ -1709,7 +1709,7 @@ type_id,name,volume,group_id
 27435,Caldari Navy Mjolnir Heavy Missile,0.03,385
 27437,,0.03,385
 27441,Caldari Navy Scourge Heavy Missile,0.03,385
-27447,Caldari Navy Inferno Heavy Missile,0.03,
+27447,Caldari Navy Inferno Heavy Missile,0.03,385
 27449,Dread Guristas Inferno Heavy Missile,,
 27453,,0.03,385
 27459,,0.05,
@@ -1726,6 +1726,7 @@ type_id,name,volume,group_id
 27922,Lockbreaker Bomb,,
 27924,Void Bomb,75,
 27951,,1000,515
+28164,Thermodynamics,,
 28201,Light Armor Maintenance Bot II,5,
 28209,Warden II,25,100
 28211,Garde II,25,100
@@ -1734,6 +1735,7 @@ type_id,name,volume,group_id
 28264,'Augmented' Acolyte,5,100
 28270,,10,100
 28272,'Augmented' Hammerhead,10,100
+28274,'Integrated' Hobgoblin,,
 28276,'Augmented' Hobgoblin,5,100
 28280,'Augmented' Hornet,5,100
 28282,'Integrated' Infiltrator,10,100
@@ -1776,7 +1778,7 @@ type_id,name,volume,group_id
 28668,Nanite Repair Paste,0.01,916
 28672,Synth Crash Booster,1,303
 28674,Synth Drop Booster,1,303
-28676,Synth Exile Booster,1,
+28676,Synth Exile Booster,1,303
 28678,Synth Frentix Booster,1,303
 28680,Synth Mindflood Booster,1,303
 28682,Synth X-Instinct Booster,1,303
@@ -2028,7 +2030,7 @@ type_id,name,volume,group_id
 32104,,1,
 32105,Low-grade Grail Gamma,1,
 32109,Low-grade Spur Delta,,
-32246,,0.1,479
+32246,RSS Core Scanner Probe,0.1,479
 32254,Imperial Navy Modified 'Noble' Implant,1,738
 32262,Black Eagle Drone Link Augmentor,25,647
 32305,Armageddon Navy Issue,50000,27
@@ -2127,6 +2129,7 @@ type_id,name,volume,group_id
 33942,Low-grade Harvest Beta,1,300
 33943,,1,300
 33944,Low-grade Harvest Epsilon,1,300
+33945,,1,300
 33946,Low-grade Harvest Omega,1,300
 33948,Low-grade Nomad Beta,1,300
 33949,Low-grade Nomad Delta,1,300
@@ -2352,6 +2355,7 @@ type_id,name,volume,group_id
 41456,CONCORD 25000mm Steel Plates,1000,329
 41459,CONCORD Capital Shield Extender,1000,38
 41463,Capital I-ax Enduring Remote Armor Repairer,1000,325
+41465,Capital Solace Scoped Remote Armor Repairer,1000,325
 41469,Capital Asymmetric Enduring Remote Shield Booster,1000,41
 41482,,25,1697
 41483,Capital Ancillary Remote Shield Booster,1000,1697
@@ -2656,6 +2660,7 @@ type_id,name,volume,group_id
 52224,,1,1964
 52225,Gravid Damage Control Mutaplasmid,1,1964
 52226,Unstable Damage Control Mutaplasmid,1,1964
+52228,Decayed Assault Damage Control Mutaplasmid,,
 52236,Zorya's Light Entropic Disintegrator,5,1986
 52238,Zorya's Heavy Entropic Disintegrator,10,1986
 52240,Zorya's Supratidal Entropic Disintegrator,20,1986
@@ -2706,7 +2711,7 @@ type_id,name,volume,group_id
 54162,Bouquet of Flowers,1,1194
 54394,,1,300
 54395,,1,300
-54397,,1,300
+54397,High-grade Hydra Omega,1,300
 54398,Mid-grade Hydra Alpha,1,300
 54399,Mid-grade Hydra Beta,,
 54400,Mid-grade Hydra Gamma,1,300
@@ -2937,6 +2942,7 @@ type_id,name,volume,group_id
 62630,Large Mercoxit Compressor I,1000,4174
 62631,Large Moon Ore Compressor I,1000,4174
 62632,Capital Asteroid Ore Compressor I,2000,4174
+62636,,2000,4174
 63054,Men's 'Semiotique Superluminal' Pants,,
 63140,,5000,
 64380,Men's Amarr Courtly Robe,,
@@ -3176,7 +3182,7 @@ type_id,name,volume,group_id
 92282,,10000,5087
 92283,Moreau YC128 Campaign Bus,10000,5087
 92284,Roden YC128 Campaign Bus,10000,5087
-92453,,5,481
+92453,Moreau’s Modified Expanded Scan Probe Launcher,5,481
 92454,Roden’s Modified Nanofiber Internal Structure,5,763
 92456,Presidential Mining Foreman Burst,60,1770
 92458,,60,1770

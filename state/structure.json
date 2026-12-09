@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0477,
- "buy_orders": 5694,
- "buy_orders_reaching_jita": 5621,
+ "ask_ratio_median": 1.0517,
+ "buy_orders": 5707,
+ "buy_orders_reaching_jita": 5635,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6025,
- "sell_orders": 331,
- "share_ask_below_jita": 0.2915,
+ "orders": 6039,
+ "sell_orders": 332,
+ "share_ask_below_jita": 0.2731,
  "structure_id": 1042508032148,
- "t": 1796767265.4987674,
+ "t": 1796774466.9649968,
  "top_ask_below_jita": [
   {
    "best_ask": 44980.0,
@@ -117,21 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 12500000.0,
-   "gap": 0.0008,
-   "name": "Chaotic Gamma Filament",
-   "s_bid_reach": 12510000.0,
-   "type_id": 47903
+   "best_bid": 10590000.0,
+   "gap": 0.0076,
+   "name": "Agency 'Hardshell' TB7 Dose III",
+   "s_bid_reach": 10670000.0,
+   "type_id": 46003
   },
   {
-   "best_bid": 8124000.0,
-   "gap": 0.0001,
-   "name": "Raging Gamma Filament",
-   "s_bid_reach": 8125000.0,
-   "type_id": 47902
+   "best_bid": 30440000.0,
+   "gap": 0.0013,
+   "name": "Agency 'Pyrolancea' DB7 Dose III",
+   "s_bid_reach": 30480000.0,
+   "type_id": 46000
+  },
+  {
+   "best_bid": 54.02,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 54.03,
+   "type_id": 24499
   }
  ],
- "types": 3798,
- "types_also_in_jita": 3798,
- "types_bid_over_jita_reaching": 2
+ "types": 3808,
+ "types_also_in_jita": 3808,
+ "types_bid_over_jita_reaching": 3
 }

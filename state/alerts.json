@@ -159,7 +159,7 @@
   "key": "stale_sell:55",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Polarized Light Neutron Blaster in amarr still has 2 left after 21 days (repriced 1 d ago: step-down working)."
+  "text": "Sell order for Polarized Light Neutron Blaster in amarr still has 1 left after 21 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:88",
