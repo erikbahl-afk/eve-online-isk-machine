@@ -1138,7 +1138,7 @@ type_id,name,volume,group_id
 19033,Corelum A-Type Medium Armor Repairer,10,62
 19035,Core C-Type Large Armor Repairer,50,62
 19036,Core B-Type Large Armor Repairer,50,62
-19037,Core A-Type Large Armor Repairer,50,
+19037,Core A-Type Large Armor Repairer,50,62
 19038,Core X-Type Large Armor Repairer,50,62
 19039,Corpus C-Type Large Armor Repairer,50,62
 19040,Centus C-Type Large Armor Repairer,50,62
@@ -1970,7 +1970,7 @@ type_id,name,volume,group_id
 31604,Small Hydraulic Bay Thrusters II,5,779
 31606,Medium Hydraulic Bay Thrusters II,10,779
 31614,Small Rocket Fuel Cache Partition II,5,779
-31616,,10,
+31616,,10,779
 31622,Medium Warhead Calefaction Catalyst I,,
 31628,Medium Warhead Calefaction Catalyst II,10,779
 31636,Capital Warhead Flare Catalyst I,,
