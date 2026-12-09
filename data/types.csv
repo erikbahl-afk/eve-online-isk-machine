@@ -2714,6 +2714,7 @@ type_id,name,volume,group_id
 53715,High-grade Nirvana Gamma,1,300
 53839,Low-grade Nirvana Omega,1,300
 53854,Low-grade Nirvana Beta,1,300
+53855,,1,300
 53856,Low-grade Nirvana Delta,1,300
 53857,,1,300
 53893,High-grade Savior Delta,,
@@ -2881,7 +2882,7 @@ type_id,name,volume,group_id
 62383,Compressed Malachite Mykoserocin,1,4168
 62385,Compressed Viridian Mykoserocin,,
 62392,Compressed Malachite Cytoserocin,1,4168
-62394,,1,4168
+62394,Compressed Viridian Cytoserocin,1,4168
 62397,Compressed Fullerite-C60,0.1,4168
 62398,Compressed Fullerite-C70,0.1,4168
 62399,Compressed Fullerite-C50,0.1,4168
