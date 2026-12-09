@@ -584,6 +584,7 @@ type_id,name,volume,group_id
 12826,,1,374
 12828,,1,374
 12836,Transcranial Microcontrollers,3,1040
+13001,Small Energy Nosferatu II,5,68
 13003,Small Energy Neutralizer II,5,71
 13166,,1,742
 13209,Armored Command Mindlink,1,744
@@ -1461,6 +1462,7 @@ type_id,name,volume,group_id
 23009,Caldari Navy Antimatter Charge S,0.0025,85
 23025,Caldari Navy Antimatter Charge M,0.0125,85
 23031,,0.0125,85
+23033,Caldari Navy Lead Charge M,,
 23035,,0.0125,85
 23041,Caldari Navy Plutonium Charge L,0.025,85
 23045,,0.025,85
@@ -2416,6 +2418,7 @@ type_id,name,volume,group_id
 42832,Armor Energizing Charge,0.01,1774
 42835,Sensor Optimization Charge,0.01,1773
 42836,Electronic Superiority Charge,,
+42839,Interdiction Maneuvers Charge,,
 42840,Rapid Deployment Charge,0.01,1772
 42881,Mining Laser Field Enhancement Charge Blueprint,0.01,
 42882,Mining Laser Optimization Charge Blueprint,0.01,
@@ -2730,7 +2733,7 @@ type_id,name,volume,group_id
 54398,Mid-grade Hydra Alpha,1,300
 54399,Mid-grade Hydra Beta,,
 54400,Mid-grade Hydra Gamma,1,300
-54401,,1,300
+54401,Mid-grade Hydra Delta,1,300
 54402,Mid-grade Hydra Epsilon,1,300
 54403,Mid-grade Hydra Omega,1,300
 54407,Low-grade Hydra Delta,,
@@ -3401,7 +3404,7 @@ type_id,name,volume,group_id
 98436,Federation Defense Booster II,,
 98437,,1,303
 98440,Federation Mobility Booster III,1,303
-98441,,1,303
+98441,Federation Hardpoint Booster I,1,303
 98442,Federation Hardpoint Booster II,1,303
 98443,Federation Hardpoint Booster III,1,303
 98445,,1,303
