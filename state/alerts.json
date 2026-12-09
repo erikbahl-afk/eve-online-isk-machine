@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 53% of net worth (2.73B of 5.16B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 53% of net worth (2.73B of 5.17B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:77169",
@@ -154,12 +154,6 @@
   "severity": "info",
   "since": 1795536033.3301058,
   "text": "Sell order for Zero-Point Mass Entangler in amarr still has 10 left after 22 days (repriced 5 d ago: step-down working)."
- },
- {
-  "key": "stale_sell:55",
-  "severity": "info",
-  "since": 1795536033.3301058,
-  "text": "Sell order for Polarized Light Neutron Blaster in amarr still has 1 left after 22 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:88",

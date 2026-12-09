@@ -212,6 +212,7 @@ type_id,name,volume,group_id
 3096,Eifyr and Co. 'Rogue' Navigation NN-602,,
 3106,,10,74
 3113,Eifyr and Co. 'Rogue' High Speed Maneuvering HS-904,,
+3117,Eifyr and Co. 'Rogue' Warp Drive Speed WS-608,,
 3118,,1,747
 3119,Eifyr and Co. 'Rogue' Warp Drive Speed WS-618,1,747
 3122,Electron Blaster Cannon II,,
@@ -3159,6 +3160,7 @@ type_id,name,volume,group_id
 90734,,0.01,
 90739,,1,1194
 91174,Perseverance,5000,420
+91251,Pioneer Consortium Issue Aurora Universalis SKIN,,
 91283,Hulk Refined Resourcer SKIN,,
 91619,,0.01,1950
 91636,,0.01,1950
@@ -3349,6 +3351,7 @@ type_id,name,volume,group_id
 97897,Bloody Sunset Background,0.1,5082
 97898,,0.1,5082
 97899,Gila Penumbral Shadows SKIN,,
+97901,Vigilant Penumbral Shadows SKIN,,
 97955,Imperial Navy Stasis Webifier,5,65
 97956,,5,52
 97957,Imperial Navy Warp Disruptor,5,52
