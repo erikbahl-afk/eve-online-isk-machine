@@ -1332,6 +1332,7 @@ type_id,name,volume,group_id
 20629,,10,
 20631,Large 'Sheriff' Shield Extender,20,38
 20741,,0.125,83
+20743,Arch Angel Fusion XL,,
 20747,,0.125,83
 20779,,0.0125,83
 20781,,0.0125,83
@@ -3159,6 +3160,7 @@ type_id,name,volume,group_id
 90475,,1000,1706
 90491,Unstable Strip Miner Mutaplasmid,1,1964
 90501,,1,1964
+90522,Gravid Ice Harvester Mutaplasmid,,
 90523,Unstable Ice Harvester Mutaplasmid,1,1964
 90528,Unstable Gas Cloud Scoop Mutaplasmid,1,1964
 90592,,1,1964

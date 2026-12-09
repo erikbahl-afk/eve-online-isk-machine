@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0673,
- "buy_orders": 5683,
- "buy_orders_reaching_jita": 5606,
+ "buy_orders": 5692,
+ "buy_orders_reaching_jita": 5617,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6018,
+ "orders": 6027,
  "sell_orders": 335,
- "share_ask_below_jita": 0.2555,
+ "share_ask_below_jita": 0.2518,
  "structure_id": 1042508032148,
- "t": 1796846488.960259,
+ "t": 1796849965.9231076,
  "top_ask_below_jita": [
   {
    "best_ask": 44970.0,
@@ -31,8 +31,8 @@
    "type_id": 21587
   },
   {
-   "best_ask": 340000.0,
-   "gap": 0.5785,
+   "best_ask": 339900.0,
+   "gap": 0.5784,
    "name": "",
    "s_ask": 143300.0,
    "type_id": 47729
@@ -117,42 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 12360.0,
-   "gap": 0.7217,
-   "name": "",
-   "s_bid_reach": 21280.0,
-   "type_id": 85397
+   "best_bid": 34660000.0,
+   "gap": 0.0012,
+   "name": "Tengu Offensive - Accelerated Ejection Bay",
+   "s_bid_reach": 34700000.0,
+   "type_id": 45601
   },
   {
-   "best_bid": 22210000.0,
-   "gap": 0.0023,
-   "name": "Exigent Medium Drone Firepower Mutaplasmid",
-   "s_bid_reach": 22260000.0,
-   "type_id": 60473
+   "best_bid": 73110000.0,
+   "gap": 0.0005,
+   "name": "True Sansha Heavy Energy Neutralizer",
+   "s_bid_reach": 73150000.0,
+   "type_id": 14170
   },
   {
-   "best_bid": 27710000.0,
+   "best_bid": 51880000.0,
    "gap": 0.0004,
-   "name": "Federation Navy 10MN Afterburner",
-   "s_bid_reach": 27720000.0,
-   "type_id": 15766
-  },
-  {
-   "best_bid": 61190000.0,
-   "gap": 0.0002,
-   "name": "Gist X-Type EM Shield Hardener",
-   "s_bid_reach": 61200000.0,
-   "type_id": 19281
-  },
-  {
-   "best_bid": 709900.0,
-   "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 710000.0,
-   "type_id": 60465
+   "name": "True Sansha Capacitor Power Relay",
+   "s_bid_reach": 51900000.0,
+   "type_id": 14146
   }
  ],
- "types": 3793,
- "types_also_in_jita": 3793,
- "types_bid_over_jita_reaching": 5
+ "types": 3794,
+ "types_also_in_jita": 3794,
+ "types_bid_over_jita_reaching": 3
 }
