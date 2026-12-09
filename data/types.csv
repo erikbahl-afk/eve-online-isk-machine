@@ -539,6 +539,7 @@ type_id,name,volume,group_id
 12269,Heavy Energy Neutralizer I,,
 12271,Heavy Energy Neutralizer II,5,71
 12304,Angel Copper Tag,0.1,370
+12346,,10,74
 12356,350mm Railgun II,20,74
 12484,Amarr Drone Specialization,0.01,273
 12485,,0.01,273
@@ -650,7 +651,7 @@ type_id,name,volume,group_id
 13926,Dread Guristas Light Missile Launcher,5,509
 13927,,20,506
 13929,Dread Guristas Cruise Missile Launcher,20,506
-13933,Dread Guristas Rocket Launcher,5,
+13933,Dread Guristas Rocket Launcher,5,507
 13935,Domination Ballistic Control System,5,367
 13937,Dread Guristas Ballistic Control System,5,367
 13939,Domination Gyrostabilizer,5,59
@@ -1066,7 +1067,7 @@ type_id,name,volume,group_id
 18837,,5,326
 18839,,5,326
 18845,Corpum C-Type Thermal Energized Membrane,5,326
-18847,,5,326
+18847,Centum C-Type Thermal Energized Membrane,5,326
 18849,Corpum B-Type Multispectrum Energized Membrane,5,326
 18851,Centum B-Type Multispectrum Energized Membrane,5,326
 18855,,5,326
@@ -1185,7 +1186,7 @@ type_id,name,volume,group_id
 19198,Gist X-Type X-Large Shield Booster,50,40
 19199,Gist A-Type Large Shield Booster,25,40
 19200,Gist X-Type Large Shield Booster,25,40
-19201,,25,40
+19201,Pith C-Type Large Shield Booster,25,40
 19202,Pith C-Type X-Large Shield Booster,50,40
 19203,Pith B-Type Large Shield Booster,25,40
 19204,Pith B-Type X-Large Shield Booster,50,40
@@ -1586,6 +1587,7 @@ type_id,name,volume,group_id
 25620,Interface Circuit,0.01,754
 25621,,0.01,754
 25622,,0.01,754
+25623,,0.01,754
 25624,Intact Armor Plates,0.01,754
 25625,,0.01,754
 25715,Heavy Assault Missile Launcher II,10,771
