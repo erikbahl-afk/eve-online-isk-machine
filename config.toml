@@ -71,6 +71,7 @@ min_contract_fill = 0.6       # ship only if contracts are at least 60% full (by
 spec_max_frac = 0.10         # cap on speculation positions (state/spec.json)
 plan_seconds = 1500          # leave slack inside the 30 min window
 min_step_value_frac = 0.0002 # a step must be worth >= 0.02% of net worth per minute of your time
+maint_defer_rate = 0          # ISK/min: upkeep earning less waits until after new buys (0 = off; 12-09, probe candidate)
 block1_share = 0.45          # checklist priority blocks: first ~45% of the time is "must do"
 block2_share = 0.35          # next ~35% "should do", the rest "if time"
 warmup_hours = 20            # data needed before trading a type

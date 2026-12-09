@@ -656,3 +656,18 @@ def test_render_sell_cancel_step_from_move_override():
     assert "130" in out and "sell order: ships to" in out
     st.pop("mine")
     assert "Thing" in "\n".join(_hub_section(CFG, [st], {7: "Thing"}, "amarr"))
+
+
+def test_low_rate_maintenance_is_deferred_after_buys():
+    from trader.strategy import Planner
+    pl = Planner.__new__(Planner)
+    pl.s, pl.exits, pl.avoid = {"maint_defer_rate": 5e6}, {34575: "fast"}, set()
+    pl.aged = lambda st: False
+    t1 = [{"kind": "modify_sell", "hub": "jita", "type_id": 1, "secs": 25, "value": 9e6, "benefit": 1e6},   # 2.4 M/min
+          {"kind": "modify_sell", "hub": "jita", "type_id": 2, "secs": 25, "value": 1e6, "benefit": 5e6},   # 12 M/min
+          {"kind": "modify_sell", "hub": "jita", "type_id": 34575, "secs": 25, "value": 1e6, "benefit": 0}]  # exit
+    now, later = pl.split_maintenance(t1, [])
+    assert [s["type_id"] for s in now] == [2, 34575] and [s["type_id"] for s in later] == [1]
+    pl.s = {}
+    now, later = pl.split_maintenance(t1, [])
+    assert len(now) == 3 and not later

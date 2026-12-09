@@ -584,6 +584,22 @@ class Planner:
         visits = self.pf.get("visits", {})
         return min(self.import_hubs, key=lambda h: visits.get(h, 0))
 
+    def split_maintenance(self, t1, t2):
+        """Order upkeep steps (tier 1 then tier 2, by value). With [strategy] maint_defer_rate > 0 (ISK per minute),
+        steps earning less than that per minute go to a second list that is admitted after new buys, unless they
+        are aged or forced (12-09: in full sessions ~30% of start_1b's time went to repricing at 1-5 M/min while
+        new bids earn 10-80 M/min)."""
+        rate = self.s.get("maint_defer_rate", 0) / 60
+        now, later = [], []
+        for st in sorted(t1, key=lambda s: -s["value"]) + sorted(t2, key=lambda s: -s["value"]):
+            if "benefit" not in st:
+                st["benefit"] = self.benefit(st)
+            if rate > 0 and st["benefit"] < rate * st["secs"] and not (self.aged(st) or self.forced(st)):
+                later.append(st)
+            else:
+                now.append(st)
+        return now, later
+
     def plan(self):
         L = self.pf["location"]
         if L == self.home:
@@ -619,9 +635,8 @@ class Planner:
             a, b = self.maintenance(h)
             t1 += a
             t2 += b
-        for st in sorted(t1, key=lambda s: -s["value"]):
-            fits([st])
-        for st in sorted(t2, key=lambda s: -s["value"]):
+        now, later = self.split_maintenance(t1, t2)
+        for st in now:
             fits([st])
 
         cash = self.pf["cash"] - self.s["cash_reserve_frac"] * self.nw
@@ -671,6 +686,9 @@ class Planner:
                 n_orders += 2
                 if tag == "spec":
                     spec_room -= qty * price
+
+        for st in later:  # low-rate upkeep only takes time the new buys left over
+            fits([st])
 
         def name(st):
             return str(self.names.get(st.get("type_id"), st.get("type_id", "")))

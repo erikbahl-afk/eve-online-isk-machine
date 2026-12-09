@@ -756,3 +756,19 @@
 - Alerts (32): liquidation 53% / Typhoon 8.1%: legacy 10-31 lot, accepted (push lines 50%/15% not hit). Caesium Amarr sell 21 d (medium) and the
   info stale Amarr sells: step-down acting. Idle Jita bids: dust or outbid; the plan cancels the big ones. 10k SP: waiting on the user. Thresholds kept.
 - Next: Wed bot-down check (last "run" commit > 6 h); Fri decide on the SKINs/Dread RL loss; confirm the move courier.
+
+## 2026-12-09 · open questions (none due; Q1 re-judge 12-16) → time efficiency (Wednesday)
+- Bot heartbeat (Mon's idea): runs every ~2 h today, last 22:02 UTC; no gap. Still no automatic check: this session looks at `git log` each day.
+- Move exits (Valdimar/Standup/Gravid): still waiting. No main session since Mon 19:05 (Jita→Jita). Today's plan has the Amarr leg with all 3
+  cancels (13–30 M/min) + the courier, so they go at the next session.
+- Sessions (17): full ones run 1445–1500 s (8 of 17 reach plan_seconds 1500); 3 partial (0.56–0.76). Main's plan today 1165 s, 27 steps:
+  new Jita bids 32 M/min, cancels 20–23, Amarr reprices 17, Jita reprices 5.8, low tail (6 steps, 170 s) 1–2 M/min worth 3.7M. 19 skipped (< 1.03 M/min).
+- **Leak confirmed (from 12-02):** start_1b's plan is at the 1500 s cap in 31 of its last 32 versions, with 385–510 s (27–34%) on upkeep under
+  5 M/min (~8M total) while new bids earn 6–86 M/min. Same for no_imports (590 s) and start_1b_more_time (775 s of 2365). Main's time is not tight.
+- **Built** `[strategy] maint_defer_rate` (ISK/min, default 0 = off): upkeep under the rate (not aged, not forced) is admitted after new buys.
+  `Planner.split_maintenance` + test. No behaviour change until a variant sets it.
+- secs_* can't be checked before live (no real session logs); click estimates unchanged. min_step_value_frac 0.0002 kept (the tail is small).
+- Alerts (34): unchanged from Tue. Liquidation 53% / Typhoon 8.1%: legacy 10-31 lot, accepted (push lines 50%/15% not hit). Stale Amarr sells at their
+  floor or on the step-down; 3 moving to Jita. Idle Jita bids: dust or outbid (plan cancels Dromi/Hyperflurite/Standup Reactor, 763M). 10k SP: user. Thresholds kept.
+- Next: Thu experiments: slots full (6). Start a `start_1b` + maint_defer_rate 5e6 probe if a slot frees; success = more new bids per session and higher
+  realized at equal liq/unsold over 2 wks. Fri: SKINs/Dread RL loss decision.
