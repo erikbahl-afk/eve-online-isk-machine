@@ -482,7 +482,7 @@ type_id,name,volume,group_id
 11648,Thermal Armor Hardener II,5,328
 11688,,1,334
 11689,Laser Focusing Crystals,1,334
-11690,,1,334
+11690,Superconductor Rails,1,334
 11691,,1,334
 11693,Graviton Pulse Generator,1,334
 11694,EM Pulse Generator,1,334
@@ -1000,7 +1000,7 @@ type_id,name,volume,group_id
 17732,Tempest Fleet Issue,50000,27
 17736,Nightmare,50000,27
 17738,Machariel,50000,27
-17740,,50000,27
+17740,Vindicator,50000,27
 17765,"Exotic Dancers, Female",1,283
 17769,Fluxed Condensates,0.2,428
 17772,Small AutoCannon Battery,,
@@ -1306,7 +1306,7 @@ type_id,name,volume,group_id
 20421,Datacore - Amarrian Starship Engineering,0.1,333
 20423,Datacore - Nuclear Physics,0.1,333
 20424,Datacore - Mechanical Engineering,0.1,333
-20443,Ogdin's Eye Coordination Enhancer,1,
+20443,Ogdin's Eye Coordination Enhancer,1,742
 20445,Dual Giga Pulse Laser I Blueprint,,
 20498,High-grade Halo Alpha,,
 20499,,1,
@@ -1743,6 +1743,7 @@ type_id,name,volume,group_id
 28209,Warden II,25,100
 28211,Garde II,25,100
 28213,Curator II,25,100
+28215,Bouncer II,25,100
 28262,'Integrated' Acolyte,,
 28264,'Augmented' Acolyte,5,100
 28270,,10,100
@@ -3305,6 +3306,7 @@ type_id,name,volume,group_id
 96586,Chemal Tech Mining Booster III,1,
 96789,Mutated Blood Sample,0.01,1194
 96805,Hexfold Terror - Unlimited,,
+96812,Triglavian Collective - Unlimited,,
 96821,Ascendant Clades - Unlimited,,
 96823,Trinary Echo - Unlimited,,
 96825,Savant’s Ruin - Unlimited,,
