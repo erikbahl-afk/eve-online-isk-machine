@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0566,
- "buy_orders": 5677,
- "buy_orders_reaching_jita": 5604,
+ "ask_ratio_median": 1.0585,
+ "buy_orders": 5675,
+ "buy_orders_reaching_jita": 5602,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6008,
- "sell_orders": 331,
- "share_ask_below_jita": 0.2684,
+ "orders": 6010,
+ "sell_orders": 335,
+ "share_ask_below_jita": 0.2747,
  "structure_id": 1042508032148,
- "t": 1796803270.9346316,
+ "t": 1796810475.5004969,
  "top_ask_below_jita": [
   {
    "best_ask": 44980.0,
@@ -22,6 +22,13 @@
    "name": "",
    "s_ask": 40000.0,
    "type_id": 3321
+  },
+  {
+   "best_ask": 96.0,
+   "gap": 0.889,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
   },
   {
    "best_ask": 9799.0,
@@ -106,25 +113,10 @@
    "name": "",
    "s_ask": 60000000.0,
    "type_id": 47320
-  },
-  {
-   "best_ask": 8020000000.0,
-   "gap": 0.389,
-   "name": "",
-   "s_ask": 4900000000.0,
-   "type_id": 52643
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 652300000.0,
-   "gap": 0.0017,
-   "name": "Large Skill Injector",
-   "s_bid_reach": 653400000.0,
-   "type_id": 40520
-  }
- ],
- "types": 3790,
- "types_also_in_jita": 3790,
- "types_bid_over_jita_reaching": 1
+ "top_bid_over_jita": [],
+ "types": 3784,
+ "types_also_in_jita": 3784,
+ "types_bid_over_jita_reaching": 0
 }

@@ -371,7 +371,7 @@ type_id,name,volume,group_id
 9840,Transmitter,0.75,1034
 9842,,0.75,1034
 9846,Planetary Vehicles,3,1040
-9848,,3,1040
+9848,Robotics,3,1040
 9899,Ocular Filter - Basic,1,745
 9941,Memory Augmentation - Basic,1,745
 9942,,1,745
@@ -3229,6 +3229,7 @@ type_id,name,volume,group_id
 93838,,25,41
 93840,Imperial Navy Large Remote Armor Repairer,25,325
 93841,Federation Navy Large Remote Armor Repairer,25,325
+93906,,5,546
 93908,Caldari Navy Missile Guidance Enhancer,5,1395
 93909,Republic Fleet Missile Guidance Enhancer,5,1395
 93912,Revelli’s Modified Integrated Analyzer,5,538
