@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0517,
- "buy_orders": 5707,
- "buy_orders_reaching_jita": 5635,
+ "ask_ratio_median": 1.0514,
+ "buy_orders": 5724,
+ "buy_orders_reaching_jita": 5652,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6039,
+ "orders": 6056,
  "sell_orders": 332,
- "share_ask_below_jita": 0.2731,
+ "share_ask_below_jita": 0.2768,
  "structure_id": 1042508032148,
- "t": 1796774466.9649968,
+ "t": 1796775703.2140872,
  "top_ask_below_jita": [
   {
    "best_ask": 44980.0,
@@ -115,30 +115,8 @@
    "type_id": 34601
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 10590000.0,
-   "gap": 0.0076,
-   "name": "Agency 'Hardshell' TB7 Dose III",
-   "s_bid_reach": 10670000.0,
-   "type_id": 46003
-  },
-  {
-   "best_bid": 30440000.0,
-   "gap": 0.0013,
-   "name": "Agency 'Pyrolancea' DB7 Dose III",
-   "s_bid_reach": 30480000.0,
-   "type_id": 46000
-  },
-  {
-   "best_bid": 54.02,
-   "gap": 0.0002,
-   "name": "",
-   "s_bid_reach": 54.03,
-   "type_id": 24499
-  }
- ],
- "types": 3808,
- "types_also_in_jita": 3808,
- "types_bid_over_jita_reaching": 3
+ "top_bid_over_jita": [],
+ "types": 3818,
+ "types_also_in_jita": 3818,
+ "types_bid_over_jita_reaching": 0
 }
