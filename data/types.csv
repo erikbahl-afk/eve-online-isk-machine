@@ -565,7 +565,7 @@ type_id,name,volume,group_id
 12765,,0.025,376
 12771,Tremor M,,
 12773,Barrage M,0.0125,372
-12775,,0.025,372
+12775,Barrage L,0.025,372
 12777,Hail M,0.0125,372
 12779,Hail L,0.025,372
 12787,Null L,0.025,377
@@ -2650,7 +2650,7 @@ type_id,name,volume,group_id
 49728,Gravid Heat Sink Mutaplasmid,1,1964
 49729,Unstable Heat Sink Mutaplasmid,1,1964
 49731,,1,1964
-49732,,1,1964
+49732,Gravid Gyrostabilizer Mutaplasmid,1,1964
 49733,Unstable Gyrostabilizer Mutaplasmid,1,1964
 49736,,1,1964
 49737,Unstable Entropic Radiation Sink Mutaplasmid,1,1964
@@ -2788,7 +2788,7 @@ type_id,name,volume,group_id
 57120,Mid-grade Rapture Delta,1,300
 57121,Mid-grade Rapture Epsilon,1,
 57123,,1,300
-57127,,1,300
+57127,High-grade Rapture Epsilon,1,300
 57207,Mining Barge Operations,1,4091
 57319,Mobile Cynosural Beacon,400,4093
 57442,Counter-Subversion Sensor Array,2,526
