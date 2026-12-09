@@ -80,7 +80,7 @@
    },
    "98447": {
     "cost": 950300.0,
-    "qty": 5,
+    "qty": 6,
     "since": 1796709442.0,
     "tag": "station"
    },
@@ -93,7 +93,7 @@
   }
  },
  "last_jump": 1796688032.8351166,
- "last_t": 1796775673.4709117,
+ "last_t": 1796781635.1004941,
  "location": "amarr",
  "next_oid": 126,
  "orders": [
@@ -353,7 +353,7 @@
    "oid": 106,
    "price": 950300.0,
    "qty": 26,
-   "remain": 7,
+   "remain": 6,
    "side": "buy",
    "tag": "station",
    "type_id": 98447,
@@ -522,7 +522,7 @@
  ],
  "per_strategy": {
   "station": {
-   "buys": 925027013.2,
+   "buys": 925977313.2,
    "fees": 59690574.49124998,
    "realized": 75568480.671875,
    "sales": 759440848.5
@@ -1082,8 +1082,8 @@
    "sold_units": 0
   },
   "jita:98447": {
-   "bought_isk": 18055700.0,
-   "bought_units": 19,
+   "bought_isk": 19006000.0,
+   "bought_units": 20,
    "fees": 578202.0,
    "realized": -578202.0,
    "sold_net": 0.0,
@@ -1108,7 +1108,7 @@
  },
  "pnl": {
   "broker": 49177078.56975,
-  "buys": 925027013.2,
+  "buys": 925977313.2,
   "courier": 0.0,
   "realized": 75568480.671875,
   "relist": 10513495.921499997,

@@ -995,6 +995,7 @@ type_id,name,volume,group_id
 17732,Tempest Fleet Issue,50000,27
 17736,Nightmare,50000,27
 17738,Machariel,50000,27
+17740,,50000,27
 17765,,1,283
 17769,Fluxed Condensates,0.2,428
 17772,Small AutoCannon Battery,,
@@ -1090,6 +1091,7 @@ type_id,name,volume,group_id
 18913,Corpus B-Type Thermal Armor Hardener,5,328
 18915,Centus B-Type Thermal Armor Hardener,5,328
 18917,Corpus A-Type Thermal Armor Hardener,5,328
+18919,Centus A-Type Thermal Armor Hardener,5,328
 18923,Centus A-Type Kinetic Armor Hardener,,
 18931,Centus A-Type EM Armor Hardener,5,328
 18933,Corpus X-Type EM Armor Hardener,5,328
@@ -2240,6 +2242,7 @@ type_id,name,volume,group_id
 37298,Dual Giga Pulse Laser II,1000,53
 37300,Triple Neutron Blaster Cannon II,1000,74
 37302,Ion Siege Blaster II,1000,
+37303,,1000,74
 37304,Quad 800mm Repeating Cannon II,1000,55
 37306,Hexa 2500mm Repeating Cannon II,1000,55
 37450,Ice Mining Laser I,5,54
@@ -2292,7 +2295,7 @@ type_id,name,volume,group_id
 40559,Einherji II,1000,1652
 40560,Ametat II,2000,1653
 40561,Malleus II,1800,1653
-40567,,1800,1653
+40567,Mantis II,1800,1653
 40568,,3000,1537
 40569,Scarab II,3000,1537
 40570,Siren II,3000,1537
@@ -2771,6 +2774,7 @@ type_id,name,volume,group_id
 56701,Mobile Sanguine Harvester,100,1250
 56715,Cultural Semiosis Data,0.1,526
 56716,Protective Equipment Patterns,0.1,526
+57004,Capsule Aurora Universalis SKIN,,
 57064,Rifter Zakura Shumyu SKIN,,
 57112,Low-grade Rapture Gamma,,
 57113,Low-grade Rapture Delta,1,300
@@ -2858,6 +2862,7 @@ type_id,name,volume,group_id
 60575,Quafe Zero Green Apple,1,303
 60757,,0.01,1950
 60766,Aralez,20,100
+60925,Vedmak Aurora Universalis SKIN,,
 60951,,0.01,1950
 61199,Ubiquitous Moon Mining Crystal Type B II,10,
 62379,,1,4168
