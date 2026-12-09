@@ -92,6 +92,7 @@ type_id,name,volume,group_id
 2024,,10,76
 2032,Cap Recharger II,5,43
 2050,Gistum C-Type Multispectrum Shield Hardener,5,77
+2073,Microorganisms,,
 2078,,500,1022
 2082,,1,1730
 2117,,5,80
@@ -996,7 +997,7 @@ type_id,name,volume,group_id
 17736,Nightmare,50000,27
 17738,Machariel,50000,27
 17740,,50000,27
-17765,,1,283
+17765,"Exotic Dancers, Female",1,283
 17769,Fluxed Condensates,0.2,428
 17772,Small AutoCannon Battery,,
 17812,,2500,25
@@ -1141,7 +1142,7 @@ type_id,name,volume,group_id
 19042,,50,62
 19045,Corpus X-Type Large Armor Repairer,50,62
 19046,Centus X-Type Large Armor Repairer,50,62
-19047,,5,325
+19047,Centii C-Type Small Remote Armor Repairer,5,325
 19051,Centii A-Type Small Remote Armor Repairer,5,325
 19053,Centum C-Type Medium Remote Armor Repairer,10,325
 19057,,10,325
@@ -1355,6 +1356,7 @@ type_id,name,volume,group_id
 21238,Blood Multifrequency L,,
 21254,Blood Multifrequency XL,,
 21262,,1,86
+21276,Dark Blood Infrared M,,
 21284,Dark Blood Gamma M,,
 21368,Guristas Antimatter Charge XL,0.125,85
 21370,Guristas Iridium Charge XL,,
@@ -2250,6 +2252,7 @@ type_id,name,volume,group_id
 37304,Quad 800mm Repeating Cannon II,1000,55
 37306,Hexa 2500mm Repeating Cannon II,1000,55
 37450,Ice Mining Laser I,5,54
+37451,,5,54
 37452,ORE Ice Mining Laser,5,54
 37453,Crucifier Navy Issue,,
 37454,,2500,
@@ -2407,7 +2410,7 @@ type_id,name,volume,group_id
 42829,Mining Laser Field Enhancement Charge,0.01,1771
 42830,Mining Laser Optimization Charge,,
 42832,Armor Energizing Charge,0.01,1774
-42835,,0.01,1773
+42835,Sensor Optimization Charge,0.01,1773
 42836,Electronic Superiority Charge,,
 42840,Rapid Deployment Charge,0.01,1772
 42881,Mining Laser Field Enhancement Charge Blueprint,0.01,
@@ -3018,6 +3021,7 @@ type_id,name,volume,group_id
 81951,Consortium Mobile Tractor Unit,80,1250
 82054,Stabber Capsuleer Day XXI SKIN,0.01,1950
 82063,,0.01,1950
+82070,Alligator Capsuleer Day XXI SKIN,,
 82184,Thrasher Fleet Issue Republic Police SKIN,,
 82300,Compressed Kylixium,0.012,4755
 82301,Compressed Kylixium II-Grade,0.012,4755
