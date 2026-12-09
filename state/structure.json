@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0585,
- "buy_orders": 5675,
- "buy_orders_reaching_jita": 5602,
+ "ask_ratio_median": 1.0695,
+ "buy_orders": 5654,
+ "buy_orders_reaching_jita": 5582,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6010,
- "sell_orders": 335,
- "share_ask_below_jita": 0.2747,
+ "orders": 5987,
+ "sell_orders": 333,
+ "share_ask_below_jita": 0.2527,
  "structure_id": 1042508032148,
- "t": 1796810475.5004969,
+ "t": 1796817671.3413877,
  "top_ask_below_jita": [
   {
    "best_ask": 44980.0,
@@ -31,13 +31,6 @@
    "type_id": 23165
   },
   {
-   "best_ask": 9799.0,
-   "gap": 0.8239,
-   "name": "",
-   "s_ask": 1726.0,
-   "type_id": 3446
-  },
-  {
    "best_ask": 470.0,
    "gap": 0.6032,
    "name": "",
@@ -45,25 +38,11 @@
    "type_id": 90484
   },
   {
-   "best_ask": 346800.0,
-   "gap": 0.5868,
-   "name": "",
-   "s_ask": 143300.0,
-   "type_id": 47729
-  },
-  {
    "best_ask": 76370000.0,
    "gap": 0.5417,
    "name": "",
    "s_ask": 35000000.0,
    "type_id": 47621
-  },
-  {
-   "best_ask": 499.8,
-   "gap": 0.4998,
-   "name": "",
-   "s_ask": 250.0,
-   "type_id": 90480
   },
   {
    "best_ask": 69390000.0,
@@ -113,10 +92,46 @@
    "name": "",
    "s_ask": 60000000.0,
    "type_id": 47320
+  },
+  {
+   "best_ask": 8020000000.0,
+   "gap": 0.389,
+   "name": "",
+   "s_ask": 4900000000.0,
+   "type_id": 52643
+  },
+  {
+   "best_ask": 32600000.0,
+   "gap": 0.3865,
+   "name": "",
+   "s_ask": 20000000.0,
+   "type_id": 34601
+  },
+  {
+   "best_ask": 3446000.0,
+   "gap": 0.3761,
+   "name": "",
+   "s_ask": 2150000.0,
+   "type_id": 3665
   }
  ],
- "top_bid_over_jita": [],
+ "top_bid_over_jita": [
+  {
+   "best_bid": 70010000.0,
+   "gap": 0.0001,
+   "name": "Pithum C-Type Medium Shield Booster",
+   "s_bid_reach": 70020000.0,
+   "type_id": 19187
+  },
+  {
+   "best_bid": 77920000.0,
+   "gap": 0.0001,
+   "name": "Glorified Unstable Medium Remote Armor Repairer Mutaplasmid",
+   "s_bid_reach": 77930000.0,
+   "type_id": 97666
+  }
+ ],
  "types": 3784,
  "types_also_in_jita": 3784,
- "types_bid_over_jita_reaching": 0
+ "types_bid_over_jita_reaching": 2
 }

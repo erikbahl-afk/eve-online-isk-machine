@@ -69,6 +69,7 @@ type_id,name,volume,group_id
 1227,,0.6,469
 1230,Veldspar,0.1,462
 1231,Hemorphite,,
+1236,,5,764
 1319,Expanded Cargohold II,5,765
 1355,Reactor Control Unit II,5,769
 1405,Inertial Stabilizers II,5,762
@@ -162,7 +163,7 @@ type_id,name,volume,group_id
 2567,Multispectral ECM II,5,201
 2571,Gravimetric ECM II,5,201
 2575,,5,201
-2589,,1,1730
+2589,Genolution Core Augmentation CA-2,1,1730
 2605,Nanofiber Internal Structure II,5,763
 2613,Mjolnir Fury Light Missile,0.015,653
 2621,,0.05,656
@@ -1542,7 +1543,7 @@ type_id,name,volume,group_id
 24688,Rokh,50000,27
 24690,Hyperion,50000,27
 24692,,50000,
-24694,,50000,27
+24694,Maelstrom,50000,27
 24696,Harbinger,15000,419
 24698,Drake,15000,419
 24700,Myrmidon,15000,419
@@ -3070,7 +3071,7 @@ type_id,name,volume,group_id
 85514,Glorified Gravid Large Cap Battery Mutaplasmid,1,1964
 85521,,1,1964
 85531,Glorified Unstable Small Shield Booster Mutaplasmid,,
-85539,,1,1964
+85539,Glorified Unstable Medium Shield Extender Mutaplasmid,1,1964
 85543,Glorified Gravid Large Shield Booster Mutaplasmid,1,1964
 85551,Glorified Gravid X-Large Shield Booster Mutaplasmid,,
 85558,Glorified Unstable Stasis Webifier Mutaplasmid,1,1964
@@ -3226,7 +3227,7 @@ type_id,name,volume,group_id
 93663,Drake Navy Issue Penumbral Shadows SKIN,0.01,1950
 93691,,0.01,1950
 93745,Tempest Fleet Issue Capsuleer Day XXIII SKIN,0.01,
-93838,,25,41
+93838,Caldari Navy Large Remote Shield Booster,25,41
 93840,Imperial Navy Large Remote Armor Repairer,25,325
 93841,Federation Navy Large Remote Armor Repairer,25,325
 93906,,5,546
