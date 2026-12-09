@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0673,
- "buy_orders": 5692,
- "buy_orders_reaching_jita": 5617,
+ "ask_ratio_median": 1.0619,
+ "buy_orders": 5685,
+ "buy_orders_reaching_jita": 5610,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6027,
- "sell_orders": 335,
- "share_ask_below_jita": 0.2518,
+ "orders": 6017,
+ "sell_orders": 332,
+ "share_ask_below_jita": 0.2564,
  "structure_id": 1042508032148,
- "t": 1796849965.9231076,
+ "t": 1796853680.3789964,
  "top_ask_below_jita": [
   {
    "best_ask": 44970.0,
@@ -24,15 +24,15 @@
    "type_id": 3321
   },
   {
-   "best_ask": 96.0,
-   "gap": 0.78,
+   "best_ask": 8996000.0,
+   "gap": 0.8455,
    "name": "",
-   "s_ask": 21.12,
-   "type_id": 21587
+   "s_ask": 1390000.0,
+   "type_id": 53053
   },
   {
-   "best_ask": 339900.0,
-   "gap": 0.5784,
+   "best_ask": 339700.0,
+   "gap": 0.5782,
    "name": "",
    "s_ask": 143300.0,
    "type_id": 47729
@@ -117,28 +117,21 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 34660000.0,
-   "gap": 0.0012,
-   "name": "Tengu Offensive - Accelerated Ejection Bay",
-   "s_bid_reach": 34700000.0,
-   "type_id": 45601
+   "best_bid": 10680000.0,
+   "gap": 0.0009,
+   "name": "Agency 'Hardshell' TB7 Dose III",
+   "s_bid_reach": 10690000.0,
+   "type_id": 46003
   },
   {
-   "best_bid": 73110000.0,
-   "gap": 0.0005,
-   "name": "True Sansha Heavy Energy Neutralizer",
-   "s_bid_reach": 73150000.0,
-   "type_id": 14170
-  },
-  {
-   "best_bid": 51880000.0,
-   "gap": 0.0004,
-   "name": "True Sansha Capacitor Power Relay",
-   "s_bid_reach": 51900000.0,
-   "type_id": 14146
+   "best_bid": 18120000.0,
+   "gap": 0.0006,
+   "name": "Buzzard",
+   "s_bid_reach": 18130000.0,
+   "type_id": 11192
   }
  ],
  "types": 3794,
  "types_also_in_jita": 3794,
- "types_bid_over_jita_reaching": 3
+ "types_bid_over_jita_reaching": 2
 }

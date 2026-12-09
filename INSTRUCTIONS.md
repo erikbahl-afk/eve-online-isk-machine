@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Wed 09 Dec 12:59 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Wed 09 Dec 14:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 27 · **Est. time:** 19 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -22,7 +22,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 1 | ☐ Republic Fleet Missile Guidance Enhancer | 1 | **44,300,000** | 34,290,000 | 44,310,000 |
+| 1 | ☐ Republic Fleet Missile Guidance Enhancer | 1 | **44,260,000** | 34,290,000 | 44,270,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
@@ -38,8 +38,8 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 5 | ☐ Breacher Pod Projection | 2 | **71,020,000** | 98,310,000 | 71,010,000 |
-| 6 | ☐ Kerr Sequencer | 280,482 | **215.10** | 347.90 | 215.00 |
+| 5 | ☐ Breacher Pod Projection | 2 | **71,030,000** | 98,130,000 | 71,020,000 |
+| 6 | ☐ Kerr Sequencer | 280,786 | **215.10** | 347.90 | 215.00 |
 
 ### Block 2 · should do · about 3 min
 _Short on time? Skip to the jump (step 14): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -57,8 +57,8 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 9 | ☐ Compressed Veldspar IV-Grade | 6 | **26.35** | 32.21 | 26.34 |
-| 10 | ☐ Ionic Solutions | 3 | **2.73** | 3.63 | 2.72 |
+| 9 | ☐ Compressed Veldspar IV-Grade | 3 | **26.35** | 32.21 | 26.34 |
+| 10 | ☐ Ionic Solutions | 3 | **2.74** | 3.63 | 2.73 |
 
 ### Block 3 · if there's time · about 2 min
 _Short on time? Skip to the jump (step 14): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -96,12 +96,12 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 15 | ☐ 'Cartel' Power Diagnostic System I | 67,590,000 | **67,500,000** | 30,280,000 | 67,510,000 |
-| 16 | ☐ Caldari Drone Specialization | 1,899,000 | **4,417,000** | 1,099,000 | 4,418,000 |
+| 15 | ☐ 'Cartel' Power Diagnostic System I | 67,590,000 | **67,480,000** | 30,280,000 | 67,490,000 |
+| 16 | ☐ Caldari Drone Specialization | 1,899,000 | **4,400,000** | 1,099,000 | 4,401,000 |
 | 17 | ☐ Dread Guristas Rocket Launcher | 58,480,000 | **52,630,000** | 47,280,000 | 98,690,000 |
-| 18 | ☐ Limited Expanded 'Archiver' Cargo | 48,350,000 | **48,270,000** | 25,080,000 | 48,280,000 |
+| 18 | ☐ Limited Expanded 'Archiver' Cargo | 48,350,000 | **48,260,000** | 25,080,000 | 48,270,000 |
 | 19 | ☐ Void XL | 4,170 | **4,165** | 3,174 | 4,166 |
-| 20 | ☐ Zero-Point Mass Entangler | 8,566,000 | **11,950,000** | 8,566,000 | 11,960,000 |
+| 20 | ☐ Zero-Point Mass Entangler | 8,566,000 | **11,940,000** | 8,566,000 | 11,950,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
@@ -129,4 +129,4 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 27. ☐ **1 courier contract via PushX** → Jita IV - Moon 4 - Caldari Navy Assembly Plant. Items: everything bought above plus any import stock already in the hangar (Standup M-Set Basic Small Ship Manufacturing Material Efficiency I, Black Market 'Valdimar' Drone Navigation DN-701, Gravid Vorton Tuning System Mutaplasmid); total about 875.16M, 0 m³. Split it so each contract's collateral is at most 1.5B. Get the reward from the PushX quote page (about 69.00M each), then Contracts → Create Contract → Courier, assign to PushX's corporation, expiration 7 days, 7 days to complete.
 
 ---
-Wallet 377.71M · escrow 860.24M · stock 3.13B · in transit 801.86M · net worth 5.17B (liquidation 2.73B)
+Wallet 377.80M · escrow 860.24M · stock 3.13B · in transit 801.86M · net worth 5.17B (liquidation 2.73B)
