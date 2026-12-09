@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0572,
- "buy_orders": 5709,
- "buy_orders_reaching_jita": 5637,
+ "ask_ratio_median": 1.0586,
+ "buy_orders": 5684,
+ "buy_orders_reaching_jita": 5612,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6040,
- "sell_orders": 331,
- "share_ask_below_jita": 0.263,
+ "orders": 6016,
+ "sell_orders": 332,
+ "share_ask_below_jita": 0.2694,
  "structure_id": 1042508032148,
- "t": 1796781663.8001418,
+ "t": 1796788868.3357174,
  "top_ask_below_jita": [
   {
    "best_ask": 44980.0,
@@ -24,18 +24,18 @@
    "type_id": 3321
   },
   {
+   "best_ask": 346800.0,
+   "gap": 0.5868,
+   "name": "",
+   "s_ask": 143300.0,
+   "type_id": 47729
+  },
+  {
    "best_ask": 76370000.0,
    "gap": 0.5417,
    "name": "",
    "s_ask": 35000000.0,
    "type_id": 47621
-  },
-  {
-   "best_ask": 299900.0,
-   "gap": 0.5222,
-   "name": "",
-   "s_ask": 143300.0,
-   "type_id": 47729
   },
   {
    "best_ask": 499.8,
@@ -115,8 +115,23 @@
    "type_id": 3665
   }
  ],
- "top_bid_over_jita": [],
- "types": 3816,
- "types_also_in_jita": 3816,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 11320.0,
+   "gap": 0.0044,
+   "name": "Mechanical Parts",
+   "s_bid_reach": 11370.0,
+   "type_id": 3689
+  },
+  {
+   "best_bid": 453400000.0,
+   "gap": 0.0002,
+   "name": "Glorified Unstable Warp Scrambler Mutaplasmid",
+   "s_bid_reach": 453500000.0,
+   "type_id": 85645
+  }
+ ],
+ "types": 3810,
+ "types_also_in_jita": 3810,
+ "types_bid_over_jita_reaching": 2
 }

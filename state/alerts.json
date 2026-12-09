@@ -12,12 +12,6 @@
   "text": "Typhoon Fleet Issue Capsuleer Elite XX SKIN is 8.1% of net worth (418.51M)."
  },
  {
-  "key": "stale_sell:48",
-  "severity": "medium",
-  "since": 1795536033.3301058,
-  "text": "Sell order for Caesium in amarr still has 4,780 left after 21 days."
- },
- {
   "key": "char_unallocated",
   "severity": "info",
   "since": 1796241637.073004,
@@ -39,7 +33,7 @@
   "key": "idle_buy:59",
   "severity": "info",
   "since": 1795363233.5435922,
-  "text": "Buy order for Compressed Fullerite-C540 in jita hasn't filled at all in 21 days (11.22M tied up)."
+  "text": "Buy order for Compressed Fullerite-C540 in jita hasn't filled at all in 22 days (11.22M tied up)."
  },
  {
   "key": "idle_buy:68",
@@ -129,37 +123,43 @@
   "key": "stale_sell:46",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Limited Expanded 'Archiver' Cargo in amarr still has 2 left after 21 days (repriced 1 d ago: step-down working)."
+  "text": "Sell order for Limited Expanded 'Archiver' Cargo in amarr still has 2 left after 22 days (repriced 1 d ago: step-down working)."
+ },
+ {
+  "key": "stale_sell:48",
+  "severity": "info",
+  "since": 1795536033.3301058,
+  "text": "Sell order for Caesium in amarr still has 3,880 left after 22 days (small: under the dust line)."
  },
  {
   "key": "stale_sell:49",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Caldari Drone Specialization in amarr still has 6 left after 21 days (repriced 4 d ago: step-down working)."
+  "text": "Sell order for Caldari Drone Specialization in amarr still has 6 left after 22 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_sell:50",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 627 left after 21 days (repriced 1 d ago: step-down working)."
+  "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 627 left after 22 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:52",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Shrapnel Bomb in amarr still has 29 left after 21 days (repriced 4 d ago: step-down working)."
+  "text": "Sell order for Shrapnel Bomb in amarr still has 29 left after 22 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_sell:53",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Zero-Point Mass Entangler in amarr still has 10 left after 21 days (repriced 4 d ago: step-down working)."
+  "text": "Sell order for Zero-Point Mass Entangler in amarr still has 10 left after 22 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_sell:55",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Polarized Light Neutron Blaster in amarr still has 1 left after 21 days (repriced 1 d ago: step-down working)."
+  "text": "Sell order for Polarized Light Neutron Blaster in amarr still has 1 left after 22 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:88",
@@ -183,7 +183,7 @@
   "key": "stale_stock:jita:62587",
   "severity": "info",
   "since": 1796054433.6770391,
-  "text": "41 \u00d7 Compressed Mercoxit II-Grade unsold in the jita hangar for 15 days."
+  "text": "41 \u00d7 Compressed Mercoxit II-Grade unsold in the jita hangar for 16 days."
  },
  {
   "key": "stale_stock:jita:82312",

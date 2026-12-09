@@ -1231,6 +1231,7 @@ type_id,name,volume,group_id
 19337,Gistii C-Type 5MN Microwarpdrive,10,46
 19339,Gistum C-Type 50MN Microwarpdrive,10,46
 19345,Gistum B-Type 50MN Microwarpdrive,10,46
+19349,,10,46
 19351,Gistum A-Type 50MN Microwarpdrive,10,46
 19353,,10,46
 19359,Gist X-Type 500MN Microwarpdrive,10,46
@@ -1493,6 +1494,7 @@ type_id,name,volume,group_id
 23416,'Peace' Large Remote Armor Repairer,25,325
 23473,Wasp EC-900,,
 23707,,5,639
+23719,Light Shield Maintenance Bot I,,
 23785,'Bailey' 1600mm Steel Plates,20,329
 23797,,10,62
 23803,'Censer' Medium Cap Battery,10,61
@@ -1742,6 +1744,7 @@ type_id,name,volume,group_id
 28280,'Augmented' Hornet,5,100
 28282,'Integrated' Infiltrator,10,100
 28284,'Augmented' Infiltrator,10,100
+28286,'Integrated' Ogre,,
 28288,'Augmented' Ogre,25,100
 28292,'Augmented' Praetor,25,100
 28296,'Augmented' Valkyrie,10,100
@@ -1918,6 +1921,7 @@ type_id,name,volume,group_id
 31167,Medium Hyperspatial Velocity Optimizer II,10,782
 31171,Small Low Friction Nozzle Joints II,5,782
 31173,Medium Low Friction Nozzle Joints II,10,782
+31183,Small Polycarbon Engine Housing II,5,782
 31185,Medium Polycarbon Engine Housing II,10,782
 31207,,5,1233
 31220,Small Gravity Capacitor Upgrade II,5,1233
