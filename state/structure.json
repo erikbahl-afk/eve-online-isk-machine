@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0659,
- "buy_orders": 5636,
- "buy_orders_reaching_jita": 5563,
+ "ask_ratio_median": 1.0586,
+ "buy_orders": 5618,
+ "buy_orders_reaching_jita": 5545,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5959,
+ "orders": 5941,
  "sell_orders": 323,
- "share_ask_below_jita": 0.2657,
+ "share_ask_below_jita": 0.262,
  "structure_id": 1042508032148,
- "t": 1796875273.951357,
+ "t": 1796877572.4929125,
  "top_ask_below_jita": [
   {
    "best_ask": 44970.0,
@@ -115,16 +115,8 @@
    "type_id": 46042
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 121400000.0,
-   "gap": 0.0099,
-   "name": "Syndicate Gas Cloud Scoop",
-   "s_bid_reach": 122600000.0,
-   "type_id": 28788
-  }
- ],
- "types": 3773,
- "types_also_in_jita": 3773,
- "types_bid_over_jita_reaching": 1
+ "top_bid_over_jita": [],
+ "types": 3764,
+ "types_also_in_jita": 3764,
+ "types_bid_over_jita_reaching": 0
 }

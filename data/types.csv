@@ -2265,7 +2265,7 @@ type_id,name,volume,group_id
 37304,Quad 800mm Repeating Cannon II,1000,55
 37306,Hexa 2500mm Repeating Cannon II,1000,55
 37450,Ice Mining Laser I,5,54
-37451,,5,54
+37451,Ice Mining Laser II,5,54
 37452,ORE Ice Mining Laser,5,54
 37453,Crucifier Navy Issue,,
 37454,,2500,
@@ -2527,7 +2527,7 @@ type_id,name,volume,group_id
 46490,,10,1936
 46633,Standup M-Set Asteroid Ore Grading Processor I,10,
 46637,Standup M-Set Moon Ore Grading Processor I,10,1943
-46847,Tengu Glacial Drift SKIN,,
+46847,Tengu Glacial Drift SKIN,0.01,1950
 47028,Neural Lace 'Blackglass' Net Intrusion 920-40,1,1230
 47029,Rattlesnake King's Ransom Luecin SKIN,,
 47037,Standup Siren I,6000,4778
@@ -2546,6 +2546,7 @@ type_id,name,volume,group_id
 47297,Unstable 50MN Microwarpdrive Mutaplasmid,1,1964
 47298,Standup Multirole Missile Launcher II,4000,1562
 47323,Standup Anticapital Missile Launcher II,,
+47325,Standup Guided Bomb Launcher II,,
 47327,Standup Point Defense Battery II,8000,1330
 47330,,8000,1329
 47332,Standup Heavy Energy Neutralizer II,8000,1329
@@ -2659,7 +2660,7 @@ type_id,name,volume,group_id
 49435,,0.01,1950
 49710,Kikimora,5000,420
 49711,Drekavac,15000,419
-49712,,10000,26
+49712,Rodiva,10000,26
 49713,Zarmazd,10000,832
 49724,,1,1964
 49725,,1,1964
@@ -3438,5 +3439,6 @@ type_id,name,volume,group_id
 98658,,0.01,1950
 98659,,0.01,1950
 98845,Imperial Navy Stasis Webifier,5,65
+99219,,0.01,1950
 99268,,0.01,1950
 99273,,0.01,1950

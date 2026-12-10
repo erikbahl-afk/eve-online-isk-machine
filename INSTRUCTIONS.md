@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Wed 09 Dec 20:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Wed 09 Dec 20:39 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 26 · **Est. time:** 20 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -24,8 +24,8 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 |---|---|---|---|---|---|
 | 1 | ☐ 'Vigilant' Vital Shield Boost Amplifier | 2 | **1,432,000** | 2,556,000 | 1,431,000 |
 | 2 | ☐ Breacher Pod Projection | 3 | **71,120,000** | 97,780,000 | 71,110,000 |
-| 3 | ☐ Compressed Mordunium IV-Grade | 1,864 | **19.85** | 27.97 | 19.84 |
-| 4 | ☐ Gravid Heat Sink Mutaplasmid | 4 | **5,414,000** | 7,447,000 | 5,413,000 |
+| 3 | ☐ Compressed Mordunium IV-Grade | 2,066 | **19.85** | 27.97 | 19.84 |
+| 4 | ☐ Gravid Heat Sink Mutaplasmid | 4 | **5,413,000** | 7,447,000 | 5,412,000 |
 
 ### Block 2 · should do · about 3 min
 _Short on time? Skip to the jump (step 15): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -59,7 +59,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Ionic Solutions | 4 | **2.74** | 3.63 | 2.73 |
+| 11 | ☐ Ionic Solutions | 1 | **2.74** | 3.52 | 2.73 |
 
 ### Block 3 · if there's time · about 2 min
 _Short on time? Skip to the jump (step 15): the next hub's Block 1 is worth more per minute than the rest of this hub._
