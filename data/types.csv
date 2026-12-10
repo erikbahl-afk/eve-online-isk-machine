@@ -850,6 +850,7 @@ type_id,name,volume,group_id
 15864,Imperial Navy Small Focused Pulse Laser,5,53
 15865,Imperial Navy Small Focused Beam Laser,5,53
 15881,,5,68
+15885,,5,68
 15887,Caldari Navy Warp Scrambler,5,52
 15889,Caldari Navy Warp Disruptor,5,52
 15891,Republic Fleet Warp Disruptor,5,52
@@ -2102,7 +2103,7 @@ type_id,name,volume,group_id
 33526,High-grade Ascendancy Delta,1,300
 33527,High-grade Ascendancy Epsilon,1,300
 33528,High-grade Ascendancy Gamma,1,300
-33529,,1,300
+33529,High-grade Ascendancy Omega,1,300
 33539,Shattered Villard Wheel,0.1,526
 33557,Mid-grade Ascendancy Beta,1,
 33561,,1,300
@@ -2353,7 +2354,7 @@ type_id,name,volume,group_id
 41238,10000MN Monopropellant Enduring Afterburner,1000,46
 41239,10000MN Afterburner II,1000,46
 41249,50000MN Microwarpdrive I,1000,
-41251,50000MN Quad LiF Restrained Microwarpdrive,1000,
+41251,50000MN Quad LiF Restrained Microwarpdrive,1000,46
 41267,Compact Compounds,0.001,1676
 41268,Compact Conductors,0.001,1676
 41271,Scourge Rage XL Torpedo,0.3,1677
@@ -2849,6 +2850,7 @@ type_id,name,volume,group_id
 58950,Large Industrial Core II,3500,515
 58966,,5,
 58972,,5,
+59630,,210,4093
 59633,Strong Veilguard Booster,1,303
 60032,Golem State Police SKIN,0.01,
 60244,,100,4137
@@ -2977,7 +2979,7 @@ type_id,name,volume,group_id
 72903,Probe Fleet Issue,2500,25
 72904,Heron Navy Issue,2500,25
 72907,,2500,25
-72913,Imicus Navy Issue,,
+72913,Imicus Navy Issue,2500,25
 73455,Prophecy Sanguinary Savant SKIN,,
 73466,Paladin Order of Tetrimon SKIN,0.01,
 73789,Coercer Navy Issue,5000,420
@@ -3172,7 +3174,7 @@ type_id,name,volume,group_id
 90734,,0.01,
 90739,,1,1194
 91174,Perseverance,5000,420
-91233,,1,1194
+91233,Perseverance Blueprint Crate,1,1194
 91251,Pioneer Consortium Issue Aurora Universalis SKIN,,
 91283,Hulk Refined Resourcer SKIN,,
 91619,,0.01,1950

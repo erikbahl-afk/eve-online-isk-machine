@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0566,
- "buy_orders": 5664,
- "buy_orders_reaching_jita": 5590,
+ "ask_ratio_median": 1.064,
+ "buy_orders": 5661,
+ "buy_orders_reaching_jita": 5588,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5993,
- "sell_orders": 329,
- "share_ask_below_jita": 0.2564,
+ "orders": 5987,
+ "sell_orders": 326,
+ "share_ask_below_jita": 0.2537,
  "structure_id": 1042508032148,
- "t": 1796860862.5390432,
+ "t": 1796868074.3602161,
  "top_ask_below_jita": [
   {
    "best_ask": 44970.0,
@@ -24,15 +24,8 @@
    "type_id": 3321
   },
   {
-   "best_ask": 8996000.0,
-   "gap": 0.8455,
-   "name": "",
-   "s_ask": 1390000.0,
-   "type_id": 53053
-  },
-  {
-   "best_ask": 339600.0,
-   "gap": 0.578,
+   "best_ask": 336100.0,
+   "gap": 0.5736,
    "name": "",
    "s_ask": 143300.0,
    "type_id": 47729
@@ -73,13 +66,6 @@
    "type_id": 45665
   },
   {
-   "best_ask": 34800000.0,
-   "gap": 0.4253,
-   "name": "",
-   "s_ask": 20000000.0,
-   "type_id": 47638
-  },
-  {
    "best_ask": 128500000.0,
    "gap": 0.4163,
    "name": "",
@@ -113,18 +99,39 @@
    "name": "",
    "s_ask": 3000000.0,
    "type_id": 44891
+  },
+  {
+   "best_ask": 1200000000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 750000000.0,
+   "type_id": 46042
+  },
+  {
+   "best_ask": 44730000.0,
+   "gap": 0.3628,
+   "name": "",
+   "s_ask": 28500000.0,
+   "type_id": 54440
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 436300000.0,
-   "gap": 0.0131,
-   "name": "Skill Extractor",
-   "s_bid_reach": 442000000.0,
-   "type_id": 40519
+   "best_bid": 6506000000.0,
+   "gap": 0.0005,
+   "name": "",
+   "s_bid_reach": 6509000000.0,
+   "type_id": 28846
+  },
+  {
+   "best_bid": 553000.0,
+   "gap": 0.0004,
+   "name": "Power Diagnostic System II",
+   "s_bid_reach": 553200.0,
+   "type_id": 1541
   }
  ],
- "types": 3784,
- "types_also_in_jita": 3784,
- "types_bid_over_jita_reaching": 1
+ "types": 3781,
+ "types_also_in_jita": 3781,
+ "types_bid_over_jita_reaching": 2
 }
