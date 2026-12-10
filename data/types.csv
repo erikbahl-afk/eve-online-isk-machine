@@ -602,6 +602,7 @@ type_id,name,volume,group_id
 13228,Zainou 'Snapshot' Auto-Targeting Explosion Radius FR-1003,,
 13229,Zainou 'Snapshot' Heavy Missiles HM-703,1,746
 13231,,1,746
+13233,Zainou 'Gypsy' Long Range Targeting LT-803,,
 13237,Eifyr and Co. 'Rogue' Navigation NN-603,1,747
 13240,Eifyr and Co. 'Rogue' Evasive Maneuvering EM-703,1,747
 13242,Eifyr and Co. 'Rogue' Warp Drive Speed WS-610,1,
@@ -2931,7 +2932,7 @@ type_id,name,volume,group_id
 62521,Compressed Scordite II-Grade,0.0015,460
 62522,Compressed Scordite III-Grade,0.0015,460
 62523,Compressed Scordite IV-Grade,0.0015,460
-62524,,0.003,459
+62524,Compressed Pyroxeres,0.003,459
 62525,Compressed Pyroxeres II-Grade,0.003,459
 62526,,0.003,
 62528,,0.0035,458
@@ -3333,6 +3334,7 @@ type_id,name,volume,group_id
 96842,Clotted Bronze Metallic - Unlimited,,
 96844,Entropic Rose Metallic - Unlimited,,
 96845,Star of Pochven Background,0.1,5082
+97263,Hybrid Drone Specialization,,
 97265,Criterion Cipher,0.1,474
 97422,Vedmak Blood Raiders Crimson Mark SKIN,,
 97423,,0.01,1950
