@@ -1,16 +1,16 @@
 {
- "ask_ratio_median": 1.0589,
- "buy_orders": 5689,
- "buy_orders_reaching_jita": 5616,
+ "ask_ratio_median": 1.0633,
+ "buy_orders": 5717,
+ "buy_orders_reaching_jita": 5644,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6008,
- "sell_orders": 319,
- "share_ask_below_jita": 0.2454,
+ "orders": 6037,
+ "sell_orders": 320,
+ "share_ask_below_jita": 0.2416,
  "structure_id": 1042508032148,
- "t": 1796918452.5778828,
+ "t": 1796925654.2950723,
  "top_ask_below_jita": [
   {
-   "best_ask": 44970.0,
+   "best_ask": 44960.0,
    "gap": 0.9254,
    "name": "",
    "s_ask": 3356.0,
@@ -101,58 +101,22 @@
    "type_id": 3665
   },
   {
-   "best_ask": 1200000000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 750000000.0,
-   "type_id": 46042
-  },
-  {
    "best_ask": 4800000.0,
    "gap": 0.375,
    "name": "",
    "s_ask": 3000000.0,
    "type_id": 44891
-  }
- ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 21220.0,
-   "gap": 0.0005,
-   "name": "Compressed Fullerite-C32",
-   "s_bid_reach": 21230.0,
-   "type_id": 62404
   },
   {
-   "best_bid": 9135000.0,
-   "gap": 0.0002,
+   "best_ask": 1200000000.0,
+   "gap": 0.375,
    "name": "",
-   "s_bid_reach": 9137000.0,
-   "type_id": 98276
-  },
-  {
-   "best_bid": 48320.0,
-   "gap": 0.0002,
-   "name": "Compressed Fullerite-C540",
-   "s_bid_reach": 48330.0,
-   "type_id": 62405
-  },
-  {
-   "best_bid": 71910000.0,
-   "gap": 0.0001,
-   "name": "Pithum C-Type Medium Shield Booster",
-   "s_bid_reach": 71920000.0,
-   "type_id": 19187
-  },
-  {
-   "best_bid": 8403000.0,
-   "gap": 0.0001,
-   "name": "Chaotic Firestorm Filament",
-   "s_bid_reach": 8404000.0,
-   "type_id": 47899
+   "s_ask": 750000000.0,
+   "type_id": 46042
   }
  ],
- "types": 3797,
- "types_also_in_jita": 3797,
- "types_bid_over_jita_reaching": 5
+ "top_bid_over_jita": [],
+ "types": 3810,
+ "types_also_in_jita": 3810,
+ "types_bid_over_jita_reaching": 0
 }

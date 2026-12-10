@@ -130,7 +130,7 @@ type_id,name,volume,group_id
 2346,Synthetic Synapses,3,1040
 2348,Gel-Matrix Biopaste,3,1040
 2349,Supercomputers,3,1040
-2352,Nuclear Reactors,3,
+2352,Nuclear Reactors,3,1040
 2358,Biotech Research Reports,3,1040
 2360,Industrial Explosives,3,1040
 2361,Hermetic Membranes,3,1040
@@ -157,7 +157,7 @@ type_id,name,volume,group_id
 2463,Nanites,0.75,1034
 2478,Berserker II,25,100
 2506,Mjolnir Torpedo,0.05,89
-2539,,5,
+2539,,5,295
 2553,EM Shield Amplifier II,5,295
 2559,,5,201
 2563,,5,
@@ -284,7 +284,7 @@ type_id,name,volume,group_id
 3693,,0.75,1034
 3695,Polytextiles,0.75,1034
 3697,Silicate Glass,0.75,1034
-3725,,0.75,1034
+3725,Livestock,0.75,1034
 3756,Gnosis,15000,419
 3775,Viral Agent,0.75,1034
 3779,,0.19,1042
@@ -404,7 +404,7 @@ type_id,name,volume,group_id
 10631,Rocket Launcher II,5,507
 10694,,5,74
 10842,,50,40
-10858,Large Shield Booster II,,
+10858,Large Shield Booster II,25,40
 11172,Helios,2500,830
 11176,Crow,2500,831
 11178,Raptor,2500,831
@@ -710,7 +710,7 @@ type_id,name,volume,group_id
 14074,Shadow Serpentis Multispectrum Energized Membrane,5,326
 14094,Dark Blood Thermal Energized Membrane,,
 14100,Domination Tracking Enhancer,5,211
-14102,,5,46
+14102,Domination 100MN Afterburner,5,46
 14104,Shadow Serpentis 100MN Afterburner,5,46
 14106,Domination 10MN Afterburner,5,46
 14108,Shadow Serpentis 10MN Afterburner,5,46
@@ -1251,6 +1251,7 @@ type_id,name,volume,group_id
 19359,Gist X-Type 500MN Microwarpdrive,10,46
 19363,Centum B-Type EM Energized Membrane,5,326
 19421,,0.1,493
+19538,High-grade Talisman Epsilon,1,300
 19540,High-grade Snake Alpha,1,300
 19547,Inherent Implants 'Noble' Repair Systems RS-605,,
 19548,Inherent Implants 'Noble' Remote Armor Repair Systems RA-705,1,
@@ -1629,7 +1630,7 @@ type_id,name,volume,group_id
 26290,,20,
 26292,,20,
 26294,Large Auxiliary Nano Pump II,20,
-26296,,20,
+26296,Large Nanobot Accelerator II,20,773
 26302,Large Trimark Armor Pump II,20,773
 26310,Large Low Friction Nozzle Joints II,20,
 26312,Large Polycarbon Engine Housing II,,
@@ -2057,6 +2058,7 @@ type_id,name,volume,group_id
 32104,,1,
 32105,Low-grade Grail Gamma,1,
 32109,Low-grade Spur Delta,,
+32116,Low-grade Talon Gamma,,
 32246,RSS Core Scanner Probe,0.1,479
 32254,Imperial Navy Modified 'Noble' Implant,1,738
 32255,,1,749
