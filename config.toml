@@ -191,6 +191,15 @@ note = "BOLD (clock restarts 12-04: 0 trades to 12-03, see journal): no Jita sta
 station_enabled = false
 
 [[variants]]
+name = "start_1b_defer"
+kind = "regular"
+note = "flex probe (12-10): 1B start + maint_defer_rate 5M/min: upkeep under 5 M/min waits until after new buys (start_1b spends 27-34% of capped sessions on it)"
+[variants.capital]
+start_isk = 1_000_000_000
+[variants.strategy]
+maint_defer_rate = 5_000_000
+
+[[variants]]
 name = "stale_step_20"
 kind = "regular"
 note = "risk probe: stale_step 0.20 (vs 0.10): faster step-down of stale sells frees capital sooner; judged on liq, unsold, realized"

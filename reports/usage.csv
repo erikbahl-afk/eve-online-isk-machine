@@ -34,3 +34,4 @@ date,topic,tool_calls,notes
 2026-12-07,audit the picks,28,bot down ~48h (render KeyError on Sat's move-cancel step) fixed + test; avoid Sver's Salvager (new/falling) and DHPL II (1.72x spike)
 2026-12-08,competition,19,"rival timing unchanged (00-06 UTC quietest); 233 Jita bot books but main on 1 (0/9 new bids since top_floor); avoid State Security Token; move exits waiting on next Amarr session"
 2026-12-09,open questions + time,22,"none due (Q1 12-16); bot healthy; start_1b at 1500 s cap 31/32 plans with ~30% on <5 M/min upkeep -> built maint_defer_rate (off), probe candidate Thu"
+2026-12-10,experiments,17,"more_time lead holds post reach_days (+9.6% vs +5.0% wk); imports_only waiting to list in Dodixie (no session since 12-07); started start_1b_defer (maint_defer 5M/min); slots 6/6"

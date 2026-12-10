@@ -772,3 +772,19 @@
   floor or on the step-down; 3 moving to Jita. Idle Jita bids: dust or outbid (plan cancels Dromi/Hyperflurite/Standup Reactor, 763M). 10k SP: user. Thresholds kept.
 - Next: Thu experiments: slots full (6). Start a `start_1b` + maint_defer_rate 5e6 probe if a slot frees; success = more new bids per session and higher
   realized at equal liq/unsold over 2 wks. Fri: SKINs/Dread RL loss decision.
+
+## 2026-12-10 · experiments (Thursday)
+- Scoreboard since 12-04 (book NW): main −0.29% (realized 140.9M all-time, liq 56%), control_fresh −0.71% (liq 85%), start_1b +4.98%,
+  **start_1b_more_time +9.59%** (all-time +17.85% vs +7.78%), stale_step_20 0.00% (liq 92%, unsold 45%), imports_only 0.00% (liq 80%, unsold 90%).
+- No sim login since Mon 12-07 19:05 (random schedule), so this week's moves come from resting orders.
+- more_time lead holds after Sun's reach_days fix (since 12-07: +8.52% vs +3.65%). It's spread across items (top item 21.8M; realized without
+  best+worst 160M vs 76M) and 55 vs 30 sells since 12-04. Extra early time ≈ 2× return at 1B. **Extend to Fri**, then write it up for go-live and kill it.
+- imports_only: courier 1 (3.04B) reached **Dodixie** 12-08, courier 2 (1.43B) lands today. 0 orders: no session since then, and the current plan
+  jumps to Dodixie and lists 12 sells. Not a bug. ~89% of its NW is in one hub. **Extend**; judge vs control_fresh on Thu 12-17.
+- stale_step_20 vs control_fresh (same dates since 12-04): 0.00% vs −0.71%, liq 92% vs 85%, unsold 45% vs 62%: better on risk. **Extend** to 12-17 (2-week bar).
+- **Started start_1b_defer** (flex, regular): 1B start + `maint_defer_rate` 5M/min. Success = more new bids per session and higher realized
+  at equal liq/unsold vs start_1b over the same dates (fresh start, so compare plan mix first, then return from ~12-17). Slots 6/6.
+- Alerts (34): unchanged from Wed. Liquidation 56% / Typhoon 8.1%: legacy 10-31 lot, accepted (push lines 50%/15% not hit). Move exits and
+  stale Amarr sells wait on main's next Amarr session. Idle Jita bids: dust or outbid (the plan cancels the 763M). 10k SP: waiting on the user. Thresholds kept.
+- Projection 1B: start_1b ≈ 1.5%/wk → ~95 wks to 4B; more_time ≈ 3.4%/wk → ~42 wks. Extra time is worth the most early on.
+- Next: Fri memo: more_time write-up, the SKIN/Dread RL loss decision. Check that start_1b_defer initialised at the next run.
