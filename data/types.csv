@@ -603,7 +603,7 @@ type_id,name,volume,group_id
 13229,Zainou 'Snapshot' Heavy Missiles HM-703,1,746
 13231,,1,746
 13237,Eifyr and Co. 'Rogue' Navigation NN-603,1,747
-13240,Eifyr and Co. 'Rogue' Evasive Maneuvering EM-703,1,
+13240,Eifyr and Co. 'Rogue' Evasive Maneuvering EM-703,1,747
 13242,Eifyr and Co. 'Rogue' Warp Drive Speed WS-610,1,
 13243,,1,
 13244,Eifyr and Co. 'Gunslinger' Surgical Strike SS-903,1,742
@@ -1045,6 +1045,7 @@ type_id,name,volume,group_id
 18684,Core C-Type 100MN Afterburner,5,46
 18686,Coreli B-Type 1MN Afterburner,5,46
 18688,Corelum B-Type 10MN Afterburner,5,46
+18690,,5,46
 18692,Coreli A-Type 1MN Afterburner,5,46
 18696,,5,46
 18698,Core X-Type 100MN Afterburner,5,46
@@ -1229,7 +1230,7 @@ type_id,name,volume,group_id
 19299,,5,338
 19301,Gist X-Type Shield Boost Amplifier,5,338
 19303,Pith B-Type Shield Boost Amplifier,5,338
-19311,,5,
+19311,Pith A-Type Shield Boost Amplifier,5,338
 19313,,10,46
 19315,Corelum C-Type 50MN Microwarpdrive,10,46
 19317,,10,46
@@ -1313,6 +1314,7 @@ type_id,name,volume,group_id
 20423,Datacore - Nuclear Physics,0.1,333
 20424,Datacore - Mechanical Engineering,0.1,333
 20443,Ogdin's Eye Coordination Enhancer,1,742
+20444,,1000,53
 20445,Dual Giga Pulse Laser I Blueprint,,
 20498,High-grade Halo Alpha,,
 20499,,1,
@@ -2055,6 +2057,7 @@ type_id,name,volume,group_id
 32109,Low-grade Spur Delta,,
 32246,RSS Core Scanner Probe,0.1,479
 32254,Imperial Navy Modified 'Noble' Implant,1,738
+32255,,1,749
 32262,Black Eagle Drone Link Augmentor,25,647
 32305,Armageddon Navy Issue,50000,27
 32307,Dominix Navy Issue,50000,27
