@@ -1330,6 +1330,7 @@ type_id,name,volume,group_id
 20563,,100,330
 20565,Improved 'Guise' Cloaking Device II,100,330
 20567,'Dyad' Co-Processor I,5,
+20569,,5,285
 20595,'Gallows' Light Missile Launcher,5,509
 20599,'Undertaker' Heavy Missile Launcher,10,
 20613,'Glycerine' Shield Boost Amplifier,5,338
@@ -3085,6 +3086,7 @@ type_id,name,volume,group_id
 85401,Engineering Mutaplasmid Residue,0.01,1996
 85447,Glorified Gravid Medium Armor Plate Mutaplasmid,,
 85514,Glorified Gravid Large Cap Battery Mutaplasmid,1,1964
+85515,Glorified Decayed Large Cap Battery Mutaplasmid,,
 85521,,1,1964
 85531,Glorified Unstable Small Shield Booster Mutaplasmid,,
 85539,Glorified Unstable Medium Shield Extender Mutaplasmid,1,1964
