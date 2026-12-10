@@ -722,7 +722,7 @@ type_id,name,volume,group_id
 14120,Shadow Serpentis 50MN Microwarpdrive,10,46
 14122,Domination 5MN Microwarpdrive,10,46
 14124,Shadow Serpentis 5MN Microwarpdrive,10,46
-14126,Domination Overdrive Injector,5,
+14126,Domination Overdrive Injector,5,764
 14127,Domination Nanofiber Structure,5,763
 14128,Dark Blood Reactor Control Unit,5,769
 14130,True Sansha Reactor Control Unit,5,769
@@ -2899,6 +2899,7 @@ type_id,name,volume,group_id
 62379,,1,4168
 62380,Compressed Celadon Mykoserocin,1,4168
 62383,Compressed Malachite Mykoserocin,1,4168
+62384,,1,4168
 62385,Compressed Viridian Mykoserocin,,
 62392,Compressed Malachite Cytoserocin,1,4168
 62394,Compressed Viridian Cytoserocin,1,4168
