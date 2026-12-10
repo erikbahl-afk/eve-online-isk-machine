@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.061,
- "buy_orders": 5692,
- "buy_orders_reaching_jita": 5619,
+ "ask_ratio_median": 1.0617,
+ "buy_orders": 5680,
+ "buy_orders_reaching_jita": 5607,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6014,
+ "orders": 6002,
  "sell_orders": 322,
  "share_ask_below_jita": 0.2426,
  "structure_id": 1042508032148,
- "t": 1796896877.4126003,
+ "t": 1796898361.1136553,
  "top_ask_below_jita": [
   {
    "best_ask": 44970.0,
@@ -22,13 +22,6 @@
    "name": "",
    "s_ask": 40000.0,
    "type_id": 3321
-  },
-  {
-   "best_ask": 469.9,
-   "gap": 0.6031,
-   "name": "",
-   "s_ask": 186.5,
-   "type_id": 90484
   },
   {
    "best_ask": 76370000.0,
@@ -101,6 +94,13 @@
    "type_id": 3665
   },
   {
+   "best_ask": 4800000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 3000000.0,
+   "type_id": 44891
+  },
+  {
    "best_ask": 1200000000.0,
    "gap": 0.375,
    "name": "",
@@ -108,23 +108,23 @@
    "type_id": 46042
   },
   {
-   "best_ask": 4800000.0,
-   "gap": 0.375,
+   "best_ask": 44730000.0,
+   "gap": 0.3628,
    "name": "",
-   "s_ask": 3000000.0,
-   "type_id": 44891
+   "s_ask": 28500000.0,
+   "type_id": 54440
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 628900.0,
-   "gap": 0.0224,
-   "name": "Imperial Navy Standard L",
-   "s_bid_reach": 643000.0,
-   "type_id": 23113
+   "best_bid": 259500.0,
+   "gap": 0.0004,
+   "name": "",
+   "s_bid_reach": 259600.0,
+   "type_id": 98839
   }
  ],
- "types": 3800,
- "types_also_in_jita": 3800,
+ "types": 3797,
+ "types_also_in_jita": 3797,
  "types_bid_over_jita_reaching": 1
 }

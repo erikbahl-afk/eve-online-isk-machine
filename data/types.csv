@@ -2308,7 +2308,7 @@ type_id,name,volume,group_id
 40349,25000mm Crystalline Carbonide Restrained Plates,1000,329
 40350,25000mm Rolled Tungsten Compact Plates,1000,329
 40351,25000mm Steel Plates II,1000,329
-40354,,1000,38
+40354,Capital Shield Extender I,1000,38
 40356,Capital F-S9 Regolith Compact Shield Extender,1000,38
 40357,Capital Shield Extender II,1000,38
 40361,,800,1652
@@ -2740,6 +2740,7 @@ type_id,name,volume,group_id
 53984,Signal-5 'Needlejack' Filament,0.1,4041
 53986,Signal-15 'Needlejack' Filament,0.1,4041
 54162,Bouquet of Flowers,1,1194
+54393,High-grade Hydra Beta,1,300
 54394,,1,300
 54395,,1,300
 54397,High-grade Hydra Omega,1,300
