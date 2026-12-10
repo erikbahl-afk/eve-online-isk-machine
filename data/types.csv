@@ -717,7 +717,7 @@ type_id,name,volume,group_id
 14110,,5,46
 14112,Shadow Serpentis 1MN Afterburner,5,46
 14114,,10,46
-14116,,10,46
+14116,Shadow Serpentis 500MN Microwarpdrive,10,46
 14118,,10,46
 14120,Shadow Serpentis 50MN Microwarpdrive,10,46
 14122,Domination 5MN Microwarpdrive,10,46
@@ -924,7 +924,7 @@ type_id,name,volume,group_id
 16638,Titanium,0.05,427
 16639,Scandium,0.05,427
 16640,Cobalt,0.05,427
-16641,Chromium,0.05,
+16641,Chromium,0.05,427
 16642,Vanadium,0.05,427
 16643,Cadmium,0.05,427
 16644,Platinum,0.05,427
@@ -1317,7 +1317,7 @@ type_id,name,volume,group_id
 20423,Datacore - Nuclear Physics,0.1,333
 20424,Datacore - Mechanical Engineering,0.1,333
 20443,Ogdin's Eye Coordination Enhancer,1,742
-20444,,1000,53
+20444,Dual Giga Pulse Laser I,1000,53
 20445,Dual Giga Pulse Laser I Blueprint,,
 20498,High-grade Halo Alpha,,
 20499,,1,
@@ -1439,6 +1439,7 @@ type_id,name,volume,group_id
 22444,Sleipnir,15000,540
 22446,Vulture,15000,540
 22448,Absolution,15000,540
+22452,,5000,541
 22456,Sabre,5000,541
 22460,,5000,541
 22464,Flycatcher,5000,541
