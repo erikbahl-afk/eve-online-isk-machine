@@ -827,6 +827,7 @@ type_id,name,volume,group_id
 15749,,5,
 15751,Republic Fleet 50MN Microwarpdrive,10,46
 15753,Republic Fleet 10MN Afterburner,5,46
+15757,,5,46
 15761,,5,46
 15764,Federation Navy 50MN Microwarpdrive,10,46
 15766,Federation Navy 10MN Afterburner,5,46
@@ -1297,7 +1298,7 @@ type_id,name,volume,group_id
 20199,Dread Guristas Multispectral ECM,5,201
 20211,Heavy Missile Specialization,,
 20212,Cruise Missile Specialization,0.01,256
-20213,,0.01,256
+20213,Torpedo Specialization,0.01,256
 20327,Capital Energy Turret,,
 20342,Advanced Spaceship Command,0.01,257
 20351,800mm Steel Plates II,,

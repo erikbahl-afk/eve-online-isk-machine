@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.069,
- "buy_orders": 5717,
- "buy_orders_reaching_jita": 5645,
+ "ask_ratio_median": 1.0682,
+ "buy_orders": 5735,
+ "buy_orders_reaching_jita": 5663,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6036,
- "sell_orders": 319,
- "share_ask_below_jita": 0.2425,
+ "orders": 6053,
+ "sell_orders": 318,
+ "share_ask_below_jita": 0.2434,
  "structure_id": 1042508032148,
- "t": 1796937892.5668545,
+ "t": 1796940054.5808065,
  "top_ask_below_jita": [
   {
    "best_ask": 44960.0,
@@ -24,8 +24,8 @@
    "type_id": 90484
   },
   {
-   "best_ask": 335700.0,
-   "gap": 0.5731,
+   "best_ask": 335500.0,
+   "gap": 0.5729,
    "name": "",
    "s_ask": 143300.0,
    "type_id": 47729
@@ -117,14 +117,105 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 4498000.0,
+   "best_bid": 10190000.0,
+   "gap": 0.001,
+   "name": "Pithum C-Type EM Shield Amplifier",
+   "s_bid_reach": 10200000.0,
+   "type_id": 19215
+  },
+  {
+   "best_bid": 10310000.0,
+   "gap": 0.001,
+   "name": "Unstable Ice Harvester Mutaplasmid",
+   "s_bid_reach": 10320000.0,
+   "type_id": 90523
+  },
+  {
+   "best_bid": 140000000.0,
+   "gap": 0.0007,
+   "name": "",
+   "s_bid_reach": 140100000.0,
+   "type_id": 3546
+  },
+  {
+   "best_bid": 2657000.0,
+   "gap": 0.0004,
+   "name": "Large Remote Capacitor Transmitter II",
+   "s_bid_reach": 2658000.0,
+   "type_id": 12102
+  },
+  {
+   "best_bid": 666800000.0,
+   "gap": 0.0003,
+   "name": "",
+   "s_bid_reach": 667000000.0,
+   "type_id": 54752
+  },
+  {
+   "best_bid": 384900.0,
+   "gap": 0.0003,
+   "name": "",
+   "s_bid_reach": 385000.0,
+   "type_id": 1236
+  },
+  {
+   "best_bid": 477400.0,
    "gap": 0.0002,
-   "name": "'Dunk' Salvage Drone",
-   "s_bid_reach": 4499000.0,
-   "type_id": 55761
+   "name": "",
+   "s_bid_reach": 477500.0,
+   "type_id": 58972
+  },
+  {
+   "best_bid": 52180000.0,
+   "gap": 0.0002,
+   "name": "True Sansha Capacitor Power Relay",
+   "s_bid_reach": 52190000.0,
+   "type_id": 14146
+  },
+  {
+   "best_bid": 522600.0,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 522700.0,
+   "type_id": 18068
+  },
+  {
+   "best_bid": 537000.0,
+   "gap": 0.0002,
+   "name": "Ice Mining Laser I",
+   "s_bid_reach": 537100.0,
+   "type_id": 37450
+  },
+  {
+   "best_bid": 54220000.0,
+   "gap": 0.0002,
+   "name": "ORE Ice Mining Laser",
+   "s_bid_reach": 54230000.0,
+   "type_id": 37452
+  },
+  {
+   "best_bid": 560300.0,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 560400.0,
+   "type_id": 2333
+  },
+  {
+   "best_bid": 5936000.0,
+   "gap": 0.0002,
+   "name": "Inshore EC-300-I",
+   "s_bid_reach": 5937000.0,
+   "type_id": 92039
+  },
+  {
+   "best_bid": 705200.0,
+   "gap": 0.0001,
+   "name": "",
+   "s_bid_reach": 705300.0,
+   "type_id": 33199
   }
  ],
- "types": 3808,
- "types_also_in_jita": 3808,
- "types_bid_over_jita_reaching": 1
+ "types": 3821,
+ "types_also_in_jita": 3821,
+ "types_bid_over_jita_reaching": 14
 }
