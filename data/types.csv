@@ -862,6 +862,7 @@ type_id,name,volume,group_id
 15899,Caldari Navy Medium Shield Booster,,
 15900,Caldari Navy Large Shield Booster,25,40
 15902,Republic Fleet Small Shield Booster,5,40
+15904,Republic Fleet Large Shield Booster,,
 15905,Caldari Navy Shield Boost Amplifier,5,338
 15907,Republic Fleet Shield Boost Amplifier,5,338
 15909,Caldari Navy EM Shield Amplifier,5,295
@@ -1326,7 +1327,7 @@ type_id,name,volume,group_id
 20527,Gallente Freighter,,
 20528,Minmatar Freighter,,
 20532,Minmatar Dreadnought,,
-20561,Prototype 'Poncho' Cloaking Device I,,
+20561,Prototype 'Poncho' Cloaking Device I,100,330
 20563,,100,330
 20565,Improved 'Guise' Cloaking Device II,100,330
 20567,'Dyad' Co-Processor I,5,
