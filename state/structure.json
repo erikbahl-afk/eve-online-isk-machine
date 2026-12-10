@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0619,
- "buy_orders": 5685,
- "buy_orders_reaching_jita": 5610,
+ "ask_ratio_median": 1.0566,
+ "buy_orders": 5664,
+ "buy_orders_reaching_jita": 5590,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6017,
- "sell_orders": 332,
+ "orders": 5993,
+ "sell_orders": 329,
  "share_ask_below_jita": 0.2564,
  "structure_id": 1042508032148,
- "t": 1796853680.3789964,
+ "t": 1796860862.5390432,
  "top_ask_below_jita": [
   {
    "best_ask": 44970.0,
@@ -31,8 +31,8 @@
    "type_id": 53053
   },
   {
-   "best_ask": 339700.0,
-   "gap": 0.5782,
+   "best_ask": 339600.0,
+   "gap": 0.578,
    "name": "",
    "s_ask": 143300.0,
    "type_id": 47729
@@ -108,30 +108,23 @@
    "type_id": 3665
   },
   {
-   "best_ask": 1200000000.0,
+   "best_ask": 4800000.0,
    "gap": 0.375,
    "name": "",
-   "s_ask": 750000000.0,
-   "type_id": 46042
+   "s_ask": 3000000.0,
+   "type_id": 44891
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 10680000.0,
-   "gap": 0.0009,
-   "name": "Agency 'Hardshell' TB7 Dose III",
-   "s_bid_reach": 10690000.0,
-   "type_id": 46003
-  },
-  {
-   "best_bid": 18120000.0,
-   "gap": 0.0006,
-   "name": "Buzzard",
-   "s_bid_reach": 18130000.0,
-   "type_id": 11192
+   "best_bid": 436300000.0,
+   "gap": 0.0131,
+   "name": "Skill Extractor",
+   "s_bid_reach": 442000000.0,
+   "type_id": 40519
   }
  ],
- "types": 3794,
- "types_also_in_jita": 3794,
- "types_bid_over_jita_reaching": 2
+ "types": 3784,
+ "types_also_in_jita": 3784,
+ "types_bid_over_jita_reaching": 1
 }

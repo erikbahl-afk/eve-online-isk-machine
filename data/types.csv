@@ -8,7 +8,7 @@ type_id,name,volume,group_id
 39,Zydrine,0.01,18
 40,Megacyte,0.01,18
 44,Enriched Uranium,0.75,1034
-193,EMP M,,
+193,EMP M,0.0125,83
 200,,0.025,83
 201,,0.025,83
 202,,0.05,386
@@ -133,7 +133,7 @@ type_id,name,volume,group_id
 2358,Biotech Research Reports,3,1040
 2360,Industrial Explosives,3,1040
 2361,Hermetic Membranes,3,1040
-2364,,5,205
+2364,Heat Sink II,5,205
 2366,Hazmat Detection Systems,3,1040
 2389,Plasmoids,0.19,1042
 2390,Electrolytes,0.19,1042
@@ -344,7 +344,7 @@ type_id,name,volume,group_id
 7171,Tachyon Modulated Energy Beam I,20,53
 7447,425mm Prototype Gauss Gun,20,74
 7579,Modal Light Neutron Particle Accelerator I,5,74
-8027,,10,511
+8027,Prototype 'Arbalest' Rapid Light Missile Launcher,10,511
 8105,'Arbalest' Heavy Missile Launcher,10,510
 8263,,5,
 8433,Medium Azeotropic Restrained Shield Extender,10,38
@@ -433,7 +433,7 @@ type_id,name,volume,group_id
 11371,Wolf,2500,324
 11377,Nemesis,2500,834
 11379,Hawk,2500,324
-11381,,2500,
+11381,,2500,324
 11387,,2500,893
 11393,Retribution,2500,324
 11399,Morphite,0.01,18
@@ -556,6 +556,7 @@ type_id,name,volume,group_id
 12563,Scorch S,1,375
 12565,,1,375
 12608,Hail S,0.0025,372
+12612,,0.0025,377
 12631,,0.0025,376
 12729,Crane,20000,1202
 12731,Bustard,20000,380
@@ -686,6 +687,7 @@ type_id,name,volume,group_id
 13988,,5,328
 13990,,5,328
 13992,Domination Thermal Armor Hardener,5,328
+13994,Domination EM Shield Hardener,5,77
 13998,Domination Multispectrum Shield Hardener,5,77
 14001,True Sansha Multispectrum Coating,5,98
 14003,,5,98
@@ -1129,7 +1131,7 @@ type_id,name,volume,group_id
 19015,Coreli A-Type Small Armor Repairer,5,62
 19017,Corpum C-Type Medium Armor Repairer,10,62
 19019,Corpum B-Type Medium Armor Repairer,10,62
-19021,,10,62
+19021,Corpum A-Type Medium Armor Repairer,10,62
 19023,Centum C-Type Medium Armor Repairer,10,62
 19025,Centum B-Type Medium Armor Repairer,10,62
 19027,Centum A-Type Medium Armor Repairer,10,62
@@ -1280,7 +1282,7 @@ type_id,name,volume,group_id
 20161,High-grade Crystal Omega,,
 20171,Datacore - Hydromagnetic Physics,0.1,333
 20172,,0.1,
-20183,,1300000,513
+20183,Providence,1300000,513
 20185,Charon,1300000,513
 20187,,1300000,513
 20189,,1300000,513
@@ -2143,7 +2145,7 @@ type_id,name,volume,group_id
 33928,,1,300
 33941,Low-grade Harvest Alpha,1,300
 33942,Low-grade Harvest Beta,1,300
-33943,,1,300
+33943,Low-grade Harvest Delta,1,300
 33944,Low-grade Harvest Epsilon,1,300
 33945,,1,300
 33946,Low-grade Harvest Omega,1,300
@@ -2791,7 +2793,7 @@ type_id,name,volume,group_id
 56701,Mobile Sanguine Harvester,100,1250
 56715,Cultural Semiosis Data,0.1,526
 56716,Protective Equipment Patterns,0.1,526
-57004,Capsule Aurora Universalis SKIN,,
+57004,Capsule Aurora Universalis SKIN,0.01,1950
 57064,Rifter Zakura Shumyu SKIN,,
 57112,Low-grade Rapture Gamma,,
 57113,Low-grade Rapture Delta,1,300
@@ -3170,6 +3172,7 @@ type_id,name,volume,group_id
 90734,,0.01,
 90739,,1,1194
 91174,Perseverance,5000,420
+91233,,1,1194
 91251,Pioneer Consortium Issue Aurora Universalis SKIN,,
 91283,Hulk Refined Resourcer SKIN,,
 91619,,0.01,1950

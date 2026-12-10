@@ -3,13 +3,13 @@
 
 # Session checklist
 
-**Updated:** Wed 09 Dec 14:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
-**Steps:** 27 · **Est. time:** 19 min. Work top to bottom; stop any time.  
+**Updated:** Wed 09 Dec 16:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Steps:** 26 · **Est. time:** 19 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
 **Prices:** "Type this" was correct when written. If the market moved since then, apply the rule instead (4 significant digits: 1 tick below 12,340,000 is 12,330,000). "Lowest/highest" means other people's orders; yours are highlighted.
 
-_Left out 19 small steps worth less than 1.03M per minute of your time (0.02% of net worth per minute)._
+_Left out 20 small steps worth less than 1.03M per minute of your time (0.02% of net worth per minute)._
 
 Each hub's steps come in **priority blocks**: finish Block 1 before anything else, and stop wherever your time runs out. Within a block, steps follow the in-game windows for speed.
 
@@ -17,29 +17,22 @@ Each hub's steps come in **priority blocks**: finish Block 1 before anything els
 
 ### Block 1 · must do · about 4 min
 
-#### List new stock
-_Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
-
-| # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
-|---|---|---|---|---|---|
-| 1 | ☐ Republic Fleet Missile Guidance Enhancer | 1 | **44,260,000** | 34,290,000 | 44,270,000 |
-
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
 
 | # | Item | Your price |
 |---|---|---|
-| 2 | ☐ Dromi II | 24,620,000 |
-| 3 | ☐ Hyperflurite | 22,810 |
-| 4 | ☐ Standup Composite Reactor I | 123,300,000 |
+| 1 | ☐ Hyperflurite | 22,810 |
+| 2 | ☐ Standup Composite Reactor I | 123,300,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 5 | ☐ Breacher Pod Projection | 2 | **71,030,000** | 98,130,000 | 71,020,000 |
-| 6 | ☐ Kerr Sequencer | 280,786 | **215.10** | 347.90 | 215.00 |
+| 3 | ☐ Breacher Pod Projection | 3 | **71,090,000** | 97,870,000 | 71,080,000 |
+| 4 | ☐ Compressed Mordunium IV-Grade | 157,521 | **19.82** | 27.97 | 19.81 |
+| 5 | ☐ Gravid Heat Sink Mutaplasmid | 2 | **5,413,000** | 7,380,000 | 5,412,000 |
 
 ### Block 2 · should do · about 3 min
 _Short on time? Skip to the jump (step 14): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -49,15 +42,28 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 7 | ☐ Federation Hardpoint Booster III | 41,710,000 | **44,940,000** | 41,710,000 | 44,950,000 |
-| 8 | ☐ Low-grade Nomad Gamma | 96,170,000 | **96,170,000** | 96,170,000 | 67,800,000 |
+| 6 | ☐ Federation Hardpoint Booster III | 41,710,000 | **44,950,000** | 41,710,000 | 44,960,000 |
+| 7 | ☐ Low-grade Nomad Gamma | 96,170,000 | **96,170,000** | 96,170,000 | 67,700,000 |
+
+#### List new stock
+_Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
+
+| # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
+|---|---|---|---|---|---|
+| 8 | ☐ Republic Fleet Missile Guidance Enhancer | 1 | **44,230,000** | 34,290,000 | 44,240,000 |
+
+#### Cancel orders
+_My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
+
+| # | Item | Your price |
+|---|---|---|
+| 9 | ☐ Dromi II | 24,620,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 9 | ☐ Compressed Veldspar IV-Grade | 3 | **26.35** | 32.21 | 26.34 |
 | 10 | ☐ Ionic Solutions | 3 | **2.74** | 3.63 | 2.73 |
 
 ### Block 3 · if there's time · about 2 min
@@ -119,14 +125,13 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 24 | ☐ Caesium | 5,971 | **5,951** | 5,951 | 6,528 |
-| 25 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,298 | **2,300** | 1,098 | 2,301 |
-| 26 | ☐ Shrapnel Bomb | 1,265,000 | **1,265,000** | 1,265,000 | 1,100,000 |
+| 24 | ☐ Legion Mjolnir Auto-Targeting Light Missile | 2,298 | **2,300** | 1,098 | 2,301 |
+| 25 | ☐ Shrapnel Bomb | 1,265,000 | **1,265,000** | 1,265,000 | 1,100,000 |
 
 #### Ship to the other hub
 
 
-27. ☐ **1 courier contract via PushX** → Jita IV - Moon 4 - Caldari Navy Assembly Plant. Items: everything bought above plus any import stock already in the hangar (Standup M-Set Basic Small Ship Manufacturing Material Efficiency I, Black Market 'Valdimar' Drone Navigation DN-701, Gravid Vorton Tuning System Mutaplasmid); total about 875.16M, 0 m³. Split it so each contract's collateral is at most 1.5B. Get the reward from the PushX quote page (about 69.00M each), then Contracts → Create Contract → Courier, assign to PushX's corporation, expiration 7 days, 7 days to complete.
+26. ☐ **1 courier contract via PushX** → Jita IV - Moon 4 - Caldari Navy Assembly Plant. Items: everything bought above plus any import stock already in the hangar (Standup M-Set Basic Small Ship Manufacturing Material Efficiency I, Black Market 'Valdimar' Drone Navigation DN-701, Gravid Vorton Tuning System Mutaplasmid); total about 875.16M, 0 m³. Split it so each contract's collateral is at most 1.5B. Get the reward from the PushX quote page (about 69.00M each), then Contracts → Create Contract → Courier, assign to PushX's corporation, expiration 7 days, 7 days to complete.
 
 ---
-Wallet 377.80M · escrow 860.24M · stock 3.13B · in transit 801.86M · net worth 5.17B (liquidation 2.73B)
+Wallet 402.92M · escrow 860.24M · stock 3.10B · in transit 801.86M · net worth 5.16B (liquidation 2.74B)
