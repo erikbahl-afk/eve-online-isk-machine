@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.064,
- "buy_orders": 5700,
- "buy_orders_reaching_jita": 5627,
+ "ask_ratio_median": 1.069,
+ "buy_orders": 5717,
+ "buy_orders_reaching_jita": 5645,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6018,
- "sell_orders": 318,
- "share_ask_below_jita": 0.2434,
+ "orders": 6036,
+ "sell_orders": 319,
+ "share_ask_below_jita": 0.2425,
  "structure_id": 1042508032148,
- "t": 1796932865.0357296,
+ "t": 1796937892.5668545,
  "top_ask_below_jita": [
   {
    "best_ask": 44960.0,
@@ -24,8 +24,8 @@
    "type_id": 90484
   },
   {
-   "best_ask": 336000.0,
-   "gap": 0.5735,
+   "best_ask": 335700.0,
+   "gap": 0.5731,
    "name": "",
    "s_ask": 143300.0,
    "type_id": 47729
@@ -115,8 +115,16 @@
    "type_id": 54440
   }
  ],
- "top_bid_over_jita": [],
- "types": 3800,
- "types_also_in_jita": 3800,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 4498000.0,
+   "gap": 0.0002,
+   "name": "'Dunk' Salvage Drone",
+   "s_bid_reach": 4499000.0,
+   "type_id": 55761
+  }
+ ],
+ "types": 3808,
+ "types_also_in_jita": 3808,
+ "types_bid_over_jita_reaching": 1
 }

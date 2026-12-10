@@ -227,7 +227,7 @@ type_id,name,volume,group_id
 3140,Zainou 'Deadeye' Rapid Launch RL-1006,1,746
 3141,Zainou 'Deadeye' Target Navigation Prediction TN-902,,
 3142,Zainou 'Deadeye' Target Navigation Prediction TN-904,,
-3143,,1,746
+3143,Zainou 'Deadeye' Target Navigation Prediction TN-906,1,746
 3146,Heavy Neutron Blaster II,10,74
 3167,Zainou 'Snapshot' Heavy Missiles HM-706,1,
 3168,Zainou 'Snapshot' Light Missiles LM-902,,
@@ -1410,7 +1410,8 @@ type_id,name,volume,group_id
 21922,Republic Fleet Phased Plasma M,0.0125,83
 21924,,0.0025,83
 21926,Republic Fleet Proton L,0.025,83
-21935,,0.025,83
+21935,Republic Fleet Titanium Sabot L,0.025,83
+21937,,0.0125,83
 22043,Tactical Weapon Reconfiguration,,
 22107,,1,300
 22108,Mid-grade Crystal Beta,1,300
@@ -1647,6 +1648,7 @@ type_id,name,volume,group_id
 26382,,20,
 26394,,20,776
 26402,Large Hybrid Locus Coordinator II,20,
+26406,,20,779
 26412,Large Warhead Flare Catalyst II,20,779
 26414,Large Warhead Rigor Catalyst II,20,
 26416,Large Hydraulic Bay Thrusters II,20,
@@ -1657,7 +1659,7 @@ type_id,name,volume,group_id
 26436,Large EM Shield Reinforcer II,20,
 26440,Large Kinetic Shield Reinforcer II,,
 26442,,20,774
-26444,,20,
+26444,Large Core Defense Capacitor Safeguard II,20,774
 26448,Large Core Defense Field Extender II,20,774
 26450,Large Core Defense Field Purger II,20,774
 26890,Mobile Medium Warp Disruptor II,195,361
