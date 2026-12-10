@@ -84,6 +84,7 @@ type_id,name,volume,group_id
 1830,,0.05,
 1832,,0.05,396
 1855,,5,
+1877,Rapid Light Missile Launcher II,10,511
 1952,Sensor Booster II,5,212
 1969,Remote Sensor Dampener II,5,208
 1978,Tracking Computer II,5,213
@@ -610,7 +611,7 @@ type_id,name,volume,group_id
 13247,,1,746
 13248,Zainou 'Deadeye' Missile Projection MP-703,1,
 13249,Zainou 'Deadeye' Rapid Launch RL-1003,1,746
-13250,,1,746
+13250,Zainou 'Deadeye' Target Navigation Prediction TN-903,1,746
 13251,Inherent Implants 'Squire' Energy Pulse Weapons EP-703,1,741
 13254,Zainou 'Gypsy' Electronics Upgrades EU-603,,
 13255,Inherent Implants 'Squire' Energy Grid Upgrades EU-703,1,741
@@ -892,6 +893,7 @@ type_id,name,volume,group_id
 16231,,15000,419
 16233,Prophecy,15000,419
 16236,,5000,420
+16238,,5000,420
 16243,Thrasher Blueprint,,
 16246,Zainou 'Gnome' Shield Management SM-705,1,749
 16247,Zainou 'Gnome' Shield Emission Systems SE-805,1,749
@@ -2980,6 +2982,7 @@ type_id,name,volume,group_id
 72904,Heron Navy Issue,2500,25
 72907,,2500,25
 72913,Imicus Navy Issue,2500,25
+73404,Gallente Encoder Splice,,
 73455,Prophecy Sanguinary Savant SKIN,,
 73466,Paladin Order of Tetrimon SKIN,0.01,
 73789,Coercer Navy Issue,5000,420

@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.064,
- "buy_orders": 5661,
- "buy_orders_reaching_jita": 5588,
+ "ask_ratio_median": 1.0659,
+ "buy_orders": 5636,
+ "buy_orders_reaching_jita": 5563,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5987,
- "sell_orders": 326,
- "share_ask_below_jita": 0.2537,
+ "orders": 5959,
+ "sell_orders": 323,
+ "share_ask_below_jita": 0.2657,
  "structure_id": 1042508032148,
- "t": 1796868074.3602161,
+ "t": 1796875273.951357,
  "top_ask_below_jita": [
   {
    "best_ask": 44970.0,
@@ -22,6 +22,13 @@
    "name": "",
    "s_ask": 40000.0,
    "type_id": 3321
+  },
+  {
+   "best_ask": 89.99,
+   "gap": 0.8498,
+   "name": "",
+   "s_ask": 13.52,
+   "type_id": 21594
   },
   {
    "best_ask": 336100.0,
@@ -106,32 +113,18 @@
    "name": "",
    "s_ask": 750000000.0,
    "type_id": 46042
-  },
-  {
-   "best_ask": 44730000.0,
-   "gap": 0.3628,
-   "name": "",
-   "s_ask": 28500000.0,
-   "type_id": 54440
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 6506000000.0,
-   "gap": 0.0005,
-   "name": "",
-   "s_bid_reach": 6509000000.0,
-   "type_id": 28846
-  },
-  {
-   "best_bid": 553000.0,
-   "gap": 0.0004,
-   "name": "Power Diagnostic System II",
-   "s_bid_reach": 553200.0,
-   "type_id": 1541
+   "best_bid": 121400000.0,
+   "gap": 0.0099,
+   "name": "Syndicate Gas Cloud Scoop",
+   "s_bid_reach": 122600000.0,
+   "type_id": 28788
   }
  ],
- "types": 3781,
- "types_also_in_jita": 3781,
- "types_bid_over_jita_reaching": 2
+ "types": 3773,
+ "types_also_in_jita": 3773,
+ "types_bid_over_jita_reaching": 1
 }
