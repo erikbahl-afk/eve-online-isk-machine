@@ -64,3 +64,6 @@ t,event,hub,type_id,qty,price,cash_delta,note
 1797004831,broker,dodixie,12753,0,0.0,-5724000.0,list o16
 1797004831,broker,dodixie,42207,0,0.0,-4029000.0,list o17
 1797004831,broker,dodixie,39,0,0.0,-138450.84,list o18
+1797011847,sell_fill,dodixie,39,91,1166.0,102524.9225,o18
+1797011847,sell_fill,dodixie,16683,286,26510.0,7325972.225,o15
+1797011847,sell_fill,dodixie,31053,1,16770000.0,16204012.5,o14

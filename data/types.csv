@@ -1916,7 +1916,7 @@ type_id,name,volume,group_id
 30615,,10,993
 30628,,10,991
 30632,,10,991
-30752,Intact Hull Section,,
+30752,Intact Hull Section,50,997
 30832,Relic Analyzer II,5,538
 30834,Data Analyzer II,5,538
 30836,Salvager II,5,1122
@@ -2840,6 +2840,7 @@ type_id,name,volume,group_id
 57120,Mid-grade Rapture Delta,1,300
 57121,Mid-grade Rapture Epsilon,1,
 57123,,1,300
+57126,High-grade Rapture Delta,1,300
 57127,High-grade Rapture Epsilon,1,300
 57128,,1,300
 57207,Mining Barge Operations,1,4091
@@ -2926,7 +2927,7 @@ type_id,name,volume,group_id
 62379,,1,4168
 62380,Compressed Celadon Mykoserocin,1,4168
 62383,Compressed Malachite Mykoserocin,1,4168
-62384,,1,4168
+62384,Compressed Vermillion Mykoserocin,1,4168
 62385,Compressed Viridian Mykoserocin,,
 62392,Compressed Malachite Cytoserocin,1,4168
 62394,Compressed Viridian Cytoserocin,1,4168
@@ -3431,7 +3432,7 @@ type_id,name,volume,group_id
 98268,Akoman Sanguinary Savant SKIN,,
 98271,Cryograph Diffractor,0.1,4972
 98273,Cryograph Resolver,0.1,4972
-98274,,0.1,4972
+98274,Cryostatic Estimator,0.1,4972
 98277,Cryostorm Clarifier,0.1,4972
 98278,Cryostorm Mapper,0.1,4972
 98279,Cryostorm Reconciler,0.1,4972

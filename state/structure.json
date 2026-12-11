@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0637,
- "buy_orders": 5718,
- "buy_orders_reaching_jita": 5648,
+ "ask_ratio_median": 1.0724,
+ "buy_orders": 5727,
+ "buy_orders_reaching_jita": 5657,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6040,
- "sell_orders": 322,
- "share_ask_below_jita": 0.2444,
+ "orders": 6046,
+ "sell_orders": 319,
+ "share_ask_below_jita": 0.2331,
  "structure_id": 1042508032148,
- "t": 1797004852.7713592,
+ "t": 1797012059.2720551,
  "top_ask_below_jita": [
   {
    "best_ask": 44950.0,
@@ -17,18 +17,11 @@
    "type_id": 84408
   },
   {
-   "best_ask": 459.9,
-   "gap": 0.5945,
+   "best_ask": 85.46,
+   "gap": 0.8418,
    "name": "",
-   "s_ask": 186.5,
-   "type_id": 90484
-  },
-  {
-   "best_ask": 333100.0,
-   "gap": 0.5698,
-   "name": "",
-   "s_ask": 143300.0,
-   "type_id": 47729
+   "s_ask": 13.52,
+   "type_id": 21594
   },
   {
    "best_ask": 76350000.0,
@@ -94,13 +87,6 @@
    "type_id": 3665
   },
   {
-   "best_ask": 1200000000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 750000000.0,
-   "type_id": 46042
-  },
-  {
    "best_ask": 4800000.0,
    "gap": 0.375,
    "name": "",
@@ -108,23 +94,44 @@
    "type_id": 44891
   },
   {
+   "best_ask": 1200000000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 750000000.0,
+   "type_id": 46042
+  },
+  {
    "best_ask": 380000.0,
    "gap": 0.3553,
    "name": "",
    "s_ask": 245000.0,
    "type_id": 3947
+  },
+  {
+   "best_ask": 14910000.0,
+   "gap": 0.3293,
+   "name": "",
+   "s_ask": 10000000.0,
+   "type_id": 37574
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 71120.0,
-   "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 71130.0,
-   "type_id": 16407
+   "best_bid": 134900000.0,
+   "gap": 0.0007,
+   "name": "Cerberus",
+   "s_bid_reach": 135000000.0,
+   "type_id": 11993
+  },
+  {
+   "best_bid": 40290.0,
+   "gap": 0.0002,
+   "name": "Heuristic Selfassemblers",
+   "s_bid_reach": 40300.0,
+   "type_id": 30022
   }
  ],
- "types": 3805,
- "types_also_in_jita": 3805,
- "types_bid_over_jita_reaching": 1
+ "types": 3813,
+ "types_also_in_jita": 3813,
+ "types_bid_over_jita_reaching": 2
 }
