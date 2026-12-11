@@ -605,7 +605,7 @@ type_id,name,volume,group_id
 13233,Zainou 'Gypsy' Long Range Targeting LT-803,,
 13237,Eifyr and Co. 'Rogue' Navigation NN-603,1,747
 13240,Eifyr and Co. 'Rogue' Evasive Maneuvering EM-703,1,747
-13242,Eifyr and Co. 'Rogue' Warp Drive Speed WS-610,1,
+13242,Eifyr and Co. 'Rogue' Warp Drive Speed WS-610,1,747
 13243,,1,
 13244,Eifyr and Co. 'Gunslinger' Surgical Strike SS-903,1,742
 13245,Zainou 'Deadeye' Trajectory Analysis TA-703,1,742
@@ -1007,6 +1007,7 @@ type_id,name,volume,group_id
 17720,Cynabal,10000,26
 17722,Vigilant,10000,26
 17726,Apocalypse Navy Issue,50000,27
+17728,,50000,27
 17732,Tempest Fleet Issue,50000,27
 17736,Nightmare,50000,27
 17738,Machariel,50000,27
@@ -1334,6 +1335,7 @@ type_id,name,volume,group_id
 20527,Gallente Freighter,,
 20528,Minmatar Freighter,,
 20532,Minmatar Dreadnought,,
+20533,Capital Ships,0.01,257
 20561,Prototype 'Poncho' Cloaking Device I,100,330
 20563,,100,330
 20565,Improved 'Guise' Cloaking Device II,100,330
@@ -1382,7 +1384,7 @@ type_id,name,volume,group_id
 21472,,5,46
 21474,,5,
 21478,50MN Digital Booster Microwarpdrive,10,46
-21484,,5,367
+21484,'Full Duplex' Ballistic Control System,5,367
 21486,,5,
 21493,Limited Expanded 'Archiver' Cargo,5,765
 21510,'Interruptive' Warp Disruptor,5,52
@@ -1639,7 +1641,7 @@ type_id,name,volume,group_id
 26296,Large Nanobot Accelerator II,20,773
 26302,Large Trimark Armor Pump II,20,773
 26310,Large Low Friction Nozzle Joints II,20,
-26312,Large Polycarbon Engine Housing II,,
+26312,Large Polycarbon Engine Housing II,20,782
 26322,,20,
 26324,,20,
 26326,Large Drone Durability Enhancer II,,
@@ -2745,6 +2747,7 @@ type_id,name,volume,group_id
 53855,,1,300
 53856,Low-grade Nirvana Delta,1,300
 53857,,1,300
+53892,,1,300
 53893,High-grade Savior Delta,,
 53894,High-grade Savior Epsilon,,
 53895,,1,300
@@ -3409,6 +3412,7 @@ type_id,name,volume,group_id
 98145,Blood Raider Blueprint Crate,1,1194
 98147,Crimson Totality Background,0.1,5082
 98168,Sver's Modified Salvager,5,1122
+98235,,1,303
 98268,Akoman Sanguinary Savant SKIN,,
 98271,Cryograph Diffractor,0.1,4972
 98273,,0.1,4972

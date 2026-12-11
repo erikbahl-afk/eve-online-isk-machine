@@ -1,4 +1,4 @@
-# Summary · Thu 10 Dec 16:00 PST
+# Summary · Thu 10 Dec 18:00 PST
 
 Updated every ~2 hours. **Your real character** is the first section; everything after it is the **practice trader** (pretend ISK, real market data). Each section starts with a line on how to read it.
 
@@ -118,73 +118,73 @@ _Market size = ISK spent per day buying from sell orders in that station. Items 
 
 | Hub | Market size/day | Station items | Station profit/day | Import items | Import profit/day |
 |---|---|---|---|---|---|
-| jita | 5.64T | 776 | 366.75M | - | - |
-| amarr | 585.08B | 106 | 103.96M | 84 | 270.59M |
-| dodixie | 186.46B | 9 | 19.31M | 101 | 231.88M |
-| rens | 41.06B | 2 | 4.10M | 23 | 137.25M |
-| hek | 85.71B | 6 | 9.20M | 41 | 170.53M |
+| jita | 5.64T | 808 | 390.62M | - | - |
+| amarr | 594.90B | 119 | 119.23M | 97 | 273.83M |
+| dodixie | 190.10B | 9 | 19.82M | 102 | 250.40M |
+| rens | 40.65B | 2 | 3.62M | 24 | 134.32M |
+| hek | 86.16B | 6 | 8.96M | 43 | 170.24M |
 
 ## 8. Best items to trade inside Jita
 _Buy at the highest buy price + 1 tick, sell at the lowest sell price − 1 tick. Margin is after all fees. On top = how much of the time between your logins our order would stay the best price before a rival undercuts it (sell side / buy side). Limited by = which resource it eats most: order slots, ISK, or your time._
 
 | Item | Buy → sell price | Margin | Sold per day | On top (sell/buy) | Profit/day | Limited by |
 |---|---|---|---|---|---|---|
-| Cryostorm Mapper | 7.00M → 12.53M | 68.7% | 6.4 | 33% / 37% | 30.33M | time |
-| Glorified Unstable Warp Scrambler Mutaplasmid | 455.70M → 671.00M | 38.6% | 0.1 | 39% / 37% | 23.23M | ISK |
-| High-grade Talisman Epsilon | 51.25M → 109.00M | 100.8% | 0.2 | 48% / 39% | 11.85M | time |
-| Tenzin YC128 Campaign Bus | 120.00M → 157.40M | 23.3% | 0.4 | 49% / 43% | 11.22M | time |
-| Heat Sink II | 549.30k → 798.80k | 36.8% | 99.7 | 31% / 32% | 19.75M | ISK |
-| Imperial Navy Mega Pulse Laser | 91.29M → 166.00M | 71.5% | 0.2 | 36% / 36% | 16.03M | ISK |
-| Purloined Sansha Data Analyzer | 25.50M → 46.15M | 70.7% | 0.7 | 32% / 38% | 11.66M | time |
-| Federation Navy Multispectrum Energized Membrane | 16.43M → 20.80M | 18.9% | 3.9 | 33% / 32% | 11.74M | time |
-| Low-grade Harvest Delta | 90.82M → 129.90M | 34.6% | 0.4 | 35% / 36% | 11.28M | time |
-| Templar II | 9.01M → 11.43M | 19.2% | 6.8 | 32% / 34% | 11.35M | time |
-| Breacher Pod Projection | 71.61M → 110.70M | 45.6% | 0.4 | 33% / 33% | 11.30M | time |
-| Breacher Pod Rapid Firing | 73.04M → 98.59M | 26.9% | 0.6 | 33% / 33% | 11.23M | time |
+| Cryostorm Mapper | 7.00M → 12.53M | 68.7% | 6.3 | 33% / 37% | 30.01M | time |
+| Glorified Unstable Warp Scrambler Mutaplasmid | 455.70M → 671.00M | 38.6% | 0.1 | 39% / 37% | 22.91M | ISK |
+| Breacher Pod Projection | 71.58M → 110.40M | 45.2% | 0.9 | 32% / 33% | 29.94M | ISK |
+| High-grade Talisman Epsilon | 51.25M → 109.00M | 100.8% | 0.2 | 48% / 39% | 11.86M | time |
+| Tenzin YC128 Campaign Bus | 120.00M → 157.40M | 23.3% | 0.4 | 49% / 43% | 11.32M | time |
+| Heat Sink II | 549.40k → 799.40k | 36.9% | 98.2 | 31% / 32% | 19.51M | ISK |
+| Federation Hardpoint Booster I | 1.24M → 2.65M | 101.1% | 9.7 | 32% / 34% | 12.04M | time |
+| 'Full Duplex' Ballistic Control System | 44.54M → 59.44M | 25.4% | 1.1 | 33% / 34% | 11.95M | time |
+| Imperial Navy Mega Pulse Laser | 91.31M → 166.00M | 71.4% | 0.2 | 36% / 35% | 15.67M | ISK |
+| Purloined Sansha Data Analyzer | 25.50M → 46.15M | 70.7% | 0.6 | 32% / 38% | 11.51M | time |
+| Federation Navy Multispectrum Energized Membrane | 16.44M → 20.80M | 18.9% | 3.9 | 33% / 32% | 11.50M | time |
+| 'Augmented' Praetor | 22.86M → 33.75M | 38.9% | 1.3 | 39% / 31% | 11.17M | time |
 
 ## 9. Best items to import Jita → Amarr
 _Buy from Jita sellers, ship by courier, sell just under the cheapest seller there. Margin is after shipping and fees. m³ = cargo volume per unit._
 
 | Item | Jita price → sell price | m³ | Margin | Sold per day | On top | Profit/day | Limited by |
 |---|---|---|---|---|---|---|---|
-| Small Low Friction Nozzle Joints II | 3.35M → 7.98M | 5.0 | 122.2% | 5.9 | 35% | 23.92M | time |
-| Sentient Burst Jammer | 279.10M → 399.60M | 5.0 | 31.6% | 0.2 | 65% | 21.82M | ISK |
-| Large Mercoxit Compressor I | 45.95M → 109.80M | 1,000.0 | 122.7% | 0.3 | 88% | 14.33M | time |
-| Limited Expanded 'Archiver' Cargo | 23.32M → 48.26M | 5.0 | 92.3% | 0.7 | 43% | 14.11M | time |
-| Caldari Navy Mjolnir Torpedo | 2.46k → 3.47k | 0.1 | 29.6% | 17880.0 | 43% | 12.94M | time |
-| Medium Low Friction Nozzle Joints II | 13.42M → 17.32M | 10.0 | 18.2% | 7.1 | 32% | 16.99M | ISK |
-| 'Augmented' Ice Harvesting Drone | 37.63M → 47.80M | 50.0 | 16.2% | 1.7 | 35% | 10.22M | ISK |
-| C3-A 'Hivaa Saitsuo' Ballistic Control System | 17.62M → 24.98M | 5.0 | 30.3% | 1.6 | 46% | 8.51M | time |
-| Naga Navy Issue | 156.00M → 206.50M | 15,000.0 | 15.3% | 0.8 | 35% | 19.34M | ISK |
-| Hail L | 287.80 → 390.30 | 0.0 | 19.4% | 144811.6 | 41% | 7.99M | time |
-| Ice Harvester I | 3.28M → 4.56M | 5.0 | 27.7% | 10.5 | 33% | 9.48M | ISK |
-| Zainou 'Beancounter' Industry BX-804 | 136.70M → 169.90M | 1.0 | 13.6% | 0.4 | 66% | 6.70M | time |
+| Small Low Friction Nozzle Joints II | 3.35M → 8.03M | 5.0 | 123.8% | 5.8 | 35% | 23.83M | time |
+| Sentient Burst Jammer | 279.70M → 399.60M | 5.0 | 31.3% | 0.2 | 65% | 21.31M | ISK |
+| Large Mercoxit Compressor I | 45.95M → 109.80M | 1,000.0 | 122.7% | 0.3 | 88% | 14.10M | time |
+| Limited Expanded 'Archiver' Cargo | 23.31M → 48.19M | 5.0 | 92.1% | 0.7 | 42% | 14.52M | time |
+| Caldari Navy Mjolnir Torpedo | 2.46k → 3.47k | 0.1 | 29.6% | 17675.6 | 43% | 12.79M | time |
+| Medium Low Friction Nozzle Joints II | 13.41M → 17.30M | 10.0 | 18.1% | 7.0 | 32% | 16.81M | ISK |
+| 'Augmented' Ice Harvesting Drone | 37.63M → 47.80M | 50.0 | 16.2% | 1.7 | 35% | 10.09M | ISK |
+| C3-A 'Hivaa Saitsuo' Ballistic Control System | 17.62M → 24.98M | 5.0 | 30.3% | 1.6 | 47% | 8.48M | time |
+| Naga Navy Issue | 157.40M → 206.40M | 15,000.0 | 14.2% | 0.8 | 35% | 17.72M | ISK |
+| Hail L | 287.80 → 390.40 | 0.0 | 19.4% | 143434.4 | 41% | 7.93M | time |
+| Ice Harvester I | 3.28M → 4.56M | 5.0 | 27.7% | 10.4 | 33% | 9.36M | ISK |
+| Zainou 'Beancounter' Industry BX-804 | 136.60M → 169.90M | 1.0 | 13.7% | 0.4 | 66% | 6.63M | time |
 
 ## 10. Cornering watchlist (read-only, nothing is traded)
 _Items where buying out the cheapest few sell orders and relisting higher would pay on paper. We only watch them, to learn whether such prices hold or get undercut._
 
 | Hub | Item | Cheapest now | Buy out | Cost | Relist at | Paper profit | Return | Days to sell | Rival updates/day |
 |---|---|---|---|---|---|---|---|---|---|
-| jita | Glorified Gravid Large Cap Battery Mutaplasmid | 200.00M | 2 orders / 2 units | 400.00M | 300.10M | 170.94M | 43% | 1.2 | 3.0 |
-| jita | Zainou 'Gypsy' Long Range Targeting LT-803 | 18.25M | 2 orders / 22 units | 404.23M | 27.32M | 167.51M | 41% | 8.7 | 0.6 |
-| jita | Advanced Armor Layering | 15.85M | 3 orders / 20 units | 336.46M | 24.99M | 138.97M | 41% | 4.6 | 2.6 |
-| jita | 'Integrated' Ogre | 920.90k | 16 orders / 391 units | 378.97M | 1.38M | 134.68M | 36% | 8.0 | 2.4 |
+| jita | Zainou 'Gypsy' Long Range Targeting LT-803 | 18.38M | 1 orders / 21 units | 385.98M | 27.33M | 159.97M | 41% | 8.2 | 0.6 |
+| jita | Advanced Armor Layering | 15.85M | 3 orders / 20 units | 336.46M | 24.99M | 138.97M | 41% | 4.7 | 2.6 |
+| jita | 'Integrated' Ogre | 920.90k | 16 orders / 386 units | 374.36M | 1.38M | 132.72M | 35% | 7.9 | 2.4 |
 | jita | Arch Angel Fusion XL | 2.98k | 8 orders / 102,933 units | 307.75M | 4.48k | 130.51M | 42% | 7.0 | 1.6 |
 | jita | Inherent Implants 'Squire' Capacitor Emission Systems ES-703 | 19.58M | 2 orders / 16 units | 313.38M | 28.98M | 127.70M | 41% | 5.3 | 1.8 |
-| jita | 'Crop' Gas Cloud Scoop | 79.50M | 3 orders / 5 units | 409.00M | 112.60M | 126.55M | 31% | 6.7 | 0.2 |
+| jita | 'Crop' Gas Cloud Scoop | 79.50M | 3 orders / 5 units | 409.00M | 112.60M | 126.55M | 31% | 6.8 | 0.2 |
 | amarr | Mid-grade Amulet Gamma | 79.45M | 3 orders / 4 units | 318.58M | 116.20M | 123.56M | 39% | 8.3 | 1.8 |
 | dodixie | Frigoris Restrained Ice Harvester Upgrade | 18.00M | 1 orders / 8 units | 144.00M | 34.43M | 118.01M | 82% | 4.2 | 0.8 |
-| jita | Gila Penumbral Shadows SKIN | 40.50M | 8 orders / 8 units | 340.60M | 59.89M | 115.16M | 34% | 9.3 | 2.8 |
+| jita | Gila Penumbral Shadows SKIN | 40.50M | 8 orders / 8 units | 340.60M | 59.89M | 115.16M | 34% | 9.4 | 2.8 |
+| jita | Caldari Navy Signal Distortion Amplifier | 44.37M | 5 orders / 7 units | 321.91M | 64.97M | 110.71M | 34% | 9.0 | 2.2 |
 
 ## 11. Data health
 _Is the market data flowing? Orders = orders seen in the station · Hours today = hours of data collected since 00:00 UTC · Trades seen = trades inferred since the last snapshot. Any note means something went wrong._
 
 | Hub | Orders | Hours today | Trades seen | Note |
 |---|---|---|---|---|
-| jita | 378,747 | 2.0 | 8,054 |  |
-| amarr | 131,131 | 2.0 | 2,660 |  |
-| dodixie | 71,598 | 2.0 | 1,245 |  |
-| rens | 33,148 | 2.0 | 365 |  |
-| hek | 42,364 | 2.0 | 572 |  |
+| jita | 378,752 | 4.0 | 7,539 |  |
+| amarr | 131,097 | 4.0 | 2,129 |  |
+| dodixie | 71,465 | 4.0 | 1,274 |  |
+| rens | 33,257 | 4.0 | 338 |  |
+| hek | 42,373 | 4.0 | 481 |  |
 
-_This run took 52 s (market data 20 s, stats and character 5 s, experiments 23 s, main portfolio 2 s, cornering scan 1 s, ESI back-off 0 s; 1,461 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._
+_This run took 51 s (market data 21 s, stats and character 8 s, experiments 21 s, main portfolio 2 s, cornering scan 0 s, ESI back-off 0 s; 1,459 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._
