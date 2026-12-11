@@ -579,12 +579,12 @@ type_id,name,volume,group_id
 12807,,0.025,373
 12814,Conflagration M,1,375
 12816,Conflagration L,1,375
-12818,Scorch M,,
+12818,Scorch M,1,375
 12820,Scorch L,1,375
 12822,,1,374
 12824,,1,374
 12826,,1,374
-12828,,1,374
+12828,Gleam L,1,374
 12836,Transcranial Microcontrollers,3,1040
 13001,Small Energy Nosferatu II,5,68
 13003,Small Energy Neutralizer II,5,71
@@ -1055,6 +1055,7 @@ type_id,name,volume,group_id
 18696,,5,46
 18698,Core X-Type 100MN Afterburner,5,46
 18700,Corpii C-Type Multispectrum Coating,5,98
+18702,,5,98
 18704,Corpii B-Type Multispectrum Coating,5,98
 18706,,5,98
 18708,Corpii A-Type Multispectrum Coating,5,98
@@ -1347,6 +1348,7 @@ type_id,name,volume,group_id
 20623,,50,
 20629,,10,
 20631,Large 'Sheriff' Shield Extender,20,38
+20700,,1,1229
 20741,Arch Angel EMP XL,0.125,83
 20743,Arch Angel Fusion XL,,
 20747,,0.125,83
@@ -2071,7 +2073,7 @@ type_id,name,volume,group_id
 32116,Low-grade Talon Gamma,,
 32246,RSS Core Scanner Probe,0.1,479
 32254,Imperial Navy Modified 'Noble' Implant,1,738
-32255,,1,749
+32255,Sansha Modified 'Gnome' Implant,1,749
 32262,Black Eagle Drone Link Augmentor,25,647
 32305,Armageddon Navy Issue,50000,27
 32307,Dominix Navy Issue,50000,27
@@ -2253,6 +2255,7 @@ type_id,name,volume,group_id
 35923,Standup Guided Bomb Launcher I,8000,1328
 35924,,8000,1329
 35925,Standup Heavy Energy Neutralizer I,8000,1329
+35926,,8000,1330
 35940,Standup Variable Spectrum ECM I,4000,1332
 35941,,4000,1719
 35943,Standup Stasis Webifier I,4000,1441
@@ -2329,7 +2332,7 @@ type_id,name,volume,group_id
 40519,Skill Extractor,0.01,1301
 40520,Large Skill Injector,0.01,1739
 40556,Templar II,1000,1652
-40557,,1000,1652
+40557,Dragonfly II,1000,1652
 40558,Firbolg II,1000,1652
 40559,Einherji II,1000,1652
 40560,Ametat II,2000,1653
@@ -2341,6 +2344,7 @@ type_id,name,volume,group_id
 40571,Dromi II,3000,1537
 40659,,1000,71
 40661,Capital Infectious Scoped Energy Neutralizer,1000,71
+40662,,1000,71
 40690,Sentient Burst Jammer,5,80
 40696,,2000,842
 40730,Heavy Warp Disruptor I,100,52
@@ -2879,7 +2883,7 @@ type_id,name,volume,group_id
 59630,,210,4093
 59633,Strong Veilguard Booster,1,303
 60032,Golem State Police SKIN,0.01,
-60244,,100,4137
+60244,CONCORD Rogue Analysis Beacon,100,4137
 60279,Simple Asteroid Mining Crystal Type B I,6,482
 60281,Simple Asteroid Mining Crystal Type A II,10,482
 60283,Simple Asteroid Mining Crystal Type B II,10,482
@@ -3043,7 +3047,7 @@ type_id,name,volume,group_id
 81008,,20000,
 81013,,0.01,1950
 81014,,0.01,1950
-81015,,0.01,1950
+81015,Exequror Navy Issue Arkombine Arisen SKIN,0.01,1950
 81019,Scythe Fleet Issue Arkombine Arisen SKIN,0.01,1950
 81023,,0.01,1950
 81024,Corax Arkombine Arisen SKIN,,
@@ -3154,7 +3158,7 @@ type_id,name,volume,group_id
 88125,Mid-grade Wedge Alpha,,
 88133,Historic Capsuleer Day SKIN Crate,0,
 88147,Triplot Scan Acquisition Array,5,1238
-88710,,10,1189
+88710,Xarasier Large Micro Jump Drive,10,1189
 88711,,10,1189
 88716,Xarasier Medium Ancillary Shield Booster,,
 88721,,5,1199
@@ -3444,7 +3448,7 @@ type_id,name,volume,group_id
 98429,State Hardpoint Booster I,1,303
 98430,State Hardpoint Booster II,1,303
 98431,State Hardpoint Booster III,1,303
-98433,,1,303
+98433,Federation Electronics Booster II,1,303
 98434,Federation Electronics Booster III,1,303
 98436,Federation Defense Booster II,,
 98437,,1,303
@@ -3473,6 +3477,7 @@ type_id,name,volume,group_id
 98845,Imperial Navy Stasis Webifier,5,65
 99215,,0.01,1950
 99219,,0.01,1950
+99220,,0.01,1950
 99268,,0.01,1950
 99271,,0.01,1950
 99273,,0.01,1950

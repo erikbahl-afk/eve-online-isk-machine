@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0699,
- "buy_orders": 5712,
- "buy_orders_reaching_jita": 5640,
+ "ask_ratio_median": 1.0697,
+ "buy_orders": 5651,
+ "buy_orders_reaching_jita": 5579,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6029,
- "sell_orders": 317,
- "share_ask_below_jita": 0.2331,
+ "orders": 5972,
+ "sell_orders": 321,
+ "share_ask_below_jita": 0.2397,
  "structure_id": 1042508032148,
- "t": 1796954455.847984,
+ "t": 1796961655.153675,
  "top_ask_below_jita": [
   {
    "best_ask": 44960.0,
@@ -17,6 +17,13 @@
    "type_id": 84408
   },
   {
+   "best_ask": 95.98,
+   "gap": 0.8889,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
+  {
    "best_ask": 469.9,
    "gap": 0.6031,
    "name": "",
@@ -24,8 +31,8 @@
    "type_id": 90484
   },
   {
-   "best_ask": 335400.0,
-   "gap": 0.5727,
+   "best_ask": 334400.0,
+   "gap": 0.5715,
    "name": "",
    "s_ask": 143300.0,
    "type_id": 47729
@@ -87,6 +94,13 @@
    "type_id": 34601
   },
   {
+   "best_ask": 3445000.0,
+   "gap": 0.3759,
+   "name": "",
+   "s_ask": 2150000.0,
+   "type_id": 3665
+  },
+  {
    "best_ask": 1200000000.0,
    "gap": 0.375,
    "name": "",
@@ -99,24 +113,10 @@
    "name": "",
    "s_ask": 3000000.0,
    "type_id": 44891
-  },
-  {
-   "best_ask": 44730000.0,
-   "gap": 0.3628,
-   "name": "",
-   "s_ask": 28500000.0,
-   "type_id": 54440
-  },
-  {
-   "best_ask": 380000.0,
-   "gap": 0.3553,
-   "name": "",
-   "s_ask": 245000.0,
-   "type_id": 3947
   }
  ],
  "top_bid_over_jita": [],
- "types": 3816,
- "types_also_in_jita": 3816,
+ "types": 3790,
+ "types_also_in_jita": 3790,
  "types_bid_over_jita_reaching": 0
 }
