@@ -767,7 +767,7 @@ type_id,name,volume,group_id
 14242,Dark Blood Warp Disruptor,5,52
 14244,Domination Warp Disruptor,5,52
 14246,Dread Guristas Warp Disruptor,5,52
-14248,,5,
+14248,,5,52
 14250,Shadow Serpentis Warp Disruptor,5,52
 14252,Dark Blood Warp Scrambler,5,52
 14254,Domination Warp Scrambler,5,52
@@ -1016,6 +1016,7 @@ type_id,name,volume,group_id
 17765,"Exotic Dancers, Female",1,283
 17769,Fluxed Condensates,0.2,428
 17772,Small AutoCannon Battery,,
+17794,,0.1,314
 17812,,2500,25
 17841,,2500,25
 17843,Vexor Navy Issue,10000,26
@@ -2582,6 +2583,7 @@ type_id,name,volume,group_id
 47352,Standup Cap Battery I,4000,1966
 47356,Standup Capacitor Power Relay I,4000,
 47358,Standup Capacitor Power Relay II,4000,1967
+47362,,4000,1968
 47447,C3-A 'Hivaa Saitsuo' Ballistic Control System,5,367
 47448,C3-X 'Hivaa Saitsuo' Ballistic Control System,5,367
 47466,Praxis,50000,27
@@ -2837,6 +2839,7 @@ type_id,name,volume,group_id
 57121,Mid-grade Rapture Epsilon,1,
 57123,,1,300
 57127,High-grade Rapture Epsilon,1,300
+57128,,1,300
 57207,Mining Barge Operations,1,4091
 57319,Mobile Cynosural Beacon,400,4093
 57442,Counter-Subversion Sensor Array,2,526
@@ -3419,11 +3422,13 @@ type_id,name,volume,group_id
 98147,Crimson Totality Background,0.1,5082
 98168,Sver's Modified Salvager,5,1122
 98230,,1,303
+98231,Extended 'Brainfreeze' Cerebral Accelerator,1,303
 98235,,1,303
 98268,Akoman Sanguinary Savant SKIN,,
 98271,Cryograph Diffractor,0.1,4972
 98273,,0.1,4972
 98274,,0.1,4972
+98277,,0.1,4972
 98278,Cryostorm Mapper,0.1,4972
 98279,,0.1,4972
 98296,Gradated Sunrise - Unlimited,,
