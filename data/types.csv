@@ -1000,7 +1000,7 @@ type_id,name,volume,group_id
 17621,,4000,
 17634,Caracal Navy Issue,10000,26
 17636,Raven Navy Issue,50000,27
-17648,,0.125,85
+17648,Antimatter Charge XL,0.125,85
 17703,,2500,25
 17709,Omen Navy Issue,10000,26
 17713,Stabber Fleet Issue,10000,26
@@ -1244,6 +1244,7 @@ type_id,name,volume,group_id
 19313,,10,46
 19315,Corelum C-Type 50MN Microwarpdrive,10,46
 19317,,10,46
+19319,Coreli B-Type 5MN Microwarpdrive,,
 19321,Corelum B-Type 50MN Microwarpdrive,10,46
 19323,Core B-Type 500MN Microwarpdrive,10,46
 19325,Coreli A-Type 5MN Microwarpdrive,10,46
@@ -1704,7 +1705,7 @@ type_id,name,volume,group_id
 27186,Poteque 'Prospector' Astrometric Pinpointing AP-606,1,1230
 27187,Poteque 'Prospector' Astrometric Acquisition AQ-706,1,1230
 27188,Poteque 'Prospector' Astrometric Rangefinding AR-806,1,1230
-27190,Poteque 'Prospector' Astrometric Pinpointing AP-610,,
+27190,Poteque 'Prospector' Astrometric Pinpointing AP-610,1,1230
 27192,Poteque 'Prospector' Astrometric Acquisition AQ-710,1,1230
 27194,Poteque 'Prospector' Astrometric Rangefinding AR-810,1,1230
 27196,Poteque 'Prospector' Archaeology AC-905,1,1230
@@ -3211,7 +3212,8 @@ type_id,name,volume,group_id
 90647,Oxidative Stress - Unlimited,,
 90733,Mining Laser Efficiency Charge,0.01,1771
 90734,,0.01,
-90739,,1,1194
+90739,Historic Yoiul Festival SKIN Crate,1,1194
+91105,,0.1,4843
 91174,Perseverance,5000,420
 91233,Perseverance Blueprint Crate,1,1194
 91251,Pioneer Consortium Issue Aurora Universalis SKIN,,
@@ -3429,7 +3431,7 @@ type_id,name,volume,group_id
 98271,Cryograph Diffractor,0.1,4972
 98273,Cryograph Resolver,0.1,4972
 98274,,0.1,4972
-98277,,0.1,4972
+98277,Cryostorm Clarifier,0.1,4972
 98278,Cryostorm Mapper,0.1,4972
 98279,,0.1,4972
 98296,Gradated Sunrise - Unlimited,,
