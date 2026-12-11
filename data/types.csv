@@ -646,6 +646,7 @@ type_id,name,volume,group_id
 13879,Dread Guristas 425mm Railgun,,
 13888,Shadow Serpentis Light Neutron Blaster,5,74
 13891,Shadow Serpentis Neutron Blaster Cannon,20,74
+13892,,10,74
 13919,Domination Rapid Light Missile Launcher,10,511
 13920,Dread Guristas Rapid Light Missile Launcher,10,511
 13922,Dread Guristas Heavy Missile Launcher,10,510
@@ -1159,7 +1160,7 @@ type_id,name,volume,group_id
 19047,Centii C-Type Small Remote Armor Repairer,5,325
 19051,Centii A-Type Small Remote Armor Repairer,5,325
 19053,Centum C-Type Medium Remote Armor Repairer,10,325
-19057,,10,325
+19057,Centum A-Type Medium Remote Armor Repairer,10,325
 19081,Corpum A-Type Medium Remote Capacitor Transmitter,10,
 19087,Centum A-Type Medium Remote Capacitor Transmitter,10,67
 19105,,5,68
@@ -1179,7 +1180,7 @@ type_id,name,volume,group_id
 19151,Pithum A-Type Medium Remote Shield Booster,10,41
 19169,Gistii C-Type Small Shield Booster,5,40
 19171,,5,
-19173,,5,40
+19173,Gistii A-Type Small Shield Booster,5,40
 19175,,5,
 19177,Pithi B-Type Small Shield Booster,5,
 19179,Pithi A-Type Small Shield Booster,5,40
@@ -1191,7 +1192,7 @@ type_id,name,volume,group_id
 19191,Pithum A-Type Medium Shield Booster,10,40
 19193,Gist C-Type Large Shield Booster,,
 19194,Gist B-Type Large Shield Booster,25,40
-19195,,50,40
+19195,Gist C-Type X-Large Shield Booster,50,40
 19196,Gist B-Type X-Large Shield Booster,50,40
 19197,Gist A-Type X-Large Shield Booster,50,40
 19198,Gist X-Type X-Large Shield Booster,50,40
@@ -1381,6 +1382,7 @@ type_id,name,volume,group_id
 21472,,5,46
 21474,,5,
 21478,50MN Digital Booster Microwarpdrive,10,46
+21484,,5,367
 21486,,5,
 21493,Limited Expanded 'Archiver' Cargo,5,765
 21510,'Interruptive' Warp Disruptor,5,52
@@ -1576,6 +1578,7 @@ type_id,name,volume,group_id
 25349,Strong Exile Booster,1,303
 25530,Neurotoxin Recovery,0.01,1220
 25538,Neurotoxin Control,0.01,1220
+25540,'Crop' Gas Cloud Scoop,,
 25544,Gas Cloud Harvesting,0.01,1218
 25548,,1,1231
 25563,,5,
@@ -1971,6 +1974,7 @@ type_id,name,volume,group_id
 31376,,5,781
 31378,Medium Capacitor Control Circuit II,10,781
 31380,Capital Capacitor Control Circuit II,40,781
+31390,Medium Egress Port Maximizer II,,
 31410,Capital Semiconductor Memory Cell I,40,
 31412,,5,781
 31414,Medium Semiconductor Memory Cell II,10,781
@@ -2402,7 +2406,7 @@ type_id,name,volume,group_id
 41492,Capital F-RX Compact Capacitor Booster,1000,76
 41493,Capital Capacitor Booster II,1000,76
 41498,Capital I-a Enduring Armor Repairer,1000,62
-41503,Capital Ancillary Armor Repairer,,
+41503,Capital Ancillary Armor Repairer,1000,1199
 41504,,1000,1156
 41525,Capital Flex Armor Hardener II,1000,1699
 41528,Capital Flex Shield Hardener II,1000,1700
@@ -2743,6 +2747,7 @@ type_id,name,volume,group_id
 53857,,1,300
 53893,High-grade Savior Delta,,
 53894,High-grade Savior Epsilon,,
+53895,,1,300
 53898,Mid-grade Savior Gamma,,
 53983,Signal-25 'Needlejack' Filament,0.1,4041
 53984,Signal-5 'Needlejack' Filament,0.1,4041
@@ -2751,7 +2756,7 @@ type_id,name,volume,group_id
 54376,,0.1,1088
 54393,High-grade Hydra Beta,1,300
 54394,High-grade Hydra Gamma,1,300
-54395,,1,300
+54395,High-grade Hydra Delta,1,300
 54397,High-grade Hydra Omega,1,300
 54398,Mid-grade Hydra Alpha,1,300
 54399,Mid-grade Hydra Beta,,
@@ -3405,6 +3410,10 @@ type_id,name,volume,group_id
 98147,Crimson Totality Background,0.1,5082
 98168,Sver's Modified Salvager,5,1122
 98268,Akoman Sanguinary Savant SKIN,,
+98271,Cryograph Diffractor,0.1,4972
+98273,,0.1,4972
+98274,,0.1,4972
+98278,Cryostorm Mapper,0.1,4972
 98296,Gradated Sunrise - Unlimited,,
 98306,Minmatar Republic Emblem - Unlimited,,
 98317,Carmine Chrome Metallic - Unlimited,,
@@ -3458,6 +3467,8 @@ type_id,name,volume,group_id
 98658,,0.01,1950
 98659,,0.01,1950
 98845,Imperial Navy Stasis Webifier,5,65
+99215,,0.01,1950
 99219,,0.01,1950
 99268,,0.01,1950
+99271,,0.01,1950
 99273,,0.01,1950

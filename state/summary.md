@@ -1,4 +1,4 @@
-# Summary · Thu 10 Dec 14:00 PST
+# Summary · Thu 10 Dec 16:00 PST
 
 Updated every ~2 hours. **Your real character** is the first section; everything after it is the **practice trader** (pretend ISK, real market data). Each section starts with a line on how to read it.
 
@@ -6,7 +6,7 @@ Updated every ~2 hours. **Your real character** is the first section; everything
 _Automatic red flags from this run. The daily analysis must deal with each one: fix it, or explain why it's fine._
 
 
-- 🟠 Liquidation value is 56% of net worth (2.86B of 5.14B): much of the stock couldn't be sold quickly without a big loss. _(open 35 days)_
+- 🟠 Liquidation value is 56% of net worth (2.87B of 5.14B): much of the stock couldn't be sold quickly without a big loss. _(open 35 days)_
 - 🟠 Typhoon Fleet Issue Capsuleer Elite XX SKIN is 8.1% of net worth (418.51M). _(open 35 days)_
 - 🔵 10,000 unallocated SP on the trading character. _(open 8 days)_
 - 🔵 Buy order for Compressed Gneiss III-Grade in jita hasn't filled at all in 35 days (2.33k tied up). _(open 30 days)_
@@ -53,11 +53,11 @@ _Read from the game over SSO. Shows how far the skill plan is and what needs you
 ## 2. Practice portfolio
 _The paper trader started with 5.00B on 28 Oct. Net worth counts stock at what we paid; liquidation is the worst case if we dumped everything into buy orders right now._
 
-- **Net worth:** 5.14B (+2.82% in 43.2 days) · liquidation 2.86B
+- **Net worth:** 5.14B (+2.82% in 43.3 days) · liquidation 2.87B
 - **Where the ISK is:** cash 591.40M · locked in buy orders 851.73M · stock 2.90B · on a courier 801.86M
 - **Profit so far (realized):** 140.89M. That's completed sales minus every fee paid. Fees: broker 192.66M, relist 99.86M, sales tax 75.80M, courier 276.00M
 - **Location:** jita · import hub amarr · shipments on the way 1
-- **What's limiting profit** (near 100% = the bottleneck): order slots 32/113 · ISK in use 88% · your time last plan 20 of 25 min
+- **What's limiting profit** (near 100% = the bottleneck): order slots 32/113 · ISK in use 88% · your time last plan 22 of 25 min
 
 ## 3. Results by strategy
 _station = buy and sell in the same hub · import = buy in Jita, ship, sell elsewhere · spec = bets ahead of patches. Realized stays at 0 until items actually sell._
@@ -77,6 +77,7 @@ _Separate pretend portfolios trading the same market with the same logins but di
 | start_1b | regular | 1.08B | +7.78% | 88% | 77.81M | 1B starting capital, normal sessions: the likely live start |
 | start_1b_more_time | regular | 1.18B | +17.85% | 85% | 178.54M | 1B start with 60-min sessions and 2-3 weekday logins: is extra early time worth it? |
 | imports_only | bold | 5.00B | +0.00% | 80% | 0.00 | BOLD (clock restarts 12-04: 0 trades to 12-03, see journal): no Jita station bids at all, so cash stays free for full import contracts (main: station -52M, import +173M) |
+| start_1b_defer | regular | 1.00B | +0.00% | 100% | 0.00 | flex probe (12-10): 1B start + maint_defer_rate 5M/min: upkeep under 5 M/min waits until after new buys (start_1b spends 27-34% of capped sessions on it) |
 | stale_step_20 | regular | 4.97B | -0.52% | 92% | -25.86M | risk probe: stale_step 0.20 (vs 0.10): faster step-down of stale sells frees capital sooner; judged on liq, unsold, realized |
 
 ## 5. Recent simulated logins
@@ -117,73 +118,73 @@ _Market size = ISK spent per day buying from sell orders in that station. Items 
 
 | Hub | Market size/day | Station items | Station profit/day | Import items | Import profit/day |
 |---|---|---|---|---|---|
-| jita | 5.67T | 798 | 341.84M | - | - |
-| amarr | 601.87B | 115 | 112.82M | 77 | 236.33M |
-| dodixie | 202.18B | 7 | 14.48M | 100 | 214.68M |
-| rens | 39.69B | 0 | - | 26 | 121.80M |
-| hek | 89.58B | 3 | 5.19M | 36 | 137.05M |
+| jita | 5.64T | 776 | 366.75M | - | - |
+| amarr | 585.08B | 106 | 103.96M | 84 | 270.59M |
+| dodixie | 186.46B | 9 | 19.31M | 101 | 231.88M |
+| rens | 41.06B | 2 | 4.10M | 23 | 137.25M |
+| hek | 85.71B | 6 | 9.20M | 41 | 170.53M |
 
 ## 8. Best items to trade inside Jita
 _Buy at the highest buy price + 1 tick, sell at the lowest sell price − 1 tick. Margin is after all fees. On top = how much of the time between your logins our order would stay the best price before a rival undercuts it (sell side / buy side). Limited by = which resource it eats most: order slots, ISK, or your time._
 
 | Item | Buy → sell price | Margin | Sold per day | On top (sell/buy) | Profit/day | Limited by |
 |---|---|---|---|---|---|---|
-| Breacher Pod Projection | 71.61M → 110.70M | 45.6% | 1.0 | 33% / 33% | 32.35M | ISK |
-| High-grade Talisman Epsilon | 51.25M → 109.00M | 100.8% | 0.2 | 50% / 40% | 11.17M | time |
-| Tenzin YC128 Campaign Bus | 119.90M → 157.40M | 23.4% | 0.4 | 47% / 45% | 10.93M | time |
-| Federation Hardpoint Booster I | 1.24M → 2.65M | 101.8% | 9.4 | 32% / 33% | 11.84M | time |
-| Federation Navy Multispectrum Energized Membrane | 16.41M → 20.80M | 19.1% | 3.9 | 33% / 32% | 11.77M | time |
-| Caldari Navy Mjolnir Heavy Assault Missile | 1.01k → 1.35k | 26.0% | 45742.7 | 32% / 34% | 11.62M | time |
-| Dual Giga Pulse Laser I | 59.22M → 79.89M | 26.8% | 0.7 | 48% / 42% | 10.71M | time |
-| Federation Navy 50MN Microwarpdrive | 77.17M → 96.87M | 17.9% | 0.9 | 33% / 33% | 11.58M | time |
-| Small Breacher Pod Launcher | 4.61M → 10.86M | 122.6% | 2.0 | 33% / 39% | 11.18M | time |
-| 59630 | 38.05M → 65.89M | 63.2% | 0.4 | 60% / 59% | 9.42M | time |
-| RSS Core Scanner Probe | 35.15M → 45.76M | 22.3% | 1.5 | 33% / 31% | 11.16M | time |
-| Hydrogen Batteries | 498.20 → 876.00 | 65.8% | 32323.8 | 43% / 36% | 10.47M | time |
+| Cryostorm Mapper | 7.00M → 12.53M | 68.7% | 6.4 | 33% / 37% | 30.33M | time |
+| Glorified Unstable Warp Scrambler Mutaplasmid | 455.70M → 671.00M | 38.6% | 0.1 | 39% / 37% | 23.23M | ISK |
+| High-grade Talisman Epsilon | 51.25M → 109.00M | 100.8% | 0.2 | 48% / 39% | 11.85M | time |
+| Tenzin YC128 Campaign Bus | 120.00M → 157.40M | 23.3% | 0.4 | 49% / 43% | 11.22M | time |
+| Heat Sink II | 549.30k → 798.80k | 36.8% | 99.7 | 31% / 32% | 19.75M | ISK |
+| Imperial Navy Mega Pulse Laser | 91.29M → 166.00M | 71.5% | 0.2 | 36% / 36% | 16.03M | ISK |
+| Purloined Sansha Data Analyzer | 25.50M → 46.15M | 70.7% | 0.7 | 32% / 38% | 11.66M | time |
+| Federation Navy Multispectrum Energized Membrane | 16.43M → 20.80M | 18.9% | 3.9 | 33% / 32% | 11.74M | time |
+| Low-grade Harvest Delta | 90.82M → 129.90M | 34.6% | 0.4 | 35% / 36% | 11.28M | time |
+| Templar II | 9.01M → 11.43M | 19.2% | 6.8 | 32% / 34% | 11.35M | time |
+| Breacher Pod Projection | 71.61M → 110.70M | 45.6% | 0.4 | 33% / 33% | 11.30M | time |
+| Breacher Pod Rapid Firing | 73.04M → 98.59M | 26.9% | 0.6 | 33% / 33% | 11.23M | time |
 
 ## 9. Best items to import Jita → Amarr
 _Buy from Jita sellers, ship by courier, sell just under the cheapest seller there. Margin is after shipping and fees. m³ = cargo volume per unit._
 
 | Item | Jita price → sell price | m³ | Margin | Sold per day | On top | Profit/day | Limited by |
 |---|---|---|---|---|---|---|---|
-| Sentient Burst Jammer | 279.00M → 399.60M | 5.0 | 31.6% | 0.2 | 73% | 20.89M | ISK |
-| Small Low Friction Nozzle Joints II | 3.35M → 7.21M | 5.0 | 100.5% | 4.8 | 35% | 16.13M | time |
-| Large Mercoxit Compressor I | 45.95M → 109.80M | 1,000.0 | 122.7% | 0.2 | 90% | 12.35M | time |
-| Limited Expanded 'Archiver' Cargo | 23.35M → 48.26M | 5.0 | 92.0% | 0.6 | 45% | 12.58M | time |
-| Medium Low Friction Nozzle Joints II | 13.44M → 17.35M | 10.0 | 18.2% | 6.4 | 32% | 15.49M | ISK |
-| Low-grade Asklepian Epsilon | 93.49M → 148.70M | 1.0 | 46.7% | 0.2 | 75% | 8.96M | time |
-| Naga Navy Issue | 155.00M → 206.70M | 15,000.0 | 16.2% | 0.9 | 36% | 21.52M | ISK |
-| 'Augmented' Ice Harvesting Drone | 37.63M → 47.80M | 50.0 | 16.2% | 1.5 | 36% | 8.87M | time |
-| C3-A 'Hivaa Saitsuo' Ballistic Control System | 17.63M → 24.98M | 5.0 | 30.2% | 1.4 | 49% | 7.59M | time |
-| Caldari Navy Mjolnir Torpedo | 2.46k → 3.48k | 0.1 | 29.6% | 10230.9 | 44% | 7.41M | time |
-| Worm | 59.79M → 72.74M | 2,500.0 | 11.1% | 0.9 | 39% | 6.10M | time |
-| Hail L | 287.90 → 386.70 | 0.0 | 18.2% | 105415.1 | 41% | 5.45M | time |
+| Small Low Friction Nozzle Joints II | 3.35M → 7.98M | 5.0 | 122.2% | 5.9 | 35% | 23.92M | time |
+| Sentient Burst Jammer | 279.10M → 399.60M | 5.0 | 31.6% | 0.2 | 65% | 21.82M | ISK |
+| Large Mercoxit Compressor I | 45.95M → 109.80M | 1,000.0 | 122.7% | 0.3 | 88% | 14.33M | time |
+| Limited Expanded 'Archiver' Cargo | 23.32M → 48.26M | 5.0 | 92.3% | 0.7 | 43% | 14.11M | time |
+| Caldari Navy Mjolnir Torpedo | 2.46k → 3.47k | 0.1 | 29.6% | 17880.0 | 43% | 12.94M | time |
+| Medium Low Friction Nozzle Joints II | 13.42M → 17.32M | 10.0 | 18.2% | 7.1 | 32% | 16.99M | ISK |
+| 'Augmented' Ice Harvesting Drone | 37.63M → 47.80M | 50.0 | 16.2% | 1.7 | 35% | 10.22M | ISK |
+| C3-A 'Hivaa Saitsuo' Ballistic Control System | 17.62M → 24.98M | 5.0 | 30.3% | 1.6 | 46% | 8.51M | time |
+| Naga Navy Issue | 156.00M → 206.50M | 15,000.0 | 15.3% | 0.8 | 35% | 19.34M | ISK |
+| Hail L | 287.80 → 390.30 | 0.0 | 19.4% | 144811.6 | 41% | 7.99M | time |
+| Ice Harvester I | 3.28M → 4.56M | 5.0 | 27.7% | 10.5 | 33% | 9.48M | ISK |
+| Zainou 'Beancounter' Industry BX-804 | 136.70M → 169.90M | 1.0 | 13.6% | 0.4 | 66% | 6.70M | time |
 
 ## 10. Cornering watchlist (read-only, nothing is traded)
 _Items where buying out the cheapest few sell orders and relisting higher would pay on paper. We only watch them, to learn whether such prices hold or get undercut._
 
 | Hub | Item | Cheapest now | Buy out | Cost | Relist at | Paper profit | Return | Days to sell | Rival updates/day |
 |---|---|---|---|---|---|---|---|---|---|
-| jita | Imperial Navy 'Neophyte' Heat Sink | 11.99M | 9 orders / 19 units | 362.07M | 28.70M | 156.65M | 43% | 8.0 | 2.4 |
-| jita | Advanced Armor Layering | 15.85M | 3 orders / 21 units | 352.31M | 24.99M | 146.90M | 42% | 5.3 | 2.2 |
-| jita | Inherent Implants 'Squire' Capacitor Emission Systems ES-703 | 19.58M | 2 orders / 17 units | 332.96M | 28.98M | 135.68M | 41% | 6.4 | 1.5 |
-| jita | 'Integrated' Ogre | 920.90k | 16 orders / 391 units | 378.97M | 1.38M | 134.68M | 36% | 8.7 | 2.4 |
-| rens | Hybrid Drone Specialization | 102.50M | 3 orders / 4 units | 410.40M | 143.10M | 134.10M | 33% | 6.7 | 0.7 |
-| jita | Arch Angel Fusion XL | 2.98k | 8 orders / 102,933 units | 307.75M | 4.48k | 130.51M | 42% | 7.9 | 2.0 |
-| jita | Women's 'Hover' Tights (opaque black) | 88.41M | 4 orders / 4 units | 355.29M | 125.90M | 123.76M | 35% | 8.3 | 2.5 |
-| amarr | Mid-grade Amulet Gamma | 79.45M | 3 orders / 4 units | 318.58M | 116.20M | 123.56M | 39% | 2.1 | 1.5 |
+| jita | Glorified Gravid Large Cap Battery Mutaplasmid | 200.00M | 2 orders / 2 units | 400.00M | 300.10M | 170.94M | 43% | 1.2 | 3.0 |
+| jita | Zainou 'Gypsy' Long Range Targeting LT-803 | 18.25M | 2 orders / 22 units | 404.23M | 27.32M | 167.51M | 41% | 8.7 | 0.6 |
+| jita | Advanced Armor Layering | 15.85M | 3 orders / 20 units | 336.46M | 24.99M | 138.97M | 41% | 4.6 | 2.6 |
+| jita | 'Integrated' Ogre | 920.90k | 16 orders / 391 units | 378.97M | 1.38M | 134.68M | 36% | 8.0 | 2.4 |
+| jita | Arch Angel Fusion XL | 2.98k | 8 orders / 102,933 units | 307.75M | 4.48k | 130.51M | 42% | 7.0 | 1.6 |
+| jita | Inherent Implants 'Squire' Capacitor Emission Systems ES-703 | 19.58M | 2 orders / 16 units | 313.38M | 28.98M | 127.70M | 41% | 5.3 | 1.8 |
+| jita | 'Crop' Gas Cloud Scoop | 79.50M | 3 orders / 5 units | 409.00M | 112.60M | 126.55M | 31% | 6.7 | 0.2 |
+| amarr | Mid-grade Amulet Gamma | 79.45M | 3 orders / 4 units | 318.58M | 116.20M | 123.56M | 39% | 8.3 | 1.8 |
 | dodixie | Frigoris Restrained Ice Harvester Upgrade | 18.00M | 1 orders / 8 units | 144.00M | 34.43M | 118.01M | 82% | 4.2 | 0.8 |
-| jita | Gila Penumbral Shadows SKIN | 40.50M | 8 orders / 8 units | 340.60M | 59.89M | 115.16M | 34% | 8.8 | 2.7 |
+| jita | Gila Penumbral Shadows SKIN | 40.50M | 8 orders / 8 units | 340.60M | 59.89M | 115.16M | 34% | 9.3 | 2.8 |
 
 ## 11. Data health
 _Is the market data flowing? Orders = orders seen in the station · Hours today = hours of data collected since 00:00 UTC · Trades seen = trades inferred since the last snapshot. Any note means something went wrong._
 
 | Hub | Orders | Hours today | Trades seen | Note |
 |---|---|---|---|---|
-| jita | 379,073 | 24.0 | 4,095 |  |
-| amarr | 131,107 | 24.0 | 1,572 |  |
-| dodixie | 71,580 | 24.0 | 480 |  |
-| rens | 33,144 | 24.0 | 154 |  |
-| hek | 42,377 | 24.0 | 337 |  |
+| jita | 378,747 | 2.0 | 8,054 |  |
+| amarr | 131,131 | 2.0 | 2,660 |  |
+| dodixie | 71,598 | 2.0 | 1,245 |  |
+| rens | 33,148 | 2.0 | 365 |  |
+| hek | 42,364 | 2.0 | 572 |  |
 
-_This run took 46 s (market data 20 s, stats and character 6 s, experiments 18 s, main portfolio 2 s, cornering scan 0 s, ESI back-off 0 s; 1,467 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._
+_This run took 52 s (market data 20 s, stats and character 5 s, experiments 23 s, main portfolio 2 s, cornering scan 1 s, ESI back-off 0 s; 1,461 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._
