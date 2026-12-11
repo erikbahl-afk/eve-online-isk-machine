@@ -2253,7 +2253,7 @@ type_id,name,volume,group_id
 35833,Fortizar,80000,1657
 35835,Athanor,8000,1406
 35878,Standup Manufacturing Plant I,4000,1415
-35886,Standup Invention Lab I,,
+35886,Standup Invention Lab I,4000,1415
 35894,Standup Cloning Center I,4000,1321
 35899,Standup Reprocessing Facility I,4000,1322
 35922,,4000,1562
@@ -2617,6 +2617,7 @@ type_id,name,volume,group_id
 47805,,1,1964
 47806,Unstable Large Shield Extender Mutaplasmid,1,1964
 47807,Gravid Large Shield Extender Mutaplasmid,1,1964
+47814,,1,1964
 47818,Unstable Large Armor Plate Mutaplasmid,1,1964
 47822,Unstable Small Energy Neutralizer Mutaplasmid,1,1964
 47823,,1,1964
@@ -3492,6 +3493,7 @@ type_id,name,volume,group_id
 99215,,0.01,1950
 99219,,0.01,1950
 99220,,0.01,1950
+99262,True Chaos - Unlimited,,
 99268,,0.01,1950
 99271,,0.01,1950
 99273,,0.01,1950

@@ -1,14 +1,14 @@
 {
- "est_secs": 320,
- "generated": 1797019228.2056649,
+ "est_secs": 345,
+ "generated": 1797026431.011424,
  "hub": "dodixie",
  "location": "dodixie",
- "min_isk_per_min": 986137,
+ "min_isk_per_min": 989319,
  "other": "jita",
  "skipped_low_value": 2,
  "steps": [
   {
-   "benefit": 26147646.02207237,
+   "benefit": 25415005.387617525,
    "block": 1,
    "floor": 91180000.0,
    "group": 1,
@@ -17,14 +17,14 @@
    "mine": 103000000.0,
    "n": 1,
    "oid": 2,
-   "ref": 102600000.0,
+   "ref": 102300000.0,
    "secs": 25,
-   "target": 102500000.0,
+   "target": 102200000.0,
    "type_id": 33846,
    "value": 412000000.0
   },
   {
-   "benefit": 15569216.66681984,
+   "benefit": 15469446.86893376,
    "block": 1,
    "floor": 15200000.0,
    "group": 1,
@@ -33,11 +33,11 @@
    "mine": 16770000.0,
    "n": 2,
    "oid": 14,
-   "ref": 16770000.0,
+   "ref": 16780000.0,
    "secs": 25,
-   "target": 16760000.0,
+   "target": 16770000.0,
    "type_id": 31053,
-   "value": 218010000.0
+   "value": 201240000.0
   },
   {
    "benefit": 273082160.4712189,
@@ -56,7 +56,7 @@
    "value": 555400000.0
   },
   {
-   "benefit": 24183493.80292206,
+   "benefit": 23947152.844950493,
    "block": 1,
    "floor": 79320000.0,
    "group": 1,
@@ -72,7 +72,7 @@
    "value": 266940000.0
   },
   {
-   "benefit": 14723647.67429565,
+   "benefit": 14520535.19184262,
    "block": 2,
    "floor": 4851000.0,
    "group": 1,
@@ -81,14 +81,14 @@
    "mine": 10460000.0,
    "n": 5,
    "oid": 10,
-   "ref": 10450000.0,
+   "ref": 10440000.0,
    "secs": 25,
-   "target": 10440000.0,
+   "target": 10430000.0,
    "type_id": 92035,
    "value": 73220000.0
   },
   {
-   "benefit": 9515731.08304938,
+   "benefit": 9543099.518860968,
    "block": 2,
    "floor": 23450.0,
    "group": 1,
@@ -101,37 +101,53 @@
    "secs": 25,
    "target": 26510.0,
    "type_id": 16683,
-   "value": 215764890.0
+   "value": 209057860.0
   },
   {
-   "benefit": 7624000.021208382,
+   "benefit": 9198516.685584176,
+   "block": 2,
+   "floor": 9169000.0,
+   "group": 1,
+   "hub": "dodixie",
+   "kind": "modify_sell",
+   "mine": 11740000.0,
+   "n": 7,
+   "oid": 13,
+   "ref": 11730000.0,
+   "secs": 25,
+   "target": 11720000.0,
+   "type_id": 33981,
+   "value": 164360000.0
+  },
+  {
+   "benefit": 7620000.020515129,
    "block": 3,
    "floor": 158500000.0,
    "group": 1,
    "hub": "dodixie",
    "kind": "modify_sell",
    "mine": 190800000.0,
-   "n": 7,
+   "n": 8,
    "oid": 16,
-   "ref": 190700000.0,
+   "ref": 190600000.0,
    "secs": 25,
-   "target": 190600000.0,
+   "target": 190500000.0,
    "type_id": 12753,
    "value": 381600000.0
   },
   {
-   "benefit": 1106199.0102386428,
+   "benefit": 1098481.6039886414,
    "block": 3,
    "floor": 1047.0,
    "group": 1,
    "hub": "dodixie",
    "kind": "modify_sell",
    "mine": 1166.0,
-   "n": 8,
+   "n": 9,
    "oid": 18,
-   "ref": 1165.0,
+   "ref": 1164.0,
    "secs": 25,
-   "target": 1164.0,
+   "target": 1163.0,
    "type_id": 39,
    "value": 9123950.0
   }

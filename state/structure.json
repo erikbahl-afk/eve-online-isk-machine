@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0751,
- "buy_orders": 5713,
- "buy_orders_reaching_jita": 5643,
+ "ask_ratio_median": 1.0769,
+ "buy_orders": 5699,
+ "buy_orders_reaching_jita": 5628,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6031,
- "sell_orders": 318,
- "share_ask_below_jita": 0.2331,
+ "orders": 6015,
+ "sell_orders": 316,
+ "share_ask_below_jita": 0.2462,
  "structure_id": 1042508032148,
- "t": 1797019251.9154205,
+ "t": 1797026451.27964,
  "top_ask_below_jita": [
   {
    "best_ask": 44950.0,
@@ -17,13 +17,6 @@
    "type_id": 84408
   },
   {
-   "best_ask": 22330000.0,
-   "gap": 0.8836,
-   "name": "Large Micro Jump Drive",
-   "s_ask": 2600000.0,
-   "type_id": 4383
-  },
-  {
    "best_ask": 85.46,
    "gap": 0.8418,
    "name": "",
@@ -31,8 +24,8 @@
    "type_id": 21594
   },
   {
-   "best_ask": 89.97,
-   "gap": 0.7653,
+   "best_ask": 75.0,
+   "gap": 0.7184,
    "name": "",
    "s_ask": 21.12,
    "type_id": 21587
@@ -45,8 +38,8 @@
    "type_id": 47729
   },
   {
-   "best_ask": 76350000.0,
-   "gap": 0.5416,
+   "best_ask": 76300000.0,
+   "gap": 0.5413,
    "name": "",
    "s_ask": 35000000.0,
    "type_id": 47621
@@ -101,11 +94,11 @@
    "type_id": 34601
   },
   {
-   "best_ask": 1200000000.0,
-   "gap": 0.375,
+   "best_ask": 3444000.0,
+   "gap": 0.3757,
    "name": "",
-   "s_ask": 750000000.0,
-   "type_id": 46042
+   "s_ask": 2150000.0,
+   "type_id": 3665
   },
   {
    "best_ask": 4800000.0,
@@ -113,25 +106,74 @@
    "name": "",
    "s_ask": 3000000.0,
    "type_id": 44891
+  },
+  {
+   "best_ask": 1200000000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 750000000.0,
+   "type_id": 46042
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 206100.0,
-   "gap": 0.0005,
-   "name": "Neurovisual Input Matrix",
-   "s_bid_reach": 206200.0,
-   "type_id": 30251
+   "best_bid": 1359000.0,
+   "gap": 0.0007,
+   "name": "",
+   "s_bid_reach": 1360000.0,
+   "type_id": 49735
   },
   {
-   "best_bid": 673500000.0,
+   "best_bid": 267200.0,
+   "gap": 0.0004,
+   "name": "",
+   "s_bid_reach": 267300.0,
+   "type_id": 16189
+  },
+  {
+   "best_bid": 3135000.0,
    "gap": 0.0003,
-   "name": "Large Skill Injector",
-   "s_bid_reach": 673700000.0,
-   "type_id": 40520
+   "name": "425mm Railgun II",
+   "s_bid_reach": 3136000.0,
+   "type_id": 3090
+  },
+  {
+   "best_bid": 46620000.0,
+   "gap": 0.0002,
+   "name": "Dread Guristas Heavy Assault Missile Launcher",
+   "s_bid_reach": 46630000.0,
+   "type_id": 28381
+  },
+  {
+   "best_bid": 56300000.0,
+   "gap": 0.0002,
+   "name": "ORE Ice Mining Laser",
+   "s_bid_reach": 56310000.0,
+   "type_id": 37452
+  },
+  {
+   "best_bid": 60140000.0,
+   "gap": 0.0002,
+   "name": "Dark Blood Stasis Webifier",
+   "s_bid_reach": 60150000.0,
+   "type_id": 14262
+  },
+  {
+   "best_bid": 76000000.0,
+   "gap": 0.0001,
+   "name": "Pithum C-Type Medium Shield Booster",
+   "s_bid_reach": 76010000.0,
+   "type_id": 19187
+  },
+  {
+   "best_bid": 77170000.0,
+   "gap": 0.0001,
+   "name": "Large Core Defense Field Extender II",
+   "s_bid_reach": 77180000.0,
+   "type_id": 26448
   }
  ],
- "types": 3804,
- "types_also_in_jita": 3804,
- "types_bid_over_jita_reaching": 2
+ "types": 3795,
+ "types_also_in_jita": 3795,
+ "types_bid_over_jita_reaching": 8
 }
