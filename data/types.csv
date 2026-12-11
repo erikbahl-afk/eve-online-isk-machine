@@ -79,6 +79,7 @@ type_id,name,volume,group_id
 1541,Power Diagnostic System II,5,766
 1565,Small EMP Smartbomb II,,
 1818,Scourge Auto-Targeting Heavy Missile I,0.03,395
+1820,Mjolnir Auto-Targeting Heavy Missile I,,
 1826,Scourge Auto-Targeting Cruise Missile I,0.05,396
 1828,,0.05,396
 1830,,0.05,
@@ -3426,7 +3427,7 @@ type_id,name,volume,group_id
 98235,,1,303
 98268,Akoman Sanguinary Savant SKIN,,
 98271,Cryograph Diffractor,0.1,4972
-98273,,0.1,4972
+98273,Cryograph Resolver,0.1,4972
 98274,,0.1,4972
 98277,,0.1,4972
 98278,Cryostorm Mapper,0.1,4972
