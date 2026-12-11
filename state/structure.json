@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0769,
- "buy_orders": 5699,
- "buy_orders_reaching_jita": 5628,
+ "ask_ratio_median": 1.079,
+ "buy_orders": 5755,
+ "buy_orders_reaching_jita": 5684,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6015,
- "sell_orders": 316,
- "share_ask_below_jita": 0.2462,
+ "orders": 6070,
+ "sell_orders": 315,
+ "share_ask_below_jita": 0.25,
  "structure_id": 1042508032148,
- "t": 1797026451.27964,
+ "t": 1797031923.2326894,
  "top_ask_below_jita": [
   {
    "best_ask": 44950.0,
@@ -101,79 +101,30 @@
    "type_id": 3665
   },
   {
-   "best_ask": 4800000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 3000000.0,
-   "type_id": 44891
-  },
-  {
    "best_ask": 1200000000.0,
    "gap": 0.375,
    "name": "",
    "s_ask": 750000000.0,
    "type_id": 46042
+  },
+  {
+   "best_ask": 4800000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 3000000.0,
+   "type_id": 44891
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 1359000.0,
-   "gap": 0.0007,
-   "name": "",
-   "s_bid_reach": 1360000.0,
-   "type_id": 49735
-  },
-  {
-   "best_bid": 267200.0,
-   "gap": 0.0004,
-   "name": "",
-   "s_bid_reach": 267300.0,
-   "type_id": 16189
-  },
-  {
-   "best_bid": 3135000.0,
+   "best_bid": 39230000.0,
    "gap": 0.0003,
-   "name": "425mm Railgun II",
-   "s_bid_reach": 3136000.0,
-   "type_id": 3090
-  },
-  {
-   "best_bid": 46620000.0,
-   "gap": 0.0002,
-   "name": "Dread Guristas Heavy Assault Missile Launcher",
-   "s_bid_reach": 46630000.0,
-   "type_id": 28381
-  },
-  {
-   "best_bid": 56300000.0,
-   "gap": 0.0002,
-   "name": "ORE Ice Mining Laser",
-   "s_bid_reach": 56310000.0,
-   "type_id": 37452
-  },
-  {
-   "best_bid": 60140000.0,
-   "gap": 0.0002,
-   "name": "Dark Blood Stasis Webifier",
-   "s_bid_reach": 60150000.0,
-   "type_id": 14262
-  },
-  {
-   "best_bid": 76000000.0,
-   "gap": 0.0001,
-   "name": "Pithum C-Type Medium Shield Booster",
-   "s_bid_reach": 76010000.0,
-   "type_id": 19187
-  },
-  {
-   "best_bid": 77170000.0,
-   "gap": 0.0001,
-   "name": "Large Core Defense Field Extender II",
-   "s_bid_reach": 77180000.0,
-   "type_id": 26448
+   "name": "Mid-grade Crystal Gamma",
+   "s_bid_reach": 39240000.0,
+   "type_id": 22111
   }
  ],
- "types": 3795,
- "types_also_in_jita": 3795,
- "types_bid_over_jita_reaching": 8
+ "types": 3816,
+ "types_also_in_jita": 3816,
+ "types_bid_over_jita_reaching": 1
 }

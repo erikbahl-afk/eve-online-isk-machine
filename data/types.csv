@@ -647,7 +647,7 @@ type_id,name,volume,group_id
 13879,Dread Guristas 425mm Railgun,,
 13888,Shadow Serpentis Light Neutron Blaster,5,74
 13891,Shadow Serpentis Neutron Blaster Cannon,20,74
-13892,,10,74
+13892,Shadow Serpentis Heavy Neutron Blaster,10,74
 13919,Domination Rapid Light Missile Launcher,10,511
 13920,Dread Guristas Rapid Light Missile Launcher,10,511
 13922,Dread Guristas Heavy Missile Launcher,10,510
@@ -1447,7 +1447,7 @@ type_id,name,volume,group_id
 22428,Redeemer,50000,898
 22430,Sin,,
 22436,Widow,50000,898
-22440,,50000,898
+22440,Panther,50000,898
 22442,Eos,15000,540
 22444,Sleipnir,15000,540
 22446,Vulture,15000,540
@@ -2725,7 +2725,7 @@ type_id,name,volume,group_id
 52252,Ikitursa,10000,358
 52254,,5000,1534
 52278,Praxis Capsuleer Day XVI SKIN,0.01,
-52311,,1,334
+52311,Singularity Radiation Convertor,1,334
 52312,Zero-Point Field Manipulator,1,334
 52313,Trinary State Processor,1,334
 52562,,0.01,
@@ -2736,6 +2736,7 @@ type_id,name,volume,group_id
 52919,High-grade Mimesis Delta,1,
 52997,Precursor Dreadnought,0.01,257
 52998,Capital Precursor Weapon,0.01,255
+53042,Men's Cluster Champion Frame,,
 53290,Capital Trinary State Processor,,
 53291,Dreadnought Systems Diagram,0.1,526
 53299,Zirnitra Blueprint Data Vault,0.1,526
@@ -3012,7 +3013,7 @@ type_id,name,volume,group_id
 63054,Men's 'Semiotique Superluminal' Pants,,
 63140,,5000,
 64380,Men's Amarr Courtly Robe,,
-72811,,15000,419
+72811,Cyclone Fleet Issue,15000,419
 72812,Ferox Navy Issue,15000,419
 72869,Myrmidon Navy Issue,15000,419
 72872,Prophecy Navy Issue,15000,419
@@ -3490,6 +3491,7 @@ type_id,name,volume,group_id
 98658,,0.01,1950
 98659,,0.01,1950
 98845,Imperial Navy Stasis Webifier,5,65
+99214,Coercer Navy Issue Frost Thorn SKIN,,
 99215,,0.01,1950
 99219,,0.01,1950
 99220,,0.01,1950
