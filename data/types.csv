@@ -69,7 +69,7 @@ type_id,name,volume,group_id
 1227,,0.6,469
 1230,Veldspar,0.1,462
 1231,Hemorphite,,
-1236,,5,764
+1236,Overdrive Injector System II,5,764
 1319,Expanded Cargohold II,5,765
 1355,Reactor Control Unit II,5,769
 1405,Inertial Stabilizers II,5,762
@@ -190,7 +190,7 @@ type_id,name,volume,group_id
 2929,800mm Repeating Cannon II,20,55
 2937,Dual 180mm AutoCannon II,10,55
 2945,Dual 425mm AutoCannon II,20,55
-2953,,20,55
+2953,Dual 650mm Repeating Cannon II,20,55
 2961,1400mm Howitzer Artillery II,20,55
 2969,720mm Howitzer Artillery II,10,55
 2977,280mm Howitzer Artillery II,5,55
@@ -558,7 +558,7 @@ type_id,name,volume,group_id
 12563,Scorch S,1,375
 12565,,1,375
 12608,Hail S,0.0025,372
-12612,,0.0025,377
+12612,Void S,0.0025,377
 12631,,0.0025,376
 12729,Crane,20000,1202
 12731,Bustard,20000,380
@@ -857,7 +857,7 @@ type_id,name,volume,group_id
 15864,Imperial Navy Small Focused Pulse Laser,5,53
 15865,Imperial Navy Small Focused Beam Laser,5,53
 15881,,5,68
-15885,,5,68
+15885,Imperial Navy Heavy Energy Nosferatu,5,68
 15887,Caldari Navy Warp Scrambler,5,52
 15889,Caldari Navy Warp Disruptor,5,52
 15891,Republic Fleet Warp Disruptor,5,52
@@ -899,7 +899,7 @@ type_id,name,volume,group_id
 16229,Brutix,15000,419
 16231,,15000,419
 16233,Prophecy,15000,419
-16236,,5000,420
+16236,Coercer,5000,420
 16238,,5000,420
 16243,Thrasher Blueprint,,
 16246,Zainou 'Gnome' Shield Management SM-705,1,749
@@ -1063,7 +1063,7 @@ type_id,name,volume,group_id
 18706,,5,98
 18708,Corpii A-Type Multispectrum Coating,5,98
 18710,Centii A-Type Multispectrum Coating,5,98
-18764,,5,98
+18764,Corpii A-Type Thermal Coating,5,98
 18766,Centii A-Type Thermal Coating,5,98
 18768,Coreli C-Type Multispectrum Coating,5,98
 18779,,5,98
@@ -1357,7 +1357,7 @@ type_id,name,volume,group_id
 20741,Arch Angel EMP XL,0.125,83
 20743,Arch Angel Fusion XL,,
 20747,,0.125,83
-20779,,0.0125,83
+20779,Domination Fusion M,0.0125,83
 20781,,0.0125,83
 20783,Domination EMP M,0.0125,83
 20793,Domination Titanium Sabot L,,
@@ -1399,7 +1399,7 @@ type_id,name,volume,group_id
 21538,'Regressive' Large Proton Smartbomb,50,72
 21540,'Inception' Target Painter,5,
 21569,Sleeper Profound Research Notes,1,732
-21586,,1,530
+21586,Sleeper Virtual Energizer,1,530
 21640,Valkyrie II,10,100
 21667,Capital Projectile Turret,,
 21720,Sleeper Thermal Regulator,,
@@ -1423,7 +1423,7 @@ type_id,name,volume,group_id
 21924,,0.0025,83
 21926,Republic Fleet Proton L,0.025,83
 21935,Republic Fleet Titanium Sabot L,0.025,83
-21937,,0.0125,83
+21937,Republic Fleet Titanium Sabot M,0.0125,83
 22043,Tactical Weapon Reconfiguration,,
 22107,,1,300
 22108,Mid-grade Crystal Beta,1,300
@@ -1513,7 +1513,7 @@ type_id,name,volume,group_id
 23109,Imperial Navy Xray L,1,86
 23111,,1,86
 23113,Imperial Navy Standard L,1,86
-23115,,1,86
+23115,Imperial Navy Infrared L,1,86
 23117,,1,86
 23119,Imperial Navy Radio L,1,86
 23128,,0.1,528
@@ -2347,7 +2347,7 @@ type_id,name,volume,group_id
 40569,Scarab II,3000,1537
 40570,Siren II,3000,1537
 40571,Dromi II,3000,1537
-40659,,1000,71
+40659,Capital Energy Neutralizer I,1000,71
 40661,Capital Infectious Scoped Energy Neutralizer,1000,71
 40662,,1000,71
 40690,Sentient Burst Jammer,5,80
@@ -2887,7 +2887,7 @@ type_id,name,volume,group_id
 58950,Large Industrial Core II,3500,515
 58966,,5,
 58972,,5,
-59630,,210,4093
+59630,Covert Mobile Cynosural Beacon,210,4093
 59633,Strong Veilguard Booster,1,303
 60032,Golem State Police SKIN,0.01,
 60244,CONCORD Rogue Analysis Beacon,100,4137
@@ -3044,7 +3044,7 @@ type_id,name,volume,group_id
 78367,Mamba,5000,420
 78369,Khizriel,15000,419
 78622,Gravid Vorton Tuning System Mutaplasmid,1,1964
-78624,,1,1964
+78624,Unstable Vorton Tuning System Mutaplasmid,1,1964
 78857,Guristas Insurgency Data Sequence,0.1,314
 78889,Mysterious GalNet Crate,0.1,1194
 79186,Mysterious GalNet Crate II,0.1,1194
@@ -3427,13 +3427,14 @@ type_id,name,volume,group_id
 98230,,1,303
 98231,Extended 'Brainfreeze' Cerebral Accelerator,1,303
 98235,,1,303
+98241,Wightstorm Rapture Booster II,1,303
 98268,Akoman Sanguinary Savant SKIN,,
 98271,Cryograph Diffractor,0.1,4972
 98273,Cryograph Resolver,0.1,4972
 98274,,0.1,4972
 98277,Cryostorm Clarifier,0.1,4972
 98278,Cryostorm Mapper,0.1,4972
-98279,,0.1,4972
+98279,Cryostorm Reconciler,0.1,4972
 98296,Gradated Sunrise - Unlimited,,
 98306,Minmatar Republic Emblem - Unlimited,,
 98317,Carmine Chrome Metallic - Unlimited,,

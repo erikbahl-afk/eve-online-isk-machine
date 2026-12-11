@@ -238,5 +238,17 @@
   "secs": 2180,
   "t": 1796792280.0,
   "to": "amarr"
+ },
+ {
+  "done": 59,
+  "frac": 1.0,
+  "from": "amarr",
+  "local": "Fri 11 Dec 07:09",
+  "merged": 1,
+  "planned": 59,
+  "run_t": 1797004831.621575,
+  "secs": 2425,
+  "t": 1797001740.0,
+  "to": "jita"
  }
 ]
