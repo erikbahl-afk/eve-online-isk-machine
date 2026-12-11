@@ -758,6 +758,7 @@ type_id,name,volume,group_id
 14208,Domination Large Proton Smartbomb,50,72
 14210,,10,72
 14220,Shadow Serpentis Medium Plasma Smartbomb,10,72
+14222,,10,72
 14228,Shadow Serpentis Small Plasma Smartbomb,5,72
 14230,Dread Guristas Co-Processor,5,285
 14234,Dread Guristas Cloaking Device,100,330
@@ -1546,11 +1547,11 @@ type_id,name,volume,group_id
 24495,,0.015,653
 24499,,0.015,
 24507,,0.03,655
-24509,,0.03,
+24509,,0.03,655
 24511,Inferno Fury Heavy Missile,0.03,655
 24513,,0.03,655
 24515,,0.03,
-24517,Mjolnir Precision Heavy Missile,0.03,
+24517,Mjolnir Precision Heavy Missile,0.03,655
 24519,Nova Rage Torpedo,0.05,657
 24521,,0.05,657
 24523,Mjolnir Rage Torpedo,0.05,657
@@ -3242,7 +3243,7 @@ type_id,name,volume,group_id
 92039,Inshore EC-300-I,5,5239
 92040,Nertic EC-600-I,10,5239
 92041,Humboldt EC-900-I,25,5239
-92183,,100,4137
+92183,CONCORD-Carrier Rogue Analysis Beacon,100,4137
 92282,Tenzin YC128 Campaign Bus,10000,5087
 92283,Moreau YC128 Campaign Bus,10000,5087
 92284,Roden YC128 Campaign Bus,10000,5087

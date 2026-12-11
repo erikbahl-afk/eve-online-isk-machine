@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0659,
- "buy_orders": 5657,
- "buy_orders_reaching_jita": 5585,
+ "ask_ratio_median": 1.0697,
+ "buy_orders": 5658,
+ "buy_orders_reaching_jita": 5586,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5977,
- "sell_orders": 320,
- "share_ask_below_jita": 0.2434,
+ "orders": 5980,
+ "sell_orders": 322,
+ "share_ask_below_jita": 0.2509,
  "structure_id": 1042508032148,
- "t": 1796968866.8203864,
+ "t": 1796976049.4136996,
  "top_ask_below_jita": [
   {
    "best_ask": 44960.0,
@@ -24,8 +24,8 @@
    "type_id": 23165
   },
   {
-   "best_ask": 469.9,
-   "gap": 0.6031,
+   "best_ask": 460.0,
+   "gap": 0.5946,
    "name": "",
    "s_ask": 186.5,
    "type_id": 90484
@@ -101,44 +101,30 @@
    "type_id": 3665
   },
   {
-   "best_ask": 4800000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 3000000.0,
-   "type_id": 44891
-  },
-  {
    "best_ask": 1200000000.0,
    "gap": 0.375,
    "name": "",
    "s_ask": 750000000.0,
    "type_id": 46042
+  },
+  {
+   "best_ask": 4800000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 3000000.0,
+   "type_id": 44891
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 134100000.0,
-   "gap": 0.0052,
-   "name": "Mid-grade Harvest Alpha",
-   "s_bid_reach": 134800000.0,
-   "type_id": 28802
-  },
-  {
-   "best_bid": 138100000.0,
-   "gap": 0.0036,
-   "name": "Republic Fleet Stasis Webifier",
-   "s_bid_reach": 138600000.0,
-   "type_id": 41038
-  },
-  {
-   "best_bid": 221200000.0,
-   "gap": 0.0009,
-   "name": "Glorified Unstable Gyrostabilizer Mutaplasmid",
-   "s_bid_reach": 221400000.0,
-   "type_id": 85662
+   "best_bid": 19720000.0,
+   "gap": 0.0005,
+   "name": "High-grade Halo Alpha",
+   "s_bid_reach": 19730000.0,
+   "type_id": 20498
   }
  ],
- "types": 3795,
- "types_also_in_jita": 3795,
- "types_bid_over_jita_reaching": 3
+ "types": 3793,
+ "types_also_in_jita": 3793,
+ "types_bid_over_jita_reaching": 1
 }
