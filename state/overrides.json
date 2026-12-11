@@ -54,6 +54,24 @@
    "mode": "move",
    "to": "jita",
    "reason": "12-05 risk: legacy Amarr import (3 units, cost 54.3M), 31 d unsold, no Amarr market; Jita ask 84.8M, bid 57.8M (above cost), ~6.5 ask updates/day. Move to Jita"
+  },
+  {
+   "type_id": 77169,
+   "mode": "move",
+   "to": "jita",
+   "reason": "12-11 review: legacy 10-31 Amarr import (1 unit, ~418M = 8.2% of NW), 36 d unsold; Amarr traded 1 day in 90, no Amarr bid. Jita asks 394.9M (3 asks), 46 sold in 90 d. Ship with Golem SKIN + Boots (one ~69M contract, ~0.93B), sell in Jita"
+  },
+  {
+   "type_id": 45856,
+   "mode": "move",
+   "to": "jita",
+   "reason": "12-11 review: legacy Amarr import (3 units at 130.2M), 36 d unsold; Amarr 2 trades in 90 d, bid 0.1M. Jita ask 117.9M, 111 sold in 90 d. Move to Jita"
+  },
+  {
+   "type_id": 3966,
+   "mode": "move",
+   "to": "jita",
+   "reason": "12-11 review: legacy Amarr import (5 units at 49.8M), 36 d unsold; Amarr 3 trades in 90 d, bid 0.5M. Jita ask 35.8M, bid 28.4M, 88 sold in 90 d. Move to Jita"
   }
  ]
 }

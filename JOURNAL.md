@@ -788,3 +788,15 @@
   stale Amarr sells wait on main's next Amarr session. Idle Jita bids: dust or outbid (the plan cancels the 763M). 10k SP: waiting on the user. Thresholds kept.
 - Projection 1B: start_1b ≈ 1.5%/wk → ~95 wks to 4B; more_time ≈ 3.4%/wk → ~42 wks. Extra time is worth the most early on.
 - Next: Fri memo: more_time write-up, the SKIN/Dread RL loss decision. Check that start_1b_defer initialised at the next run.
+
+## 2026-12-11 · weekly review (Friday)
+- Week (book NW): main −0.76% (5.164→5.125B, realized −39M: 138M courier fees for 2 contracts), liq **54%→62%** (Sat's 3 moves cancelled +
+  couriered to Jita today; 763M outbid Jita bids cancelled). Main's first import courier in 4 wks (12-08, 802M) landed 12-11, listed: cash-cap fix confirmed.
+  more_time +7.68%, start_1b +4.31%, stale_step_20 −0.23%, control_fresh −1.06%, imports_only −1.07% (Dodixie stock unlisted, no session), defer −1.44% (1 session).
+- **Legacy loss decision:** Typhoon SKIN (Amarr: 1 trade in 90 d; Jita 46, ask 394.9M), Golem SKIN (2 vs 111, ask 117.9M), Boots (3 vs 88, ask 35.8M)
+  → **exit mode move to Jita** (~0.93B, one ~69M contract; ~40M loss on the Typhoon accepted). Dread RL (2.5/d in Amarr) and Cartel PDS (0.7/d) stay on step-down.
+- **Killed start_1b_more_time** (answered: 44 d +17.8% vs start_1b +9.0%). Slot free for Thu: the min-history guard probe (needs code).
+- Alerts (28): liquidation 62% and Typhoon 8.2% now acted on (move). Hyperspherical Housing 8.0% (new, Jita bid 411M): 31 d old item but
+  ~190k/day traded vs our 6.8k, price rising 45k→80k: accepted at the cap. Golem SKIN stale: moving. Shrapnel Bomb (29 left, 24 d), Low-grade
+  Nomad Gamma (7 d): real-demand items on the step-down, fine. Idle Jita bids: dust. 10k SP: asked again in memo. Thresholds kept.
+- Memo: reports/2026-12-11-memo.md. Next: Sat check the move exits run at the next Amarr session; liquidation trend.

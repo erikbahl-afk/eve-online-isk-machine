@@ -149,6 +149,8 @@ max_refill_day = 3           # rival sell-order updates near the top per day
 # each with these settings overridden. Compare them in state/summary.md; promote what wins.
 # Experiment slots (at most 6): 1 reserved for a bold experiment (a whole different approach), 1 flex slot
 # (bold or regular, whichever has better ideas waiting), the rest regular. kind = "regular" | "bold".
+# start_1b_more_time killed 2026-12-11: answered. 44 d +17.8% (realized 178M) vs start_1b +9.0% (90M); week to 12-11
+# +7.7% vs +4.3%. 60-min sessions + 2-3 weekday logins about double the return at 1B. Go-live advice, see 12-11 memo.
 # no_imports killed 2026-12-03: answered. 36 days -3.30% (realized -165M) vs main +3.12%; imports carry the book.
 
 [[variants]]
@@ -162,18 +164,6 @@ kind = "regular"
 note = "1B starting capital, normal sessions: the likely live start"
 [variants.capital]
 start_isk = 1_000_000_000
-
-[[variants]]
-name = "start_1b_more_time"
-kind = "regular"
-note = "1B start with 60-min sessions and 2-3 weekday logins: is extra early time worth it?"
-[variants.capital]
-start_isk = 1_000_000_000
-[variants.sim]
-session_seconds = 3600
-weekday_logons = [2, 3]
-[variants.strategy]
-plan_seconds = 3300
 
 # seeding killed 2026-11-19: 0 seeds placed in 14 days (no second import courier), results = a fresh-main clone
 # fill_floor adopted 2026-12-01: top_floor 0.3 now in main (3 weekly fits 0.28-0.37, log-loss 10.6k vs 41.4k plain;
