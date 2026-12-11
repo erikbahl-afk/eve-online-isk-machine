@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0659,
- "buy_orders": 5655,
- "buy_orders_reaching_jita": 5583,
+ "buy_orders": 5657,
+ "buy_orders_reaching_jita": 5585,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5975,
+ "orders": 5977,
  "sell_orders": 320,
  "share_ask_below_jita": 0.2434,
  "structure_id": 1042508032148,
- "t": 1796968397.8406525,
+ "t": 1796968866.8203864,
  "top_ask_below_jita": [
   {
    "best_ask": 44960.0,
@@ -117,14 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 120000000.0,
-   "gap": 0.0008,
-   "name": "",
-   "s_bid_reach": 120100000.0,
-   "type_id": 98870
+   "best_bid": 134100000.0,
+   "gap": 0.0052,
+   "name": "Mid-grade Harvest Alpha",
+   "s_bid_reach": 134800000.0,
+   "type_id": 28802
+  },
+  {
+   "best_bid": 138100000.0,
+   "gap": 0.0036,
+   "name": "Republic Fleet Stasis Webifier",
+   "s_bid_reach": 138600000.0,
+   "type_id": 41038
+  },
+  {
+   "best_bid": 221200000.0,
+   "gap": 0.0009,
+   "name": "Glorified Unstable Gyrostabilizer Mutaplasmid",
+   "s_bid_reach": 221400000.0,
+   "type_id": 85662
   }
  ],
- "types": 3794,
- "types_also_in_jita": 3794,
- "types_bid_over_jita_reaching": 1
+ "types": 3795,
+ "types_also_in_jita": 3795,
+ "types_bid_over_jita_reaching": 3
 }

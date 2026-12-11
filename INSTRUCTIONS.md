@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Thu 10 Dec 21:53 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Thu 10 Dec 22:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 26 · **Est. time:** 20 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -59,7 +59,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Compressed Mordunium IV-Grade | 1 | **19.88** | 28.72 | 19.87 |
+| 11 | ☐ Compressed Mordunium IV-Grade | 1 | **19.89** | 28.72 | 19.88 |
 
 ### Block 3 · if there's time · about 2 min
 _Short on time? Skip to the jump (step 16): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -76,7 +76,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 13 | ☐ Bomb Launcher II | 1 | **2,863,000** | 2,341,000 | 2,864,000 |
+| 13 | ☐ Bomb Launcher II | 2 | **2,863,000** | 2,341,000 | 2,864,000 |
 | 14 | ☐ Compressed Hezorime III-Grade | 10,943 | **988.80** | 809.40 | 988.90 |
 
 #### Fix outbid buy orders
@@ -98,7 +98,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 17 | ☐ 'Cartel' Power Diagnostic System I | 67,590,000 | **67,400,000** | 30,280,000 | 67,410,000 |
+| 17 | ☐ 'Cartel' Power Diagnostic System I | 67,590,000 | **67,390,000** | 30,280,000 | 67,400,000 |
 | 18 | ☐ Caldari Drone Specialization | 1,899,000 | **4,387,000** | 1,099,000 | 4,388,000 |
 | 19 | ☐ Dread Guristas Rocket Launcher | 58,480,000 | **52,630,000** | 47,280,000 | 98,680,000 |
 | 20 | ☐ Limited Expanded 'Archiver' Cargo | 48,350,000 | **48,190,000** | 25,080,000 | 48,200,000 |
@@ -128,4 +128,4 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 26. ☐ **1 courier contract via PushX** → Jita IV - Moon 4 - Caldari Navy Assembly Plant. Items: everything bought above plus any import stock already in the hangar (Standup M-Set Basic Small Ship Manufacturing Material Efficiency I, Black Market 'Valdimar' Drone Navigation DN-701, Gravid Vorton Tuning System Mutaplasmid); total about 875.16M, 0 m³. Split it so each contract's collateral is at most 1.5B. Get the reward from the PushX quote page (about 69.00M each), then Contracts → Create Contract → Courier, assign to PushX's corporation, expiration 7 days, 7 days to complete.
 
 ---
-Wallet 599.68M · escrow 851.73M · stock 2.89B · in transit 801.86M · net worth 5.14B (liquidation 2.85B)
+Wallet 599.68M · escrow 849.48M · stock 2.89B · in transit 801.86M · net worth 5.14B (liquidation 2.85B)
