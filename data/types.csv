@@ -2846,7 +2846,7 @@ type_id,name,volume,group_id
 57448,AV-Composite Molecular Condenser,1,526
 57449,Nano Regulation Gate,0.1,526
 57450,Electro-Neural Signaller,0.25,526
-57451,,2.5,526
+57451,Enhanced Electro-Neural Signaller,2.5,526
 57452,Isotropic Deposition Guide,5,526
 57454,Oxy-Organic Solvents,0.1,428
 57455,Thermosetting Polymer,0.2,428
@@ -3416,12 +3416,14 @@ type_id,name,volume,group_id
 98145,Blood Raider Blueprint Crate,1,1194
 98147,Crimson Totality Background,0.1,5082
 98168,Sver's Modified Salvager,5,1122
+98230,,1,303
 98235,,1,303
 98268,Akoman Sanguinary Savant SKIN,,
 98271,Cryograph Diffractor,0.1,4972
 98273,,0.1,4972
 98274,,0.1,4972
 98278,Cryostorm Mapper,0.1,4972
+98279,,0.1,4972
 98296,Gradated Sunrise - Unlimited,,
 98306,Minmatar Republic Emblem - Unlimited,,
 98317,Carmine Chrome Metallic - Unlimited,,
