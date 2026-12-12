@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.079,
- "buy_orders": 5755,
- "buy_orders_reaching_jita": 5684,
+ "ask_ratio_median": 1.0791,
+ "buy_orders": 5761,
+ "buy_orders_reaching_jita": 5690,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6070,
+ "orders": 6076,
  "sell_orders": 315,
- "share_ask_below_jita": 0.25,
+ "share_ask_below_jita": 0.2462,
  "structure_id": 1042508032148,
- "t": 1797031923.2326894,
+ "t": 1797033664.4822493,
  "top_ask_below_jita": [
   {
    "best_ask": 44950.0,
@@ -101,30 +101,30 @@
    "type_id": 3665
   },
   {
-   "best_ask": 1200000000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 750000000.0,
-   "type_id": 46042
-  },
-  {
    "best_ask": 4800000.0,
    "gap": 0.375,
    "name": "",
    "s_ask": 3000000.0,
    "type_id": 44891
+  },
+  {
+   "best_ask": 1200000000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 750000000.0,
+   "type_id": 46042
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 39230000.0,
-   "gap": 0.0003,
-   "name": "Mid-grade Crystal Gamma",
-   "s_bid_reach": 39240000.0,
-   "type_id": 22111
+   "best_bid": 62000000.0,
+   "gap": 0.4677,
+   "name": "",
+   "s_bid_reach": 91000000.0,
+   "type_id": 15120
   }
  ],
- "types": 3816,
- "types_also_in_jita": 3816,
+ "types": 3819,
+ "types_also_in_jita": 3819,
  "types_bid_over_jita_reaching": 1
 }

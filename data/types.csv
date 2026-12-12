@@ -21,7 +21,7 @@ type_id,name,volume,group_id
 254,,1,86
 267,,0.05,89
 421,,5,43
-438,,5,
+438,,5,46
 440,5MN Microwarpdrive II,10,46
 448,Warp Scrambler II,5,52
 462,,50,53
@@ -70,6 +70,7 @@ type_id,name,volume,group_id
 1230,Veldspar,0.1,462
 1231,Hemorphite,,
 1236,Overdrive Injector System II,5,764
+1248,,5,768
 1319,Expanded Cargohold II,5,765
 1355,Reactor Control Unit II,5,769
 1405,Inertial Stabilizers II,5,762
@@ -159,6 +160,7 @@ type_id,name,volume,group_id
 2478,Berserker II,25,100
 2506,Mjolnir Torpedo,0.05,89
 2539,,5,295
+2547,,5,295
 2553,EM Shield Amplifier II,5,295
 2559,,5,201
 2563,,5,
@@ -1420,7 +1422,7 @@ type_id,name,volume,group_id
 21904,Republic Fleet Fusion M,0.0125,83
 21918,Republic Fleet Phased Plasma L,0.025,83
 21922,Republic Fleet Phased Plasma M,0.0125,83
-21924,,0.0025,83
+21924,Republic Fleet Phased Plasma S,0.0025,83
 21926,Republic Fleet Proton L,0.025,83
 21935,Republic Fleet Titanium Sabot L,0.025,83
 21937,Republic Fleet Titanium Sabot M,0.0125,83
@@ -1721,6 +1723,7 @@ type_id,name,volume,group_id
 27321,,0.005,387
 27327,,0.005,387
 27333,Caldari Navy Scourge Rocket,0.005,387
+27337,,0.05,89
 27339,Caldari Navy Mjolnir Torpedo,0.05,89
 27341,Dread Guristas Mjolnir Torpedo,0.05,89
 27345,Caldari Navy Scourge Torpedo,0.05,89
@@ -1753,6 +1756,7 @@ type_id,name,volume,group_id
 27447,Caldari Navy Inferno Heavy Missile,0.03,385
 27449,Dread Guristas Inferno Heavy Missile,,
 27453,,0.03,385
+27455,Dread Guristas Nova Heavy Missile,,
 27459,,0.05,
 27465,Legion Scourge Auto-Targeting Cruise Missile,,
 27483,Legion Mjolnir Auto-Targeting Heavy Missile,0.03,395
@@ -2079,6 +2083,7 @@ type_id,name,volume,group_id
 32246,RSS Core Scanner Probe,0.1,479
 32254,Imperial Navy Modified 'Noble' Implant,1,738
 32255,Sansha Modified 'Gnome' Implant,1,749
+32260,,100,330
 32262,Black Eagle Drone Link Augmentor,25,647
 32305,Armageddon Navy Issue,50000,27
 32307,Dominix Navy Issue,50000,27
@@ -3166,7 +3171,7 @@ type_id,name,volume,group_id
 88119,Low-grade Wedge Alpha,,
 88120,Low-grade Wedge Beta,,
 88125,Mid-grade Wedge Alpha,,
-88133,Historic Capsuleer Day SKIN Crate,0,
+88133,Historic Capsuleer Day SKIN Crate,0,1194
 88147,Triplot Scan Acquisition Array,5,1238
 88710,Xarasier Large Micro Jump Drive,10,1189
 88711,,10,1189
@@ -3427,11 +3432,12 @@ type_id,name,volume,group_id
 98145,Blood Raider Blueprint Crate,1,1194
 98147,Crimson Totality Background,0.1,5082
 98168,Sver's Modified Salvager,5,1122
-98230,,1,303
+98224,,0,1194
+98230,Potent 'Brainfreeze' Cerebral Accelerator,1,303
 98231,Extended 'Brainfreeze' Cerebral Accelerator,1,303
 98235,,1,303
 98241,Wightstorm Rapture Booster II,1,303
-98268,Akoman Sanguinary Savant SKIN,,
+98268,Akoman Sanguinary Savant SKIN,0.01,1950
 98271,Cryograph Diffractor,0.1,4972
 98273,Cryograph Resolver,0.1,4972
 98274,Cryostatic Estimator,0.1,4972
@@ -3491,6 +3497,7 @@ type_id,name,volume,group_id
 98658,,0.01,1950
 98659,,0.01,1950
 98845,Imperial Navy Stasis Webifier,5,65
+99213,,0.01,1950
 99214,Coercer Navy Issue Frost Thorn SKIN,,
 99215,,0.01,1950
 99219,,0.01,1950
