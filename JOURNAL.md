@@ -800,3 +800,19 @@
   ~190k/day traded vs our 6.8k, price rising 45k→80k: accepted at the cap. Golem SKIN stale: moving. Shrapnel Bomb (29 left, 24 d), Low-grade
   Nomad Gamma (7 d): real-demand items on the step-down, fine. Idle Jita bids: dust. 10k SP: asked again in memo. Thresholds kept.
 - Memo: reports/2026-12-11-memo.md. Next: Sat check the move exits run at the next Amarr session; liquidation trend.
+
+## 2026-12-12 · risk and concentration (Saturday)
+- Liquidation 61% of NW (3.14B of 5.15B; 11-28 54%, 12-05 54%, 12-11 62%): over the 50% push line. Stock 2.90B, of which ~1.03B sellable at the
+  hub's best bid. Nearly all of the gap is the legacy 10-31 Amarr lot (no Amarr buyers). Amarr holds 51% of NW as stock, Jita 6%. Courier (875M, the 12-05 moves) lands Mon 12-14.
+- Top 5 = 33% of NW: Typhoon SKIN 8.2% (alert; the move to Jita is in the current plan: cancel o13/o14/o16 + courier), Golem SKIN 7.7% (moving), Naga Navy
+  Issue 7.1% (new import; Amarr 5.8/d at ~231M vs cost 180M, but the live Amarr ask is 174.9M, now under cost: the import margin is shrinking, watch it),
+  Dread RL 5.6%, Boots 4.9% (moving). Stress test: the top 3 falling 30% = 6.9% of NW. Nothing over 15%.
+- **Dread Guristas RL**: 39 d, 0 trades seen at the Amarr station in 14 d, even though our 52.6M ask is the station's lowest (next ask 98.7M). Fri's "2.5/d in Amarr"
+  was region-wide history. Jita sold 63 in 14 d at ~34M. **Exit move → Jita** (rides the same contract; ~40M loss). Cartel PDS stays (2 station trades at 67.7M ≈ our ask).
+- **Low-grade Nomad Gamma** (Jita, 92.5M): 30 d avg 95M → 7 d avg 65M, best bid 0.16M, our ask 96M. **Exit fast** (~30M loss). Crystal Epsilon: fast exit since 11-28, 1 left at 128.7M.
+- Falling prices (best ask −10% or more in 6 d): Hyperspherical Housing −15% (exit 1.00 at the bid, liquid, fine), DHPL II −15% (avoided type; 47M, exit 0.75), Naga −14% (above).
+- Guard review: none of these got past a guard. The legacy lot predates the guards; Nomad fell after we bought it. Gap: idle bids **on top** never expire. The behind-rival rule
+  can't fire for them, so 6 Jita bids (ore, Neurotoxin Control: 19–37 d, ~27M) sat there. **Built `buy_idle_days` = 14** (any zero-fill bid gets cancelled) + test.
+- Alerts (27): liquidation/Typhoon: acted (moves, see above); no push, since the 50% line counts liquidation under 50% and 61% is above it. Golem SKIN: moving. Shrapnel Bomb: Amarr 161 units/14 d,
+  our ask at break-even, fine. Nomad: exit. Idle Jita bids: cleared by buy_idle_days. Stale-stock Hezorime/Mercoxit: sells listed in the plan. 10k SP: user. Thresholds kept.
+- No probe started: 5/6 slots used and the free one is held for Thu's min-history guard. Next: check the moves ran + the Mon courier; watch Naga's Amarr ask vs cost.

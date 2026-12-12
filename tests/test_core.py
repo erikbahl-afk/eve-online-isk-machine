@@ -539,6 +539,31 @@ def test_unfilled_bid_behind_top_is_cancelled_after_buy_stale_days():
     assert {s["oid"]: s["kind"] for s in tier2}[1] == "cancel"
 
 
+def test_unfilled_bid_on_top_is_cancelled_after_buy_idle_days():
+    from trader.strategy import Planner
+    pl = Planner.__new__(Planner)
+    pl.cfg = {**CFG, "strategy": {**CFG["strategy"], "buy_stale_days": 4, "buy_idle_days": 14}}
+    pl.t, pl.specs, pl.exits, pl.avoid, pl.fees, pl.home, pl.s = 20 * 86400, {}, {}, set(), Fees(CFG), "jita", pl.cfg["strategy"]
+    pl.pf = {"orders": [{"oid": o, "hub": "jita", "side": "buy", "type_id": o, "price": 100.0, "qty": 2, "remain": r,
+                         "created": c, "updated": 19 * 86400} for o, r, c in ((1, 2, 0), (2, 1, 0), (3, 2, 10 * 86400))],
+             "inventory": {}, "in_transit": []}
+    pl.station = {"jita": __import__("pandas").DataFrame(index=[1, 2, 3])}
+    pl.best = lambda hub, ty, col: 99.0 if col == "best_bid" else 200.0  # we are above every other bid
+    pl.anchored_ask = lambda hub, ty: 200.0
+    pl.lam = lambda hub, ty, side: 0.0
+    pl.step = lambda kind, hub, value, **kw: {"kind": kind, **kw}
+    import trader.strategy as S
+    orig, S.buy_cap = S.buy_cap, lambda fees, cfg, ask: 150.0
+    try:
+        _, tier2 = pl.maintenance("jita")
+    finally:
+        S.buy_cap = orig
+    kinds = {s["oid"]: s["kind"] for s in tier2}
+    assert kinds[1] == "cancel"          # on top but 20 d without a fill
+    assert kinds.get(2) != "cancel"      # partly filled: keep
+    assert kinds.get(3) != "cancel"      # 10 d: keep
+
+
 def test_fill_capped_at_share_of_official_day_volume():
     import random
     from trader.market import PriceLevels

@@ -365,6 +365,11 @@ class Planner:
             if (keep and bsd and not np.isnan(bb) and bb >= o["price"]
                     and o["remain"] >= o["qty"] and t - o.get("created", t) > bsd * 86400):
                 keep = False
+            # 2026-12-12 risk: bids ON top with zero fills for weeks (compressed ore, Neurotoxin Control: 19-37 d,
+            # ~27M escrow) have no sellers at all; the behind-rival rule above never fires for them.
+            bid_days = self.s.get("buy_idle_days", 0)
+            if keep and bid_days and o["remain"] >= o["qty"] and t - o.get("created", t) > bid_days * 86400:
+                keep = False
             if not keep:
                 tier2.append(self.step("cancel", hub, o["remain"] * o["price"], oid=o["oid"], type_id=ty, ref=bb,
                                        mine=o["price"]))
