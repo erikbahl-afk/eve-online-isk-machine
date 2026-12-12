@@ -1,5 +1,5 @@
 {
- "cash": 1007700332.78,
+ "cash": 1399578905.4299998,
  "created": 1795737630.9525967,
  "import_hub": "dodixie",
  "in_transit": [],
@@ -21,24 +21,10 @@
   "jita": {}
  },
  "last_jump": 1797004831.621575,
- "last_t": 1797084035.018378,
+ "last_t": 1797086930.4759252,
  "location": "dodixie",
  "next_oid": 19,
  "orders": [
-  {
-   "created": 1797004831.621575,
-   "hub": "dodixie",
-   "oid": 1,
-   "price": 404400000.0,
-   "qty": 1,
-   "remain": 1,
-   "side": "sell",
-   "since": 1796713845.7641635,
-   "tag": "import",
-   "type_id": 19038,
-   "unit_cost": 334691176.47464335,
-   "updated": 1797004831.621575
-  },
   {
    "created": 1797004831.621575,
    "hub": "dodixie",
@@ -227,7 +213,7 @@
    "oid": 15,
    "price": 26510.0,
    "qty": 8734,
-   "remain": 7857,
+   "remain": 7813,
    "side": "sell",
    "since": 1796713845.7641635,
    "tag": "import",
@@ -282,8 +268,8 @@
   "import": {
    "buys": 4417159750.84,
    "fees": 157658585.94,
-   "realized": -13439323.960031912,
-   "sales": 602865376.0
+   "realized": 42756475.940445766,
+   "sales": 1008431816.0
   }
  },
  "per_type": {
@@ -315,17 +301,17 @@
    "bought_isk": 0.0,
    "bought_units": 0,
    "fees": 3473075.0999999996,
-   "realized": -772784.6231559082,
-   "sold_net": 22464607.1375,
-   "sold_units": 877
+   "realized": -637308.248034882,
+   "sold_net": 23591679.787499998,
+   "sold_units": 921
   },
   "dodixie:19038": {
    "bought_isk": 0.0,
    "bought_units": 0,
    "fees": 6066000.0,
-   "realized": -6066000.0,
-   "sold_net": 0.0,
-   "sold_units": 0
+   "realized": 49994323.52535665,
+   "sold_net": 390751500.0,
+   "sold_units": 1
   },
   "dodixie:19687": {
    "bought_isk": 0.0,
@@ -596,10 +582,10 @@
   "broker": 85658585.94,
   "buys": 4417159750.84,
   "courier": 72000000.0,
-  "realized": -13439323.960031912,
+  "realized": 42756475.940445766,
   "relist": 0.0,
-  "sales": 602865376.0,
-  "tax": 20346706.439999998
+  "sales": 1008431816.0,
+  "tax": 34034573.79
  },
  "start_isk": 5000000000,
  "version": 2,

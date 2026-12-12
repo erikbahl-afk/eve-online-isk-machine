@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sat 12 Dec 06:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Sat 12 Dec 06:48 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 33 · **Est. time:** 24 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -25,11 +25,11 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 1 | ☐ 'Cartel' Power Diagnostic System I | 67,370,000 | **67,320,000** | 30,280,000 | 67,330,000 |
 | 2 | ☐ Caldari Drone Specialization | 1,899,000 | **4,369,000** | 1,099,000 | 4,370,000 |
 | 3 | ☐ Dread Guristas Rocket Launcher | 52,630,000 | **98,650,000** | 47,280,000 | 98,660,000 |
-| 4 | ☐ Dual Heavy Pulse Laser II | 6,519,000 | **6,479,000** | 4,075,000 | 6,480,000 |
+| 4 | ☐ Dual Heavy Pulse Laser II | 6,519,000 | **6,474,000** | 4,075,000 | 6,475,000 |
 | 5 | ☐ Limited Expanded 'Archiver' Cargo | 48,140,000 | **48,110,000** | 25,080,000 | 48,120,000 |
-| 6 | ☐ Naga Navy Issue | 206,100,000 | **203,700,000** | 187,000,000 | 203,800,000 |
-| 7 | ☐ Torrent | 261,000,000 | **259,300,000** | 250,900,000 | 259,400,000 |
-| 8 | ☐ Zero-Point Mass Entangler | 8,566,000 | **24,290,000** | 8,566,000 | 24,300,000 |
+| 6 | ☐ Naga Navy Issue | 206,100,000 | **203,600,000** | 187,000,000 | 203,700,000 |
+| 7 | ☐ Torrent | 261,000,000 | **258,600,000** | 250,900,000 | 258,700,000 |
+| 8 | ☐ Zero-Point Mass Entangler | 8,566,000 | **24,580,000** | 8,566,000 | 24,590,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
@@ -88,10 +88,10 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 21 | ☐ Caldari Navy Antimatter Charge S | 2,465 | **1,817** | 2,413 | 1,816 |
-| 22 | ☐ Cryograph Exactor | 59 | **2,321,000** | 2,973,000 | 2,320,000 |
-| 23 | ☐ Dragonfly II | 16 | **7,765,000** | 10,340,000 | 7,764,000 |
-| 24 | ☐ Republic Fleet Mining Survey Chipset | 3 | **36,080,000** | 55,510,000 | 36,070,000 |
+| 21 | ☐ Centii C-Type Multispectrum Coating | 3 | **57,250,000** | 64,500,000 | 57,240,000 |
+| 22 | ☐ Republic Fleet Mining Survey Chipset | 3 | **36,080,000** | 55,490,000 | 36,070,000 |
+| 23 | ☐ Shadow Serpentis Heavy Neutron Blaster | 5 | **22,060,000** | 30,770,000 | 22,050,000 |
+| 24 | ☐ Tenzin YC128 Campaign Bus | 2 | **120,900,000** | 139,200,000 | 120,800,000 |
 
 ### Block 2 · should do · about 4 min
 
@@ -109,8 +109,8 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 27 | ☐ type 22242 | 2 | **54,840,000** | 83,980,000 | 54,830,000 |
-| 28 | ☐ Mining Barge Operations | 5 | **50,180,000** | 55,940,000 | 50,170,000 |
-| 29 | ☐ Scorch M | 845 | **64,280** | 110,000 | 64,270 |
+| 28 | ☐ Dragonfly II | 7 | **7,766,000** | 10,340,000 | 7,765,000 |
+| 29 | ☐ Scorch M | 12 | **64,300** | 110,000 | 64,290 |
 
 ### Block 3 · if there's time · about 2 min
 
@@ -126,9 +126,9 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 31 | ☐ Bomb Launcher II | 2,250,000 | **2,199,000** | 2,527,000 | 2,198,000 |
+| 31 | ☐ Bomb Launcher II | 2,250,000 | **2,200,000** | 2,527,000 | 2,199,000 |
 | 32 | ☐ Compressed Hezorime | 650.70 | **451.30** | 791.60 | 451.20 |
-| 33 | ☐ Heat Sink II | 558,600 | **700,500** | 709,000 | 700,400 |
+| 33 | ☐ Heat Sink II | 558,600 | **700,800** | 708,900 | 700,700 |
 
 ---
-Wallet 972.56M · escrow 427.51M · stock 2.80B · in transit 944.16M · net worth 5.15B (liquidation 3.17B)
+Wallet 980.84M · escrow 427.51M · stock 2.79B · in transit 944.16M · net worth 5.15B (liquidation 3.17B)

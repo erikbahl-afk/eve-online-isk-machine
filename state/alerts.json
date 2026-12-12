@@ -141,7 +141,7 @@
   "key": "stale_sell:53",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Zero-Point Mass Entangler in amarr still has 2 left after 25 days (small: under the dust line)."
+  "text": "Sell order for Zero-Point Mass Entangler in amarr still has 1 left after 25 days (small: under the dust line)."
  },
  {
   "key": "stale_stock:jita:30024",

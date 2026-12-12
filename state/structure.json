@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0898,
- "buy_orders": 5773,
- "buy_orders_reaching_jita": 5705,
+ "ask_ratio_median": 1.0901,
+ "buy_orders": 5770,
+ "buy_orders_reaching_jita": 5702,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6087,
- "sell_orders": 314,
- "share_ask_below_jita": 0.2302,
+ "orders": 6085,
+ "sell_orders": 315,
+ "share_ask_below_jita": 0.2331,
  "structure_id": 1042508032148,
- "t": 1797084062.1384072,
+ "t": 1797086950.1301224,
  "top_ask_below_jita": [
   {
    "best_ask": 44930.0,
@@ -31,8 +31,8 @@
    "type_id": 3301
   },
   {
-   "best_ask": 74.0,
-   "gap": 0.7146,
+   "best_ask": 73.0,
+   "gap": 0.7107,
    "name": "",
    "s_ask": 21.12,
    "type_id": 21587
@@ -50,13 +50,6 @@
    "name": "",
    "s_ask": 35000000.0,
    "type_id": 48220
-  },
-  {
-   "best_ask": 1360000.0,
-   "gap": 0.4853,
-   "name": "",
-   "s_ask": 700000.0,
-   "type_id": 46940
   },
   {
    "best_ask": 17950000.0,
@@ -113,32 +106,39 @@
    "name": "",
    "s_ask": 750000000.0,
    "type_id": 46042
+  },
+  {
+   "best_ask": 380000.0,
+   "gap": 0.3553,
+   "name": "",
+   "s_ask": 245000.0,
+   "type_id": 3947
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 5385000.0,
-   "gap": 0.7818,
-   "name": "",
-   "s_bid_reach": 9595000.0,
-   "type_id": 14152
+   "best_bid": 15020000.0,
+   "gap": 0.0013,
+   "name": "Chaotic Gamma Filament",
+   "s_bid_reach": 15040000.0,
+   "type_id": 47903
   },
   {
-   "best_bid": 13370.0,
-   "gap": 0.0015,
-   "name": "Fullerene Intercalated Graphite",
-   "s_bid_reach": 13390.0,
-   "type_id": 30305
+   "best_bid": 6893000.0,
+   "gap": 0.0001,
+   "name": "Raging Electrical Filament",
+   "s_bid_reach": 6894000.0,
+   "type_id": 47906
   },
   {
-   "best_bid": 76240000.0,
-   "gap": 0.0007,
-   "name": "Federation Navy Magnetic Field Stabilizer",
-   "s_bid_reach": 76290000.0,
-   "type_id": 15895
+   "best_bid": 75160000.0,
+   "gap": 0.0001,
+   "name": "Republic Fleet Gyrostabilizer",
+   "s_bid_reach": 75170000.0,
+   "type_id": 15806
   }
  ],
- "types": 3817,
- "types_also_in_jita": 3817,
+ "types": 3814,
+ "types_also_in_jita": 3814,
  "types_bid_over_jita_reaching": 3
 }
