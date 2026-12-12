@@ -1386,6 +1386,7 @@ type_id,name,volume,group_id
 21074,,1,735
 21088,,0.1,528
 21208,,1,
+21222,Blood Multifrequency M,,
 21238,Blood Multifrequency L,,
 21254,Blood Multifrequency XL,,
 21262,,1,86
@@ -3108,6 +3109,7 @@ type_id,name,volume,group_id
 83485,,1000,4769
 83709,SKINR Studio Supplies,1,1194
 84100,Paladin War for the Empire SKIN,0.01,
+84131,,0.01,1950
 84173,Imperial Gold Metallic - Limited,0.1,4726
 84422,Unstable Large EMP Smartbomb Mutaplasmid,1,1964
 84689,,0.01,1950
