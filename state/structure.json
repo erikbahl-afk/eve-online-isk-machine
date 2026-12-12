@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0823,
- "buy_orders": 5778,
- "buy_orders_reaching_jita": 5706,
+ "ask_ratio_median": 1.0859,
+ "buy_orders": 5803,
+ "buy_orders_reaching_jita": 5733,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6087,
+ "orders": 6112,
  "sell_orders": 309,
  "share_ask_below_jita": 0.2394,
  "structure_id": 1042508032148,
- "t": 1797062468.051142,
+ "t": 1797069646.5149515,
  "top_ask_below_jita": [
   {
    "best_ask": 44940.0,
@@ -17,15 +17,15 @@
    "type_id": 84408
   },
   {
-   "best_ask": 95.99,
-   "gap": 0.8889,
+   "best_ask": 95.0,
+   "gap": 0.8878,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
   },
   {
-   "best_ask": 459.8,
-   "gap": 0.5944,
+   "best_ask": 455.0,
+   "gap": 0.5901,
    "name": "",
    "s_ask": 186.5,
    "type_id": 90484
@@ -94,18 +94,18 @@
    "type_id": 3665
   },
   {
-   "best_ask": 4800000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 3000000.0,
-   "type_id": 44891
-  },
-  {
    "best_ask": 1200000000.0,
    "gap": 0.375,
    "name": "",
    "s_ask": 750000000.0,
    "type_id": 46042
+  },
+  {
+   "best_ask": 4800000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 3000000.0,
+   "type_id": 44891
   },
   {
    "best_ask": 380000.0,
@@ -117,14 +117,21 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 21220.0,
-   "gap": 0.0005,
-   "name": "Compressed Fullerite-C32",
-   "s_bid_reach": 21230.0,
-   "type_id": 62404
+   "best_bid": 723.0,
+   "gap": 0.0397,
+   "name": "Nocxium",
+   "s_bid_reach": 751.7,
+   "type_id": 38
+  },
+  {
+   "best_bid": 70090000.0,
+   "gap": 0.0001,
+   "name": "Hecate",
+   "s_bid_reach": 70100000.0,
+   "type_id": 35683
   }
  ],
- "types": 3825,
- "types_also_in_jita": 3825,
- "types_bid_over_jita_reaching": 1
+ "types": 3822,
+ "types_also_in_jita": 3822,
+ "types_bid_over_jita_reaching": 2
 }

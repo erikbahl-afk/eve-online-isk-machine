@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sat 12 Dec 00:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Sat 12 Dec 02:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 33 · **Est. time:** 24 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -25,10 +25,10 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 1 | ☐ 'Cartel' Power Diagnostic System I | 67,370,000 | **67,340,000** | 30,280,000 | 67,350,000 |
 | 2 | ☐ Caldari Drone Specialization | 1,899,000 | **4,364,000** | 1,099,000 | 4,365,000 |
 | 3 | ☐ Dread Guristas Rocket Launcher | 52,630,000 | **98,650,000** | 47,280,000 | 98,660,000 |
-| 4 | ☐ Dual Heavy Pulse Laser II | 6,519,000 | **6,518,000** | 4,075,000 | 6,519,000 |
+| 4 | ☐ Dual Heavy Pulse Laser II | 6,519,000 | **6,516,000** | 4,075,000 | 6,517,000 |
 | 5 | ☐ Limited Expanded 'Archiver' Cargo | 48,140,000 | **48,130,000** | 25,080,000 | 48,140,000 |
 | 6 | ☐ Naga Navy Issue | 206,100,000 | **203,800,000** | 187,000,000 | 203,900,000 |
-| 7 | ☐ Torrent | 261,000,000 | **260,400,000** | 250,900,000 | 260,500,000 |
+| 7 | ☐ Torrent | 261,000,000 | **259,900,000** | 250,900,000 | 260,000,000 |
 | 8 | ☐ Zero-Point Mass Entangler | 8,566,000 | **24,910,000** | 8,566,000 | 24,920,000 |
 
 #### Cancel orders
@@ -88,10 +88,10 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 21 | ☐ 'Full Duplex' Ballistic Control System | 2 | **44,670,000** | 52,470,000 | 44,660,000 |
-| 22 | ☐ Cryograph Diffractor | 7 | **3,090,000** | 3,444,000 | 3,089,000 |
-| 23 | ☐ Cryograph Resolver | 37 | **6,106,000** | 8,508,000 | 6,105,000 |
-| 24 | ☐ Scorch M | 16 | **64,130** | 109,800 | 64,120 |
+| 21 | ☐ 'Full Duplex' Ballistic Control System | 5 | **44,670,000** | 52,470,000 | 44,660,000 |
+| 22 | ☐ Cryograph Resolver | 23 | **6,106,000** | 7,514,000 | 6,105,000 |
+| 23 | ☐ Scorch M | 32 | **64,220** | 109,800 | 64,210 |
+| 24 | ☐ Unstable Vorton Tuning System Mutaplasmid | 1 | **310,100,000** | 351,800,000 | 310,000,000 |
 
 ### Block 2 · should do · about 4 min
 
@@ -109,8 +109,8 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 27 | ☐ type 22242 | 2 | **54,840,000** | 83,980,000 | 54,830,000 |
-| 28 | ☐ Historic Capsuleer Day SKIN Crate | 10 | **3,108,000** | 6,791,000 | 3,107,000 |
-| 29 | ☐ Unstable Vorton Tuning System Mutaplasmid | 1 | **310,100,000** | 351,800,000 | 310,000,000 |
+| 28 | ☐ Historic Capsuleer Day SKIN Crate | 1 | **3,108,000** | 6,791,000 | 3,107,000 |
+| 29 | ☐ Republic Fleet Titanium Sabot M | 193 | **329.50** | 573.70 | 329.40 |
 
 ### Block 3 · if there's time · about 2 min
 
@@ -127,8 +127,8 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 31 | ☐ Bomb Launcher II | 2,250,000 | **2,199,000** | 2,531,000 | 2,198,000 |
-| 32 | ☐ Compressed Hezorime | 650.70 | **450.40** | 791.90 | 450.30 |
-| 33 | ☐ Heat Sink II | 558,600 | **698,100** | 708,200 | 698,000 |
+| 32 | ☐ Compressed Hezorime | 650.70 | **450.80** | 791.70 | 450.70 |
+| 33 | ☐ Heat Sink II | 558,600 | **709,400** | 709,400 | 730,100 |
 
 ---
 Wallet 972.56M · escrow 427.51M · stock 2.80B · in transit 944.16M · net worth 5.15B (liquidation 3.17B)

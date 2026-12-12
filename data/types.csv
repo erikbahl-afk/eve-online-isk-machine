@@ -1382,7 +1382,7 @@ type_id,name,volume,group_id
 21021,,2000,873
 21023,Capital Shield Emitter,2000,873
 21027,Capital Cargo Bay,2000,873
-21037,,2000,873
+21037,Capital Construction Parts,2000,873
 21041,Capital Launcher Hardpoint,,
 21074,,1,735
 21088,,0.1,528
@@ -1396,7 +1396,7 @@ type_id,name,volume,group_id
 21368,Guristas Antimatter Charge XL,0.125,85
 21370,Guristas Iridium Charge XL,,
 21472,,5,46
-21474,,5,
+21474,,5,46
 21478,50MN Digital Booster Microwarpdrive,10,46
 21484,'Full Duplex' Ballistic Control System,5,367
 21486,,5,
@@ -1572,6 +1572,7 @@ type_id,name,volume,group_id
 24533,,0.05,656
 24535,Mjolnir Fury Cruise Missile,0.05,656
 24539,Mjolnir Precision Cruise Missile,0.05,656
+24558,,2000,873
 24560,,2000,873
 24632,Zainou 'Deadeye' Guided Missile Precision GP-803,1,746
 24638,,1,746
@@ -2111,6 +2112,7 @@ type_id,name,volume,group_id
 33153,Drake Navy Issue,15000,419
 33155,Harbinger Navy Issue,15000,419
 33157,Hurricane Fleet Issue,15000,419
+33199,,5,1223
 33201,,5,
 33332,Navy Cap Booster 50,1.5,87
 33336,,0.2,428
@@ -3450,6 +3452,7 @@ type_id,name,volume,group_id
 98271,Cryograph Diffractor,0.1,4972
 98273,Cryograph Resolver,0.1,4972
 98274,Cryostatic Estimator,0.1,4972
+98276,Cryostatic Nullifier,0.1,4972
 98277,Cryostorm Clarifier,0.1,4972
 98278,Cryostorm Mapper,0.1,4972
 98279,Cryostorm Reconciler,0.1,4972
