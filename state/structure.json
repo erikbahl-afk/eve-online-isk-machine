@@ -1,16 +1,16 @@
 {
- "ask_ratio_median": 1.0859,
- "buy_orders": 5803,
- "buy_orders_reaching_jita": 5733,
+ "ask_ratio_median": 1.0857,
+ "buy_orders": 5787,
+ "buy_orders_reaching_jita": 5717,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6112,
- "sell_orders": 309,
- "share_ask_below_jita": 0.2394,
+ "orders": 6104,
+ "sell_orders": 317,
+ "share_ask_below_jita": 0.2331,
  "structure_id": 1042508032148,
- "t": 1797069646.5149515,
+ "t": 1797076868.113424,
  "top_ask_below_jita": [
   {
-   "best_ask": 44940.0,
+   "best_ask": 44930.0,
    "gap": 0.9253,
    "name": "",
    "s_ask": 3356.0,
@@ -24,8 +24,8 @@
    "type_id": 23165
   },
   {
-   "best_ask": 455.0,
-   "gap": 0.5901,
+   "best_ask": 459.8,
+   "gap": 0.5944,
    "name": "",
    "s_ask": 186.5,
    "type_id": 90484
@@ -117,21 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 723.0,
-   "gap": 0.0397,
-   "name": "Nocxium",
-   "s_bid_reach": 751.7,
-   "type_id": 38
-  },
-  {
-   "best_bid": 70090000.0,
-   "gap": 0.0001,
-   "name": "Hecate",
-   "s_bid_reach": 70100000.0,
-   "type_id": 35683
+   "best_bid": 5384000.0,
+   "gap": 0.7821,
+   "name": "",
+   "s_bid_reach": 9595000.0,
+   "type_id": 14152
   }
  ],
- "types": 3822,
- "types_also_in_jita": 3822,
- "types_bid_over_jita_reaching": 2
+ "types": 3827,
+ "types_also_in_jita": 3827,
+ "types_bid_over_jita_reaching": 1
 }

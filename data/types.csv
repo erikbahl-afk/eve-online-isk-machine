@@ -1787,7 +1787,7 @@ type_id,name,volume,group_id
 28215,Bouncer II,25,100
 28262,'Integrated' Acolyte,,
 28264,'Augmented' Acolyte,5,100
-28270,,10,100
+28270,'Integrated' Hammerhead,10,100
 28272,'Augmented' Hammerhead,10,100
 28274,'Integrated' Hobgoblin,,
 28276,'Augmented' Hobgoblin,5,100
@@ -2776,7 +2776,7 @@ type_id,name,volume,group_id
 53892,,1,300
 53893,High-grade Savior Delta,,
 53894,High-grade Savior Epsilon,,
-53895,,1,300
+53895,High-grade Savior Omega,1,300
 53898,Mid-grade Savior Gamma,,
 53983,Signal-25 'Needlejack' Filament,0.1,4041
 53984,Signal-5 'Needlejack' Filament,0.1,4041
@@ -3448,8 +3448,10 @@ type_id,name,volume,group_id
 98231,Extended 'Brainfreeze' Cerebral Accelerator,1,303
 98235,,1,303
 98241,Wightstorm Rapture Booster II,1,303
+98251,Wightstorm Vitarka Booster IV,1,303
 98268,Akoman Sanguinary Savant SKIN,0.01,1950
 98271,Cryograph Diffractor,0.1,4972
+98272,Cryograph Exactor,0.1,4972
 98273,Cryograph Resolver,0.1,4972
 98274,Cryostatic Estimator,0.1,4972
 98276,Cryostatic Nullifier,0.1,4972

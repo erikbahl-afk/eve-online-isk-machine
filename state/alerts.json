@@ -87,19 +87,19 @@
   "key": "stale_sell:13",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Typhoon Fleet Issue Capsuleer Elite XX SKIN in amarr still has 1 left after 36 days (repriced 4 d ago: step-down working)."
+  "text": "Sell order for Typhoon Fleet Issue Capsuleer Elite XX SKIN in amarr still has 1 left after 36 days (repriced 5 d ago: step-down working)."
  },
  {
   "key": "stale_sell:15",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Low-grade Crystal Epsilon in amarr still has 1 left after 36 days (repriced 4 d ago: step-down working)."
+  "text": "Sell order for Low-grade Crystal Epsilon in amarr still has 1 left after 36 days (repriced 5 d ago: step-down working)."
  },
  {
   "key": "stale_sell:16",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Men's 'Precision' Boots in amarr still has 5 left after 36 days (repriced 4 d ago: step-down working)."
+  "text": "Sell order for Men's 'Precision' Boots in amarr still has 5 left after 36 days (repriced 5 d ago: step-down working)."
  },
  {
   "key": "stale_sell:17",
@@ -111,13 +111,13 @@
   "key": "stale_sell:28",
   "severity": "info",
   "since": 1795219233.463793,
-  "text": "Sell order for Infomorph Decryption Key in amarr still has 3,642 left after 28 days (small: under the dust line)."
+  "text": "Sell order for Infomorph Decryption Key in amarr still has 3,642 left after 29 days (small: under the dust line)."
  },
  {
   "key": "stale_sell:30",
   "severity": "info",
   "since": 1795219233.463793,
-  "text": "Sell order for Void XL in amarr still has 2,257 left after 28 days (small: under the dust line)."
+  "text": "Sell order for Void XL in amarr still has 2,257 left after 29 days (small: under the dust line)."
  },
  {
   "key": "stale_sell:46",
@@ -135,7 +135,7 @@
   "key": "stale_sell:50",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 128 left after 25 days (repriced 4 d ago: step-down working)."
+  "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 128 left after 25 days (repriced 5 d ago: step-down working)."
  },
  {
   "key": "stale_sell:53",
@@ -159,6 +159,6 @@
   "key": "stale_stock:jita:82312",
   "severity": "info",
   "since": 1796083233.3753543,
-  "text": "8 \u00d7 Compressed Hezorime unsold in the jita hangar for 18 days."
+  "text": "8 \u00d7 Compressed Hezorime unsold in the jita hangar for 19 days."
  }
 ]
