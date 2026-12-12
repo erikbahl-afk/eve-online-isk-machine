@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Fri 11 Dec 18:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Fri 11 Dec 20:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 33 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -27,7 +27,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 3 | ☐ Dread Guristas Rocket Launcher | 52,630,000 | **98,650,000** | 47,280,000 | 98,660,000 |
 | 4 | ☐ Dual Heavy Pulse Laser II | 6,519,000 | **6,518,000** | 4,075,000 | 6,519,000 |
 | 5 | ☐ Limited Expanded 'Archiver' Cargo | 48,140,000 | **48,140,000** | 25,080,000 | 48,150,000 |
-| 6 | ☐ Naga Navy Issue | 206,100,000 | **204,500,000** | 187,000,000 | 204,600,000 |
+| 6 | ☐ Naga Navy Issue | 206,100,000 | **203,900,000** | 187,000,000 | 204,000,000 |
 | 7 | ☐ Torrent | 261,000,000 | **260,600,000** | 250,900,000 | 260,700,000 |
 | 8 | ☐ Zero-Point Mass Entangler | 8,566,000 | **24,970,000** | 8,566,000 | 24,980,000 |
 
@@ -48,9 +48,9 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 12 | ☐ Exigent Medium Drone Firepower Mutaplasmid | 33,770,000 | **28,210,000** | 28,210,000 | 27,380,000 |
+| 12 | ☐ Exigent Medium Drone Firepower Mutaplasmid | 33,770,000 | **28,210,000** | 28,210,000 | 27,370,000 |
 | 13 | ☐ Huntsman SW-600-I | 9,334,000 | **9,329,000** | 7,337,000 | 9,330,000 |
-| 14 | ☐ Infomorph Decryption Key | 4,076 | **3,796** | 3,370 | 3,797 |
+| 14 | ☐ Infomorph Decryption Key | 4,076 | **3,799** | 3,370 | 3,800 |
 | 15 | ☐ Shrapnel Bomb | 1,265,000 | **1,473,000** | 1,265,000 | 1,474,000 |
 
 ### Block 3 · if there's time · about 3 min
@@ -68,65 +68,59 @@ _Clone Bay → Jump Clone → Jita IV - Moon 4 - Caldari Navy Assembly Plant. Ne
 
 ### Block 1 · must do · about 5 min
 
-#### Fix outbid buy orders
-_My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
+#### Cancel orders
+_My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
 
-| # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
-|---|---|---|---|---|---|
-| 18 | ☐ Hyperspherical Housing | 60,200 | **61,020** | 63,850 | 61,010 |
+| # | Item | Your price |
+|---|---|---|
+| 18 | ☐ Hyperspherical Housing | 60,200 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 19 | ☐ 'Full Duplex' Ballistic Control System | 6 | **44,620,000** | 52,480,000 | 44,610,000 |
-| 20 | ☐ Mining Barge Operations | 6 | **50,160,000** | 55,950,000 | 50,150,000 |
-| 21 | ☐ Mjolnir Auto-Targeting Heavy Missile I | 360,172 | **150.10** | 281.70 | 150.00 |
-| 22 | ☐ Purloined Sansha Data Analyzer | 1 | **25,530,000** | 40,800,000 | 25,520,000 |
-| 23 | ☐ Shadow Serpentis Heavy Neutron Blaster | 6 | **22,050,000** | 30,290,000 | 22,040,000 |
+| 19 | ☐ 'Full Duplex' Ballistic Control System | 5 | **44,620,000** | 52,480,000 | 44,610,000 |
+| 20 | ☐ Cryograph Resolver | 35 | **6,001,000** | 7,425,000 | 6,000,000 |
+| 21 | ☐ Imperial Navy 'Disciple' Heat Sink | 1 | **112,000,000** | 161,000,000 | 111,900,000 |
+| 22 | ☐ Scorch M | 26 | **64,010** | 109,800 | 64,000 |
+| 23 | ☐ Shadow Serpentis Heavy Neutron Blaster | 6 | **22,050,000** | 30,770,000 | 22,040,000 |
 
 ### Block 2 · should do · about 4 min
-
-#### List new stock
-_Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
-
-| # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
-|---|---|---|---|---|---|
-| 24 | ☐ Hyperspherical Housing | 1,203 | **72,220** | 62,620 | 72,230 |
-
-#### Fix outbid buy orders
-_My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
-
-| # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
-|---|---|---|---|---|---|
-| 25 | ☐ Heat Sink II | 558,600 | **567,100** | 708,000 | 567,000 |
-
-#### New buy orders
-_Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
-
-| # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
-|---|---|---|---|---|---|
-| 26 | ☐ Historic Capsuleer Day SKIN Crate | 2 | **3,108,000** | 6,663,000 | 3,107,000 |
-| 27 | ☐ Republic Fleet Titanium Sabot M | 75 | **329.00** | 572.40 | 328.90 |
-| 28 | ☐ Scorch M | 31 | **63,940** | 110,000 | 63,930 |
-
-### Block 3 · if there's time · about 2 min
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 29 | ☐ Compressed Hezorime III-Grade | 988.80 | **988.50** | 809.40 | 988.60 |
-| 30 | ☐ Low-grade Nomad Gamma | 96,170,000 | **96,170,000** | 96,170,000 | 68,000,000 |
+| 24 | ☐ Compressed Hezorime III-Grade | 988.80 | **988.50** | 809.40 | 988.60 |
+| 25 | ☐ Low-grade Nomad Gamma | 96,170,000 | **96,170,000** | 96,170,000 | 68,000,000 |
+
+#### Fix outbid buy orders
+_My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
+
+| # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
+|---|---|---|---|---|---|
+| 26 | ☐ Heat Sink II | 558,600 | **580,100** | 708,100 | 580,000 |
+
+#### New buy orders
+_Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
+
+| # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
+|---|---|---|---|---|---|
+| 27 | ☐ type 22242 | 2 | **54,840,000** | 83,980,000 | 54,830,000 |
+| 28 | ☐ Mjolnir Auto-Targeting Heavy Missile I | 104 | **150.10** | 281.70 | 150.00 |
+| 29 | ☐ Noble Gas | 13 | **1.22** | 2.13 | 1.21 |
+
+### Block 3 · if there's time · about 2 min
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 31 | ☐ Compressed Hezorime III-Grade | 7,342 | **988.50** | 809.40 | 988.60 |
+| 30 | ☐ Compressed Hezorime III-Grade | 7,342 | **988.50** | 809.40 | 988.60 |
+| 31 | ☐ Hyperspherical Housing | 1,203 | **62,620** | 62,620 | 61,160 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._

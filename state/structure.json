@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0818,
- "buy_orders": 5742,
- "buy_orders_reaching_jita": 5671,
+ "ask_ratio_median": 1.0838,
+ "buy_orders": 5757,
+ "buy_orders_reaching_jita": 5685,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6057,
- "sell_orders": 315,
- "share_ask_below_jita": 0.2386,
+ "orders": 6070,
+ "sell_orders": 313,
+ "share_ask_below_jita": 0.2433,
  "structure_id": 1042508032148,
- "t": 1797040861.5559676,
+ "t": 1797048052.240788,
  "top_ask_below_jita": [
   {
    "best_ask": 44940.0,
@@ -24,8 +24,8 @@
    "type_id": 21594
   },
   {
-   "best_ask": 333000.0,
-   "gap": 0.5697,
+   "best_ask": 331700.0,
+   "gap": 0.568,
    "name": "",
    "s_ask": 143300.0,
    "type_id": 47729
@@ -94,18 +94,18 @@
    "type_id": 3665
   },
   {
-   "best_ask": 1200000000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 750000000.0,
-   "type_id": 46042
-  },
-  {
    "best_ask": 4800000.0,
    "gap": 0.375,
    "name": "",
    "s_ask": 3000000.0,
    "type_id": 44891
+  },
+  {
+   "best_ask": 1200000000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 750000000.0,
+   "type_id": 46042
   },
   {
    "best_ask": 380000.0,
@@ -117,21 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 21190.0,
-   "gap": 0.0005,
-   "name": "Compressed Fullerite-C32",
-   "s_bid_reach": 21200.0,
-   "type_id": 62404
+   "best_bid": 213.3,
+   "gap": 0.0019,
+   "name": "Rapid Deployment Charge",
+   "s_bid_reach": 213.7,
+   "type_id": 42840
   },
   {
-   "best_bid": 985600.0,
-   "gap": 0.0001,
-   "name": "CV-Composite Molecular Condenser",
-   "s_bid_reach": 985700.0,
-   "type_id": 57447
+   "best_bid": 2038000.0,
+   "gap": 0.0005,
+   "name": "Imperial Navy Praetor",
+   "s_bid_reach": 2039000.0,
+   "type_id": 31870
+  },
+  {
+   "best_bid": 803100.0,
+   "gap": 0.0002,
+   "name": "Shrapnel Bomb",
+   "s_bid_reach": 803300.0,
+   "type_id": 27918
   }
  ],
- "types": 3820,
- "types_also_in_jita": 3820,
- "types_bid_over_jita_reaching": 2
+ "types": 3827,
+ "types_also_in_jita": 3827,
+ "types_bid_over_jita_reaching": 3
 }

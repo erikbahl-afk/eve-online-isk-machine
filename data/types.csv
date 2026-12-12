@@ -880,7 +880,7 @@ type_id,name,volume,group_id
 15937,Republic Fleet Medium Proton Smartbomb,,
 15949,Federation Navy Small Plasma Smartbomb,5,72
 15955,Federation Navy Large Plasma Smartbomb,50,72
-15957,,5,72
+15957,Imperial Navy Small EMP Smartbomb,5,72
 15963,Imperial Navy Large EMP Smartbomb,50,72
 15965,Republic Fleet Tracking Enhancer,5,211
 16002,Federation Navy Sergeant Insignia III,0.1,409
@@ -1169,6 +1169,7 @@ type_id,name,volume,group_id
 19047,Centii C-Type Small Remote Armor Repairer,5,325
 19051,Centii A-Type Small Remote Armor Repairer,5,325
 19053,Centum C-Type Medium Remote Armor Repairer,10,325
+19055,,10,325
 19057,Centum A-Type Medium Remote Armor Repairer,10,325
 19081,Corpum A-Type Medium Remote Capacitor Transmitter,10,
 19087,Centum A-Type Medium Remote Capacitor Transmitter,10,67
@@ -1446,6 +1447,7 @@ type_id,name,volume,group_id
 22127,Mid-grade Snake Delta,1,300
 22128,Mid-grade Snake Epsilon,1,300
 22229,Ice Harvester II,5,464
+22242,,0.01,268
 22291,Ballistic Control System II,5,367
 22428,Redeemer,50000,898
 22430,Sin,,
@@ -3311,7 +3313,7 @@ type_id,name,volume,group_id
 94035,,0.01,1950
 94056,,0.01,1950
 94058,Imperial Navy 'Neophyte' Heat Sink,5,205
-94060,,5,205
+94060,Imperial Navy 'Disciple' Heat Sink,5,205
 94063,Caldari Navy Missile Guidance Computer,5,1396
 94064,Republic Fleet Missile Guidance Computer,5,1396
 94065,Republic Fleet Mining Survey Chipset,5,49
@@ -3498,6 +3500,8 @@ type_id,name,volume,group_id
 98657,Ibis Copper Lightning SKIN,,
 98658,,0.01,1950
 98659,,0.01,1950
+98839,,0.001,1194
+98840,,0.001,1194
 98845,Imperial Navy Stasis Webifier,5,65
 99213,,0.01,1950
 99214,Coercer Navy Issue Frost Thorn SKIN,,
