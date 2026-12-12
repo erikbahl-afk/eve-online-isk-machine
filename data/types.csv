@@ -242,6 +242,7 @@ type_id,name,volume,group_id
 3185,Eifyr and Co. 'Gunslinger' Medium Projectile Turret MP-802,,
 3186,Neutron Blaster Cannon II,20,74
 3190,Eifyr and Co. 'Gunslinger' Motion Prediction MR-702,,
+3191,Eifyr and Co. 'Gunslinger' Motion Prediction MR-704,,
 3192,Eifyr and Co. 'Gunslinger' Motion Prediction MR-706,1,742
 3193,Eifyr and Co. 'Gunslinger' Surgical Strike SS-902,1,742
 3194,,1,742
@@ -1036,6 +1037,7 @@ type_id,name,volume,group_id
 17895,High-Tech Manufacturing Tools,0.01,314
 17912,Modulated Strip Miner II,5,483
 17918,Rattlesnake,50000,27
+17920,,50000,27
 17922,Ashimmu,10000,26
 17924,Succubus,2500,25
 17926,Cruor,2500,25
@@ -2178,6 +2180,7 @@ type_id,name,volume,group_id
 33898,Large Transverse Bulkhead I,20,773
 33900,Large Transverse Bulkhead II,20,773
 33904,Capital Transverse Bulkhead II,40,
+33915,,10,1189
 33917,Low-grade Centurion Alpha,1,300
 33921,Low-grade Centurion Gamma,1,300
 33923,Low-grade Crystal Alpha,1,300
@@ -3227,6 +3230,7 @@ type_id,name,volume,group_id
 90523,Unstable Ice Harvester Mutaplasmid,1,1964
 90528,Unstable Gas Cloud Scoop Mutaplasmid,1,1964
 90592,,1,1964
+90608,Event Horizon Black Matte - Unlimited,,
 90609,Exigent Mining Drone Mutaplasmid,1,1964
 90647,Oxidative Stress - Unlimited,,
 90733,Mining Laser Efficiency Charge,0.01,1771
