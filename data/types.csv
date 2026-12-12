@@ -307,6 +307,7 @@ type_id,name,volume,group_id
 3993,Large EMP Smartbomb I,50,72
 3995,Large EMP Smartbomb II,50,72
 4033,Women's 'Impress' Skirt (black leather),,
+4038,Odin Synthetic Eye (right/gray),,
 4051,Nitrogen Fuel Block,5,1136
 4144,Women's 'Structure' Dress (black/white),0.1,
 4147,Dual Heavy Pulse Laser II,20,53
@@ -2853,6 +2854,7 @@ type_id,name,volume,group_id
 57120,Mid-grade Rapture Delta,1,300
 57121,Mid-grade Rapture Epsilon,1,
 57123,,1,300
+57124,,1,300
 57126,High-grade Rapture Delta,1,300
 57127,High-grade Rapture Epsilon,1,300
 57128,,1,300
@@ -3488,6 +3490,7 @@ type_id,name,volume,group_id
 98445,,1,303
 98446,Republic Electronics Booster III,,
 98447,Republic Defense Booster I,1,303
+98448,,1,303
 98449,Republic Defense Booster III,1,303
 98451,Republic Mobility Booster II,1,303
 98452,Republic Mobility Booster III,1,303

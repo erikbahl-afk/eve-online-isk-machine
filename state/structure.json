@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0823,
- "buy_orders": 5753,
- "buy_orders_reaching_jita": 5681,
+ "buy_orders": 5778,
+ "buy_orders_reaching_jita": 5706,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6064,
- "sell_orders": 311,
- "share_ask_below_jita": 0.249,
+ "orders": 6087,
+ "sell_orders": 309,
+ "share_ask_below_jita": 0.2394,
  "structure_id": 1042508032148,
- "t": 1797055261.8918526,
+ "t": 1797062468.051142,
  "top_ask_below_jita": [
   {
    "best_ask": 44940.0,
@@ -17,11 +17,18 @@
    "type_id": 84408
   },
   {
-   "best_ask": 331700.0,
-   "gap": 0.568,
+   "best_ask": 95.99,
+   "gap": 0.8889,
    "name": "",
-   "s_ask": 143300.0,
-   "type_id": 47729
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
+  {
+   "best_ask": 459.8,
+   "gap": 0.5944,
+   "name": "",
+   "s_ask": 186.5,
+   "type_id": 90484
   },
   {
    "best_ask": 76300000.0,
@@ -106,17 +113,18 @@
    "name": "",
    "s_ask": 245000.0,
    "type_id": 3947
-  },
-  {
-   "best_ask": 14910000.0,
-   "gap": 0.3293,
-   "name": "",
-   "s_ask": 10000000.0,
-   "type_id": 37574
   }
  ],
- "top_bid_over_jita": [],
- "types": 3822,
- "types_also_in_jita": 3822,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 21220.0,
+   "gap": 0.0005,
+   "name": "Compressed Fullerite-C32",
+   "s_bid_reach": 21230.0,
+   "type_id": 62404
+  }
+ ],
+ "types": 3825,
+ "types_also_in_jita": 3825,
+ "types_bid_over_jita_reaching": 1
 }
