@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Fri 11 Dec 16:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Fri 11 Dec 18:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 33 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -22,14 +22,14 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 1 | ☐ 'Cartel' Power Diagnostic System I | 67,370,000 | **67,360,000** | 30,280,000 | 67,370,000 |
-| 2 | ☐ Dread Guristas Rocket Launcher | 52,630,000 | **98,650,000** | 47,280,000 | 98,660,000 |
-| 3 | ☐ Dual Heavy Pulse Laser II | 6,519,000 | **6,520,000** | 4,075,000 | 6,521,000 |
-| 4 | ☐ Exigent Medium Drone Firepower Mutaplasmid | 33,770,000 | **33,700,000** | 28,210,000 | 33,710,000 |
-| 5 | ☐ Limited Expanded 'Archiver' Cargo | 48,140,000 | **48,130,000** | 25,080,000 | 48,140,000 |
-| 6 | ☐ Naga Navy Issue | 206,100,000 | **204,400,000** | 187,000,000 | 204,500,000 |
+| 1 | ☐ 'Cartel' Power Diagnostic System I | 67,370,000 | **67,350,000** | 30,280,000 | 67,360,000 |
+| 2 | ☐ Caldari Drone Specialization | 1,899,000 | **4,365,000** | 1,099,000 | 4,366,000 |
+| 3 | ☐ Dread Guristas Rocket Launcher | 52,630,000 | **98,650,000** | 47,280,000 | 98,660,000 |
+| 4 | ☐ Dual Heavy Pulse Laser II | 6,519,000 | **6,518,000** | 4,075,000 | 6,519,000 |
+| 5 | ☐ Limited Expanded 'Archiver' Cargo | 48,140,000 | **48,140,000** | 25,080,000 | 48,150,000 |
+| 6 | ☐ Naga Navy Issue | 206,100,000 | **204,500,000** | 187,000,000 | 204,600,000 |
 | 7 | ☐ Torrent | 261,000,000 | **260,600,000** | 250,900,000 | 260,700,000 |
-| 8 | ☐ Zero-Point Mass Entangler | 8,566,000 | **24,990,000** | 8,566,000 | 25,000,000 |
+| 8 | ☐ Zero-Point Mass Entangler | 8,566,000 | **24,970,000** | 8,566,000 | 24,980,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
@@ -37,7 +37,8 @@ _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
 | # | Item | Your price |
 |---|---|---|
 | 9 | ☐ Golem Exoplanets Hunter SKIN (sell order: ships to Jita IV - Moon 4 - Caldari Navy Assembly Plant) | 130,200,000 |
-| 10 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN (sell order: ships to Jita IV - Moon 4 - Caldari Navy Assembly Plant) | 420,200,000 |
+| 10 | ☐ Men's 'Precision' Boots (sell order: ships to Jita IV - Moon 4 - Caldari Navy Assembly Plant) | 49,760,000 |
+| 11 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN (sell order: ships to Jita IV - Moon 4 - Caldari Navy Assembly Plant) | 420,200,000 |
 
 ### Block 2 · should do · about 2 min
 _Short on time? Skip to the jump (step 17): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -47,17 +48,10 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Caldari Drone Specialization | 1,899,000 | **4,365,000** | 1,099,000 | 4,366,000 |
-| 12 | ☐ Huntsman SW-600-I | 9,334,000 | **9,329,000** | 7,337,000 | 9,330,000 |
-| 13 | ☐ Infomorph Decryption Key | 4,076 | **3,796** | 3,370 | 3,797 |
-| 14 | ☐ Shrapnel Bomb | 1,265,000 | **1,473,000** | 1,265,000 | 1,474,000 |
-
-#### Cancel orders
-_My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
-
-| # | Item | Your price |
-|---|---|---|
-| 15 | ☐ Men's 'Precision' Boots (sell order: ships to Jita IV - Moon 4 - Caldari Navy Assembly Plant) | 49,760,000 |
+| 12 | ☐ Exigent Medium Drone Firepower Mutaplasmid | 33,770,000 | **28,210,000** | 28,210,000 | 27,380,000 |
+| 13 | ☐ Huntsman SW-600-I | 9,334,000 | **9,329,000** | 7,337,000 | 9,330,000 |
+| 14 | ☐ Infomorph Decryption Key | 4,076 | **3,796** | 3,370 | 3,797 |
+| 15 | ☐ Shrapnel Bomb | 1,265,000 | **1,473,000** | 1,265,000 | 1,474,000 |
 
 ### Block 3 · if there's time · about 3 min
 _Short on time? Skip to the jump (step 17): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -79,17 +73,17 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 18 | ☐ Hyperspherical Housing | 60,200 | **61,010** | 62,960 | 61,000 |
+| 18 | ☐ Hyperspherical Housing | 60,200 | **61,020** | 63,850 | 61,010 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 19 | ☐ 'Full Duplex' Ballistic Control System | 3 | **44,610,000** | 51,270,000 | 44,600,000 |
-| 20 | ☐ Border-5 'Pochven' Filament | 362 | **363,100** | 476,700 | 363,000 |
-| 21 | ☐ Corelum B-Type 10MN Afterburner | 1 | **176,500,000** | 220,000,000 | 176,400,000 |
-| 22 | ☐ Dragonfly II | 19 | **7,755,000** | 9,884,000 | 7,754,000 |
+| 19 | ☐ 'Full Duplex' Ballistic Control System | 6 | **44,620,000** | 52,480,000 | 44,610,000 |
+| 20 | ☐ Mining Barge Operations | 6 | **50,160,000** | 55,950,000 | 50,150,000 |
+| 21 | ☐ Mjolnir Auto-Targeting Heavy Missile I | 360,172 | **150.10** | 281.70 | 150.00 |
+| 22 | ☐ Purloined Sansha Data Analyzer | 1 | **25,530,000** | 40,800,000 | 25,520,000 |
 | 23 | ☐ Shadow Serpentis Heavy Neutron Blaster | 6 | **22,050,000** | 30,290,000 | 22,040,000 |
 
 ### Block 2 · should do · about 4 min
@@ -99,23 +93,23 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 24 | ☐ Hyperspherical Housing | 1,203 | **71,220** | 62,620 | 71,230 |
+| 24 | ☐ Hyperspherical Housing | 1,203 | **72,220** | 62,620 | 72,230 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 25 | ☐ Heat Sink II | 558,600 | **567,000** | 708,100 | 566,900 |
+| 25 | ☐ Heat Sink II | 558,600 | **567,100** | 708,000 | 567,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 26 | ☐ Caldari Navy Commodore Insignia II | 4 | **57,550** | 79,510 | 57,540 |
-| 27 | ☐ Compressed Arkonor IV-Grade | 2 | **3,064** | 3,438 | 3,063 |
-| 28 | ☐ Darter TP-600-I | 19 | **1,144,000** | 1,555,000 | 1,143,000 |
+| 26 | ☐ Historic Capsuleer Day SKIN Crate | 2 | **3,108,000** | 6,663,000 | 3,107,000 |
+| 27 | ☐ Republic Fleet Titanium Sabot M | 75 | **329.00** | 572.40 | 328.90 |
+| 28 | ☐ Scorch M | 31 | **63,940** | 110,000 | 63,930 |
 
 ### Block 3 · if there's time · about 2 min
 
@@ -143,4 +137,4 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | 33 | ☐ Compressed Hezorime | 650.70 | **450.20** | 792.10 | 450.10 |
 
 ---
-Wallet 926.04M · escrow 429.76M · stock 2.83B · in transit 944.16M · net worth 5.13B (liquidation 3.17B)
+Wallet 972.56M · escrow 429.76M · stock 2.80B · in transit 944.16M · net worth 5.15B (liquidation 3.19B)

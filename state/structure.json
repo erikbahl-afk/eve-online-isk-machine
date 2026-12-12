@@ -1,38 +1,31 @@
 {
- "ask_ratio_median": 1.0791,
- "buy_orders": 5761,
- "buy_orders_reaching_jita": 5690,
+ "ask_ratio_median": 1.0818,
+ "buy_orders": 5742,
+ "buy_orders_reaching_jita": 5671,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6076,
+ "orders": 6057,
  "sell_orders": 315,
- "share_ask_below_jita": 0.2462,
+ "share_ask_below_jita": 0.2386,
  "structure_id": 1042508032148,
- "t": 1797033664.4822493,
+ "t": 1797040861.5559676,
  "top_ask_below_jita": [
   {
-   "best_ask": 44950.0,
+   "best_ask": 44940.0,
    "gap": 0.9253,
    "name": "",
    "s_ask": 3356.0,
    "type_id": 84408
   },
   {
-   "best_ask": 85.46,
-   "gap": 0.8418,
+   "best_ask": 89.99,
+   "gap": 0.8498,
    "name": "",
    "s_ask": 13.52,
    "type_id": 21594
   },
   {
-   "best_ask": 75.0,
-   "gap": 0.7184,
-   "name": "",
-   "s_ask": 21.12,
-   "type_id": 21587
-  },
-  {
-   "best_ask": 333100.0,
-   "gap": 0.5698,
+   "best_ask": 333000.0,
+   "gap": 0.5697,
    "name": "",
    "s_ask": 143300.0,
    "type_id": 47729
@@ -94,11 +87,18 @@
    "type_id": 34601
   },
   {
-   "best_ask": 3444000.0,
-   "gap": 0.3757,
+   "best_ask": 3445000.0,
+   "gap": 0.3759,
    "name": "",
    "s_ask": 2150000.0,
    "type_id": 3665
+  },
+  {
+   "best_ask": 1200000000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 750000000.0,
+   "type_id": 46042
   },
   {
    "best_ask": 4800000.0,
@@ -108,23 +108,30 @@
    "type_id": 44891
   },
   {
-   "best_ask": 1200000000.0,
-   "gap": 0.375,
+   "best_ask": 380000.0,
+   "gap": 0.3553,
    "name": "",
-   "s_ask": 750000000.0,
-   "type_id": 46042
+   "s_ask": 245000.0,
+   "type_id": 3947
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 62000000.0,
-   "gap": 0.4677,
-   "name": "",
-   "s_bid_reach": 91000000.0,
-   "type_id": 15120
+   "best_bid": 21190.0,
+   "gap": 0.0005,
+   "name": "Compressed Fullerite-C32",
+   "s_bid_reach": 21200.0,
+   "type_id": 62404
+  },
+  {
+   "best_bid": 985600.0,
+   "gap": 0.0001,
+   "name": "CV-Composite Molecular Condenser",
+   "s_bid_reach": 985700.0,
+   "type_id": 57447
   }
  ],
- "types": 3819,
- "types_also_in_jita": 3819,
- "types_bid_over_jita_reaching": 1
+ "types": 3820,
+ "types_also_in_jita": 3820,
+ "types_bid_over_jita_reaching": 2
 }

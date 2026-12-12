@@ -1,5 +1,5 @@
 {
- "cash": 683394733.9549999,
+ "cash": 769371658.9549999,
  "created": 1795737630.9525967,
  "import_hub": "dodixie",
  "in_transit": [],
@@ -21,7 +21,7 @@
   "jita": {}
  },
  "last_jump": 1797004831.621575,
- "last_t": 1797033640.7626212,
+ "last_t": 1797040838.5124748,
  "location": "dodixie",
  "next_oid": 19,
  "orders": [
@@ -101,7 +101,7 @@
    "oid": 6,
    "price": 88980000.0,
    "qty": 4,
-   "remain": 3,
+   "remain": 2,
    "side": "sell",
    "since": 1796944317.4099326,
    "tag": "import",
@@ -282,8 +282,8 @@
   "import": {
    "buys": 4417159750.84,
    "fees": 157658585.94,
-   "realized": -53385541.98867868,
-   "sales": 267232156.0
+   "realized": -43668292.31795895,
+   "sales": 356212156.0
   }
  },
  "per_type": {
@@ -411,9 +411,9 @@
    "bought_isk": 0.0,
    "bought_units": 0,
    "fees": 5338800.0,
-   "realized": 4378449.670719728,
-   "sold_net": 85976925.0,
-   "sold_units": 1
+   "realized": 14095699.341439456,
+   "sold_net": 171953850.0,
+   "sold_units": 2
   },
   "dodixie:91174": {
    "bought_isk": 0.0,
@@ -596,10 +596,10 @@
   "broker": 85658585.94,
   "buys": 4417159750.84,
   "courier": 72000000.0,
-  "realized": -53385541.98867868,
+  "realized": -43668292.31795895,
   "relist": 0.0,
-  "sales": 267232156.0,
-  "tax": 9019085.264999999
+  "sales": 356212156.0,
+  "tax": 12022160.264999999
  },
  "start_isk": 5000000000,
  "version": 2,

@@ -3,19 +3,13 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 62% of net worth (3.17B of 5.13B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 62% of net worth (3.19B of 5.15B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:77169",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Typhoon Fleet Issue Capsuleer Elite XX SKIN is 8.2% of net worth (418.51M)."
- },
- {
-  "key": "position:97552",
-  "severity": "medium",
-  "since": 1797004831.621575,
-  "text": "Hyperspherical Housing is 8.0% of net worth (411.23M)."
+  "text": "Typhoon Fleet Issue Capsuleer Elite XX SKIN is 8.1% of net worth (418.51M)."
  },
  {
   "key": "stale_sell:14",
@@ -129,7 +123,7 @@
   "key": "stale_sell:46",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Limited Expanded 'Archiver' Cargo in amarr still has 2 left after 24 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Limited Expanded 'Archiver' Cargo in amarr still has 1 left after 24 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:49",
