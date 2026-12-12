@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0901,
- "buy_orders": 5770,
- "buy_orders_reaching_jita": 5702,
+ "buy_orders": 5850,
+ "buy_orders_reaching_jita": 5782,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6085,
- "sell_orders": 315,
- "share_ask_below_jita": 0.2331,
+ "orders": 6164,
+ "sell_orders": 314,
+ "share_ask_below_jita": 0.2311,
  "structure_id": 1042508032148,
- "t": 1797086950.1301224,
+ "t": 1797091260.0046632,
  "top_ask_below_jita": [
   {
    "best_ask": 44930.0,
@@ -22,6 +22,13 @@
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
+  },
+  {
+   "best_ask": 89.99,
+   "gap": 0.8498,
+   "name": "",
+   "s_ask": 13.52,
+   "type_id": 21594
   },
   {
    "best_ask": 169800.0,
@@ -106,39 +113,39 @@
    "name": "",
    "s_ask": 750000000.0,
    "type_id": 46042
-  },
-  {
-   "best_ask": 380000.0,
-   "gap": 0.3553,
-   "name": "",
-   "s_ask": 245000.0,
-   "type_id": 3947
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 15020000.0,
-   "gap": 0.0013,
-   "name": "Chaotic Gamma Filament",
-   "s_bid_reach": 15040000.0,
-   "type_id": 47903
+   "best_bid": 28010000.0,
+   "gap": 0.0528,
+   "name": "",
+   "s_bid_reach": 29490000.0,
+   "type_id": 47273
   },
   {
-   "best_bid": 6893000.0,
-   "gap": 0.0001,
-   "name": "Raging Electrical Filament",
-   "s_bid_reach": 6894000.0,
-   "type_id": 47906
+   "best_bid": 224300000.0,
+   "gap": 0.0009,
+   "name": "Loki",
+   "s_bid_reach": 224500000.0,
+   "type_id": 29990
   },
   {
-   "best_bid": 75160000.0,
+   "best_bid": 3248000.0,
+   "gap": 0.0003,
+   "name": "X-Large Ancillary Shield Booster",
+   "s_bid_reach": 3249000.0,
+   "type_id": 32780
+  },
+  {
+   "best_bid": 70190000.0,
    "gap": 0.0001,
-   "name": "Republic Fleet Gyrostabilizer",
-   "s_bid_reach": 75170000.0,
-   "type_id": 15806
+   "name": "Hecate",
+   "s_bid_reach": 70200000.0,
+   "type_id": 35683
   }
  ],
- "types": 3814,
- "types_also_in_jita": 3814,
- "types_bid_over_jita_reaching": 3
+ "types": 3857,
+ "types_also_in_jita": 3857,
+ "types_bid_over_jita_reaching": 4
 }
