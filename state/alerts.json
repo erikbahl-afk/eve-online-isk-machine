@@ -57,19 +57,19 @@
   "key": "idle_buy:68",
   "severity": "info",
   "since": 1795852198.7536807,
-  "text": "Buy order for Compressed Glistening Zeolites in jita hasn't filled at all in 19 days (4.24M tied up)."
+  "text": "Buy order for Compressed Glistening Zeolites in jita hasn't filled at all in 20 days (4.24M tied up)."
  },
  {
   "key": "idle_buy:69",
   "severity": "info",
   "since": 1795852198.7536807,
-  "text": "Buy order for Compressed Ytirium IV-Grade in jita hasn't filled at all in 19 days (1.50k tied up)."
+  "text": "Buy order for Compressed Ytirium IV-Grade in jita hasn't filled at all in 20 days (1.50k tied up)."
  },
  {
   "key": "idle_buy:76",
   "severity": "info",
   "since": 1795932032.9447649,
-  "text": "Buy order for Neurotoxin Control in jita hasn't filled at all in 18 days (8.90M tied up)."
+  "text": "Buy order for Neurotoxin Control in jita hasn't filled at all in 19 days (8.90M tied up)."
  },
  {
   "key": "stale_sell:101",
@@ -147,7 +147,7 @@
   "key": "stale_stock:jita:30024",
   "severity": "info",
   "since": 1796688032.8351166,
-  "text": "1 \u00d7 Cartesian Temporal Coordinator unsold in the jita hangar for 13 days."
+  "text": "1 \u00d7 Cartesian Temporal Coordinator unsold in the jita hangar for 14 days."
  },
  {
   "key": "stale_stock:jita:62587",

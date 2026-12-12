@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0901,
- "buy_orders": 5850,
- "buy_orders_reaching_jita": 5782,
+ "ask_ratio_median": 1.0995,
+ "buy_orders": 5817,
+ "buy_orders_reaching_jita": 5748,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6164,
+ "orders": 6131,
  "sell_orders": 314,
  "share_ask_below_jita": 0.2311,
  "structure_id": 1042508032148,
- "t": 1797091260.0046632,
+ "t": 1797098453.7571414,
  "top_ask_below_jita": [
   {
    "best_ask": 44930.0,
@@ -17,15 +17,15 @@
    "type_id": 84408
   },
   {
-   "best_ask": 95.0,
+   "best_ask": 94.99,
    "gap": 0.8878,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
   },
   {
-   "best_ask": 89.99,
-   "gap": 0.8498,
+   "best_ask": 89.97,
+   "gap": 0.8497,
    "name": "",
    "s_ask": 13.52,
    "type_id": 21594
@@ -38,11 +38,32 @@
    "type_id": 3301
   },
   {
-   "best_ask": 73.0,
-   "gap": 0.7107,
+   "best_ask": 71.98,
+   "gap": 0.7066,
    "name": "",
    "s_ask": 21.12,
    "type_id": 21587
+  },
+  {
+   "best_ask": 69.99,
+   "gap": 0.5709,
+   "name": "",
+   "s_ask": 30.03,
+   "type_id": 23164
+  },
+  {
+   "best_ask": 64.36,
+   "gap": 0.5617,
+   "name": "",
+   "s_ask": 28.21,
+   "type_id": 23158
+  },
+  {
+   "best_ask": 49.99,
+   "gap": 0.5441,
+   "name": "",
+   "s_ask": 22.79,
+   "type_id": 21593
   },
   {
    "best_ask": 76300000.0,
@@ -92,60 +113,18 @@
    "name": "",
    "s_ask": 20000000.0,
    "type_id": 34601
-  },
-  {
-   "best_ask": 3444000.0,
-   "gap": 0.3757,
-   "name": "",
-   "s_ask": 2150000.0,
-   "type_id": 3665
-  },
-  {
-   "best_ask": 4800000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 3000000.0,
-   "type_id": 44891
-  },
-  {
-   "best_ask": 1200000000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 750000000.0,
-   "type_id": 46042
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 28010000.0,
-   "gap": 0.0528,
-   "name": "",
-   "s_bid_reach": 29490000.0,
-   "type_id": 47273
-  },
-  {
-   "best_bid": 224300000.0,
-   "gap": 0.0009,
-   "name": "Loki",
-   "s_bid_reach": 224500000.0,
-   "type_id": 29990
-  },
-  {
-   "best_bid": 3248000.0,
-   "gap": 0.0003,
-   "name": "X-Large Ancillary Shield Booster",
-   "s_bid_reach": 3249000.0,
-   "type_id": 32780
-  },
-  {
-   "best_bid": 70190000.0,
-   "gap": 0.0001,
-   "name": "Hecate",
-   "s_bid_reach": 70200000.0,
-   "type_id": 35683
+   "best_bid": 73950000.0,
+   "gap": 0.0037,
+   "name": "Imperial Navy Heat Sink",
+   "s_bid_reach": 74220000.0,
+   "type_id": 15810
   }
  ],
- "types": 3857,
- "types_also_in_jita": 3857,
- "types_bid_over_jita_reaching": 4
+ "types": 3854,
+ "types_also_in_jita": 3854,
+ "types_bid_over_jita_reaching": 1
 }

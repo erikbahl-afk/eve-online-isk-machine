@@ -832,6 +832,7 @@ type_id,name,volume,group_id
 15729,Imperial Navy Multispectrum Energized Membrane,5,326
 15739,Federation Navy Multispectrum Energized Membrane,5,326
 15743,Ammatar Navy Large Armor Repairer,,
+15746,Federation Navy Large Armor Repairer,,
 15747,Republic Fleet 5MN Microwarpdrive,10,46
 15749,,5,
 15751,Republic Fleet 50MN Microwarpdrive,10,46
@@ -2587,6 +2588,7 @@ type_id,name,volume,group_id
 47270,Vedmak,10000,26
 47271,Leshak,50000,27
 47272,,5,1986
+47273,,10,1986
 47286,,0.1,1088
 47297,Unstable 50MN Microwarpdrive Mutaplasmid,1,1964
 47298,Standup Multirole Missile Launcher II,4000,1562
