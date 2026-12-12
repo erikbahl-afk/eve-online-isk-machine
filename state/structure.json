@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1001,
- "buy_orders": 5850,
- "buy_orders_reaching_jita": 5779,
+ "ask_ratio_median": 1.0982,
+ "buy_orders": 5840,
+ "buy_orders_reaching_jita": 5769,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6166,
- "sell_orders": 316,
- "share_ask_below_jita": 0.2235,
+ "orders": 6158,
+ "sell_orders": 318,
+ "share_ask_below_jita": 0.2264,
  "structure_id": 1042508032148,
- "t": 1797109520.0379436,
+ "t": 1797112863.2104461,
  "top_ask_below_jita": [
   {
    "best_ask": 44930.0,
@@ -31,6 +31,13 @@
    "type_id": 3301
   },
   {
+   "best_ask": 24.99,
+   "gap": 0.5734,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
+  {
    "best_ask": 69.99,
    "gap": 0.5709,
    "name": "",
@@ -50,13 +57,6 @@
    "name": "",
    "s_ask": 35000000.0,
    "type_id": 48220
-  },
-  {
-   "best_ask": 40.99,
-   "gap": 0.4848,
-   "name": "",
-   "s_ask": 21.12,
-   "type_id": 21587
   },
   {
    "best_ask": 17950000.0,
@@ -94,13 +94,6 @@
    "type_id": 34601
   },
   {
-   "best_ask": 3444000.0,
-   "gap": 0.3757,
-   "name": "",
-   "s_ask": 2150000.0,
-   "type_id": 3665
-  },
-  {
    "best_ask": 1200000000.0,
    "gap": 0.375,
    "name": "",
@@ -113,116 +106,25 @@
    "name": "",
    "s_ask": 3000000.0,
    "type_id": 44891
+  },
+  {
+   "best_ask": 380000.0,
+   "gap": 0.3553,
+   "name": "",
+   "s_ask": 245000.0,
+   "type_id": 3947
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 460.0,
-   "gap": 0.0026,
-   "name": "",
-   "s_bid_reach": 461.2,
-   "type_id": 24509
-  },
-  {
-   "best_bid": 1599000.0,
-   "gap": 0.0013,
-   "name": "Shield Command Burst II",
-   "s_bid_reach": 1601000.0,
-   "type_id": 43555
-  },
-  {
-   "best_bid": 12050000.0,
-   "gap": 0.0008,
-   "name": "Republic Fleet Medium Shield Extender",
-   "s_bid_reach": 12060000.0,
-   "type_id": 31928
-  },
-  {
-   "best_bid": 1262.0,
-   "gap": 0.0008,
-   "name": "",
-   "s_bid_reach": 1263.0,
-   "type_id": 41320
-  },
-  {
-   "best_bid": 128300000.0,
-   "gap": 0.0008,
-   "name": "Arazu",
-   "s_bid_reach": 128400000.0,
-   "type_id": 11969
-  },
-  {
-   "best_bid": 1362000.0,
-   "gap": 0.0007,
-   "name": "",
-   "s_bid_reach": 1363000.0,
-   "type_id": 2436
-  },
-  {
-   "best_bid": 1677000.0,
-   "gap": 0.0006,
-   "name": "Multispectrum Shield Hardener II",
-   "s_bid_reach": 1678000.0,
-   "type_id": 2281
-  },
-  {
-   "best_bid": 3701000.0,
-   "gap": 0.0005,
-   "name": "Torpedo Launcher II",
-   "s_bid_reach": 3703000.0,
-   "type_id": 2420
-  },
-  {
-   "best_bid": 214100.0,
-   "gap": 0.0005,
-   "name": "",
-   "s_bid_reach": 214200.0,
-   "type_id": 98839
-  },
-  {
-   "best_bid": 69120000.0,
-   "gap": 0.0004,
-   "name": "Corpum C-Type Medium Energy Neutralizer",
-   "s_bid_reach": 69150000.0,
-   "type_id": 37625
-  },
-  {
-   "best_bid": 23390000.0,
-   "gap": 0.0004,
-   "name": "Republic Fleet Large Shield Extender",
-   "s_bid_reach": 23400000.0,
-   "type_id": 31932
-  },
-  {
-   "best_bid": 263300000.0,
-   "gap": 0.0004,
-   "name": "Radical Drone Damage Amplifier Mutaplasmid",
-   "s_bid_reach": 263400000.0,
-   "type_id": 60476
-  },
-  {
-   "best_bid": 3265000.0,
-   "gap": 0.0003,
-   "name": "425mm Railgun II",
-   "s_bid_reach": 3266000.0,
-   "type_id": 3090
-  },
-  {
-   "best_bid": 46500000.0,
-   "gap": 0.0002,
-   "name": "Caldari Navy Warp Scrambler",
-   "s_bid_reach": 46510000.0,
-   "type_id": 15887
-  },
-  {
-   "best_bid": 4827000.0,
-   "gap": 0.0002,
-   "name": "Orbweaver SW-300-I",
-   "s_bid_reach": 4828000.0,
-   "type_id": 92033
+   "best_bid": 1011.0,
+   "gap": 0.001,
+   "name": "Caldari Navy Scourge Heavy Assault Missile",
+   "s_bid_reach": 1012.0,
+   "type_id": 27413
   }
  ],
- "types": 3858,
- "types_also_in_jita": 3858,
- "types_bid_over_jita_reaching": 20
+ "types": 3855,
+ "types_also_in_jita": 3855,
+ "types_bid_over_jita_reaching": 1
 }

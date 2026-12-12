@@ -2976,6 +2976,7 @@ type_id,name,volume,group_id
 62461,Compressed Brimful Sylvite,0.1,1884
 62463,Compressed Zeolites,0.1,1884
 62464,Compressed Brimful Zeolites,0.1,1884
+62466,,0.1,1884
 62467,Compressed Glistening Zeolites,0.1,1884
 62516,Compressed Veldspar,0.001,462
 62517,Compressed Veldspar II-Grade,0.001,462
@@ -3356,10 +3357,12 @@ type_id,name,volume,group_id
 95721,Bifrost Hrada-Oki Offender SKIN,,
 95741,Akoman,15000,1201
 96128,,5,5140
+96137,,5,5140
 96144,Medium Caldari Navy Synchronizer,5,5140
 96145,,5,5140
 96317,Omen Navy Issue Sanguinary Savant SKIN,0.01,1950
 96318,Absolution Sanguinary Savant SKIN,0.01,1950
+96319,,0.01,1950
 96320,Coercer Sanguinary Savant SKIN,0.01,1950
 96321,Salvation Sanguinary Savant SKIN,,
 96326,Captured Bioadaptive Cache,1,1194
