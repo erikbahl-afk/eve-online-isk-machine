@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0838,
- "buy_orders": 5757,
- "buy_orders_reaching_jita": 5685,
+ "buy_orders": 5758,
+ "buy_orders_reaching_jita": 5686,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6070,
+ "orders": 6071,
  "sell_orders": 313,
- "share_ask_below_jita": 0.2433,
+ "share_ask_below_jita": 0.2395,
  "structure_id": 1042508032148,
- "t": 1797048052.240788,
+ "t": 1797049949.7800388,
  "top_ask_below_jita": [
   {
    "best_ask": 44940.0,
@@ -94,18 +94,18 @@
    "type_id": 3665
   },
   {
-   "best_ask": 4800000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 3000000.0,
-   "type_id": 44891
-  },
-  {
    "best_ask": 1200000000.0,
    "gap": 0.375,
    "name": "",
    "s_ask": 750000000.0,
    "type_id": 46042
+  },
+  {
+   "best_ask": 4800000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 3000000.0,
+   "type_id": 44891
   },
   {
    "best_ask": 380000.0,
@@ -117,28 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 213.3,
-   "gap": 0.0019,
-   "name": "Rapid Deployment Charge",
-   "s_bid_reach": 213.7,
-   "type_id": 42840
-  },
-  {
-   "best_bid": 2038000.0,
-   "gap": 0.0005,
-   "name": "Imperial Navy Praetor",
-   "s_bid_reach": 2039000.0,
-   "type_id": 31870
-  },
-  {
-   "best_bid": 803100.0,
-   "gap": 0.0002,
-   "name": "Shrapnel Bomb",
-   "s_bid_reach": 803300.0,
-   "type_id": 27918
+   "best_bid": 95810.0,
+   "gap": 0.0001,
+   "name": "",
+   "s_bid_reach": 95820.0,
+   "type_id": 48121
   }
  ],
- "types": 3827,
- "types_also_in_jita": 3827,
- "types_bid_over_jita_reaching": 3
+ "types": 3826,
+ "types_also_in_jita": 3826,
+ "types_bid_over_jita_reaching": 1
 }

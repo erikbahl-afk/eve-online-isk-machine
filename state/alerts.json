@@ -27,7 +27,7 @@
   "key": "stale_sell:98",
   "severity": "medium",
   "since": 1797012036.4043248,
-  "text": "Sell order for Low-grade Nomad Gamma in jita still has 1 left after 7 days."
+  "text": "Sell order for Low-grade Nomad Gamma in jita still has 1 left after 8 days."
  },
  {
   "key": "char_unallocated",
@@ -75,13 +75,13 @@
   "key": "stale_sell:101",
   "severity": "info",
   "since": 1797012036.4043248,
-  "text": "Sell order for State Security Token in jita still has 1 left after 7 days (small: under the dust line)."
+  "text": "Sell order for State Security Token in jita still has 1 left after 8 days (small: under the dust line)."
  },
  {
   "key": "stale_sell:11",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Dread Guristas Rocket Launcher in amarr still has 6 left after 36 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Dread Guristas Rocket Launcher in amarr still has 6 left after 36 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:13",
@@ -105,7 +105,7 @@
   "key": "stale_sell:17",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 36 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 36 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:28",
@@ -123,7 +123,7 @@
   "key": "stale_sell:46",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Limited Expanded 'Archiver' Cargo in amarr still has 1 left after 25 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Limited Expanded 'Archiver' Cargo in amarr still has 1 left after 25 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:49",
