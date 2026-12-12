@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0995,
- "buy_orders": 5817,
- "buy_orders_reaching_jita": 5748,
+ "ask_ratio_median": 1.1014,
+ "buy_orders": 5856,
+ "buy_orders_reaching_jita": 5785,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6131,
- "sell_orders": 314,
- "share_ask_below_jita": 0.2311,
+ "orders": 6172,
+ "sell_orders": 316,
+ "share_ask_below_jita": 0.2264,
  "structure_id": 1042508032148,
- "t": 1797098453.7571414,
+ "t": 1797105667.6003919,
  "top_ask_below_jita": [
   {
    "best_ask": 44930.0,
@@ -15,13 +15,6 @@
    "name": "",
    "s_ask": 3356.0,
    "type_id": 84408
-  },
-  {
-   "best_ask": 94.99,
-   "gap": 0.8878,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
   },
   {
    "best_ask": 89.97,
@@ -38,13 +31,6 @@
    "type_id": 3301
   },
   {
-   "best_ask": 71.98,
-   "gap": 0.7066,
-   "name": "",
-   "s_ask": 21.12,
-   "type_id": 21587
-  },
-  {
    "best_ask": 69.99,
    "gap": 0.5709,
    "name": "",
@@ -59,13 +45,6 @@
    "type_id": 23158
   },
   {
-   "best_ask": 49.99,
-   "gap": 0.5441,
-   "name": "",
-   "s_ask": 22.79,
-   "type_id": 21593
-  },
-  {
    "best_ask": 76300000.0,
    "gap": 0.5413,
    "name": "",
@@ -78,6 +57,13 @@
    "name": "",
    "s_ask": 35000000.0,
    "type_id": 48220
+  },
+  {
+   "best_ask": 40.99,
+   "gap": 0.4848,
+   "name": "",
+   "s_ask": 21.12,
+   "type_id": 21587
   },
   {
    "best_ask": 17950000.0,
@@ -113,18 +99,39 @@
    "name": "",
    "s_ask": 20000000.0,
    "type_id": 34601
+  },
+  {
+   "best_ask": 3444000.0,
+   "gap": 0.3757,
+   "name": "",
+   "s_ask": 2150000.0,
+   "type_id": 3665
+  },
+  {
+   "best_ask": 1200000000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 750000000.0,
+   "type_id": 46042
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 73950000.0,
-   "gap": 0.0037,
-   "name": "Imperial Navy Heat Sink",
-   "s_bid_reach": 74220000.0,
-   "type_id": 15810
+   "best_bid": 49840000.0,
+   "gap": 0.0014,
+   "name": "Caldari Navy Stasis Webifier",
+   "s_bid_reach": 49910000.0,
+   "type_id": 17500
+  },
+  {
+   "best_bid": 632000.0,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 632100.0,
+   "type_id": 98840
   }
  ],
- "types": 3854,
- "types_also_in_jita": 3854,
- "types_bid_over_jita_reaching": 1
+ "types": 3860,
+ "types_also_in_jita": 3860,
+ "types_bid_over_jita_reaching": 2
 }
