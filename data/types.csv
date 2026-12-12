@@ -1990,7 +1990,7 @@ type_id,name,volume,group_id
 31358,Small Ancillary Current Router I,5,781
 31360,Medium Ancillary Current Router I,10,781
 31362,Capital Ancillary Current Router I,,
-31364,Small Ancillary Current Router II,5,
+31364,Small Ancillary Current Router II,5,781
 31366,Medium Ancillary Current Router II,10,781
 31370,Small Capacitor Control Circuit I,5,
 31372,,10,781
@@ -3188,6 +3188,7 @@ type_id,name,volume,group_id
 88001,Babaroga,50000,900
 88119,Low-grade Wedge Alpha,,
 88120,Low-grade Wedge Beta,,
+88124,Low-grade Wedge Omega,,
 88125,Mid-grade Wedge Alpha,,
 88133,Historic Capsuleer Day SKIN Crate,0,1194
 88147,Triplot Scan Acquisition Array,5,1238

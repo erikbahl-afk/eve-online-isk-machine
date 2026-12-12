@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sat 12 Dec 12:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Sat 12 Dec 13:04 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 34 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -24,12 +24,12 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 1 | ☐ 'Cartel' Power Diagnostic System I | 67,370,000 | **67,310,000** | 30,280,000 | 67,320,000 |
 | 2 | ☐ Dread Guristas Rocket Launcher | 52,630,000 | **47,360,000** | 47,280,000 | 98,650,000 |
-| 3 | ☐ Dual Heavy Pulse Laser II | 6,519,000 | **6,438,000** | 4,075,000 | 6,439,000 |
+| 3 | ☐ Dual Heavy Pulse Laser II | 6,519,000 | **6,435,000** | 4,075,000 | 6,436,000 |
 | 4 | ☐ Exigent Medium Drone Firepower Mutaplasmid | 33,770,000 | **33,780,000** | 28,210,000 | 33,790,000 |
 | 5 | ☐ Limited Expanded 'Archiver' Cargo | 48,140,000 | **48,110,000** | 25,080,000 | 48,120,000 |
 | 6 | ☐ Naga Navy Issue | 206,100,000 | **194,600,000** | 187,000,000 | 194,700,000 |
 | 7 | ☐ Shrapnel Bomb | 1,265,000 | **1,804,000** | 1,265,000 | 1,805,000 |
-| 8 | ☐ Torrent | 261,000,000 | **257,900,000** | 250,900,000 | 258,000,000 |
+| 8 | ☐ Torrent | 261,000,000 | **257,600,000** | 250,900,000 | 257,700,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
@@ -52,7 +52,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 13 | ☐ Huntsman SW-600-I | 9,334,000 | **9,329,000** | 7,337,000 | 9,330,000 |
 | 14 | ☐ Infomorph Decryption Key | 4,076 | **3,700** | 3,370 | 3,701 |
 | 15 | ☐ Low-grade Crystal Epsilon | 128,700,000 | **133,900,000** | 0.01 | 134,000,000 |
-| 16 | ☐ Zero-Point Mass Entangler | 8,566,000 | **11,740,000** | 8,566,000 | 11,750,000 |
+| 16 | ☐ Zero-Point Mass Entangler | 8,566,000 | **11,720,000** | 8,566,000 | 11,730,000 |
 
 ### Block 3 · if there's time · about 3 min
 _Short on time? Skip to the jump (step 18): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -74,11 +74,11 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 19 | ☐ Cryograph Resolver | 32 | **6,253,000** | 8,180,000 | 6,252,000 |
-| 20 | ☐ Cryostatic Suppressor | 21 | **5,909,000** | 10,410,000 | 5,908,000 |
-| 21 | ☐ Republic Fleet Titanium Sabot L | 85,714 | **956.30** | 1,500 | 956.20 |
-| 22 | ☐ SARO Monitoring Booster | 86 | **1,713,000** | 2,197,000 | 1,712,000 |
-| 23 | ☐ Shadow Serpentis Heavy Neutron Blaster | 6 | **22,050,000** | 30,310,000 | 22,040,000 |
+| 19 | ☐ Cryostatic Suppressor | 20 | **5,911,000** | 10,410,000 | 5,910,000 |
+| 20 | ☐ Republic Fleet Titanium Sabot L | 85,135 | **956.30** | 1,497 | 956.20 |
+| 21 | ☐ Republic Hardpoint Booster II | 1 | **8,135,000** | 11,170,000 | 8,134,000 |
+| 22 | ☐ Shadow Serpentis Heavy Neutron Blaster | 6 | **22,050,000** | 30,310,000 | 22,040,000 |
+| 23 | ☐ Wightstorm Vitarka Booster IV | 9 | **25,140,000** | 29,730,000 | 25,130,000 |
 
 ### Block 2 · should do · about 4 min
 
@@ -87,7 +87,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 24 | ☐ Compressed Hezorime III-Grade | 988.80 | **988.30** | 809.40 | 988.40 |
+| 24 | ☐ Compressed Hezorime III-Grade | 988.80 | **988.20** | 809.40 | 988.30 |
 | 25 | ☐ Low-grade Nomad Gamma | 96,170,000 | **96,170,000** | 96,170,000 | 64,980,000 |
 
 #### List new stock
@@ -95,14 +95,14 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 26 | ☐ Hyperspherical Housing | 2,475 | **62,620** | 62,620 | 61,270 |
+| 26 | ☐ Hyperspherical Housing | 2,505 | **62,620** | 62,620 | 58,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 27 | ☐ Heat Sink II | 558,600 | **703,400** | 708,900 | 703,300 |
+| 27 | ☐ Heat Sink II | 558,600 | **704,100** | 708,800 | 704,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
@@ -117,7 +117,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 29 | ☐ type 22242 | 2 | **54,840,000** | 83,980,000 | 54,830,000 |
-| 30 | ☐ Cryograph Exactor | 2 | **2,349,000** | 2,973,000 | 2,348,000 |
+| 30 | ☐ Tenzin YC128 Campaign Bus | 1 | **121,300,000** | 139,200,000 | 121,200,000 |
 
 ### Block 3 · if there's time · about 2 min
 
@@ -126,8 +126,8 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 31 | ☐ Compressed Hezorime | 5,476 | **895.30** | 653.30 | 895.40 |
-| 32 | ☐ Compressed Hezorime III-Grade | 7,342 | **988.30** | 809.40 | 988.40 |
+| 31 | ☐ Compressed Hezorime | 5,476 | **895.20** | 653.30 | 895.30 |
+| 32 | ☐ Compressed Hezorime III-Grade | 7,342 | **988.20** | 809.40 | 988.30 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -135,7 +135,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 33 | ☐ Bomb Launcher II | 2,250,000 | **2,200,000** | 2,527,000 | 2,199,000 |
-| 34 | ☐ Compressed Hezorime | 650.70 | **451.60** | 791.50 | 451.50 |
+| 34 | ☐ Compressed Hezorime | 650.70 | **451.60** | 791.40 | 451.50 |
 
 ---
-Wallet 984.15M · escrow 347.38M · stock 2.87B · in transit 944.16M · net worth 5.15B (liquidation 3.14B)
+Wallet 984.15M · escrow 345.57M · stock 2.87B · in transit 944.16M · net worth 5.15B (liquidation 3.14B)
