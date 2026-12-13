@@ -160,7 +160,7 @@ type_id,name,volume,group_id
 2456,Hobgoblin II,5,100
 2463,Nanites,0.75,1034
 2478,Berserker II,25,100
-2488,,5,100
+2488,Warrior II,5,100
 2506,Mjolnir Torpedo,0.05,89
 2539,,5,295
 2547,,5,295
@@ -1379,6 +1379,7 @@ type_id,name,volume,group_id
 20781,,0.0125,83
 20783,Domination EMP M,0.0125,83
 20793,Domination Titanium Sabot L,,
+20795,Domination Fusion L,,
 20797,,0.025,83
 20839,Sanshas Multifrequency L,,
 20847,,1,86
@@ -1408,7 +1409,7 @@ type_id,name,volume,group_id
 21368,Guristas Antimatter Charge XL,0.125,85
 21370,Guristas Iridium Charge XL,,
 21472,,5,46
-21474,,5,46
+21474,100MN Analog Booster Afterburner,5,46
 21478,50MN Digital Booster Microwarpdrive,10,46
 21484,'Full Duplex' Ballistic Control System,5,367
 21486,,5,
@@ -2990,7 +2991,7 @@ type_id,name,volume,group_id
 62454,Compressed Bitumens,0.1,1884
 62455,Compressed Brimful Bitumens,0.1,1884
 62456,Compressed Glistening Bitumens,0.1,1884
-62457,,0.1,1884
+62457,Compressed Coesite,0.1,1884
 62458,Compressed Brimful Coesite,0.1,1884
 62459,,0.1,1884
 62460,Compressed Sylvite,0.1,1884
