@@ -1549,6 +1549,7 @@ type_id,name,volume,group_id
 23797,,10,62
 23803,'Censer' Medium Cap Battery,10,61
 23805,'Thurifer' Large Cap Battery,15,61
+23813,'Palisade' Cap Recharger I,,
 23817,Medium 'Ditch' Energy Neutralizer,5,71
 23819,,5,71
 23868,'Warhammer' Large EMP Smartbomb,50,72
@@ -1575,7 +1576,7 @@ type_id,name,volume,group_id
 24521,,0.05,657
 24523,Mjolnir Rage Torpedo,0.05,657
 24525,,0.05,657
-24527,,0.05,657
+24527,Mjolnir Javelin Torpedo,0.05,657
 24531,Nova Fury Cruise Missile,0.05,656
 24533,,0.05,656
 24535,Mjolnir Fury Cruise Missile,0.05,656
@@ -2309,6 +2310,7 @@ type_id,name,volume,group_id
 37234,Standup M-Set Enhanced Targeting System I,10,1622
 37292,Rapid Torpedo Launcher II,1000,1673
 37294,XL Torpedo Launcher II,1000,524
+37295,,1000,1674
 37296,Quad Mega Pulse Laser II,1000,53
 37298,Dual Giga Pulse Laser II,1000,53
 37300,Triple Neutron Blaster Cannon II,1000,74
