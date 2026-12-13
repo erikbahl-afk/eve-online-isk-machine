@@ -2000,6 +2000,7 @@ type_id,name,volume,group_id
 31282,,10,1234
 31292,Small Particle Dispersion Augmentor II,,
 31298,Small Particle Dispersion Projector I,,
+31306,Medium Particle Dispersion Projector II,,
 31316,Small Signal Focusing Kit II,5,1233
 31330,Medium Targeting System Subcontroller II,10,1234
 31340,Small Targeting Systems Stabilizer II,5,786
@@ -2352,6 +2353,7 @@ type_id,name,volume,group_id
 37625,Corpum C-Type Medium Energy Neutralizer,5,71
 37626,Corpum B-Type Medium Energy Neutralizer,5,71
 37627,Corpum A-Type Medium Energy Neutralizer,5,71
+37628,,5,71
 37629,,5,71
 37631,Corpus X-Type Heavy Energy Neutralizer,5,71
 37805,Republic Fleet Shield Recharger,,
