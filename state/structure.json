@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0869,
- "buy_orders": 5815,
- "buy_orders_reaching_jita": 5745,
+ "ask_ratio_median": 1.0849,
+ "buy_orders": 5844,
+ "buy_orders_reaching_jita": 5774,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6140,
+ "orders": 6169,
  "sell_orders": 325,
- "share_ask_below_jita": 0.2537,
+ "share_ask_below_jita": 0.25,
  "structure_id": 1042508032148,
- "t": 1797153531.0108821,
+ "t": 1797156061.96991,
  "top_ask_below_jita": [
   {
    "best_ask": 169800.0,
@@ -73,11 +73,11 @@
    "type_id": 34601
   },
   {
-   "best_ask": 4800000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 3000000.0,
-   "type_id": 44891
+   "best_ask": 32000000.0,
+   "gap": 0.3819,
+   "name": "Manticore",
+   "s_ask": 19780000.0,
+   "type_id": 12032
   },
   {
    "best_ask": 1200000000.0,
@@ -85,6 +85,13 @@
    "name": "",
    "s_ask": 750000000.0,
    "type_id": 46042
+  },
+  {
+   "best_ask": 4800000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 3000000.0,
+   "type_id": 44891
   },
   {
    "best_ask": 380000.0,
@@ -106,88 +113,18 @@
    "name": "",
    "s_ask": 250000000.0,
    "type_id": 48831
-  },
-  {
-   "best_ask": 3112000.0,
-   "gap": 0.3091,
-   "name": "",
-   "s_ask": 2150000.0,
-   "type_id": 3665
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 31670000.0,
-   "gap": 0.0104,
-   "name": "True Sansha Heavy Pulse Laser",
-   "s_bid_reach": 32000000.0,
-   "type_id": 13828
-  },
-  {
-   "best_bid": 240500000.0,
-   "gap": 0.0004,
-   "name": "Centii A-Type Multispectrum Coating",
-   "s_bid_reach": 240600000.0,
-   "type_id": 18710
-  },
-  {
-   "best_bid": 2516000.0,
-   "gap": 0.0004,
-   "name": "425mm Railgun II",
-   "s_bid_reach": 2517000.0,
-   "type_id": 3090
-  },
-  {
-   "best_bid": 60580000.0,
-   "gap": 0.0003,
-   "name": "Republic Fleet Gyrostabilizer",
-   "s_bid_reach": 60600000.0,
-   "type_id": 15806
-  },
-  {
-   "best_bid": 3826000.0,
-   "gap": 0.0003,
-   "name": "Inshore EC-300-I",
-   "s_bid_reach": 3827000.0,
-   "type_id": 92039
-  },
-  {
-   "best_bid": 48010000.0,
-   "gap": 0.0002,
-   "name": "Federation Navy Stasis Webifier",
-   "s_bid_reach": 48020000.0,
-   "type_id": 17559
-  },
-  {
-   "best_bid": 4861000.0,
-   "gap": 0.0002,
-   "name": "Orbweaver SW-300-I",
-   "s_bid_reach": 4862000.0,
-   "type_id": 92033
-  },
-  {
-   "best_bid": 67960000.0,
-   "gap": 0.0001,
-   "name": "Imperial Navy Heat Sink",
-   "s_bid_reach": 67970000.0,
-   "type_id": 15810
-  },
-  {
-   "best_bid": 6909000.0,
-   "gap": 0.0001,
-   "name": "Raging Electrical Filament",
-   "s_bid_reach": 6910000.0,
-   "type_id": 47906
-  },
-  {
-   "best_bid": 91980000.0,
-   "gap": 0.0001,
-   "name": "Zor's Custom Navigation Hyper-Link",
-   "s_bid_reach": 91990000.0,
-   "type_id": 24663
+   "best_bid": 894000000.0,
+   "gap": 0.0018,
+   "name": "Paladin",
+   "s_bid_reach": 895600000.0,
+   "type_id": 28659
   }
  ],
- "types": 3845,
- "types_also_in_jita": 3845,
- "types_bid_over_jita_reaching": 10
+ "types": 3859,
+ "types_also_in_jita": 3859,
+ "types_bid_over_jita_reaching": 1
 }

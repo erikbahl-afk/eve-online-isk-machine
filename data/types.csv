@@ -893,7 +893,7 @@ type_id,name,volume,group_id
 16004,Eifyr and Co. 'Rogue' Evasive Maneuvering EM-705,1,747
 16006,,1,747
 16008,Eifyr and Co. 'Rogue' Acceleration Control AC-603,1,747
-16050,Republic Fleet 200mm Autocannon,,
+16050,Republic Fleet 200mm Autocannon,5,55
 16053,Republic Fleet 280mm Howitzer Artillery,5,55
 16056,Republic Fleet 720mm Howitzer Artillery,10,55
 16057,Republic Fleet 800mm Repeating Cannon,,
@@ -3523,6 +3523,7 @@ type_id,name,volume,group_id
 98434,Federation Electronics Booster III,1,303
 98436,Federation Defense Booster II,,
 98437,,1,303
+98439,,1,303
 98440,Federation Mobility Booster III,1,303
 98441,Federation Hardpoint Booster I,1,303
 98442,Federation Hardpoint Booster II,1,303
