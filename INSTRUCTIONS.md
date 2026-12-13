@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sun 13 Dec 02:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Sun 13 Dec 04:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 33 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -24,11 +24,11 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 1 | ☐ 'Cartel' Power Diagnostic System I | 67,370,000 | **67,310,000** | 30,280,000 | 67,320,000 |
 | 2 | ☐ Caldari Drone Specialization | 1,899,000 | **4,369,000** | 1,099,000 | 4,370,000 |
-| 3 | ☐ Dual Heavy Pulse Laser II | 6,519,000 | **6,392,000** | 4,075,000 | 6,393,000 |
+| 3 | ☐ Dual Heavy Pulse Laser II | 6,519,000 | **6,364,000** | 4,075,000 | 6,365,000 |
 | 4 | ☐ Limited Expanded 'Archiver' Cargo | 48,140,000 | **48,110,000** | 25,080,000 | 48,120,000 |
 | 5 | ☐ Naga Navy Issue | 206,100,000 | **194,100,000** | 187,000,000 | 194,200,000 |
 | 6 | ☐ Shrapnel Bomb | 1,265,000 | **1,804,000** | 1,265,000 | 1,805,000 |
-| 7 | ☐ Torrent | 261,000,000 | **257,300,000** | 250,900,000 | 257,400,000 |
+| 7 | ☐ Torrent | 261,000,000 | **257,400,000** | 250,900,000 | 257,500,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
@@ -74,18 +74,18 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 19 | ☐ Hyperspherical Housing | 6,394 | **67,990** | 62,620 | 68,000 |
+| 19 | ☐ Hyperspherical Housing | 6,394 | **66,140** | 62,620 | 66,150 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 20 | ☐ Cryostatic Suppressor | 27 | **5,992,000** | 8,840,000 | 5,991,000 |
-| 21 | ☐ Dread Guristas Shield Boost Amplifier | 14 | **7,614,000** | 11,600,000 | 7,613,000 |
-| 22 | ☐ Wightstorm Rapture Booster IV | 9 | **20,470,000** | 30,130,000 | 20,460,000 |
-| 23 | ☐ Wightstorm Sunyata Booster III | 27 | **4,601,000** | 9,628,000 | 4,600,000 |
-| 24 | ☐ Wightstorm Sunyata Booster IV | 8 | **25,950,000** | 33,440,000 | 25,940,000 |
+| 20 | ☐ Arch Angel EMP XL | 865 | **3,494** | 3,961 | 3,493 |
+| 21 | ☐ Centum C-Type Thermal Energized Membrane | 8 | **19,450,000** | 25,720,000 | 19,440,000 |
+| 22 | ☐ Dread Guristas Shield Boost Amplifier | 13 | **7,620,000** | 11,610,000 | 7,619,000 |
+| 23 | ☐ Wightstorm Rapture Booster IV | 8 | **20,530,000** | 30,320,000 | 20,520,000 |
+| 24 | ☐ Wightstorm Sunyata Booster IV | 9 | **25,970,000** | 32,690,000 | 25,960,000 |
 
 ### Block 2 · should do · about 4 min
 
@@ -94,23 +94,23 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 25 | ☐ Low-grade Nomad Gamma | 96,170,000 | **67,990,000** | 0.01 | 68,000,000 |
+| 25 | ☐ Low-grade Nomad Gamma | 96,170,000 | **68,000,000** | 0.01 | 68,010,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 26 | ☐ Hyperspherical Housing | 60,200 | **51,160** | 60,110 | 51,150 |
+| 26 | ☐ Hyperspherical Housing | 60,200 | **51,180** | 58,470 | 51,170 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 27 | ☐ type 98439 | 2 | **3,086,000** | 5,193,000 | 3,085,000 |
-| 28 | ☐ Arch Angel EMP XL | 631 | **3,494** | 3,960 | 3,493 |
-| 29 | ☐ Centum C-Type Thermal Energized Membrane | 1 | **19,450,000** | 25,730,000 | 19,440,000 |
+| 27 | ☐ Compressed Kernite IV-Grade | 6 | **190.50** | 239.90 | 190.40 |
+| 28 | ☐ Imperial Navy 'Disciple' Heat Sink | 1 | **112,000,000** | 155,800,000 | 111,900,000 |
+| 29 | ☐ True Sansha Multispectrum Coating | 7 | **6,373,000** | 7,514,000 | 6,372,000 |
 
 ### Block 3 · if there's time · about 2 min
 
@@ -119,7 +119,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 30 | ☐ Compressed Hezorime | 5,780 | **922.90** | 653.30 | 923.00 |
+| 30 | ☐ Compressed Hezorime | 5,780 | **922.80** | 653.30 | 922.90 |
 | 31 | ☐ Compressed Hezorime III-Grade | 7,342 | **999.50** | 809.40 | 999.60 |
 
 #### Fix outbid buy orders
@@ -127,8 +127,8 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 32 | ☐ Compressed Hezorime | 650.70 | **486.30** | 815.90 | 486.20 |
-| 33 | ☐ Heat Sink II | 558,600 | **710,400** | 714,100 | 710,300 |
+| 32 | ☐ Compressed Hezorime | 650.70 | **486.50** | 815.80 | 486.40 |
+| 33 | ☐ Heat Sink II | 558,600 | **710,400** | 714,000 | 710,300 |
 
 ---
 Wallet 996.44M · escrow 111.26M · stock 3.10B · in transit 944.16M · net worth 5.15B (liquidation 3.11B)

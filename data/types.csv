@@ -330,6 +330,7 @@ type_id,name,volume,group_id
 4313,Oxygen Fuel Block Blueprint,0.01,
 4315,,0.01,1137
 4345,Gistum B-Type Multispectrum Shield Hardener,5,77
+4346,Gistum A-Type Multispectrum Shield Hardener,5,77
 4347,Pithum A-Type Multispectrum Shield Hardener,5,77
 4348,Pithum B-Type Multispectrum Shield Hardener,5,77
 4349,Pithum C-Type Multispectrum Shield Hardener,5,77
@@ -2051,7 +2052,7 @@ type_id,name,volume,group_id
 31810,Small Core Defense Field Purger II,5,
 31812,Medium Core Defense Field Purger II,10,774
 31818,Medium Core Defense Operational Solidifier I,,
-31824,,10,774
+31824,Medium Core Defense Operational Solidifier II,10,774
 31866,Imperial Navy Infiltrator,10,100
 31868,Imperial Navy Curator,25,100
 31870,Imperial Navy Praetor,25,100
@@ -3140,6 +3141,7 @@ type_id,name,volume,group_id
 84131,,0.01,1950
 84173,Imperial Gold Metallic - Limited,0.1,4726
 84422,Unstable Large EMP Smartbomb Mutaplasmid,1,1964
+84687,Mammoth Mabebu Exchange SKIN,,
 84689,,0.01,1950
 84741,,5,68
 84742,,5,379
@@ -3523,7 +3525,7 @@ type_id,name,volume,group_id
 98434,Federation Electronics Booster III,1,303
 98436,Federation Defense Booster II,,
 98437,,1,303
-98439,,1,303
+98439,Federation Mobility Booster II,1,303
 98440,Federation Mobility Booster III,1,303
 98441,Federation Hardpoint Booster I,1,303
 98442,Federation Hardpoint Booster II,1,303

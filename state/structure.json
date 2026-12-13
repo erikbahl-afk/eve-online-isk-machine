@@ -1,20 +1,48 @@
 {
- "ask_ratio_median": 1.0849,
- "buy_orders": 5844,
- "buy_orders_reaching_jita": 5774,
+ "ask_ratio_median": 1.0862,
+ "buy_orders": 5838,
+ "buy_orders_reaching_jita": 5768,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6169,
+ "orders": 6163,
  "sell_orders": 325,
- "share_ask_below_jita": 0.25,
+ "share_ask_below_jita": 0.2546,
  "structure_id": 1042508032148,
- "t": 1797156061.96991,
+ "t": 1797163284.5287018,
  "top_ask_below_jita": [
+  {
+   "best_ask": 89.97,
+   "gap": 0.8497,
+   "name": "",
+   "s_ask": 13.52,
+   "type_id": 21594
+  },
   {
    "best_ask": 169800.0,
    "gap": 0.8233,
    "name": "",
    "s_ask": 30000.0,
    "type_id": 3301
+  },
+  {
+   "best_ask": 24.99,
+   "gap": 0.5734,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
+  {
+   "best_ask": 70.0,
+   "gap": 0.571,
+   "name": "",
+   "s_ask": 30.03,
+   "type_id": 23164
+  },
+  {
+   "best_ask": 49.99,
+   "gap": 0.5441,
+   "name": "",
+   "s_ask": 22.79,
+   "type_id": 21593
   },
   {
    "best_ask": 76300000.0,
@@ -24,13 +52,6 @@
    "type_id": 47621
   },
   {
-   "best_ask": 48.0,
-   "gap": 0.5252,
-   "name": "",
-   "s_ask": 22.79,
-   "type_id": 21593
-  },
-  {
    "best_ask": 69390000.0,
    "gap": 0.4956,
    "name": "",
@@ -38,8 +59,8 @@
    "type_id": 48220
   },
   {
-   "best_ask": 17950000.0,
-   "gap": 0.4429,
+   "best_ask": 17940000.0,
+   "gap": 0.4426,
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 13235
@@ -73,11 +94,11 @@
    "type_id": 34601
   },
   {
-   "best_ask": 32000000.0,
-   "gap": 0.3819,
-   "name": "Manticore",
-   "s_ask": 19780000.0,
-   "type_id": 12032
+   "best_ask": 4800000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 3000000.0,
+   "type_id": 44891
   },
   {
    "best_ask": 1200000000.0,
@@ -87,44 +108,15 @@
    "type_id": 46042
   },
   {
-   "best_ask": 4800000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 3000000.0,
-   "type_id": 44891
-  },
-  {
    "best_ask": 380000.0,
    "gap": 0.3553,
    "name": "",
    "s_ask": 245000.0,
    "type_id": 3947
-  },
-  {
-   "best_ask": 14910000.0,
-   "gap": 0.3293,
-   "name": "",
-   "s_ask": 10000000.0,
-   "type_id": 37574
-  },
-  {
-   "best_ask": 369900000.0,
-   "gap": 0.3241,
-   "name": "",
-   "s_ask": 250000000.0,
-   "type_id": 48831
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 894000000.0,
-   "gap": 0.0018,
-   "name": "Paladin",
-   "s_bid_reach": 895600000.0,
-   "type_id": 28659
-  }
- ],
- "types": 3859,
- "types_also_in_jita": 3859,
- "types_bid_over_jita_reaching": 1
+ "top_bid_over_jita": [],
+ "types": 3853,
+ "types_also_in_jita": 3853,
+ "types_bid_over_jita_reaching": 0
 }
