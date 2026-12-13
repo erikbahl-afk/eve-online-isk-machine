@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sat 12 Dec 22:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Sat 12 Dec 22:26 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 34 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -74,11 +74,11 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 19 | ☐ Cryostatic Suppressor | 25 | **5,983,000** | 9,442,000 | 5,982,000 |
-| 20 | ☐ Imperial Navy Multifrequency M | 1 | **349,500** | 386,800 | 349,400 |
-| 21 | ☐ State Hardpoint Booster III | 8 | **21,010,000** | 28,460,000 | 21,000,000 |
-| 22 | ☐ Wightstorm Rapture Booster IV | 9 | **20,460,000** | 30,130,000 | 20,450,000 |
-| 23 | ☐ Wightstorm Sunyata Booster IV | 8 | **25,940,000** | 33,490,000 | 25,930,000 |
+| 19 | ☐ Cryograph Exactor | 39 | **2,363,000** | 3,027,000 | 2,362,000 |
+| 20 | ☐ Cryostatic Suppressor | 25 | **5,983,000** | 8,839,000 | 5,982,000 |
+| 21 | ☐ State Hardpoint Booster III | 8 | **21,030,000** | 28,460,000 | 21,020,000 |
+| 22 | ☐ Wightstorm Rapture Booster IV | 9 | **20,480,000** | 30,130,000 | 20,470,000 |
+| 23 | ☐ Wightstorm Sunyata Booster IV | 8 | **25,940,000** | 33,470,000 | 25,930,000 |
 
 ### Block 2 · should do · about 4 min
 
@@ -108,9 +108,9 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 27 | ☐ Cryograph Exactor | 39 | **2,363,000** | 3,027,000 | 2,362,000 |
-| 28 | ☐ Republic Fleet Titanium Sabot M | 149 | **334.00** | 581.40 | 333.90 |
-| 29 | ☐ Scorch M | 2 | **65,370** | 110,100 | 65,360 |
+| 27 | ☐ Compressed Omber IV-Grade | 1 | **136.10** | 147.10 | 136.00 |
+| 28 | ☐ Republic Fleet Titanium Sabot M | 177 | **334.00** | 581.40 | 333.90 |
+| 29 | ☐ Scorch M | 2 | **65,380** | 110,000 | 65,370 |
 
 ### Block 3 · if there's time · about 3 min
 

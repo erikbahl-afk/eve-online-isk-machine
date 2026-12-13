@@ -95,6 +95,7 @@ type_id,name,volume,group_id
 2006,Omen,10000,26
 2024,,10,76
 2032,Cap Recharger II,5,43
+2048,,5,60
 2050,Gistum C-Type Multispectrum Shield Hardener,5,77
 2073,Microorganisms,,
 2078,,500,1022
@@ -2363,6 +2364,7 @@ type_id,name,volume,group_id
 40361,,800,1652
 40519,Skill Extractor,0.01,1301
 40520,Large Skill Injector,0.01,1739
+40553,,800,1652
 40556,Templar II,1000,1652
 40557,Dragonfly II,1000,1652
 40558,Firbolg II,1000,1652
@@ -3543,7 +3545,7 @@ type_id,name,volume,group_id
 98659,,0.01,1950
 98716,Cryonic Medium Capacitor Booster,,
 98839,Cryonic Component,0.001,1194
-98840,,0.001,1194
+98840,True Cryonic Component,0.001,1194
 98845,Imperial Navy Stasis Webifier,5,65
 99213,,0.01,1950
 99214,Coercer Navy Issue Frost Thorn SKIN,,
