@@ -17,6 +17,7 @@ type_id,name,volume,group_id
 207,Mjolnir Heavy Missile,0.03,385
 209,,0.03,385
 233,,0.025,
+237,,0.025,85
 238,,0.025,85
 254,,1,86
 267,,0.05,89
@@ -159,6 +160,7 @@ type_id,name,volume,group_id
 2456,Hobgoblin II,5,100
 2463,Nanites,0.75,1034
 2478,Berserker II,25,100
+2488,,5,100
 2506,Mjolnir Torpedo,0.05,89
 2539,,5,295
 2547,,5,295
@@ -1764,6 +1766,7 @@ type_id,name,volume,group_id
 27399,Dread Guristas Scourge Cruise Missile,0.05,386
 27401,Caldari Navy Nova Heavy Assault Missile,0.015,772
 27405,Caldari Navy Inferno Heavy Assault Missile,0.015,772
+27407,,0.015,772
 27409,Guristas Inferno Cruise Missile,,
 27413,Caldari Navy Scourge Heavy Assault Missile,0.015,772
 27415,Dread Guristas Scourge Heavy Assault Missile,0.015,772
@@ -3070,7 +3073,7 @@ type_id,name,volume,group_id
 73794,,5000,420
 73795,Cormorant Navy Issue,5000,420
 73796,Catalyst Navy Issue,5000,420
-74160,,0.01,
+74160,Ishtar Aurora Universalis SKIN,0.01,
 75275,Compressed Mordunium,0.001,4513
 75276,Compressed Mordunium II-Grade,0.001,4513
 75277,Compressed Mordunium III-Grade,0.001,4513

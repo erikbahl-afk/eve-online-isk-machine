@@ -1,27 +1,20 @@
 {
- "ask_ratio_median": 1.0903,
- "buy_orders": 5828,
- "buy_orders_reaching_jita": 5756,
+ "ask_ratio_median": 1.089,
+ "buy_orders": 5816,
+ "buy_orders_reaching_jita": 5743,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6153,
+ "orders": 6141,
  "sell_orders": 325,
- "share_ask_below_jita": 0.2435,
+ "share_ask_below_jita": 0.2444,
  "structure_id": 1042508032148,
- "t": 1797170490.8111465,
+ "t": 1797177679.632863,
  "top_ask_below_jita": [
   {
-   "best_ask": 169800.0,
-   "gap": 0.8233,
+   "best_ask": 89.97,
+   "gap": 0.8497,
    "name": "",
-   "s_ask": 30000.0,
-   "type_id": 3301
-  },
-  {
-   "best_ask": 70.0,
-   "gap": 0.571,
-   "name": "",
-   "s_ask": 30.03,
-   "type_id": 23164
+   "s_ask": 13.52,
+   "type_id": 21594
   },
   {
    "best_ask": 76300000.0,
@@ -29,6 +22,13 @@
    "name": "",
    "s_ask": 35000000.0,
    "type_id": 47621
+  },
+  {
+   "best_ask": 500.0,
+   "gap": 0.5,
+   "name": "",
+   "s_ask": 250.0,
+   "type_id": 90480
   },
   {
    "best_ask": 69390000.0,
@@ -73,18 +73,18 @@
    "type_id": 34601
   },
   {
-   "best_ask": 4800000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 3000000.0,
-   "type_id": 44891
-  },
-  {
    "best_ask": 1200000000.0,
    "gap": 0.375,
    "name": "",
    "s_ask": 750000000.0,
    "type_id": 46042
+  },
+  {
+   "best_ask": 4800000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 3000000.0,
+   "type_id": 44891
   },
   {
    "best_ask": 380000.0,
@@ -115,37 +115,8 @@
    "type_id": 3665
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 1062000000.0,
-   "gap": 0.0471,
-   "name": "",
-   "s_bid_reach": 1112000000.0,
-   "type_id": 85489
-  },
-  {
-   "best_bid": 2175000.0,
-   "gap": 0.0018,
-   "name": "Armor Command Burst II",
-   "s_bid_reach": 2179000.0,
-   "type_id": 43552
-  },
-  {
-   "best_bid": 470400000.0,
-   "gap": 0.0006,
-   "name": "",
-   "s_bid_reach": 470700000.0,
-   "type_id": 85654
-  },
-  {
-   "best_bid": 3610000000.0,
-   "gap": 0.0003,
-   "name": "Azbel",
-   "s_bid_reach": 3611000000.0,
-   "type_id": 35826
-  }
- ],
- "types": 3847,
- "types_also_in_jita": 3847,
- "types_bid_over_jita_reaching": 4
+ "top_bid_over_jita": [],
+ "types": 3839,
+ "types_also_in_jita": 3839,
+ "types_bid_over_jita_reaching": 0
 }

@@ -3,8 +3,8 @@
 
 # Session checklist
 
-**Updated:** Sun 13 Dec 06:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
-**Steps:** 32 · **Est. time:** 24 min. Work top to bottom; stop any time.  
+**Updated:** Sun 13 Dec 08:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Steps:** 32 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
 **Prices:** "Type this" was correct when written. If the market moved since then, apply the rule instead (4 significant digits: 1 tick below 12,340,000 is 12,330,000). "Lowest/highest" means other people's orders; yours are highlighted.
@@ -24,11 +24,11 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 1 | ☐ 'Cartel' Power Diagnostic System I | 67,370,000 | **67,310,000** | 30,280,000 | 67,320,000 |
 | 2 | ☐ Caldari Drone Specialization | 1,899,000 | **4,379,000** | 1,099,000 | 4,380,000 |
-| 3 | ☐ Dual Heavy Pulse Laser II | 6,519,000 | **6,360,000** | 4,075,000 | 6,361,000 |
+| 3 | ☐ Dual Heavy Pulse Laser II | 6,519,000 | **6,355,000** | 4,075,000 | 6,356,000 |
 | 4 | ☐ Exigent Medium Drone Firepower Mutaplasmid | 33,770,000 | **33,770,000** | 28,210,000 | 33,780,000 |
-| 5 | ☐ Limited Expanded 'Archiver' Cargo | 48,140,000 | **48,110,000** | 25,080,000 | 48,120,000 |
-| 6 | ☐ Naga Navy Issue | 206,100,000 | **187,000,000** | 187,000,000 | 179,800,000 |
-| 7 | ☐ Torrent | 261,000,000 | **257,600,000** | 250,900,000 | 257,700,000 |
+| 5 | ☐ Limited Expanded 'Archiver' Cargo | 48,140,000 | **48,140,000** | 25,080,000 | 48,150,000 |
+| 6 | ☐ Naga Navy Issue | 206,100,000 | **193,300,000** | 187,000,000 | 193,400,000 |
+| 7 | ☐ Torrent | 261,000,000 | **257,400,000** | 250,900,000 | 257,500,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
@@ -48,11 +48,11 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 12 | ☐ Huntsman SW-600-I | 9,334,000 | **9,323,000** | 7,337,000 | 9,324,000 |
+| 12 | ☐ Huntsman SW-600-I | 9,334,000 | **9,322,000** | 7,337,000 | 9,323,000 |
 | 13 | ☐ Infomorph Decryption Key | 4,076 | **3,999** | 3,370 | 4,000 |
-| 14 | ☐ Low-grade Crystal Epsilon | 128,700,000 | **133,900,000** | 0.01 | 134,000,000 |
+| 14 | ☐ Low-grade Crystal Epsilon | 128,700,000 | **129,900,000** | 0.01 | 130,000,000 |
 | 15 | ☐ Shrapnel Bomb | 1,265,000 | **1,804,000** | 1,265,000 | 1,805,000 |
-| 16 | ☐ Zero-Point Mass Entangler | 8,566,000 | **11,320,000** | 8,566,000 | 11,330,000 |
+| 16 | ☐ Void XL | 4,170 | **4,164** | 3,174 | 4,165 |
 
 ### Block 3 · if there's time · about 3 min
 _Short on time? Skip to the jump (step 18): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -69,59 +69,59 @@ _Clone Bay → Jump Clone → Jita IV - Moon 4 - Caldari Navy Assembly Plant. Ne
 
 ### Block 1 · must do · about 5 min
 
+#### New buy orders
+_Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
+
+| # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
+|---|---|---|---|---|---|
+| 19 | ☐ Arch Angel EMP XL | 2 | **3,496** | 3,959 | 3,495 |
+| 20 | ☐ Cryostatic Suppressor | 32 | **6,000,000** | 8,796,000 | 5,999,000 |
+| 21 | ☐ Purloined Sansha Data Analyzer | 4 | **25,540,000** | 41,910,000 | 25,530,000 |
+| 22 | ☐ Wightstorm Rapture Booster IV | 8 | **20,630,000** | 30,660,000 | 20,620,000 |
+| 23 | ☐ Wightstorm Sunyata Booster IV | 10 | **25,980,000** | 32,240,000 | 25,970,000 |
+
+### Block 2 · should do · about 5 min
+
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 19 | ☐ Hyperspherical Housing | 6,831 | **64,980** | 62,620 | 64,990 |
+| 24 | ☐ Hyperspherical Housing | 6,831 | **63,820** | 62,620 | 63,830 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 20 | ☐ Arabellata SW-900-I | 18 | **4,351,000** | 5,581,000 | 4,350,000 |
-| 21 | ☐ Cryostatic Suppressor | 32 | **5,998,000** | 9,142,000 | 5,997,000 |
-| 22 | ☐ Wightstorm Rapture Booster IV | 8 | **20,540,000** | 30,600,000 | 20,530,000 |
-| 23 | ☐ Wightstorm Sunyata Booster IV | 9 | **25,970,000** | 32,690,000 | 25,960,000 |
+| 25 | ☐ type 27407 | 13 | **30,310** | 62,860 | 30,300 |
+| 26 | ☐ Compressed Kangite X-Grade | 1 | **130.30** | 144.10 | 130.20 |
+| 27 | ☐ Dragonfly II | 13 | **7,771,000** | 10,220,000 | 7,770,000 |
+| 28 | ☐ Inferno Rage Heavy Assault Missile | 1 | **44.09** | 65.22 | 44.08 |
 
-### Block 2 · should do · about 4 min
+### Block 3 · if there's time · about 2 min
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 24 | ☐ Low-grade Nomad Gamma | 96,170,000 | **67,150,000** | 0.01 | 67,160,000 |
-
-#### New buy orders
-_Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
-
-| # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
-|---|---|---|---|---|---|
-| 25 | ☐ Compressed Kernite IV-Grade | 229 | **190.50** | 239.90 | 190.40 |
-| 26 | ☐ Cryograph Exactor | 1 | **2,366,000** | 3,005,000 | 2,365,000 |
-| 27 | ☐ Federation Mobility Booster III | 6 | **23,570,000** | 32,670,000 | 23,560,000 |
-| 28 | ☐ Scorch M | 2 | **65,400** | 110,100 | 65,390 |
-
-### Block 3 · if there's time · about 2 min
+| 29 | ☐ Low-grade Nomad Gamma | 96,170,000 | **64,990,000** | 0.01 | 65,000,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 29 | ☐ Compressed Hezorime | 5,780 | **922.80** | 653.30 | 922.90 |
-| 30 | ☐ Compressed Hezorime III-Grade | 7,342 | **999.50** | 809.40 | 999.60 |
+| 30 | ☐ Compressed Hezorime | 5,780 | **920.90** | 653.30 | 921.00 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 31 | ☐ Compressed Hezorime | 650.70 | **486.80** | 815.80 | 486.70 |
-| 32 | ☐ Heat Sink II | 558,600 | **710,300** | 713,500 | 710,200 |
+| 31 | ☐ Compressed Hezorime | 650.70 | **487.40** | 814.20 | 487.30 |
+| 32 | ☐ Heat Sink II | 558,600 | **710,500** | 713,500 | 710,400 |
 
 ---
-Wallet 996.44M · escrow 82.70M · stock 3.13B · in transit 944.16M · net worth 5.15B (liquidation 3.13B)
+Wallet 1.00B · escrow 82.70M · stock 3.12B · in transit 944.16M · net worth 5.15B (liquidation 3.13B)

@@ -138,12 +138,6 @@
   "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 128 left after 26 days (repriced 6 d ago: step-down working)."
  },
  {
-  "key": "stale_sell:53",
-  "severity": "info",
-  "since": 1795536033.3301058,
-  "text": "Sell order for Zero-Point Mass Entangler in amarr still has 1 left after 26 days (small: under the dust line)."
- },
- {
   "key": "stale_stock:jita:30024",
   "severity": "info",
   "since": 1796688032.8351166,
