@@ -2779,7 +2779,7 @@ type_id,name,volume,group_id
 53374,,0.01,
 53704,Mid-grade Nirvana Alpha,1,300
 53706,Mid-grade Nirvana Delta,1,300
-53707,Mid-grade Nirvana Epsilon,,
+53707,Mid-grade Nirvana Epsilon,1,300
 53708,Mid-grade Nirvana Gamma,1,300
 53709,Mid-grade Nirvana Omega,1,300
 53710,High-grade Nirvana Alpha,1,300
@@ -3478,6 +3478,7 @@ type_id,name,volume,group_id
 98235,Wightstorm Sunyata Booster IV,1,303
 98241,Wightstorm Rapture Booster II,1,303
 98243,Wightstorm Rapture Booster IV,1,303
+98245,Wightstorm Cetana Booster II,1,303
 98251,Wightstorm Vitarka Booster IV,1,303
 98268,Akoman Sanguinary Savant SKIN,0.01,1950
 98271,Cryograph Diffractor,0.1,4972
