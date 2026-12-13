@@ -1265,6 +1265,7 @@ type_id,name,volume,group_id
 19337,Gistii C-Type 5MN Microwarpdrive,10,46
 19339,Gistum C-Type 50MN Microwarpdrive,10,46
 19345,Gistum B-Type 50MN Microwarpdrive,10,46
+19347,Gist B-Type 500MN Microwarpdrive,,
 19349,,10,46
 19351,Gistum A-Type 50MN Microwarpdrive,10,46
 19353,,10,46
@@ -2113,6 +2114,7 @@ type_id,name,volume,group_id
 32947,Unit P-343554's Modified Drone Navigation Computer,,
 33003,Enormous Freight Container,,
 33101,Medium Ancillary Armor Repairer,10,1199
+33138,,0.1,1206
 33139,Clone Soldier Recruiter Tag,0.1,1206
 33140,Clone Soldier Transporter Tag,0.1,1206
 33141,Clone Soldier Negotiator Tag,0.1,1206
@@ -3466,8 +3468,10 @@ type_id,name,volume,group_id
 98224,,0,1194
 98230,Potent 'Brainfreeze' Cerebral Accelerator,1,303
 98231,Extended 'Brainfreeze' Cerebral Accelerator,1,303
+98234,Wightstorm Sunyata Booster III,1,303
 98235,Wightstorm Sunyata Booster IV,1,303
 98241,Wightstorm Rapture Booster II,1,303
+98243,Wightstorm Rapture Booster IV,1,303
 98251,Wightstorm Vitarka Booster IV,1,303
 98268,Akoman Sanguinary Savant SKIN,0.01,1950
 98271,Cryograph Diffractor,0.1,4972
