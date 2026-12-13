@@ -117,7 +117,7 @@ type_id,name,volume,group_id
 2301,EM Shield Hardener II,5,77
 2303,Thermal Shield Hardener II,5,77
 2305,Autotrophs,,
-2306,,0.005,1032
+2306,Non-CS Crystals,0.005,1032
 2309,Ionic Solutions,0.005,1033
 2310,Noble Gas,0.005,1033
 2311,Reactive Gas,0.005,1033
@@ -1767,7 +1767,7 @@ type_id,name,volume,group_id
 27399,Dread Guristas Scourge Cruise Missile,0.05,386
 27401,Caldari Navy Nova Heavy Assault Missile,0.015,772
 27405,Caldari Navy Inferno Heavy Assault Missile,0.015,772
-27407,,0.015,772
+27407,Dread Guristas Inferno Heavy Assault Missile,0.015,772
 27409,Guristas Inferno Cruise Missile,,
 27413,Caldari Navy Scourge Heavy Assault Missile,0.015,772
 27415,Dread Guristas Scourge Heavy Assault Missile,0.015,772
@@ -2563,6 +2563,7 @@ type_id,name,volume,group_id
 45631,Loki Core - Dissolution Sequencer,40,958
 45632,Loki Core - Augmented Nuclear Reactor,40,958
 45633,Loki Core - Immobility Drivers,40,958
+45635,,0.002,1739
 45660,Scorched Microgravimeter,0.01,966
 45663,Synthetic Aperture Ladar Receiver,0.01,966
 45856,Golem Exoplanets Hunter SKIN,0.01,
@@ -3543,7 +3544,7 @@ type_id,name,volume,group_id
 98449,Republic Defense Booster III,1,303
 98451,Republic Mobility Booster II,1,303
 98452,Republic Mobility Booster III,1,303
-98453,,1,303
+98453,Republic Hardpoint Booster I,1,303
 98454,Republic Hardpoint Booster II,1,303
 98455,Republic Hardpoint Booster III,1,303
 98484,,0.01,1950

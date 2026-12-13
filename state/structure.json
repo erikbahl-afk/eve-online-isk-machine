@@ -1,17 +1,17 @@
 {
- "ask_ratio_median": 1.0652,
- "buy_orders": 5799,
- "buy_orders_reaching_jita": 5726,
+ "ask_ratio_median": 1.0704,
+ "buy_orders": 5766,
+ "buy_orders_reaching_jita": 5693,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6137,
- "sell_orders": 338,
- "share_ask_below_jita": 0.2695,
+ "orders": 6102,
+ "sell_orders": 336,
+ "share_ask_below_jita": 0.2766,
  "structure_id": 1042508032148,
- "t": 1797184882.2596428,
+ "t": 1797192088.1052501,
  "top_ask_below_jita": [
   {
-   "best_ask": 44900.0,
-   "gap": 0.9253,
+   "best_ask": 44890.0,
+   "gap": 0.9252,
    "name": "",
    "s_ask": 3356.0,
    "type_id": 84408
@@ -38,15 +38,15 @@
    "type_id": 48220
   },
   {
-   "best_ask": 17940000.0,
-   "gap": 0.4426,
+   "best_ask": 17920000.0,
+   "gap": 0.442,
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 13235
   },
   {
-   "best_ask": 6.77,
-   "gap": 0.4387,
+   "best_ask": 6.76,
+   "gap": 0.4379,
    "name": "Autotrophs",
    "s_ask": 3.8,
    "type_id": 2305
@@ -80,6 +80,13 @@
    "type_id": 34601
   },
   {
+   "best_ask": 1200000000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 750000000.0,
+   "type_id": 46042
+  },
+  {
    "best_ask": 4800000.0,
    "gap": 0.375,
    "name": "",
@@ -92,13 +99,6 @@
    "name": "",
    "s_ask": 1.25,
    "type_id": 2288
-  },
-  {
-   "best_ask": 1200000000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 750000000.0,
-   "type_id": 46042
   },
   {
    "best_ask": 380000.0,
@@ -117,28 +117,21 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 32290000.0,
+   "best_bid": 1793000000.0,
+   "gap": 0.0017,
+   "name": "Odysseus",
+   "s_bid_reach": 1796000000.0,
+   "type_id": 89607
+  },
+  {
+   "best_bid": 363400.0,
    "gap": 0.0003,
-   "name": "Agency 'Hardshell' TB9 Dose IV",
-   "s_bid_reach": 32300000.0,
-   "type_id": 48113
-  },
-  {
-   "best_bid": 4114.0,
-   "gap": 0.0002,
-   "name": "",
-   "s_bid_reach": 4115.0,
-   "type_id": 3320
-  },
-  {
-   "best_bid": 430300.0,
-   "gap": 0.0002,
-   "name": "Atavum",
-   "s_bid_reach": 430400.0,
-   "type_id": 85316
+   "name": "Power Circuit",
+   "s_bid_reach": 363500.0,
+   "type_id": 25617
   }
  ],
- "types": 3844,
- "types_also_in_jita": 3844,
- "types_bid_over_jita_reaching": 3
+ "types": 3829,
+ "types_also_in_jita": 3829,
+ "types_bid_over_jita_reaching": 2
 }
