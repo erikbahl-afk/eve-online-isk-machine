@@ -816,3 +816,19 @@
 - Alerts (27): liquidation/Typhoon: acted (moves, see above); no push, since the 50% line counts liquidation under 50% and 61% is above it. Golem SKIN: moving. Shrapnel Bomb: Amarr 161 units/14 d,
   our ask at break-even, fine. Nomad: exit. Idle Jita bids: cleared by buy_idle_days. Stale-stock Hezorime/Mercoxit: sells listed in the plan. 10k SP: user. Thresholds kept.
 - No probe started: 5/6 slots used and the free one is held for Thu's min-history guard. Next: check the moves ran + the Mon courier; watch Naga's Amarr ask vs cost.
+
+## 2026-12-13 · is the fill model realistic? (Sunday)
+- Calibration (5 days): Jita median **0.793** (0.808 last Sun), 90th pct 0.89, max 1.07; Amarr **0.760** (0.811), max 5.4 (one item). Steady; alpha/gone_weight kept.
+- Own fills 12-06..12-13, all portfolios (538, 7.10B) vs region history ±1 d: **1.5% of ISK > 2% optimistic** (2.7% last week before reach_days 5):
+  main 1.7%, start_1b 4.6%, defer 8.5% (2 fills today, history for 12-13 not out yet). The rest is in range; "below the low" fills are all within 0.5%
+  (tolerance artefact). reach_days fix confirmed: keep 5.
+- Day-volume share: 0 fills over 100% of the official day; 23% of ISK took >50%, all 1-unit items with 1 trade that day (Dodixie 19038/16004 at
+  404M/141M, Amarr 33926 exit) where we were the lowest ask at the traded price: plausible. Caveat: control_fresh and imports_only both "sold" the
+  same single unit; variants are independent paper books, so compare them to main, not summed.
+- Time on top since 12-06 (14.7k checks): observed 0.346, plain pred 0.106 → with floor 0.3 ≈ 0.374 (slightly optimistic this week; fit floor 0.27;
+  weekly fits 0.33/0.28/0.35/0.38/0.27, mean 0.32). By age 0–6 h 0.60 vs 0.62, 6–72 h ~0.27 vs ~0.37, 3–7 d 0.50 vs 0.32. By 6-h UTC block 0.31–0.38. Keep 0.3.
+- Snapshot spacing / gone_weight probes: no free slot (held for the min-history guard), skipped.
+- Alerts (22): liquidation 66% (61% Sat) and Typhoon 8.6%: the move ran, 1.34B courier Amarr→Jita sent 12-13, lands ~12-17 (no push: 50%/15% lines not hit).
+  Hyperspherical Housing 8.0%: bid filled, now a 6.8k Jita sell; liquid, accepted. Shrapnel Bomb: real demand, break-even step-down. Idle Jita
+  bids: buy_idle_days 14 should cancel them at main's next session. Stale stock Mercoxit/Cartesian: small. 10k SP: user. Thresholds kept.
+- Changed nothing. Next: Mon audit Naga Navy Issue Amarr ask vs cost; check idle bids got cancelled; Thu: verify both couriers listed in Jita.
