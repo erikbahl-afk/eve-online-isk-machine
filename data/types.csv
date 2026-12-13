@@ -223,6 +223,7 @@ type_id,name,volume,group_id
 3119,Eifyr and Co. 'Rogue' Warp Drive Speed WS-618,1,747
 3122,Electron Blaster Cannon II,,
 3126,Zainou 'Deadeye' Guided Missile Precision GP-804,1,746
+3127,,1,746
 3130,Heavy Electron Blaster II,10,74
 3134,Zainou 'Deadeye' Missile Projection MP-704,,
 3135,Zainou 'Deadeye' Missile Projection MP-706,1,
@@ -1151,7 +1152,7 @@ type_id,name,volume,group_id
 18999,,5,
 19003,Corpii A-Type Small Armor Repairer,5,62
 19009,Centii A-Type Small Armor Repairer,5,62
-19011,,5,62
+19011,Coreli C-Type Small Armor Repairer,5,62
 19013,Coreli B-Type Small Armor Repairer,5,62
 19015,Coreli A-Type Small Armor Repairer,5,62
 19017,Corpum C-Type Medium Armor Repairer,10,62
@@ -1313,7 +1314,7 @@ type_id,name,volume,group_id
 20160,High-grade Crystal Epsilon,1,300
 20161,High-grade Crystal Omega,,
 20171,Datacore - Hydromagnetic Physics,0.1,333
-20172,,0.1,
+20172,,0.1,333
 20183,Providence,1300000,513
 20185,Charon,1300000,513
 20187,,1300000,513
@@ -1958,7 +1959,7 @@ type_id,name,volume,group_id
 31035,Medium Thermal Armor Reinforcer I,,
 31037,Capital Thermal Armor Reinforcer I,,
 31039,Small Thermal Armor Reinforcer II,5,773
-31041,,10,
+31041,Medium Thermal Armor Reinforcer II,10,773
 31045,Small Auxiliary Nano Pump I,5,773
 31047,Medium Auxiliary Nano Pump I,10,773
 31053,Medium Auxiliary Nano Pump II,10,773
@@ -2501,6 +2502,7 @@ type_id,name,volume,group_id
 43700,Ice Harvesting Drone II,50,101
 43701,'Augmented' Ice Harvesting Drone,50,101
 43775,ORE Mining Director Mindlink,1,744
+43870,Standup M-Set Basic Capital Component Manufacturing Material Efficiency I,,
 43880,Standup M-Set Invention Accelerator I,,
 43896,Medium Command Processor I,,
 43898,,20,
@@ -3147,7 +3149,7 @@ type_id,name,volume,group_id
 84742,,5,379
 85084,Small Breacher Pod Launcher,5,4807
 85085,Medium Breacher Pod Launcher,10,4807
-85086,,15000,419
+85086,Cenotaph,15000,419
 85087,Tholos,5000,420
 85088,SCARAB Breacher Pod S,0.1,4808
 85089,SCARAB Breacher Pod M,0.5,4808

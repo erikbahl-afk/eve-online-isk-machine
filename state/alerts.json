@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 60% of net worth (3.11B of 5.15B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 61% of net worth (3.13B of 5.15B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:77169",
@@ -87,19 +87,19 @@
   "key": "stale_sell:13",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Typhoon Fleet Issue Capsuleer Elite XX SKIN in amarr still has 1 left after 37 days (repriced 5 d ago: step-down working)."
+  "text": "Sell order for Typhoon Fleet Issue Capsuleer Elite XX SKIN in amarr still has 1 left after 37 days (repriced 6 d ago: step-down working)."
  },
  {
   "key": "stale_sell:15",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Low-grade Crystal Epsilon in amarr still has 1 left after 37 days (repriced 5 d ago: step-down working)."
+  "text": "Sell order for Low-grade Crystal Epsilon in amarr still has 1 left after 37 days (repriced 6 d ago: step-down working)."
  },
  {
   "key": "stale_sell:16",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Men's 'Precision' Boots in amarr still has 5 left after 37 days (repriced 5 d ago: step-down working)."
+  "text": "Sell order for Men's 'Precision' Boots in amarr still has 5 left after 37 days (repriced 6 d ago: step-down working)."
  },
  {
   "key": "stale_sell:17",
@@ -135,7 +135,7 @@
   "key": "stale_sell:50",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 128 left after 26 days (repriced 5 d ago: step-down working)."
+  "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 128 left after 26 days (repriced 6 d ago: step-down working)."
  },
  {
   "key": "stale_sell:53",
