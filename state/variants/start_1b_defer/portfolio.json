@@ -49,14 +49,14 @@
    },
    "98441": {
     "cost": 1246000.0,
-    "qty": 4,
+    "qty": 5,
     "since": 1797084003.0,
     "tag": "station"
    }
   }
  },
  "last_jump": null,
- "last_t": 1797134432.4024389,
+ "last_t": 1797141642.0765305,
  "location": "jita",
  "next_oid": 24,
  "orders": [
@@ -102,7 +102,7 @@
    "oid": 4,
    "price": 1246000.0,
    "qty": 40,
-   "remain": 36,
+   "remain": 35,
    "side": "buy",
    "tag": "station",
    "type_id": 98441,
@@ -303,7 +303,7 @@
  ],
  "per_strategy": {
   "station": {
-   "buys": 85068092.25999999,
+   "buys": 86314092.25999999,
    "fees": 14367944.136,
    "realized": -14367944.136,
    "sales": 0.0
@@ -487,8 +487,8 @@
    "sold_units": 0
   },
   "jita:98441": {
-   "bought_isk": 4984000.0,
-   "bought_units": 4,
+   "bought_isk": 6230000.0,
+   "bought_units": 5,
    "fees": 747600.0,
    "realized": -747600.0,
    "sold_net": 0.0,
@@ -497,7 +497,7 @@
  },
  "pnl": {
   "broker": 14367944.136,
-  "buys": 85068092.25999999,
+  "buys": 86314092.25999999,
   "courier": 0.0,
   "realized": -14367944.136,
   "relist": 0.0,

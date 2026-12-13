@@ -2627,6 +2627,7 @@ type_id,name,volume,group_id
 47734,Unstable Warp Disruptor Mutaplasmid,1,1964
 47737,,1,1964
 47738,Unstable 5MN Microwarpdrive Mutaplasmid,1,1964
+47739,,1,1964
 47741,Gravid 50MN Microwarpdrive Mutaplasmid,1,1964
 47742,,1,1964
 47743,Unstable 500MN Microwarpdrive Mutaplasmid,1,1964
@@ -2871,7 +2872,7 @@ type_id,name,volume,group_id
 57118,,1,
 57119,Mid-grade Rapture Gamma,1,300
 57120,Mid-grade Rapture Delta,1,300
-57121,Mid-grade Rapture Epsilon,1,
+57121,Mid-grade Rapture Epsilon,1,300
 57123,,1,300
 57124,,1,300
 57126,High-grade Rapture Delta,1,300
@@ -3002,6 +3003,7 @@ type_id,name,volume,group_id
 62526,,0.003,
 62528,,0.0035,458
 62529,Compressed Plagioclase II-Grade,0.0035,458
+62530,,0.0035,458
 62532,Compressed Omber,0.006,469
 62533,Compressed Omber II-Grade,0.006,469
 62534,Compressed Omber III-Grade,0.006,469
@@ -3540,7 +3542,7 @@ type_id,name,volume,group_id
 98658,,0.01,1950
 98659,,0.01,1950
 98716,Cryonic Medium Capacitor Booster,,
-98839,,0.001,1194
+98839,Cryonic Component,0.001,1194
 98840,,0.001,1194
 98845,Imperial Navy Stasis Webifier,5,65
 99213,,0.01,1950
