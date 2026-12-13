@@ -1584,7 +1584,7 @@ type_id,name,volume,group_id
 24525,,0.05,657
 24527,Mjolnir Javelin Torpedo,0.05,657
 24531,Nova Fury Cruise Missile,0.05,656
-24533,,0.05,656
+24533,Scourge Fury Cruise Missile,0.05,656
 24535,Mjolnir Fury Cruise Missile,0.05,656
 24539,Mjolnir Precision Cruise Missile,0.05,656
 24541,,0.05,656
@@ -1681,6 +1681,7 @@ type_id,name,volume,group_id
 26328,Large Drone Mining Augmentor II,20,
 26332,,20,
 26358,,20,
+26370,,20,781
 26374,Large Capacitor Control Circuit II,20,781
 26376,Large Semiconductor Memory Cell II,20,
 26380,Large Energy Burst Aerator II,20,
@@ -1814,6 +1815,7 @@ type_id,name,volume,group_id
 28286,'Integrated' Ogre,,
 28288,'Augmented' Ogre,25,100
 28292,'Augmented' Praetor,25,100
+28294,'Integrated' Valkyrie,,
 28296,'Augmented' Valkyrie,10,100
 28298,'Integrated' Vespa,,
 28300,'Augmented' Vespa,10,100

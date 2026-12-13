@@ -1,14 +1,21 @@
 {
- "ask_ratio_median": 1.0704,
- "buy_orders": 5766,
- "buy_orders_reaching_jita": 5693,
+ "ask_ratio_median": 1.0714,
+ "buy_orders": 5763,
+ "buy_orders_reaching_jita": 5690,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6102,
- "sell_orders": 336,
- "share_ask_below_jita": 0.2766,
+ "orders": 6098,
+ "sell_orders": 335,
+ "share_ask_below_jita": 0.2705,
  "structure_id": 1042508032148,
- "t": 1797192088.1052501,
+ "t": 1797199275.2246633,
  "top_ask_below_jita": [
+  {
+   "best_ask": 120000000.0,
+   "gap": 0.9792,
+   "name": "",
+   "s_ask": 2490000.0,
+   "type_id": 46708
+  },
   {
    "best_ask": 44890.0,
    "gap": 0.9252,
@@ -80,11 +87,11 @@
    "type_id": 34601
   },
   {
-   "best_ask": 1200000000.0,
+   "best_ask": 2.0,
    "gap": 0.375,
    "name": "",
-   "s_ask": 750000000.0,
-   "type_id": 46042
+   "s_ask": 1.25,
+   "type_id": 2288
   },
   {
    "best_ask": 4800000.0,
@@ -94,11 +101,11 @@
    "type_id": 44891
   },
   {
-   "best_ask": 2.0,
+   "best_ask": 1200000000.0,
    "gap": 0.375,
    "name": "",
-   "s_ask": 1.25,
-   "type_id": 2288
+   "s_ask": 750000000.0,
+   "type_id": 46042
   },
   {
    "best_ask": 380000.0,
@@ -106,32 +113,10 @@
    "name": "",
    "s_ask": 245000.0,
    "type_id": 3947
-  },
-  {
-   "best_ask": 14910000.0,
-   "gap": 0.3293,
-   "name": "",
-   "s_ask": 10000000.0,
-   "type_id": 37574
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 1793000000.0,
-   "gap": 0.0017,
-   "name": "Odysseus",
-   "s_bid_reach": 1796000000.0,
-   "type_id": 89607
-  },
-  {
-   "best_bid": 363400.0,
-   "gap": 0.0003,
-   "name": "Power Circuit",
-   "s_bid_reach": 363500.0,
-   "type_id": 25617
-  }
- ],
- "types": 3829,
- "types_also_in_jita": 3829,
- "types_bid_over_jita_reaching": 2
+ "top_bid_over_jita": [],
+ "types": 3823,
+ "types_also_in_jita": 3823,
+ "types_bid_over_jita_reaching": 0
 }
