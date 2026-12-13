@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 61% of net worth (3.14B of 5.15B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 61% of net worth (3.13B of 5.15B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:77169",
@@ -129,7 +129,7 @@
   "key": "stale_sell:49",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Caldari Drone Specialization in amarr still has 6 left after 25 days (small: under the dust line)."
+  "text": "Sell order for Caldari Drone Specialization in amarr still has 5 left after 25 days (small: under the dust line)."
  },
  {
   "key": "stale_sell:50",

@@ -560,6 +560,7 @@ type_id,name,volume,group_id
 12536,Blood Crystal Tag,,
 12537,Serpentis Bronze Tag,0.1,370
 12542,Guristas Bronze Tag,0.1,370
+12547,,0.1,370
 12548,Sansha Silver Tag,,
 12563,Scorch S,1,375
 12565,,1,375
@@ -1169,6 +1170,7 @@ type_id,name,volume,group_id
 19041,Corpus B-Type Large Armor Repairer,50,62
 19042,,50,62
 19043,,50,62
+19044,,50,62
 19045,Corpus X-Type Large Armor Repairer,50,62
 19046,Centus X-Type Large Armor Repairer,50,62
 19047,Centii C-Type Small Remote Armor Repairer,5,325
@@ -1299,6 +1301,7 @@ type_id,name,volume,group_id
 20064,Gallente Control Tower Small,2000,365
 20065,Minmatar Control Tower Medium,4000,
 20066,,2000,365
+20110,,1,530
 20121,High-grade Crystal Alpha,1,300
 20125,Curse,10000,906
 20157,High-grade Crystal Beta,1,300
@@ -1498,6 +1501,7 @@ type_id,name,volume,group_id
 23005,Federation Navy Tungsten Charge L,0.025,85
 23007,Federation Navy Iron Charge L,,
 23009,Caldari Navy Antimatter Charge S,0.0025,85
+23013,,0.0025,85
 23025,Caldari Navy Antimatter Charge M,0.0125,85
 23031,,0.0125,85
 23033,Caldari Navy Lead Charge M,,
@@ -1924,6 +1928,7 @@ type_id,name,volume,group_id
 30376,Fullerite-C32,5,711
 30377,Fullerite-C320,5,711
 30378,Fullerite-C540,10,711
+30470,,5,964
 30486,Sisters Combat Scanner Probe,1,479
 30488,Sisters Core Scanner Probe,0.1,479
 30558,,10,971
@@ -2484,6 +2489,7 @@ type_id,name,volume,group_id
 43681,'Excavator' Ice Harvesting Drone,1100,101
 43688,Astral Mining Inc. Strong Box,,
 43694,'Augmented' Mining Drone,5,101
+43699,Ice Harvesting Drone I,,
 43700,Ice Harvesting Drone II,50,101
 43701,'Augmented' Ice Harvesting Drone,50,101
 43775,ORE Mining Director Mindlink,1,744
@@ -2645,6 +2651,7 @@ type_id,name,volume,group_id
 47827,Gravid Medium Energy Neutralizer Mutaplasmid,1,1964
 47830,Unstable Heavy Energy Neutralizer Mutaplasmid,1,1964
 47831,,1,1964
+47835,,1,1964
 47837,,1,1964
 47839,Unstable X-Large Ancillary Shield Booster Mutaplasmid,1,1964
 47841,Unstable Small Ancillary Armor Repairer Mutaplasmid,1,1964
@@ -3143,6 +3150,7 @@ type_id,name,volume,group_id
 85394,Warp Disruption Mutaplasmid Residue,0.01,1996
 85395,Weapon Upgrade Mutaplasmid Residue,0.01,1996
 85396,,0.01,1996
+85397,,0.01,1996
 85400,X-Large Mutaplasmid Residue,0.01,1996
 85401,Engineering Mutaplasmid Residue,0.01,1996
 85447,Glorified Gravid Medium Armor Plate Mutaplasmid,,
@@ -3196,7 +3204,7 @@ type_id,name,volume,group_id
 88710,Xarasier Large Micro Jump Drive,10,1189
 88711,,10,1189
 88716,Xarasier Medium Ancillary Shield Booster,,
-88721,,5,1199
+88721,Xarasier Small Ancillary Armor Repairer,5,1199
 89156,Vigilance Resonance Key,0.1,474
 89219,Stability Telemetry,,
 89485,,0.01,
@@ -3357,7 +3365,7 @@ type_id,name,volume,group_id
 95721,Bifrost Hrada-Oki Offender SKIN,,
 95741,Akoman,15000,1201
 96128,,5,5140
-96137,,5,5140
+96137,Medium Republic Fleet Synchronizer,5,5140
 96144,Medium Caldari Navy Synchronizer,5,5140
 96145,,5,5140
 96317,Omen Navy Issue Sanguinary Savant SKIN,0.01,1950
@@ -3458,7 +3466,7 @@ type_id,name,volume,group_id
 98224,,0,1194
 98230,Potent 'Brainfreeze' Cerebral Accelerator,1,303
 98231,Extended 'Brainfreeze' Cerebral Accelerator,1,303
-98235,,1,303
+98235,Wightstorm Sunyata Booster IV,1,303
 98241,Wightstorm Rapture Booster II,1,303
 98251,Wightstorm Vitarka Booster IV,1,303
 98268,Akoman Sanguinary Savant SKIN,0.01,1950
@@ -3471,6 +3479,7 @@ type_id,name,volume,group_id
 98277,Cryostorm Clarifier,0.1,4972
 98278,Cryostorm Mapper,0.1,4972
 98279,Cryostorm Reconciler,0.1,4972
+98283,ORE Green Salvage Package,1,1194
 98296,Gradated Sunrise - Unlimited,,
 98306,Minmatar Republic Emblem - Unlimited,,
 98317,Carmine Chrome Metallic - Unlimited,,
@@ -3524,6 +3533,7 @@ type_id,name,volume,group_id
 98657,Ibis Copper Lightning SKIN,,
 98658,,0.01,1950
 98659,,0.01,1950
+98716,Cryonic Medium Capacitor Booster,,
 98839,,0.001,1194
 98840,,0.001,1194
 98845,Imperial Navy Stasis Webifier,5,65

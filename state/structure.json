@@ -1,16 +1,16 @@
 {
- "ask_ratio_median": 1.0982,
- "buy_orders": 5840,
- "buy_orders_reaching_jita": 5769,
+ "ask_ratio_median": 1.0957,
+ "buy_orders": 5849,
+ "buy_orders_reaching_jita": 5778,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6158,
- "sell_orders": 318,
- "share_ask_below_jita": 0.2264,
+ "orders": 6168,
+ "sell_orders": 319,
+ "share_ask_below_jita": 0.2331,
  "structure_id": 1042508032148,
- "t": 1797112863.2104461,
+ "t": 1797120055.4938755,
  "top_ask_below_jita": [
   {
-   "best_ask": 44930.0,
+   "best_ask": 44920.0,
    "gap": 0.9253,
    "name": "",
    "s_ask": 3356.0,
@@ -31,6 +31,13 @@
    "type_id": 3301
   },
   {
+   "best_ask": 550000.0,
+   "gap": 0.7545,
+   "name": "",
+   "s_ask": 135000.0,
+   "type_id": 25719
+  },
+  {
    "best_ask": 24.99,
    "gap": 0.5734,
    "name": "",
@@ -43,6 +50,13 @@
    "name": "",
    "s_ask": 30.03,
    "type_id": 23164
+  },
+  {
+   "best_ask": 64.35,
+   "gap": 0.5616,
+   "name": "",
+   "s_ask": 28.21,
+   "type_id": 23158
   },
   {
    "best_ask": 76300000.0,
@@ -94,37 +108,15 @@
    "type_id": 34601
   },
   {
-   "best_ask": 1200000000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 750000000.0,
-   "type_id": 46042
-  },
-  {
    "best_ask": 4800000.0,
    "gap": 0.375,
    "name": "",
    "s_ask": 3000000.0,
    "type_id": 44891
-  },
-  {
-   "best_ask": 380000.0,
-   "gap": 0.3553,
-   "name": "",
-   "s_ask": 245000.0,
-   "type_id": 3947
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 1011.0,
-   "gap": 0.001,
-   "name": "Caldari Navy Scourge Heavy Assault Missile",
-   "s_bid_reach": 1012.0,
-   "type_id": 27413
-  }
- ],
- "types": 3855,
- "types_also_in_jita": 3855,
- "types_bid_over_jita_reaching": 1
+ "top_bid_over_jita": [],
+ "types": 3858,
+ "types_also_in_jita": 3858,
+ "types_bid_over_jita_reaching": 0
 }
