@@ -526,7 +526,7 @@ type_id,name,volume,group_id
 12044,Enyo,2500,324
 12054,,50,
 12058,,5,46
-12066,100MN Afterburner I,,
+12066,100MN Afterburner I,50,46
 12068,100MN Afterburner II,5,46
 12076,50MN Microwarpdrive II,10,46
 12084,500MN Microwarpdrive II,10,46
@@ -1582,6 +1582,7 @@ type_id,name,volume,group_id
 24533,,0.05,656
 24535,Mjolnir Fury Cruise Missile,0.05,656
 24539,Mjolnir Precision Cruise Missile,0.05,656
+24541,,0.05,656
 24558,,2000,873
 24560,,2000,873
 24632,Zainou 'Deadeye' Guided Missile Precision GP-803,1,746
@@ -3140,6 +3141,7 @@ type_id,name,volume,group_id
 84173,Imperial Gold Metallic - Limited,0.1,4726
 84422,Unstable Large EMP Smartbomb Mutaplasmid,1,1964
 84689,,0.01,1950
+84741,,5,68
 84742,,5,379
 85084,Small Breacher Pod Launcher,5,4807
 85085,Medium Breacher Pod Launcher,10,4807
