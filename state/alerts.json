@@ -3,7 +3,13 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 64% of net worth (3.27B of 5.13B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 67% of net worth (3.40B of 5.11B): much of the stock couldn't be sold quickly without a big loss."
+ },
+ {
+  "key": "position:45856",
+  "severity": "medium",
+  "since": 1797271232.4073756,
+  "text": "Golem Exoplanets Hunter SKIN is 8.0% of net worth (409.06M)."
  },
  {
   "key": "position:77169",
@@ -45,31 +51,25 @@
   "key": "idle_buy:68",
   "severity": "info",
   "since": 1795852198.7536807,
-  "text": "Buy order for Compressed Glistening Zeolites in jita hasn't filled at all in 21 days (4.24M tied up)."
+  "text": "Buy order for Compressed Glistening Zeolites in jita hasn't filled at all in 22 days (4.24M tied up)."
  },
  {
   "key": "idle_buy:69",
   "severity": "info",
   "since": 1795852198.7536807,
-  "text": "Buy order for Compressed Ytirium IV-Grade in jita hasn't filled at all in 21 days (1.50k tied up)."
+  "text": "Buy order for Compressed Ytirium IV-Grade in jita hasn't filled at all in 22 days (1.50k tied up)."
  },
  {
   "key": "idle_buy:76",
   "severity": "info",
   "since": 1795932032.9447649,
-  "text": "Buy order for Neurotoxin Control in jita hasn't filled at all in 20 days (8.90M tied up)."
+  "text": "Buy order for Neurotoxin Control in jita hasn't filled at all in 21 days (8.90M tied up)."
  },
  {
   "key": "stale_sell:101",
   "severity": "info",
   "since": 1797012036.4043248,
   "text": "Sell order for State Security Token in jita still has 1 left after 10 days (small: under the dust line)."
- },
- {
-  "key": "stale_sell:15",
-  "severity": "info",
-  "since": 1794613405.4287903,
-  "text": "Sell order for Low-grade Crystal Epsilon in amarr still has 1 left after 39 days (repriced 7 d ago: step-down working)."
  },
  {
   "key": "stale_sell:17",
@@ -111,7 +111,7 @@
   "key": "stale_stock:jita:30024",
   "severity": "info",
   "since": 1796688032.8351166,
-  "text": "1 \u00d7 Cartesian Temporal Coordinator unsold in the jita hangar for 15 days."
+  "text": "1 \u00d7 Cartesian Temporal Coordinator unsold in the jita hangar for 16 days."
  },
  {
   "key": "stale_stock:jita:62587",

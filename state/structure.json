@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0589,
- "buy_orders": 5808,
- "buy_orders_reaching_jita": 5735,
+ "ask_ratio_median": 1.08,
+ "buy_orders": 5816,
+ "buy_orders_reaching_jita": 5743,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6137,
- "sell_orders": 329,
- "share_ask_below_jita": 0.2727,
+ "orders": 6138,
+ "sell_orders": 322,
+ "share_ask_below_jita": 0.2509,
  "structure_id": 1042508032148,
- "t": 1797265420.543736,
+ "t": 1797271280.5330462,
  "top_ask_below_jita": [
   {
    "best_ask": 44890.0,
@@ -22,13 +22,6 @@
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
-  },
-  {
-   "best_ask": 88.52,
-   "gap": 0.8473,
-   "name": "",
-   "s_ask": 13.52,
-   "type_id": 21594
   },
   {
    "best_ask": 169800.0,
@@ -57,13 +50,6 @@
    "name": "",
    "s_ask": 250.0,
    "type_id": 90480
-  },
-  {
-   "best_ask": 45.42,
-   "gap": 0.4982,
-   "name": "",
-   "s_ask": 22.79,
-   "type_id": 21593
   },
   {
    "best_ask": 69390000.0,
@@ -113,18 +99,24 @@
    "name": "",
    "s_ask": 20000000.0,
    "type_id": 34601
-  }
- ],
- "top_bid_over_jita": [
+  },
   {
-   "best_bid": 44120.0,
-   "gap": 0.0002,
-   "name": "Dysprosium",
-   "s_bid_reach": 44130.0,
-   "type_id": 16650
+   "best_ask": 1200000000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 750000000.0,
+   "type_id": 46042
+  },
+  {
+   "best_ask": 4800000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 3000000.0,
+   "type_id": 44891
   }
  ],
- "types": 3810,
- "types_also_in_jita": 3810,
- "types_bid_over_jita_reaching": 1
+ "top_bid_over_jita": [],
+ "types": 3801,
+ "types_also_in_jita": 3801,
+ "types_bid_over_jita_reaching": 0
 }
