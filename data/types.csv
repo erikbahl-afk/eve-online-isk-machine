@@ -1703,6 +1703,7 @@ type_id,name,volume,group_id
 26444,Large Core Defense Capacitor Safeguard II,20,774
 26448,Large Core Defense Field Extender II,20,774
 26450,Large Core Defense Field Purger II,20,774
+26888,,585,361
 26890,Mobile Medium Warp Disruptor II,195,361
 26892,Mobile Small Warp Disruptor II,65,361
 26912,Small Remote Armor Repairer II,5,325
@@ -2026,6 +2027,7 @@ type_id,name,volume,group_id
 31486,,10,775
 31498,Medium Energy Metastasis Adjuster II,10,
 31532,Small Hybrid Burst Aerator II,5,776
+31534,,10,776
 31544,,5,
 31564,Medium Hybrid Locus Coordinator I,,
 31568,Small Hybrid Locus Coordinator II,5,776
@@ -3473,7 +3475,7 @@ type_id,name,volume,group_id
 97880,Navy Salvager,5,1122
 97897,Bloody Sunset Background,0.1,5082
 97898,,0.1,5082
-97899,Gila Penumbral Shadows SKIN,,
+97899,Gila Penumbral Shadows SKIN,0.01,1950
 97901,Vigilant Penumbral Shadows SKIN,,
 97955,Imperial Navy Stasis Webifier,5,65
 97956,,5,52
