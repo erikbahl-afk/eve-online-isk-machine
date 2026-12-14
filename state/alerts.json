@@ -33,7 +33,7 @@
   "key": "idle_buy:22",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Buy order for Compressed Dark Glitter in jita hasn't filled at all in 35 days (2.25M tied up)."
+  "text": "Buy order for Compressed Dark Glitter in jita hasn't filled at all in 36 days (2.25M tied up)."
  },
  {
   "key": "idle_buy:59",
@@ -75,19 +75,19 @@
   "key": "stale_sell:17",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 38 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 38 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:30",
   "severity": "info",
   "since": 1795219233.463793,
-  "text": "Sell order for Void XL in amarr still has 2,257 left after 30 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Void XL in amarr still has 2,257 left after 30 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:46",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Limited Expanded 'Archiver' Cargo in amarr still has 1 left after 27 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Limited Expanded 'Archiver' Cargo in amarr still has 1 left after 27 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:49",
@@ -105,7 +105,7 @@
   "key": "stale_sell:98",
   "severity": "info",
   "since": 1797012036.4043248,
-  "text": "Sell order for Low-grade Nomad Gamma in jita still has 1 left after 10 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Low-grade Nomad Gamma in jita still has 1 left after 10 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_stock:jita:30024",
