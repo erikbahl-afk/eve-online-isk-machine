@@ -1971,6 +1971,7 @@ type_id,name,volume,group_id
 31041,Medium Thermal Armor Reinforcer II,10,773
 31045,Small Auxiliary Nano Pump I,5,773
 31047,Medium Auxiliary Nano Pump I,10,773
+31051,,5,773
 31053,Medium Auxiliary Nano Pump II,10,773
 31055,Medium Trimark Armor Pump I,10,773
 31057,Small Trimark Armor Pump II,5,773
@@ -3210,6 +3211,7 @@ type_id,name,volume,group_id
 85930,Archon Arkombine Arisen SKIN,0.01,1950
 85931,Chimera Arkombine Arisen SKIN,0.01,1950
 85932,,0.01,1950
+86114,Nyx Aurora Universalis SKIN,,
 86260,Breacher Pod Launcher Operation,0.01,256
 86261,Breacher Pod Clone Efficacity,0.01,256
 86262,Breacher Pod Clone Longevity,0.01,256

@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0678,
- "buy_orders": 5784,
- "buy_orders_reaching_jita": 5712,
+ "ask_ratio_median": 1.0821,
+ "buy_orders": 5794,
+ "buy_orders_reaching_jita": 5722,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6114,
- "sell_orders": 330,
- "share_ask_below_jita": 0.2626,
+ "orders": 6122,
+ "sell_orders": 328,
+ "share_ask_below_jita": 0.2536,
  "structure_id": 1042508032148,
- "t": 1797242486.3786922,
+ "t": 1797249677.3067489,
  "top_ask_below_jita": [
   {
    "best_ask": 44890.0,
@@ -31,6 +31,13 @@
    "type_id": 46708
   },
   {
+   "best_ask": 24.99,
+   "gap": 0.5734,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
+  {
    "best_ask": 76300000.0,
    "gap": 0.5413,
    "name": "",
@@ -38,18 +45,18 @@
    "type_id": 47621
   },
   {
-   "best_ask": 2.5,
-   "gap": 0.5,
-   "name": "",
-   "s_ask": 1.25,
-   "type_id": 2288
-  },
-  {
    "best_ask": 500.0,
    "gap": 0.5,
    "name": "",
    "s_ask": 250.0,
    "type_id": 90480
+  },
+  {
+   "best_ask": 45.41,
+   "gap": 0.4981,
+   "name": "",
+   "s_ask": 22.79,
+   "type_id": 21593
   },
   {
    "best_ask": 69390000.0,
@@ -80,13 +87,6 @@
    "type_id": 45665
   },
   {
-   "best_ask": 18.34,
-   "gap": 0.4188,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
-  },
-  {
    "best_ask": 128500000.0,
    "gap": 0.4163,
    "name": "",
@@ -101,22 +101,30 @@
    "type_id": 47320
   },
   {
+   "best_ask": 29.98,
+   "gap": 0.3929,
+   "name": "",
+   "s_ask": 18.2,
+   "type_id": 21592
+  },
+  {
    "best_ask": 32600000.0,
    "gap": 0.3865,
    "name": "",
    "s_ask": 20000000.0,
    "type_id": 34601
-  },
-  {
-   "best_ask": 4800000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 3000000.0,
-   "type_id": 44891
   }
  ],
- "top_bid_over_jita": [],
- "types": 3796,
- "types_also_in_jita": 3796,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 125200.0,
+   "gap": 0.0008,
+   "name": "Signal-5 'Needlejack' Filament",
+   "s_bid_reach": 125300.0,
+   "type_id": 53984
+  }
+ ],
+ "types": 3799,
+ "types_also_in_jita": 3799,
+ "types_bid_over_jita_reaching": 1
 }
