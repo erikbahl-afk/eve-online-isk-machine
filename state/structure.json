@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0787,
- "buy_orders": 5790,
- "buy_orders_reaching_jita": 5718,
+ "buy_orders": 5796,
+ "buy_orders_reaching_jita": 5724,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6117,
+ "orders": 6123,
  "sell_orders": 327,
- "share_ask_below_jita": 0.2518,
+ "share_ask_below_jita": 0.2482,
  "structure_id": 1042508032148,
- "t": 1797256884.4548779,
+ "t": 1797257217.166197,
  "top_ask_below_jita": [
   {
    "best_ask": 44890.0,
@@ -31,13 +31,6 @@
    "type_id": 46708
   },
   {
-   "best_ask": 24.99,
-   "gap": 0.5734,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
-  },
-  {
    "best_ask": 76300000.0,
    "gap": 0.5413,
    "name": "",
@@ -50,13 +43,6 @@
    "name": "",
    "s_ask": 250.0,
    "type_id": 90480
-  },
-  {
-   "best_ask": 45.41,
-   "gap": 0.4981,
-   "name": "",
-   "s_ask": 22.79,
-   "type_id": 21593
   },
   {
    "best_ask": 69390000.0,
@@ -101,22 +87,44 @@
    "type_id": 47320
   },
   {
-   "best_ask": 29.97,
-   "gap": 0.3927,
-   "name": "",
-   "s_ask": 18.2,
-   "type_id": 21592
-  },
-  {
    "best_ask": 32600000.0,
    "gap": 0.3865,
    "name": "",
    "s_ask": 20000000.0,
    "type_id": 34601
+  },
+  {
+   "best_ask": 4800000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 3000000.0,
+   "type_id": 44891
+  },
+  {
+   "best_ask": 1200000000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 750000000.0,
+   "type_id": 46042
+  },
+  {
+   "best_ask": 380000.0,
+   "gap": 0.3553,
+   "name": "",
+   "s_ask": 245000.0,
+   "type_id": 3947
   }
  ],
- "top_bid_over_jita": [],
- "types": 3807,
- "types_also_in_jita": 3807,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 104800000.0,
+   "gap": 0.001,
+   "name": "Federation Navy Large Plasma Smartbomb",
+   "s_bid_reach": 104900000.0,
+   "type_id": 15955
+  }
+ ],
+ "types": 3811,
+ "types_also_in_jita": 3811,
+ "types_bid_over_jita_reaching": 1
 }

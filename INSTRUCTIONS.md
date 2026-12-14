@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Mon 14 Dec 06:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Mon 14 Dec 06:06 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 34 · **Est. time:** 23 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -38,7 +38,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 |---|---|---|---|---|---|
 | 3 | ☐ Cryograph Resolver | 5,602,000 | **6,112,000** | 8,982,000 | 6,111,000 |
 | 4 | ☐ Cryostatic Suppressor | 6,005,000 | **6,007,000** | 7,520,000 | 6,006,000 |
-| 5 | ☐ Wightstorm Rapture Booster IV | 20,940,000 | **21,460,000** | 24,260,000 | 21,450,000 |
+| 5 | ☐ Wightstorm Rapture Booster IV | 20,940,000 | **21,460,000** | 24,240,000 | 21,450,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
@@ -98,7 +98,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 |---|---|---|---|---|---|
 | 21 | ☐ Arabellata SW-900-I | 4,401,000 | **4,439,000** | 5,616,000 | 4,438,000 |
 | 22 | ☐ Compressed Hezorime | 650.70 | **492.40** | 814.10 | 492.30 |
-| 23 | ☐ Heat Sink II | 711,400 | **713,800** | 713,800 | 723,800 |
+| 23 | ☐ Heat Sink II | 711,400 | **713,700** | 713,700 | 723,800 |
 
 ## 24. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
