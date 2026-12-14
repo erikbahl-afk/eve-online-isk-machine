@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0678,
- "buy_orders": 5760,
- "buy_orders_reaching_jita": 5687,
+ "ask_ratio_median": 1.0756,
+ "buy_orders": 5765,
+ "buy_orders_reaching_jita": 5693,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6093,
+ "orders": 6098,
  "sell_orders": 333,
- "share_ask_below_jita": 0.2698,
+ "share_ask_below_jita": 0.2724,
  "structure_id": 1042508032148,
- "t": 1797220875.5289237,
+ "t": 1797228083.32181,
  "top_ask_below_jita": [
   {
    "best_ask": 120000000.0,
@@ -31,18 +31,18 @@
    "type_id": 47621
   },
   {
-   "best_ask": 500.0,
-   "gap": 0.5,
-   "name": "",
-   "s_ask": 250.0,
-   "type_id": 90480
-  },
-  {
    "best_ask": 2.5,
    "gap": 0.5,
    "name": "",
    "s_ask": 1.25,
    "type_id": 2288
+  },
+  {
+   "best_ask": 500.0,
+   "gap": 0.5,
+   "name": "",
+   "s_ask": 250.0,
+   "type_id": 90480
   },
   {
    "best_ask": 69390000.0,
@@ -57,6 +57,13 @@
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 13235
+  },
+  {
+   "best_ask": 395000.0,
+   "gap": 0.4304,
+   "name": "",
+   "s_ask": 225000.0,
+   "type_id": 89261
   },
   {
    "best_ask": 699900000.0,
@@ -87,13 +94,6 @@
    "type_id": 34601
   },
   {
-   "best_ask": 4800000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 3000000.0,
-   "type_id": 44891
-  },
-  {
    "best_ask": 1200000000.0,
    "gap": 0.375,
    "name": "",
@@ -101,22 +101,22 @@
    "type_id": 46042
   },
   {
+   "best_ask": 4800000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 3000000.0,
+   "type_id": 44891
+  },
+  {
    "best_ask": 380000.0,
    "gap": 0.3553,
    "name": "",
    "s_ask": 245000.0,
    "type_id": 3947
-  },
-  {
-   "best_ask": 46450000.0,
-   "gap": 0.3453,
-   "name": "Corelum C-Type Medium Remote Armor Repairer",
-   "s_ask": 30410000.0,
-   "type_id": 18987
   }
  ],
  "top_bid_over_jita": [],
- "types": 3796,
- "types_also_in_jita": 3796,
+ "types": 3798,
+ "types_also_in_jita": 3798,
  "types_bid_over_jita_reaching": 0
 }

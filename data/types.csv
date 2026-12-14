@@ -1467,7 +1467,7 @@ type_id,name,volume,group_id
 22242,,0.01,268
 22291,Ballistic Control System II,5,367
 22428,Redeemer,50000,898
-22430,Sin,,
+22430,Sin,50000,898
 22436,Widow,50000,898
 22440,Panther,50000,898
 22442,Eos,15000,540
@@ -3154,7 +3154,7 @@ type_id,name,volume,group_id
 83485,,1000,4769
 83709,SKINR Studio Supplies,1,1194
 84100,Paladin War for the Empire SKIN,0.01,
-84131,,0.01,1950
+84131,Nightmare Media Miasma SKIN,0.01,1950
 84173,Imperial Gold Metallic - Limited,0.1,4726
 84422,Unstable Large EMP Smartbomb Mutaplasmid,1,1964
 84687,Mammoth Mabebu Exchange SKIN,,
@@ -3565,6 +3565,7 @@ type_id,name,volume,group_id
 98657,Ibis Copper Lightning SKIN,,
 98658,,0.01,1950
 98659,,0.01,1950
+98715,,25,40
 98716,Cryonic Medium Capacitor Booster,,
 98839,Cryonic Component,0.001,1194
 98840,True Cryonic Component,0.001,1194
