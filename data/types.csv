@@ -3275,7 +3275,7 @@ type_id,name,volume,group_id
 90523,Unstable Ice Harvester Mutaplasmid,1,1964
 90528,Unstable Gas Cloud Scoop Mutaplasmid,1,1964
 90592,,1,1964
-90608,Event Horizon Black Matte - Unlimited,,
+90608,Event Horizon Black Matte - Unlimited,0.1,4726
 90609,Exigent Mining Drone Mutaplasmid,1,1964
 90647,Oxidative Stress - Unlimited,,
 90733,Mining Laser Efficiency Charge,0.01,1771
@@ -3500,6 +3500,7 @@ type_id,name,volume,group_id
 98231,Extended 'Brainfreeze' Cerebral Accelerator,1,303
 98234,Wightstorm Sunyata Booster III,1,303
 98235,Wightstorm Sunyata Booster IV,1,303
+98239,Wightstorm Nirvana Booster IV,1,303
 98241,Wightstorm Rapture Booster II,1,303
 98243,Wightstorm Rapture Booster IV,1,303
 98245,Wightstorm Cetana Booster II,1,303
