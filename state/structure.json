@@ -1,16 +1,16 @@
 {
- "ask_ratio_median": 1.0816,
- "buy_orders": 5801,
- "buy_orders_reaching_jita": 5728,
+ "ask_ratio_median": 1.082,
+ "buy_orders": 5827,
+ "buy_orders_reaching_jita": 5754,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6119,
- "sell_orders": 318,
- "share_ask_below_jita": 0.2481,
+ "orders": 6143,
+ "sell_orders": 316,
+ "share_ask_below_jita": 0.2652,
  "structure_id": 1042508032148,
- "t": 1797278478.033775,
+ "t": 1797285659.9508126,
  "top_ask_below_jita": [
   {
-   "best_ask": 44880.0,
+   "best_ask": 44870.0,
    "gap": 0.9252,
    "name": "",
    "s_ask": 3356.0,
@@ -24,11 +24,25 @@
    "type_id": 25719
   },
   {
+   "best_ask": 88.52,
+   "gap": 0.8473,
+   "name": "",
+   "s_ask": 13.52,
+   "type_id": 21594
+  },
+  {
    "best_ask": 169800.0,
    "gap": 0.8233,
    "name": "",
    "s_ask": 30000.0,
    "type_id": 3301
+  },
+  {
+   "best_ask": 68.14,
+   "gap": 0.69,
+   "name": "",
+   "s_ask": 21.12,
+   "type_id": 21587
   },
   {
    "best_ask": 8000000.0,
@@ -38,11 +52,18 @@
    "type_id": 46708
   },
   {
-   "best_ask": 76300000.0,
-   "gap": 0.5413,
+   "best_ask": 24.99,
+   "gap": 0.5734,
    "name": "",
-   "s_ask": 35000000.0,
-   "type_id": 47621
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
+  {
+   "best_ask": 63.8,
+   "gap": 0.5578,
+   "name": "",
+   "s_ask": 28.21,
+   "type_id": 23158
   },
   {
    "best_ask": 500.0,
@@ -50,6 +71,20 @@
    "name": "",
    "s_ask": 250.0,
    "type_id": 90480
+  },
+  {
+   "best_ask": 60.0,
+   "gap": 0.4995,
+   "name": "",
+   "s_ask": 30.03,
+   "type_id": 23164
+  },
+  {
+   "best_ask": 45.41,
+   "gap": 0.4981,
+   "name": "",
+   "s_ask": 22.79,
+   "type_id": 21593
   },
   {
    "best_ask": 69390000.0,
@@ -78,53 +113,32 @@
    "name": "",
    "s_ask": 400000000.0,
    "type_id": 45665
-  },
-  {
-   "best_ask": 128500000.0,
-   "gap": 0.4163,
-   "name": "",
-   "s_ask": 75000000.0,
-   "type_id": 48232
-  },
-  {
-   "best_ask": 99000000.0,
-   "gap": 0.3939,
-   "name": "",
-   "s_ask": 60000000.0,
-   "type_id": 47320
-  },
-  {
-   "best_ask": 32600000.0,
-   "gap": 0.3865,
-   "name": "",
-   "s_ask": 20000000.0,
-   "type_id": 34601
-  },
-  {
-   "best_ask": 4800000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 3000000.0,
-   "type_id": 44891
-  },
-  {
-   "best_ask": 1200000000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 750000000.0,
-   "type_id": 46042
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 10700000.0,
+   "best_bid": 112700000.0,
    "gap": 0.0009,
-   "name": "Unstable Ice Harvester Mutaplasmid",
-   "s_bid_reach": 10710000.0,
-   "type_id": 90523
+   "name": "Republic Fleet Ballistic Control System",
+   "s_bid_reach": 112800000.0,
+   "type_id": 15683
+  },
+  {
+   "best_bid": 43710000.0,
+   "gap": 0.0005,
+   "name": "Federation Navy Stasis Webifier",
+   "s_bid_reach": 43730000.0,
+   "type_id": 17559
+  },
+  {
+   "best_bid": 47210000.0,
+   "gap": 0.0002,
+   "name": "Thukker Large Cap Battery",
+   "s_bid_reach": 47220000.0,
+   "type_id": 41220
   }
  ],
- "types": 3800,
- "types_also_in_jita": 3800,
- "types_bid_over_jita_reaching": 1
+ "types": 3812,
+ "types_also_in_jita": 3812,
+ "types_bid_over_jita_reaching": 3
 }
