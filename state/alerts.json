@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 64% of net worth (3.30B of 5.12B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 64% of net worth (3.28B of 5.13B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:77169",
@@ -76,12 +76,6 @@
   "severity": "info",
   "since": 1794613405.4287903,
   "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 38 days (repriced 0 d ago: step-down working)."
- },
- {
-  "key": "stale_sell:28",
-  "severity": "info",
-  "since": 1795219233.463793,
-  "text": "Sell order for Infomorph Decryption Key in amarr still has 3,642 left after 30 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:30",
