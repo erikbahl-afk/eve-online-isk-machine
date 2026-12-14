@@ -337,6 +337,7 @@ type_id,name,volume,group_id
 4347,Pithum A-Type Multispectrum Shield Hardener,5,77
 4348,Pithum B-Type Multispectrum Shield Hardener,5,77
 4349,Pithum C-Type Multispectrum Shield Hardener,5,77
+4358,,1,283
 4383,Large Micro Jump Drive,10,1189
 4395,Medium Processor Overclocking Unit I,,
 4397,Large Processor Overclocking Unit I,,
@@ -1500,6 +1501,7 @@ type_id,name,volume,group_id
 22929,,5,
 22933,'Investor' Tracking Disruptor I,5,291
 22953,'Cartel' Power Diagnostic System I,5,
+22961,,0.0025,85
 22977,Federation Navy Antimatter Charge M,0.0125,85
 22983,,0.0125,85
 22991,Federation Navy Iron Charge M,,
@@ -2926,6 +2928,7 @@ type_id,name,volume,group_id
 57466,,10,
 57470,U-C Trigger Neurolink Conduit,16,334
 57472,,16,
+57473,,16,334
 57474,Radar-FTL Interlink Communicator,100,913
 57475,,100,913
 57476,Magnetometric-FTL Interlink Communicator,100,913
@@ -3285,6 +3288,7 @@ type_id,name,volume,group_id
 91174,Perseverance,5000,420
 91233,Perseverance Blueprint Crate,1,1194
 91251,Pioneer Consortium Issue Aurora Universalis SKIN,,
+91260,Odysseus Aurora Universalis SKIN,,
 91283,Hulk Refined Resourcer SKIN,,
 91619,,0.01,1950
 91636,,0.01,1950
@@ -3570,6 +3574,7 @@ type_id,name,volume,group_id
 98657,Ibis Copper Lightning SKIN,,
 98658,,0.01,1950
 98659,,0.01,1950
+98712,,5,65
 98715,,25,40
 98716,Cryonic Medium Capacitor Booster,,
 98839,Cryonic Component,0.001,1194

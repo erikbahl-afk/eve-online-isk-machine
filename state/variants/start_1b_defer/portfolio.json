@@ -1,5 +1,5 @@
 {
- "cash": 112556940.94354999,
+ "cash": 114573504.69354999,
  "created": 1796947236.157461,
  "import_hub": "amarr",
  "in_transit": [],
@@ -55,14 +55,14 @@
    },
    "98441": {
     "cost": 1246000.0,
-    "qty": 4,
+    "qty": 5,
     "since": 1797228033.0,
     "tag": "station"
    }
   }
  },
  "last_jump": null,
- "last_t": 1797271232.4073756,
+ "last_t": 1797278441.5556056,
  "location": "jita",
  "next_oid": 33,
  "orders": [
@@ -108,7 +108,7 @@
    "oid": 4,
    "price": 1246000.0,
    "qty": 40,
-   "remain": 29,
+   "remain": 28,
    "side": "buy",
    "tag": "station",
    "type_id": 98441,
@@ -323,20 +323,6 @@
   {
    "created": 1797192036.376738,
    "hub": "jita",
-   "oid": 25,
-   "price": 2087000.0,
-   "qty": 7,
-   "remain": 1,
-   "side": "sell",
-   "since": 1797084003.0,
-   "tag": "station",
-   "type_id": 98441,
-   "unit_cost": 1246000.0,
-   "updated": 1797206431.7920525
-  },
-  {
-   "created": 1797192036.376738,
-   "hub": "jita",
    "oid": 26,
    "price": 32440.0,
    "qty": 21,
@@ -375,10 +361,10 @@
  ],
  "per_strategy": {
   "station": {
-   "buys": 133266064.75999999,
+   "buys": 134512064.76,
    "fees": 20386261.592699997,
-   "realized": 5574859.903550001,
-   "sales": 112087369.0
+   "realized": 6345423.653550001,
+   "sales": 114174369.0
   }
  },
  "per_type": {
@@ -575,22 +561,22 @@
    "sold_units": 11
   },
   "jita:98441": {
-   "bought_isk": 13706000.0,
-   "bought_units": 11,
+   "bought_isk": 14952000.0,
+   "bought_units": 12,
    "fees": 998250.0,
-   "realized": 3628997.5,
-   "sold_net": 12103247.5,
-   "sold_units": 6
+   "realized": 4399561.25,
+   "sold_net": 14119811.25,
+   "sold_units": 7
   }
  },
  "pnl": {
   "broker": 16342901.650500001,
-  "buys": 133266064.75999999,
+  "buys": 134512064.76,
   "courier": 0.0,
-  "realized": 5574859.903550001,
+  "realized": 6345423.653550001,
   "relist": 4043359.942199999,
-  "sales": 112087369.0,
-  "tax": 3782948.7037499994
+  "sales": 114174369.0,
+  "tax": 3853384.9537499994
  },
  "start_isk": 1000000000,
  "version": 2,
