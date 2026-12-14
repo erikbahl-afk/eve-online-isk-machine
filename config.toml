@@ -94,6 +94,7 @@ min_exit_frac = 0.6          # imports: destination buy orders must return >=60%
 max_trend_drop = 0.10        # skip new buys if trade prices fell >10% vs the prior days
 pick_min_reach = 0.25          # picks: official daily trades must reach our ask (and station bid) on >=25% of days
 pick_reach_top = 40          # how many top picks per hub get that check (one history call each)
+pick_min_history_days = 0    # >0: drop checked picks with fewer official history days (new releases); probe min_history_30 from 12-14
 list_after_days = 3          # stock unlisted this long is listed even if the step looks low-value
 aged_min_frac = 0.0002       # ...unless it is dust: under 0.02% of net worth at cost (~1M at 5B), 12-02
 instant_sell_ratio = 0.97    # sell straight into buy orders if that nets >= 97% of listing (saves a slot,
@@ -196,6 +197,13 @@ kind = "regular"
 note = "risk probe: stale_step 0.20 (vs 0.10): faster step-down of stale sells frees capital sooner; judged on liq, unsold, realized"
 [variants.strategy]
 stale_step = 0.20
+
+[[variants]]
+name = "min_history_30"
+kind = "regular"
+note = "audit probe (12-14): pick_min_history_days 30: no new buys in items with <30 d of official history (main holds 0.96B = 19% NW in 6-day-old Wightstorm/Cryo items); judged vs control_fresh on realized, liq, worst position"
+[variants.strategy]
+pick_min_history_days = 30
 
 # Skill plan for the trading character, in training order (progress shows in state/summary.md once SSO is connected).
 [training]

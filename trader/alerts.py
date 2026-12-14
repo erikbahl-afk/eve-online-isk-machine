@@ -56,7 +56,10 @@ def compute(cfg, pf, val, plan, health, char, now, names=None):
                 f"Sell order for {nm(o['type_id'])} in {o['hub']} still has {o['remain']:,} left after {age:.0f} days"
                 + (f" (repriced {cut:.0f} d ago: step-down working)." if handled
                    else " (small: under the dust line)." if small else "."))
-        if o["side"] == "buy" and o["remain"] == o["qty"] and age > a["buy_stale_days"]:
+        # 2026-12-14: idle dust bids (2k-11M, 17-34 d open) stay up because the planner drops their cancel as
+        # low-value; alerting them daily was pure noise.
+        if (o["side"] == "buy" and o["remain"] == o["qty"] and age > a["buy_stale_days"]
+                and o["remain"] * o["price"] >= dust):
             add(f"idle_buy:{o['oid']}", "info",
                 f"Buy order for {nm(o['type_id'])} in {o['hub']} hasn't filled at all in {age:.0f} days "
                 f"({isk(o['price'] * o['remain'])} tied up).")

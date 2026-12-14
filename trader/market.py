@@ -291,6 +291,18 @@ class PriceLevels:
         start = (dt.datetime.fromtimestamp(now, dt.timezone.utc).date() - dt.timedelta(days=days or self.days)).isoformat()
         return h[(h.date >= start) & (h.volume > 0)]
 
+    def age_days(self, hub, type_id, now):
+        """Days since the first official trading day in the region (None if unknown). 2026-12-14 audit: new-release
+        items (Wightstorm boosters, Cryo modules, 6 d of history) reached 19% of NW while their prices were settling."""
+        self.history(hub, type_id, now)
+        h = self.cache.get((hub, int(type_id)))
+        if h is None:
+            return None
+        if not len(h):
+            return 0.0
+        first = dt.date.fromisoformat(str(h.date.min()))
+        return float((dt.datetime.fromtimestamp(now, dt.timezone.utc).date() - first).days)
+
     def prefetch(self, hub, type_ids, workers=8):
         """Fetch several histories in parallel (the ESI client is thread-safe)."""
         from concurrent.futures import ThreadPoolExecutor

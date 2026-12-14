@@ -2,8 +2,8 @@
  "avoid": [
   {
    "type_id": 30024,
-   "reason": "11-30 audit: Jita 7 d official avg 195k vs 90 d avg 65k (3.0x spike); we hold 156 + bid 309 at 159k (74M). Stop adding while it may revert; held stock still sells normally",
-   "until": "2026-12-14"
+   "reason": "11-30 audit: Jita 7 d official avg 195k vs 90 d avg 65k (3.0x spike); we hold 156 + bid 309 at 159k (74M). Stop adding while it may revert; held stock still sells normally. 12-14: still a spike (30 d and 7 d avg 2.6x the 90 d avg), extended",
+   "until": "2026-12-28"
   },
   {
    "type_id": 98168,
@@ -19,6 +19,21 @@
    "type_id": 96517,
    "reason": "12-08 competition: State Security Token Jita sell is a bot book (>=1 real undercut/h on 5+ of 7 days, 2nd week running); our ask on top 2/51 checks since 12-04, trade price -44% in a week. Don't rebuy; held unit keeps stepping down",
    "until": "2026-12-31"
+  },
+  {
+   "type_id": 94065,
+   "reason": "12-14 audit: Republic Fleet Mining Survey Chipset (Amarr import pick) price collapsing: Amarr 90 d avg 214M, 30 d 0.53x, 7 d 0.34x (last 70M); margin rests on a falling ask",
+   "until": "2026-12-28"
+  },
+  {
+   "type_id": 13003,
+   "reason": "12-14 audit: Small Energy Neutralizer II Amarr import at 70.6% is a spike: 7 d avg 2.74x the 90 d avg (1.70M -> 3.81M); would sell into a reverting price",
+   "until": "2026-12-28"
+  },
+  {
+   "type_id": 18847,
+   "reason": "12-14 audit: Centum C-Type Thermal Energized Membrane Jita station pick (66.5%) is a spike: 7 d avg 1.85x the 90 d avg (14.8M -> last 38.6M)",
+   "until": "2026-12-28"
   }
  ],
  "exit": [

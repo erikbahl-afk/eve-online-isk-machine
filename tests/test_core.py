@@ -327,6 +327,19 @@ def test_apply_reach_keeps_checking_when_the_top_is_unreachable():
     assert list(out.index) == [3, 4, 5, 6, 7]    # capped at the first chunk: nothing survives, the rest is tail
 
 
+def test_apply_reach_drops_picks_with_short_history():
+    from trader.market import PriceLevels
+    from trader.strategy import apply_reach
+    old = pd.DataFrame({"date": ["1970-01-01", "1970-01-08"], "lowest": [100.0] * 2, "highest": [150.0] * 2,
+                        "volume": [5] * 2})
+    new = old.iloc[1:]
+    lv = PriceLevels(None, {}, days=14, fetch=lambda hub, ty: old if ty == 1 else new)
+    assert lv.age_days("jita", 1, 9 * 86400) == 9.0 and lv.age_days("jita", 2, 9 * 86400) == 2.0
+    df = pd.DataFrame({"ask_t": [140.0, 140.0], "q": [1.0, 1.0], "profit_day": [5.0, 9.0]}, index=[1, 2])
+    assert list(apply_reach(df, lv, "jita", 9 * 86400, 0.25).index) == [2, 1]
+    assert list(apply_reach(df, lv, "jita", 9 * 86400, 0.25, min_age_days=5).index) == [1]   # 2 days old: dropped
+
+
 def test_aged_stock_is_listed_even_if_low_value():
     from trader.strategy import Planner
     pl = Planner.__new__(Planner)

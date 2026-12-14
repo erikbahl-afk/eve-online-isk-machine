@@ -38,3 +38,4 @@ date,topic,tool_calls,notes
 2026-12-11,weekly review,18,"memo; liq 54->62% (moves ran); legacy Typhoon/Golem SKIN + Boots -> move to Jita (~0.93B); killed start_1b_more_time (+17.8% vs +9.0%); slot free for min-history guard"
 2026-12-12,risk,19,"liq 61% (legacy Amarr lot); Dread RL move to Jita (0 station trades, region history misled Fri); Nomad Gamma exit fast (-32%); buy_idle_days 14 for on-top idle bids"
 2026-12-13,fill model,15,"Jita calib 0.79 Amarr 0.76; optimistic fill ISK 2.7%->1.5% (reach_days 5 confirmed); ToT floor fit 0.27 (keep 0.3); move courier 1.34B sent; no changes"
+2026-12-14,audit the picks,24,new-release cluster 19% NW; min_history_30 probe + guard; 3 avoids; idle dust alerts off

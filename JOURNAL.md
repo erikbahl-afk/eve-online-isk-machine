@@ -832,3 +832,18 @@
   Hyperspherical Housing 8.0%: bid filled, now a 6.8k Jita sell; liquid, accepted. Shrapnel Bomb: real demand, break-even step-down. Idle Jita
   bids: buy_idle_days 14 should cancel them at main's next session. Stale stock Mercoxit/Cartesian: small. 10k SP: user. Thresholds kept.
 - Changed nothing. Next: Mon audit Naga Navy Issue Amarr ask vs cost; check idle bids got cancelled; Thu: verify both couriers listed in Jita.
+
+## 2026-12-14 · audit the picks (Monday)
+- Audited 24 summary picks (12 Jita station + 12 Amarr import) + all 62 holdings vs 90 d region history (days of history, orders/d, 30 d and 7 d avg ÷ 90 d avg).
+- **Finding: new-release cluster.** Main holds **0.96B = 18.8% of NW** in items with only **6 days** of history (Wightstorm Sunyata/Rapture/Vitarka IV boosters,
+  Cryostatic Suppressor, Cryograph Resolver), each under the 8% cap. Demand is real and rising (IV boosters 98–142/d, Cryo 335–465/d), and the IV prices have held 4 days
+  (Sunyata 36M vs cost 27.6M). But the lower tiers are sliding (Rapture II 2.8M → 0.6M) and Cryostatic dropped 45.9M → 7.5M on day 2. Not a trap (no push); it's a concentration risk.
+  **Built `pick_min_history_days`** (PriceLevels.age_days + apply_reach drop, test) and started the **min_history_30** probe (6th slot, regular, as planned 12-07). Main stays at 0.
+  Success = realized ≥ control_fresh with better worst position and liquidation, from 12-15 to ~12-28.
+- Spikes and crashes among the picks → **avoid to 12-28**: Small Energy Neutralizer II (Amarr 7 d 2.74× the 90 d avg), Centum C-Type Thermal Energized Membrane (Jita 1.85×),
+  Republic Fleet Mining Survey Chipset (0.34×: 214M → 70M). Cartesian avoid (expired today) **extended to 12-28**: still 2.6×. Watch: Ice Mining Laser II 1.60×, Crystalline Carbonide 1.45×,
+  Mobility Booster III (30 d old, 0.74–0.84×; the trend guard covers it). The other 18 picks: 90 d of history, 1.6–44 orders/d, 0.9–1.3×. Fine.
+- Holdings: Naga ask 187M vs cost 180M (back above cost, OK). Exigent Drone Firepower Mutaplasmid 7 d 0.69× (cost 27.1M, last 25M, 5 held): watch. Boots 0.43× (moving, loss accepted).
+- Alerts (20): liquidation 67% / Typhoon 8.6% / Golem 8.0%: the 1.34B move courier lands ~12-17 (50%/15% push lines not hit). Shrapnel Bomb: 33/d, ask at break-even, fine.
+  Idle Jita bids (2k–11M): the planner drops their cancel as low-value, so they never clear. **The idle_buy alert now skips bids under the dust line** (0.5% NW). 10k SP: user. Stale sells: step-down.
+- Next: Tue check min_history_30 initialised. Thu: probe vs control_fresh; Wightstorm IV prices vs our costs (exit if they fall below cost).
