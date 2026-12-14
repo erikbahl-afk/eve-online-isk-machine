@@ -3481,6 +3481,7 @@ type_id,name,volume,group_id
 97898,,0.1,5082
 97899,Gila Penumbral Shadows SKIN,0.01,1950
 97901,Vigilant Penumbral Shadows SKIN,,
+97902,,0.01,1950
 97955,Imperial Navy Stasis Webifier,5,65
 97956,,5,52
 97957,Imperial Navy Warp Disruptor,5,52
@@ -3581,6 +3582,7 @@ type_id,name,volume,group_id
 99219,,0.01,1950
 99220,,0.01,1950
 99262,True Chaos - Unlimited,,
+99264,Cryo-Convergence - Unlimited,,
 99268,,0.01,1950
 99271,,0.01,1950
 99273,,0.01,1950
