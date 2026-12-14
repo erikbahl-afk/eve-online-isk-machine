@@ -1385,6 +1385,7 @@ type_id,name,volume,group_id
 20847,,1,86
 20855,True Sanshas Standard S,,
 20865,True Sanshas Radio M,,
+20895,,1,86
 20929,,0.125,85
 21009,Capital Propulsion Engine,2000,
 21011,Capital Turret Hardpoint,2000,873
@@ -1569,7 +1570,7 @@ type_id,name,volume,group_id
 24427,Drone Link Augmentor II,25,647
 24438,Omnidirectional Tracking Link II,,
 24486,Inferno Rage Heavy Assault Missile,,
-24490,,0.015,654
+24490,Mjolnir Rage Heavy Assault Missile,0.015,654
 24495,,0.015,653
 24499,,0.015,
 24507,,0.03,655
@@ -1591,7 +1592,7 @@ type_id,name,volume,group_id
 24558,,2000,873
 24560,,2000,873
 24632,Zainou 'Deadeye' Guided Missile Precision GP-803,1,746
-24638,,1,746
+24638,Zainou 'Deadeye' Rapid Launch RL-1005,1,746
 24640,Zainou 'Deadeye' Guided Missile Precision GP-805,,
 24644,Capital Tractor Beam I,,
 24663,Zor's Custom Navigation Hyper-Link,1,747
@@ -2291,6 +2292,7 @@ type_id,name,volume,group_id
 35835,Athanor,8000,1406
 35878,Standup Manufacturing Plant I,4000,1415
 35886,Standup Invention Lab I,4000,1415
+35891,,4000,1415
 35894,Standup Cloning Center I,4000,1321
 35899,Standup Reprocessing Facility I,4000,1322
 35922,,4000,1562
@@ -2356,7 +2358,7 @@ type_id,name,volume,group_id
 37628,,5,71
 37629,,5,71
 37631,Corpus X-Type Heavy Energy Neutralizer,5,71
-37805,Republic Fleet Shield Recharger,,
+37805,Republic Fleet Shield Recharger,5,39
 37810,,0.1,1088
 37820,Caldari Navy Shield Power Relay,5,57
 37843,,0.5,

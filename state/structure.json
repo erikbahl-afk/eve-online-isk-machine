@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0697,
- "buy_orders": 5743,
- "buy_orders_reaching_jita": 5670,
+ "ask_ratio_median": 1.0659,
+ "buy_orders": 5738,
+ "buy_orders_reaching_jita": 5665,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6076,
+ "orders": 6071,
  "sell_orders": 333,
- "share_ask_below_jita": 0.2652,
+ "share_ask_below_jita": 0.2688,
  "structure_id": 1042508032148,
- "t": 1797205719.0645258,
+ "t": 1797206482.7669637,
  "top_ask_below_jita": [
   {
    "best_ask": 120000000.0,
@@ -87,18 +87,18 @@
    "type_id": 34601
   },
   {
-   "best_ask": 1200000000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 750000000.0,
-   "type_id": 46042
-  },
-  {
    "best_ask": 4800000.0,
    "gap": 0.375,
    "name": "",
    "s_ask": 3000000.0,
    "type_id": 44891
+  },
+  {
+   "best_ask": 1200000000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 750000000.0,
+   "type_id": 46042
   },
   {
    "best_ask": 380000.0,
@@ -117,28 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 516500000.0,
-   "gap": 0.001,
-   "name": "",
-   "s_bid_reach": 517000000.0,
-   "type_id": 98869
-  },
-  {
-   "best_bid": 828400.0,
-   "gap": 0.0006,
-   "name": "Thermoelectric Catalysts",
-   "s_bid_reach": 828900.0,
-   "type_id": 30252
-  },
-  {
-   "best_bid": 796700000.0,
-   "gap": 0.0003,
-   "name": "",
-   "s_bid_reach": 796900000.0,
-   "type_id": 85473
+   "best_bid": 886200000.0,
+   "gap": 0.0055,
+   "name": "Paladin",
+   "s_bid_reach": 891100000.0,
+   "type_id": 28659
   }
  ],
- "types": 3811,
- "types_also_in_jita": 3811,
- "types_bid_over_jita_reaching": 3
+ "types": 3808,
+ "types_also_in_jita": 3808,
+ "types_bid_over_jita_reaching": 1
 }
