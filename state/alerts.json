@@ -69,7 +69,7 @@
   "key": "stale_sell:15",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for Low-grade Crystal Epsilon in amarr still has 1 left after 38 days (repriced 6 d ago: step-down working)."
+  "text": "Sell order for Low-grade Crystal Epsilon in amarr still has 1 left after 38 days (repriced 7 d ago: step-down working)."
  },
  {
   "key": "stale_sell:17",
@@ -99,7 +99,7 @@
   "key": "stale_sell:50",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 128 left after 27 days (repriced 6 d ago: step-down working)."
+  "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 128 left after 27 days (repriced 7 d ago: step-down working)."
  },
  {
   "key": "stale_sell:98",

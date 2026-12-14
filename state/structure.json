@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0821,
- "buy_orders": 5794,
- "buy_orders_reaching_jita": 5722,
+ "ask_ratio_median": 1.0787,
+ "buy_orders": 5790,
+ "buy_orders_reaching_jita": 5718,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6122,
- "sell_orders": 328,
- "share_ask_below_jita": 0.2536,
+ "orders": 6117,
+ "sell_orders": 327,
+ "share_ask_below_jita": 0.2518,
  "structure_id": 1042508032148,
- "t": 1797249677.3067489,
+ "t": 1797256884.4548779,
  "top_ask_below_jita": [
   {
    "best_ask": 44890.0,
@@ -101,8 +101,8 @@
    "type_id": 47320
   },
   {
-   "best_ask": 29.98,
-   "gap": 0.3929,
+   "best_ask": 29.97,
+   "gap": 0.3927,
    "name": "",
    "s_ask": 18.2,
    "type_id": 21592
@@ -115,16 +115,8 @@
    "type_id": 34601
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 125200.0,
-   "gap": 0.0008,
-   "name": "Signal-5 'Needlejack' Filament",
-   "s_bid_reach": 125300.0,
-   "type_id": 53984
-  }
- ],
- "types": 3799,
- "types_also_in_jita": 3799,
- "types_bid_over_jita_reaching": 1
+ "top_bid_over_jita": [],
+ "types": 3807,
+ "types_also_in_jita": 3807,
+ "types_bid_over_jita_reaching": 0
 }

@@ -3095,6 +3095,7 @@ type_id,name,volume,group_id
 75283,Compressed Eifyrium,0.16,4515
 75287,Compressed Ducinium,,
 75908,Barghest Red Stargazer SKIN,,
+76178,Hurricane Fleet Issue Versus Blueforce SKIN,,
 76492,,0.01,1950
 76954,Ishkur Zydrine Burn SKIN,,
 77114,Metamorphosis,2500,25
@@ -3339,7 +3340,7 @@ type_id,name,volume,group_id
 92954,Occult XL,0.01,1989
 92963,,0.01,1950
 92965,,0.01,1950
-92966,,0.01,1950
+92966,Alligator Cryptic Ecdysis SKIN,0.01,1950
 93072,Viator Pride of the Federation SKIN,,
 93145,,1100,101
 93350,Guerilla Republic - Unlimited,,
@@ -3572,9 +3573,11 @@ type_id,name,volume,group_id
 98839,Cryonic Component,0.001,1194
 98840,True Cryonic Component,0.001,1194
 98845,Imperial Navy Stasis Webifier,5,65
+98869,Sansha Ship Blueprint Crate,1,1194
 99213,,0.01,1950
 99214,Coercer Navy Issue Frost Thorn SKIN,,
 99215,,0.01,1950
+99218,,0.01,1950
 99219,,0.01,1950
 99220,,0.01,1950
 99262,True Chaos - Unlimited,,
