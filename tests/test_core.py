@@ -709,3 +709,16 @@ def test_low_rate_maintenance_is_deferred_after_buys():
     pl.s = {}
     now, later = pl.split_maintenance(t1, [])
     assert len(now) == 3 and not later
+
+
+def test_surv_busy_floor():
+    import numpy as np
+    from trader.sim import surv, surv_avg
+    sc = {"top_floor": 0.4, "top_floor_busy": 0.2, "top_floor_busy_rate": 0.25}
+    assert abs(float(surv(1e6, sc)) - 0.4) < 1e-9  # no rate given: the plain floor
+    assert abs(float(surv(1e6, sc, 0.1)) - 0.4) < 1e-9
+    assert abs(float(surv(1e6, sc, 0.5)) - 0.2) < 1e-9  # busy book: lower floor
+    w = np.ones(24)
+    quiet, busy = surv_avg([[0.2] * 4, [0.3] * 4], 48, w, sc)
+    assert quiet > busy + 0.15  # the step at the busy rate shows in planning too
+    assert abs(float(surv(1e6, {"top_floor": 0.3}, 5.0)) - 0.3) < 1e-9  # busy floor unset: unchanged

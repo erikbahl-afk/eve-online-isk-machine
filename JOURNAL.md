@@ -847,3 +847,19 @@
 - Alerts (20): liquidation 67% / Typhoon 8.6% / Golem 8.0%: the 1.34B move courier lands ~12-17 (50%/15% push lines not hit). Shrapnel Bomb: 33/d, ask at break-even, fine.
   Idle Jita bids (2k–11M): the planner drops their cancel as low-value, so they never clear. **The idle_buy alert now skips bids under the dust line** (0.5% NW). 10k SP: user. Stale sells: step-down.
 - Next: Tue check min_history_30 initialised. Thu: probe vs control_fresh; Wightstorm IV prices vs our costs (exit if they fall below cost).
+
+## 2026-12-15 · competition and timing (Tuesday)
+- Rival timing, 7 days 12-08..12-14 (all rows): near-top updates/h per item by UTC block ask 0.15 / 0.17 / 0.24 / 0.22, bid 0.10 / 0.12 / 0.16 / 0.15.
+  Same shape as 12-08 and 11-24: 00-06 UTC quietest, ~1.5x under 12-18. Absolute levels aren't comparable with 12-08 (different row set). By weekday flat (ask 0.19–0.20, Mon/Sat top).
+- Bots (≥1 undercut/h on ≥5 of 7 days): Jita 105 ask + 124 bid books, Amarr 3 ask, Dodixie 2 (12-08: 91+142 / 4+3). Per day 287–364 ask / 295–360 bid books: no trend.
+- **Exposure rose:** 5 of main's 24 new orders since 12-08 sit on bot books (12-08: 1/18). These are Heat Sink II bid (on top 2% of checks), Arabellata bid (0%), Wightstorm Rapture IV bid
+  (26%, 147M), Wightstorm Nirvana IV bid (0%, 55M) and the Cryostatic sell (12%). Bots moved into the new-release books from day 2 (beats/h 0.1 → 1–2.3).
+- Cause: the fill model's top_floor 0.3 assumed 30% uncontested time on every book. Observed ToT (33k checks, 11-29..12-14) by book activity: bids on quiet books (<0.25 upd/h) 0.47 / 0.41 (wk1/wk2),
+  busy books 0.07–0.24; sells quiet 0.53 / 0.50, busy 0.20–0.38. Both weeks agree. So 0.3 was too low for quiet books and about 2x too high for busy ones, which pushed picks onto bot books.
+- **Changed:** [sim] `top_floor_busy` 0.2 for books with mean rival updates/h ≥ `top_floor_busy_rate` 0.25, and `top_floor` 0.3 → 0.4 for the rest (surv/surv_avg/fill path + test). This is a realism fix
+  judged on match to observed ToT (2 weeks of data), so no probe. It applies to every portfolio alike. Expect fewer bids on busy books and slightly more fills on quiet ones.
+- Rising competition on main's books: Compressed Hezorime bid 0.09 → 0.70 beats/h (21M, on top 52%): small, the outbid rule covers it. min_history_30 initialised (−0.47%, entry broker fees).
+- Alerts (17): liquidation 63% / Typhoon 8.6% / Golem 8.0%: 1.34B move courier lands ~12-17. **Valdimar 8.0% (new)**: legacy lot moved to Jita, 3 × 141.6M ask vs 136.1M cost, thin book
+  (Jita bid 65.8M on 12-12 = exit 0.48). Accepted at the cap with the step-down running; Sat re-checks it. Shrapnel Bomb / Cartel / Void XL / Archiver / Drone Spec / Nomad: step-down working.
+  Stale Jita ore stock: dust. 10k SP: waiting on the user. No push lines hit. Thresholds kept.
+- Next: Sun fill check: ToT obs vs the new two-floor prediction; Thu: watch the share of new orders on bot books (target ≤ 1 in 10).

@@ -29,7 +29,10 @@ daily_min_isk = 1_000_000    # rows below this daily traded value are not stored
 
 [sim]
 alpha = 0.6                  # share of eligible observed trades we assume we'd have captured
-top_floor = 0.3              # share of orders rivals never contest (fits 11-17 0.33, 11-24 0.28, 12-01 0.35; adopted 12-01; 0 = plain exp model)
+top_floor = 0.4              # share of orders rivals never contest on quiet books (fits 11-17 0.33, 11-24 0.28, 12-01 0.35 all books;
+                             # 12-15 split by book activity, 11-29..12-14, both weeks: quiet 0.38-0.42, busy 0.17-0.26)
+top_floor_busy = 0.2         # floor for busy books (mean rival updates/h >= top_floor_busy_rate); unset = one floor for all
+top_floor_busy_rate = 0.25
 hazard_scale = 1.0           # multiplier on rival update rates in time-on-top survival (fit 11-17: 1.4 with the floor)
 history_gate = true          # scale fills by how often official daily trades reached our price (phantom-fill guard)
 history_days = 14            # days looked back for official day volume (max_day_share)

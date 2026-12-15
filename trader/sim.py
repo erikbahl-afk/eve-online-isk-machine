@@ -38,14 +38,20 @@ def hazard(lam4, t_from, t_to):
     return total
 
 
-def surv(h, sc=None):
+def surv(h, sc=None, rate=None):
     """Chance we're still first in line after `h` expected rival updates.
 
     Plain model: exp(-h). With [sim] top_floor f / hazard_scale k: f + (1-f) exp(-k h), i.e. a share f of
     orders that rivals never contest (fitted on state/time_on_top.csv, 2026-11-17: f 0.33, k 1.4).
+    With top_floor_busy set and `rate` (the book's mean rival updates/h) given, books at or above
+    top_floor_busy_rate use that floor instead: busy books are contested far more often (12-15 fit, 2 weeks:
+    quiet books ~0.40, books with >= 0.25 updates/h ~0.2 on both sides).
     """
     sc = sc or {}
     f, k = sc.get("top_floor", 0.0), sc.get("hazard_scale", 1.0)
+    fb = sc.get("top_floor_busy")
+    if fb is not None and rate is not None:
+        f = np.where(np.asarray(rate, dtype=float) >= sc.get("top_floor_busy_rate", 0.25), fb, f)
     return f + (1 - f) * np.exp(-k * np.asarray(h, dtype=float))
 
 
@@ -57,11 +63,12 @@ def surv_avg(lam4, hours, start_w, sc=None):
     """
     H = np.repeat(np.atleast_2d(np.asarray(lam4, dtype=float)), 6, axis=1)  # n x 24
     T = int(round(hours))
+    rate = H.mean(axis=1, keepdims=True)
     res = np.zeros(H.shape[0])
     for s in np.nonzero(start_w)[0]:
         seq = H[:, (s + np.arange(T)) % 24]
         cum = np.cumsum(seq, axis=1) - seq / 2
-        res += start_w[s] * surv(cum, sc).mean(axis=1)
+        res += start_w[s] * surv(cum, sc, rate).mean(axis=1)
     return res / max(start_w.sum(), 1e-12)
 
 
@@ -174,7 +181,8 @@ class Sim:
                 elig -= used.get(o["type_id"], 0.0)
                 if elig <= 0:
                     continue
-                sv = float(surv(hazard(lam4_of(stats, o["type_id"], lside), o["updated"], tmid), self.cfg["sim"]))
+                lam = lam4_of(stats, o["type_id"], lside)
+                sv = float(surv(hazard(lam, o["updated"], tmid), self.cfg["sim"], float(np.mean(lam))))
                 reach = levels.reach(hub, o["type_id"], side, o["price"], t1) if levels is not None else 1.0
                 if reach <= 0:
                     continue
