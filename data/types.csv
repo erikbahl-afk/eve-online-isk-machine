@@ -2303,7 +2303,7 @@ type_id,name,volume,group_id
 35835,Athanor,8000,1406
 35878,Standup Manufacturing Plant I,4000,1415
 35886,Standup Invention Lab I,4000,1415
-35891,,4000,1415
+35891,Standup Research Lab I,4000,1415
 35894,Standup Cloning Center I,4000,1321
 35899,Standup Reprocessing Facility I,4000,1322
 35922,,4000,1562
@@ -2366,7 +2366,7 @@ type_id,name,volume,group_id
 37625,Corpum C-Type Medium Energy Neutralizer,5,71
 37626,Corpum B-Type Medium Energy Neutralizer,5,71
 37627,Corpum A-Type Medium Energy Neutralizer,5,71
-37628,,5,71
+37628,Corpus C-Type Heavy Energy Neutralizer,5,71
 37629,,5,71
 37631,Corpus X-Type Heavy Energy Neutralizer,5,71
 37805,Republic Fleet Shield Recharger,5,39

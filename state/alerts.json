@@ -3,13 +3,13 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 61% of net worth (3.11B of 5.08B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 62% of net worth (3.18B of 5.09B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
   "severity": "medium",
   "since": 1797271232.4073756,
-  "text": "Golem Exoplanets Hunter SKIN is 8.1% of net worth (409.06M)."
+  "text": "Golem Exoplanets Hunter SKIN is 8.0% of net worth (409.06M)."
  },
  {
   "key": "position:54534",
@@ -21,7 +21,7 @@
   "key": "position:77169",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Typhoon Fleet Issue Capsuleer Elite XX SKIN is 8.7% of net worth (440.10M)."
+  "text": "Typhoon Fleet Issue Capsuleer Elite XX SKIN is 8.6% of net worth (440.10M)."
  },
  {
   "key": "stale_sell:52",
@@ -45,7 +45,7 @@
   "key": "stale_sell:17",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 39 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 40 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:30",
@@ -81,13 +81,13 @@
   "key": "stale_stock:jita:30024",
   "severity": "info",
   "since": 1796688032.8351166,
-  "text": "1 \u00d7 Cartesian Temporal Coordinator unsold in the jita hangar for 16 days."
+  "text": "1 \u00d7 Cartesian Temporal Coordinator unsold in the jita hangar for 17 days."
  },
  {
   "key": "stale_stock:jita:62519",
   "severity": "info",
   "since": 1797314429.0253208,
-  "text": "5 \u00d7 Compressed Veldspar IV-Grade unsold in the jita hangar for 7 days."
+  "text": "5 \u00d7 Compressed Veldspar IV-Grade unsold in the jita hangar for 8 days."
  },
  {
   "key": "stale_stock:jita:62587",
@@ -99,6 +99,6 @@
   "key": "stale_stock:jita:75278",
   "severity": "info",
   "since": 1797314429.0253208,
-  "text": "1 \u00d7 Compressed Mordunium IV-Grade unsold in the jita hangar for 7 days."
+  "text": "1 \u00d7 Compressed Mordunium IV-Grade unsold in the jita hangar for 8 days."
  }
 ]

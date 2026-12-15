@@ -1,5 +1,5 @@
 {
- "cash": 35971246.45714999,
+ "cash": 37357072.16089999,
  "created": 1796947236.157461,
  "import_hub": "amarr",
  "in_transit": [],
@@ -11,10 +11,34 @@
     "since": 1797011881.0,
     "tag": "station"
    },
+   "16236": {
+    "cost": 600100.0,
+    "qty": 1,
+    "since": 1797357462.0,
+    "tag": "station"
+   },
+   "19283": {
+    "cost": 4934000.0,
+    "qty": 1,
+    "since": 1797357462.0,
+    "tag": "station"
+   },
    "193": {
     "cost": 136.7,
     "qty": 1,
     "since": 1797011881.0,
+    "tag": "station"
+   },
+   "2309": {
+    "cost": 2.73,
+    "qty": 11,
+    "since": 1797357462.0,
+    "tag": "station"
+   },
+   "2571": {
+    "cost": 704300.0,
+    "qty": 10,
+    "since": 1797357462.0,
     "tag": "station"
    },
    "3685": {
@@ -22,11 +46,17 @@
     "qty": 182,
     "since": 1797211232.0,
     "tag": "station"
+   },
+   "81349": {
+    "cost": 34.31,
+    "qty": 1,
+    "since": 1797357462.0,
+    "tag": "station"
    }
   }
  },
  "last_jump": null,
- "last_t": 1797350432.187008,
+ "last_t": 1797357628.3607445,
  "location": "jita",
  "next_oid": 46,
  "orders": [
@@ -72,7 +102,7 @@
    "oid": 5,
    "price": 4934000.0,
    "qty": 11,
-   "remain": 10,
+   "remain": 9,
    "side": "buy",
    "tag": "station",
    "type_id": 19283,
@@ -96,7 +126,7 @@
    "oid": 7,
    "price": 704300.0,
    "qty": 105,
-   "remain": 88,
+   "remain": 78,
    "side": "buy",
    "tag": "station",
    "type_id": 2571,
@@ -144,7 +174,7 @@
    "oid": 13,
    "price": 600100.0,
    "qty": 90,
-   "remain": 89,
+   "remain": 88,
    "side": "buy",
    "tag": "station",
    "type_id": 16236,
@@ -379,30 +409,6 @@
   {
    "created": 1797350432.187008,
    "hub": "jita",
-   "oid": 38,
-   "price": 34.31,
-   "qty": 1,
-   "remain": 1,
-   "side": "buy",
-   "tag": "station",
-   "type_id": 81349,
-   "updated": 1797350432.187008
-  },
-  {
-   "created": 1797350432.187008,
-   "hub": "jita",
-   "oid": 39,
-   "price": 2.73,
-   "qty": 11,
-   "remain": 11,
-   "side": "buy",
-   "tag": "station",
-   "type_id": 2309,
-   "updated": 1797350432.187008
-  },
-  {
-   "created": 1797350432.187008,
-   "hub": "jita",
    "oid": 40,
    "price": 73.08,
    "qty": 1,
@@ -472,7 +478,7 @@
    "oid": 45,
    "price": 657.0,
    "qty": 3774,
-   "remain": 3774,
+   "remain": 1591,
    "side": "sell",
    "since": 1797011881.0,
    "tag": "station",
@@ -483,10 +489,10 @@
  ],
  "per_strategy": {
   "station": {
-   "buys": 140097166.16,
+   "buys": 152674330.5,
    "fees": 24785859.609099995,
-   "realized": 3654859.387150001,
-   "sales": 122173369.0
+   "realized": 4309412.367370589,
+   "sales": 123607600.0
   }
  },
  "per_type": {
@@ -531,8 +537,8 @@
    "sold_units": 0
   },
   "jita:16236": {
-   "bought_isk": 600100.0,
-   "bought_units": 1,
+   "bought_isk": 1200200.0,
+   "bought_units": 2,
    "fees": 1145353.5,
    "realized": -1145353.5,
    "sold_net": 0.0,
@@ -555,8 +561,8 @@
    "sold_units": 0
   },
   "jita:19283": {
-   "bought_isk": 4896000.0,
-   "bought_units": 1,
+   "bought_isk": 9830000.0,
+   "bought_units": 2,
    "fees": 1395405.0,
    "realized": -1395405.0,
    "sold_net": 0.0,
@@ -590,13 +596,13 @@
    "bought_isk": 1264234.2,
    "bought_units": 3774,
    "fees": 1028488.3524,
-   "realized": -1028488.3524,
-   "sold_net": 0.0,
-   "sold_units": 0
+   "realized": -373935.3721794116,
+   "sold_net": 1385825.70375,
+   "sold_units": 2183
   },
   "jita:2309": {
-   "bought_isk": 0.0,
-   "bought_units": 0,
+   "bought_isk": 30.03,
+   "bought_units": 11,
    "fees": 100.0,
    "realized": -100.0,
    "sold_net": 0.0,
@@ -619,8 +625,8 @@
    "sold_units": 0
   },
   "jita:2571": {
-   "bought_isk": 9574400.0,
-   "bought_units": 17,
+   "bought_isk": 16617400.0,
+   "bought_units": 27,
    "fees": 1893343.2,
    "realized": -1893343.2,
    "sold_net": 0.0,
@@ -691,8 +697,8 @@
    "sold_units": 0
   },
   "jita:81349": {
-   "bought_isk": 0.0,
-   "bought_units": 0,
+   "bought_isk": 34.31,
+   "bought_units": 1,
    "fees": 100.0,
    "realized": -100.0,
    "sold_net": 0.0,
@@ -741,12 +747,12 @@
  },
  "pnl": {
   "broker": 18566585.822499998,
-  "buys": 140097166.16,
+  "buys": 152674330.5,
   "courier": 0.0,
-  "realized": 3654859.387150001,
+  "realized": 4309412.367370589,
   "relist": 6219273.786599997,
-  "sales": 122173369.0,
-  "tax": 4123351.2037499994
+  "sales": 123607600.0,
+  "tax": 4171756.4999999995
  },
  "start_isk": 1000000000,
  "version": 2,

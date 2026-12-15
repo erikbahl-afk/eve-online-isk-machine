@@ -82,10 +82,29 @@
   }
  ],
  "inventory": {
-  "jita": {}
+  "jita": {
+   "41267": {
+    "cost": 203200.0,
+    "qty": 12,
+    "since": 1797357462.0,
+    "tag": "station"
+   },
+   "75283": {
+    "cost": 1814.0,
+    "qty": 202,
+    "since": 1797357462.0,
+    "tag": "station"
+   },
+   "98455": {
+    "cost": 32010000.0,
+    "qty": 2,
+    "since": 1797357462.0,
+    "tag": "station"
+   }
+  }
  },
  "last_jump": null,
- "last_t": 1797350432.187008,
+ "last_t": 1797357628.3607445,
  "location": "jita",
  "next_oid": 10,
  "orders": [
@@ -131,7 +150,7 @@
    "oid": 4,
    "price": 32010000.0,
    "qty": 6,
-   "remain": 6,
+   "remain": 4,
    "side": "buy",
    "tag": "station",
    "type_id": 98455,
@@ -155,7 +174,7 @@
    "oid": 6,
    "price": 203200.0,
    "qty": 528,
-   "remain": 528,
+   "remain": 516,
    "side": "buy",
    "tag": "station",
    "type_id": 41267,
@@ -167,7 +186,7 @@
    "oid": 7,
    "price": 1814.0,
    "qty": 41530,
-   "remain": 41530,
+   "remain": 41328,
    "side": "buy",
    "tag": "station",
    "type_id": 75283,
@@ -206,7 +225,7 @@
    "sales": 0.0
   },
   "station": {
-   "buys": 0.0,
+   "buys": 66824828.0,
    "fees": 23601332.34,
    "realized": -23601332.34,
    "sales": 0.0
@@ -310,8 +329,8 @@
    "sold_units": 0
   },
   "jita:41267": {
-   "bought_isk": 0.0,
-   "bought_units": 0,
+   "bought_isk": 2438400.0,
+   "bought_units": 12,
    "fees": 1609344.0,
    "realized": -1609344.0,
    "sold_net": 0.0,
@@ -334,8 +353,8 @@
    "sold_units": 0
   },
   "jita:75283": {
-   "bought_isk": 0.0,
-   "bought_units": 0,
+   "bought_isk": 366428.0,
+   "bought_units": 202,
    "fees": 1130031.2999999998,
    "realized": -1130031.2999999998,
    "sold_net": 0.0,
@@ -366,8 +385,8 @@
    "sold_units": 0
   },
   "jita:98455": {
-   "bought_isk": 0.0,
-   "bought_units": 0,
+   "bought_isk": 64020000.0,
+   "bought_units": 2,
    "fees": 2880900.0,
    "realized": -2880900.0,
    "sold_net": 0.0,
@@ -376,7 +395,7 @@
  },
  "pnl": {
   "broker": 23601332.34,
-  "buys": 2998266160.0,
+  "buys": 3065090988.0,
   "courier": 48000000.0,
   "realized": -23601332.34,
   "relist": 0.0,
