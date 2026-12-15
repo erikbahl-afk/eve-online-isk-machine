@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0571,
- "buy_orders": 5871,
- "buy_orders_reaching_jita": 5796,
+ "ask_ratio_median": 1.0588,
+ "buy_orders": 5860,
+ "buy_orders_reaching_jita": 5785,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6214,
- "sell_orders": 343,
- "share_ask_below_jita": 0.3014,
+ "orders": 6197,
+ "sell_orders": 337,
+ "share_ask_below_jita": 0.2954,
  "structure_id": 1042508032148,
- "t": 1797328882.224686,
+ "t": 1797334066.5766501,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -115,8 +115,16 @@
    "type_id": 48219
   }
  ],
- "top_bid_over_jita": [],
- "types": 3844,
- "types_also_in_jita": 3844,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 42740.0,
+   "gap": 0.0002,
+   "name": "Hyper-Step Connector",
+   "s_bid_reach": 42750.0,
+   "type_id": 97555
+  }
+ ],
+ "types": 3838,
+ "types_also_in_jita": 3838,
+ "types_bid_over_jita_reaching": 1
 }
