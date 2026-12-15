@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0598,
- "buy_orders": 5870,
- "buy_orders_reaching_jita": 5795,
+ "buy_orders": 5861,
+ "buy_orders_reaching_jita": 5786,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6205,
- "sell_orders": 335,
- "share_ask_below_jita": 0.3025,
+ "orders": 6197,
+ "sell_orders": 336,
+ "share_ask_below_jita": 0.306,
  "structure_id": 1042508032148,
- "t": 1797341401.7429311,
+ "t": 1797343253.588307,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -117,49 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 6755.0,
-   "gap": 0.0012,
-   "name": "",
-   "s_bid_reach": 6763.0,
-   "type_id": 17959
-  },
-  {
-   "best_bid": 107200000.0,
-   "gap": 0.0009,
-   "name": "Federation Navy Large Plasma Smartbomb",
-   "s_bid_reach": 107300000.0,
-   "type_id": 15955
-  },
-  {
-   "best_bid": 232400000.0,
-   "gap": 0.0004,
-   "name": "Coreli A-Type Multispectrum Coating",
-   "s_bid_reach": 232500000.0,
-   "type_id": 18789
-  },
-  {
-   "best_bid": 2601000.0,
-   "gap": 0.0004,
-   "name": "Synth Frentix Booster",
-   "s_bid_reach": 2602000.0,
-   "type_id": 28678
-  },
-  {
-   "best_bid": 50070000.0,
-   "gap": 0.0002,
-   "name": "",
-   "s_bid_reach": 50080000.0,
-   "type_id": 53429
-  },
-  {
-   "best_bid": 601900000.0,
-   "gap": 0.0002,
-   "name": "",
-   "s_bid_reach": 602000000.0,
-   "type_id": 57162
+   "best_bid": 3006000.0,
+   "gap": 0.0003,
+   "name": "X-Large Ancillary Shield Booster",
+   "s_bid_reach": 3007000.0,
+   "type_id": 32780
   }
  ],
- "types": 3844,
- "types_also_in_jita": 3844,
- "types_bid_over_jita_reaching": 6
+ "types": 3846,
+ "types_also_in_jita": 3846,
+ "types_bid_over_jita_reaching": 1
 }
