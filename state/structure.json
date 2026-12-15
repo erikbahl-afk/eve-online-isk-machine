@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0862,
- "buy_orders": 5867,
- "buy_orders_reaching_jita": 5792,
+ "ask_ratio_median": 1.0823,
+ "buy_orders": 5877,
+ "buy_orders_reaching_jita": 5802,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6185,
- "sell_orders": 318,
- "share_ask_below_jita": 0.2395,
+ "orders": 6196,
+ "sell_orders": 319,
+ "share_ask_below_jita": 0.2471,
  "structure_id": 1042508032148,
- "t": 1797307270.6658208,
+ "t": 1797314471.651613,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -87,18 +87,18 @@
    "type_id": 34601
   },
   {
-   "best_ask": 4800000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 3000000.0,
-   "type_id": 44891
-  },
-  {
    "best_ask": 1200000000.0,
    "gap": 0.375,
    "name": "",
    "s_ask": 750000000.0,
    "type_id": 46042
+  },
+  {
+   "best_ask": 4800000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 3000000.0,
+   "type_id": 44891
   },
   {
    "best_ask": 380000.0,
@@ -115,16 +115,8 @@
    "type_id": 48831
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 17010000.0,
-   "gap": 0.0006,
-   "name": "Zainou 'Beancounter' Reprocessing RX-802",
-   "s_bid_reach": 17020000.0,
-   "type_id": 27169
-  }
- ],
- "types": 3838,
- "types_also_in_jita": 3838,
- "types_bid_over_jita_reaching": 1
+ "top_bid_over_jita": [],
+ "types": 3834,
+ "types_also_in_jita": 3834,
+ "types_bid_over_jita_reaching": 0
 }
