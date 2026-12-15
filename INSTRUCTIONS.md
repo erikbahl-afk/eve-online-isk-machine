@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Tue 15 Dec 03:27 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Tue 15 Dec 04:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 34 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -15,7 +15,7 @@ Each hub's steps come in **priority blocks**: finish Block 1 before anything els
 
 ## At Jita IV - Moon 4 - Caldari Navy Assembly Plant
 
-### Block 1 · must do · about 6 min
+### Block 1 · must do · about 7 min
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
@@ -29,7 +29,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 2 | ☐ Cryostatic Suppressor | 14 | **7,498,000** | 6,246,000 | 7,499,000 |
+| 2 | ☐ Cryostatic Suppressor | 16 | **6,999,000** | 6,246,000 | 7,000,000 |
 | 3 | ☐ Gravid Vorton Tuning System Mutaplasmid | 3 | **88,990,000** | 60,970,000 | 89,000,000 |
 | 4 | ☐ Wightstorm Vitarka Booster IV | 5 | **29,980,000** | 26,640,000 | 29,990,000 |
 
@@ -39,18 +39,19 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 5 | ☐ Compressed Hezorime | 650.70 | **497.80** | 814.10 | 497.70 |
-| 6 | ☐ Cryograph Resolver | 5,602,000 | **6,205,000** | 8,938,000 | 6,204,000 |
-| 7 | ☐ Wightstorm Rapture Booster IV | 20,940,000 | **20,710,000** | 22,490,000 | 20,700,000 |
+| 6 | ☐ Cryograph Resolver | 5,602,000 | **6,207,000** | 8,938,000 | 6,206,000 |
+| 7 | ☐ Wightstorm Rapture Booster IV | 20,940,000 | **20,710,000** | 22,430,000 | 20,700,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 8 | ☐ Historic Yoiul Festival SKIN Crate | 9 | **7,009,000** | 9,716,000 | 7,008,000 |
-| 9 | ☐ Imperial Navy Major Insignia I | 16 | **301,400** | 338,800 | 301,300 |
+| 8 | ☐ Arch Angel EMP XL | 1,722 | **3,506** | 3,942 | 3,505 |
+| 9 | ☐ Historic Yoiul Festival SKIN Crate | 1 | **7,009,000** | 9,716,000 | 7,008,000 |
+| 10 | ☐ Wightstorm Nirvana Booster IV | 3 | **18,310,000** | 26,500,000 | 18,300,000 |
 
-### Block 2 · should do · about 8 min
+### Block 2 · should do · about 7 min
 _Short on time? Skip to the jump (step 26): the next hub's Block 1 is worth more per minute than the rest of this hub._
 
 #### Fix undercut sell orders
@@ -58,23 +59,16 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 10 | ☐ Hyperspherical Housing | 62,620 | **62,620** | 62,620 | 58,000 |
+| 11 | ☐ Hyperspherical Housing | 62,620 | **62,620** | 62,620 | 58,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 | 3 | **141,600,000** | 141,600,000 | 100,000,000 |
-| 12 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I | 1 | **374,700,000** | 374,700,000 | 354,900,000 |
-| 13 | ☐ Wightstorm Sunyata Booster IV | 10 | **28,680,000** | 28,680,000 | 3,675,000 |
-
-#### Fix outbid buy orders
-_My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
-
-| # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
-|---|---|---|---|---|---|
-| 14 | ☐ Cryostatic Suppressor | 6,005,000 | **6,101,000** | 6,629,000 | 6,100,000 |
+| 12 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 | 3 | **141,600,000** | 141,600,000 | 100,000,000 |
+| 13 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I | 1 | **374,700,000** | 374,700,000 | 354,900,000 |
+| 14 | ☐ Wightstorm Sunyata Booster IV | 10 | **28,680,000** | 28,680,000 | 18,000,000 |
 
 #### Buy for import
 _Market → search item → Buy. Only take sell orders in this station, never above the max._
@@ -82,23 +76,21 @@ _Market → search item → Buy. Only take sell orders in this station, never ab
 **Fast way:** Market → **Multibuy** → import from clipboard, paste the list below, check that no line costs more than its max price, then buy all at once.
 
 ```
-Caldari Navy Mjolnir Torpedo	1
-Crystalline Carbonide Armor Plate	6041
+Crystalline Carbonide Armor Plate	6042
 Loki Defensive - Adaptive Defense Node	5
 ```
 
 | # | Item | Qty | Max price per unit | Lowest when written |
 |---|---|---|---|---|
-| 15 | ☐ Caldari Navy Mjolnir Torpedo | 1 | **2,613** | 2,406 |
-| 16 | ☐ Crystalline Carbonide Armor Plate | 6,041 | **9,287** | 7,364 |
-| 17 | ☐ Loki Defensive - Adaptive Defense Node | 5 | **61,100,000** | 42,410,000 |
+| 15 | ☐ Crystalline Carbonide Armor Plate | 6,042 | **9,287** | 7,363 |
+| 16 | ☐ Loki Defensive - Adaptive Defense Node | 5 | **61,100,000** | 42,410,000 |
 
 #### Ship to the other hub
 
 
-18. ☐ **1 courier contract via PushX** → Amarr VIII (Oris) - Emperor Family Academy. Items: everything bought above plus any import stock already in the hangar (Loki Defensive - Adaptive Defense Node, Crystalline Carbonide Armor Plate, Caldari Navy Mjolnir Torpedo, Standup M-Set Basic Small Ship Manufacturing Material Efficiency I, Black Market 'Valdimar' Drone Navigation DN-701, Gravid Vorton Tuning System Mutaplasmid); total about 1.20B, 6,241 m³. Split it so each contract's collateral is at most 1.5B. Get the reward from the PushX quote page (about 69.00M each), then Contracts → Create Contract → Courier, assign to PushX's corporation, expiration 7 days, 7 days to complete.
+17. ☐ **1 courier contract via PushX** → Amarr VIII (Oris) - Emperor Family Academy. Items: everything bought above plus any import stock already in the hangar (Loki Defensive - Adaptive Defense Node, Crystalline Carbonide Armor Plate, Standup M-Set Basic Small Ship Manufacturing Material Efficiency I, Black Market 'Valdimar' Drone Navigation DN-701, Gravid Vorton Tuning System Mutaplasmid); total about 1.20B, 6,242 m³. Split it so each contract's collateral is at most 1.5B. Get the reward from the PushX quote page (about 69.00M each), then Contracts → Create Contract → Courier, assign to PushX's corporation, expiration 7 days, 7 days to complete.
 
-### Block 3 · if there's time · about 3 min
+### Block 3 · if there's time · about 4 min
 _Short on time? Skip to the jump (step 26): the next hub's Block 1 is worth more per minute than the rest of this hub._
 
 #### Fix undercut sell orders
@@ -106,25 +98,26 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 19 | ☐ Bomb Launcher II | 2,849,000 | **2,857,000** | 2,341,000 | 2,858,000 |
-| 20 | ☐ Compressed Hezorime | 920.90 | **920.80** | 653.30 | 920.90 |
-| 21 | ☐ Compressed Hezorime III-Grade | 999.50 | **999.60** | 809.40 | 999.70 |
+| 18 | ☐ Bomb Launcher II | 2,849,000 | **2,857,000** | 2,341,000 | 2,858,000 |
+| 19 | ☐ Compressed Hezorime | 920.90 | **920.80** | 653.30 | 920.90 |
+| 20 | ☐ Compressed Hezorime III-Grade | 999.50 | **999.60** | 809.40 | 999.70 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 22 | ☐ Cryograph Resolver | 1 | **11,490,000** | 5,827,000 | 11,500,000 |
+| 21 | ☐ Cryograph Resolver | 1 | **11,480,000** | 5,827,000 | 11,490,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 23 | ☐ Arabellata SW-900-I | 4,401,000 | **4,614,000** | 5,624,000 | 4,613,000 |
+| 22 | ☐ Arabellata SW-900-I | 4,401,000 | **4,733,000** | 5,624,000 | 4,732,000 |
+| 23 | ☐ Cryostatic Suppressor | 6,005,000 | **6,007,000** | 6,188,000 | 6,006,000 |
 | 24 | ☐ Dread Guristas Inferno Heavy Assault Missile | 30,310 | **30,330** | 62,860 | 30,320 |
-| 25 | ☐ Heat Sink II | 711,400 | **714,200** | 714,200 | 724,100 |
+| 25 | ☐ Heat Sink II | 711,400 | **714,100** | 714,100 | 724,100 |
 
 ## 26. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
@@ -164,4 +157,4 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 34 | ☐ Huntsman SW-600-I | 9,318,000 | **9,289,000** | 7,337,000 | 9,290,000 |
 
 ---
-Wallet 496.71M · escrow 504.12M · stock 2.70B · in transit 1.41B · net worth 5.11B (liquidation 3.14B)
+Wallet 496.71M · escrow 492.11M · stock 2.71B · in transit 1.41B · net worth 5.11B (liquidation 3.14B)

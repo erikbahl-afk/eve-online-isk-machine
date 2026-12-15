@@ -45,7 +45,7 @@
   "key": "stale_sell:30",
   "severity": "info",
   "since": 1795219233.463793,
-  "text": "Sell order for Void XL in amarr still has 2,257 left after 31 days (repriced 2 d ago: step-down working)."
+  "text": "Sell order for Void XL in amarr still has 2,257 left after 32 days (repriced 2 d ago: step-down working)."
  },
  {
   "key": "stale_sell:46",
