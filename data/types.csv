@@ -2563,7 +2563,7 @@ type_id,name,volume,group_id
 45616,Proteus Propulsion - Interdiction Nullifier,,
 45617,Proteus Propulsion - Hyperspatial Optimization,40,957
 45618,Proteus Propulsion - Localized Injectors,40,957
-45619,Loki Propulsion - Interdiction Nullifier,,
+45619,Loki Propulsion - Interdiction Nullifier,40,957
 45620,Loki Propulsion - Intercalated Nanofibers,40,957
 45621,Loki Propulsion - Wake Limiter,40,957
 45622,Legion Core - Dissolution Sequencer,40,958
@@ -2942,6 +2942,7 @@ type_id,name,volume,group_id
 57488,Neurolink Protection Cell,5500,873
 57490,,0.01,1888
 57492,,0.01,1888
+57493,,0.01,1888
 57497,Axosomatic Neurolink Enhancer Reaction Formula,,
 57733,Golem GalNet StreamCast Unit SKIN,0.01,1950
 58876,,0.01,1950
