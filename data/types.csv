@@ -1957,6 +1957,7 @@ type_id,name,volume,group_id
 30628,,10,991
 30632,,10,991
 30752,Intact Hull Section,50,997
+30753,,50,997
 30832,Relic Analyzer II,5,538
 30834,Data Analyzer II,5,538
 30836,Salvager II,5,1122
@@ -3136,6 +3137,7 @@ type_id,name,volume,group_id
 81084,,1,303
 81143,Magmatic Gas,0.01,4729
 81144,Superionic Ice,1.5,4729
+81349,Fermionic Sequencer,,
 81350,Kerr Sequencer,0.001,4725
 81826,Metenox Moon Drill,6000,4744
 81920,Integrated Moon Drill Armature,3000,4086
@@ -3237,6 +3239,7 @@ type_id,name,volume,group_id
 88001,Babaroga,50000,900
 88119,Low-grade Wedge Alpha,,
 88120,Low-grade Wedge Beta,,
+88121,Low-grade Wedge Gamma,,
 88124,Low-grade Wedge Omega,,
 88125,Mid-grade Wedge Alpha,,
 88133,Historic Capsuleer Day SKIN Crate,0,1194
@@ -3563,7 +3566,7 @@ type_id,name,volume,group_id
 98442,Federation Hardpoint Booster II,1,303
 98443,Federation Hardpoint Booster III,1,303
 98445,,1,303
-98446,Republic Electronics Booster III,,
+98446,Republic Electronics Booster III,1,303
 98447,Republic Defense Booster I,1,303
 98448,,1,303
 98449,Republic Defense Booster III,1,303
@@ -3585,7 +3588,7 @@ type_id,name,volume,group_id
 98715,,25,40
 98716,Cryonic Medium Capacitor Booster,,
 98717,,5,46
-98722,,5,46
+98722,Cryonic 100MN Afterburner,5,46
 98839,Cryonic Component,0.001,1194
 98840,True Cryonic Component,0.001,1194
 98845,Imperial Navy Stasis Webifier,5,65

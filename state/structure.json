@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0598,
- "buy_orders": 5861,
- "buy_orders_reaching_jita": 5786,
+ "ask_ratio_median": 1.0553,
+ "buy_orders": 5857,
+ "buy_orders_reaching_jita": 5781,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6197,
+ "orders": 6193,
  "sell_orders": 336,
- "share_ask_below_jita": 0.306,
+ "share_ask_below_jita": 0.2989,
  "structure_id": 1042508032148,
- "t": 1797343253.588307,
+ "t": 1797350455.8165832,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -31,8 +31,8 @@
    "type_id": 25719
   },
   {
-   "best_ask": 88.51,
-   "gap": 0.8472,
+   "best_ask": 88.52,
+   "gap": 0.8473,
    "name": "",
    "s_ask": 13.52,
    "type_id": 21594
@@ -80,6 +80,13 @@
    "type_id": 45785
   },
   {
+   "best_ask": 63.8,
+   "gap": 0.5578,
+   "name": "",
+   "s_ask": 28.21,
+   "type_id": 23158
+  },
+  {
    "best_ask": 1726000.0,
    "gap": 0.5365,
    "name": "",
@@ -106,25 +113,88 @@
    "name": "",
    "s_ask": 8000000.0,
    "type_id": 47635
-  },
-  {
-   "best_ask": 6977000.0,
-   "gap": 0.5143,
-   "name": "",
-   "s_ask": 3389000.0,
-   "type_id": 45887
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 3006000.0,
+   "best_bid": 12410000.0,
+   "gap": 0.0008,
+   "name": "Republic Fleet Shield Recharger",
+   "s_bid_reach": 12420000.0,
+   "type_id": 37805
+  },
+  {
+   "best_bid": 12530000.0,
+   "gap": 0.0008,
+   "name": "Caldari Navy Kinetic Shield Hardener",
+   "s_bid_reach": 12540000.0,
+   "type_id": 17495
+  },
+  {
+   "best_bid": 142600000.0,
+   "gap": 0.0007,
+   "name": "Unstable 100MN Afterburner Mutaplasmid",
+   "s_bid_reach": 142700000.0,
+   "type_id": 47755
+  },
+  {
+   "best_bid": 32460000.0,
+   "gap": 0.0006,
+   "name": "Dark Blood Medium Capacitor Booster",
+   "s_bid_reach": 32480000.0,
+   "type_id": 14176
+  },
+  {
+   "best_bid": 17920.0,
+   "gap": 0.0006,
+   "name": "Laser Focusing Crystals",
+   "s_bid_reach": 17930.0,
+   "type_id": 11689
+  },
+  {
+   "best_bid": 233000000.0,
+   "gap": 0.0004,
+   "name": "Coreli A-Type Multispectrum Coating",
+   "s_bid_reach": 233100000.0,
+   "type_id": 18789
+  },
+  {
+   "best_bid": 3085000.0,
    "gap": 0.0003,
-   "name": "X-Large Ancillary Shield Booster",
-   "s_bid_reach": 3007000.0,
-   "type_id": 32780
+   "name": "Synth Crash Booster",
+   "s_bid_reach": 3086000.0,
+   "type_id": 28672
+  },
+  {
+   "best_bid": 47470000.0,
+   "gap": 0.0002,
+   "name": "Thukker Large Cap Battery",
+   "s_bid_reach": 47480000.0,
+   "type_id": 41220
+  },
+  {
+   "best_bid": 57090000.0,
+   "gap": 0.0002,
+   "name": "Worm",
+   "s_bid_reach": 57100000.0,
+   "type_id": 17930
+  },
+  {
+   "best_bid": 61310000.0,
+   "gap": 0.0002,
+   "name": "ORE Ice Mining Laser",
+   "s_bid_reach": 61320000.0,
+   "type_id": 37452
+  },
+  {
+   "best_bid": 97.03,
+   "gap": 0.0001,
+   "name": "Heavy Water",
+   "s_bid_reach": 97.04,
+   "type_id": 16272
   }
  ],
- "types": 3846,
- "types_also_in_jita": 3846,
- "types_bid_over_jita_reaching": 1
+ "types": 3834,
+ "types_also_in_jita": 3834,
+ "types_bid_over_jita_reaching": 11
 }
