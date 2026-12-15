@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.082,
- "buy_orders": 5827,
- "buy_orders_reaching_jita": 5754,
+ "ask_ratio_median": 1.08,
+ "buy_orders": 5860,
+ "buy_orders_reaching_jita": 5786,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6143,
- "sell_orders": 316,
- "share_ask_below_jita": 0.2652,
+ "orders": 6177,
+ "sell_orders": 317,
+ "share_ask_below_jita": 0.2586,
  "structure_id": 1042508032148,
- "t": 1797285659.9508126,
+ "t": 1797292875.9255347,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -38,18 +38,11 @@
    "type_id": 3301
   },
   {
-   "best_ask": 68.14,
-   "gap": 0.69,
+   "best_ask": 68.11,
+   "gap": 0.6899,
    "name": "",
    "s_ask": 21.12,
    "type_id": 21587
-  },
-  {
-   "best_ask": 8000000.0,
-   "gap": 0.6887,
-   "name": "",
-   "s_ask": 2490000.0,
-   "type_id": 46708
   },
   {
    "best_ask": 24.99,
@@ -59,13 +52,6 @@
    "type_id": 23165
   },
   {
-   "best_ask": 63.8,
-   "gap": 0.5578,
-   "name": "",
-   "s_ask": 28.21,
-   "type_id": 23158
-  },
-  {
    "best_ask": 500.0,
    "gap": 0.5,
    "name": "",
@@ -73,15 +59,15 @@
    "type_id": 90480
   },
   {
-   "best_ask": 60.0,
-   "gap": 0.4995,
+   "best_ask": 59.99,
+   "gap": 0.4994,
    "name": "",
    "s_ask": 30.03,
    "type_id": 23164
   },
   {
-   "best_ask": 45.41,
-   "gap": 0.4981,
+   "best_ask": 45.42,
+   "gap": 0.4982,
    "name": "",
    "s_ask": 22.79,
    "type_id": 21593
@@ -113,32 +99,39 @@
    "name": "",
    "s_ask": 400000000.0,
    "type_id": 45665
+  },
+  {
+   "best_ask": 128500000.0,
+   "gap": 0.4163,
+   "name": "",
+   "s_ask": 75000000.0,
+   "type_id": 48232
+  },
+  {
+   "best_ask": 99000000.0,
+   "gap": 0.3939,
+   "name": "",
+   "s_ask": 60000000.0,
+   "type_id": 47320
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 112700000.0,
-   "gap": 0.0009,
-   "name": "Republic Fleet Ballistic Control System",
-   "s_bid_reach": 112800000.0,
-   "type_id": 15683
+   "best_bid": 225000000.0,
+   "gap": 0.0004,
+   "name": "Pith X-Type X-Large Shield Booster",
+   "s_bid_reach": 225100000.0,
+   "type_id": 19208
   },
   {
-   "best_bid": 43710000.0,
-   "gap": 0.0005,
-   "name": "Federation Navy Stasis Webifier",
-   "s_bid_reach": 43730000.0,
-   "type_id": 17559
-  },
-  {
-   "best_bid": 47210000.0,
-   "gap": 0.0002,
-   "name": "Thukker Large Cap Battery",
-   "s_bid_reach": 47220000.0,
-   "type_id": 41220
+   "best_bid": 3739000.0,
+   "gap": 0.0003,
+   "name": "Torpedo Launcher II",
+   "s_bid_reach": 3740000.0,
+   "type_id": 2420
   }
  ],
- "types": 3812,
- "types_also_in_jita": 3812,
- "types_bid_over_jita_reaching": 3
+ "types": 3829,
+ "types_also_in_jita": 3829,
+ "types_bid_over_jita_reaching": 2
 }

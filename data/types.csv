@@ -3166,7 +3166,7 @@ type_id,name,volume,group_id
 84687,Mammoth Mabebu Exchange SKIN,,
 84689,,0.01,1950
 84741,,5,68
-84742,,5,379
+84742,Tisiphone's Modified Target Painter,5,379
 85084,Small Breacher Pod Launcher,5,4807
 85085,Medium Breacher Pod Launcher,10,4807
 85086,Cenotaph,15000,419
@@ -3329,7 +3329,7 @@ type_id,name,volume,group_id
 92453,Moreau’s Modified Expanded Scan Probe Launcher,5,481
 92454,Roden’s Modified Nanofiber Internal Structure,5,763
 92456,Presidential Mining Foreman Burst,60,1770
-92458,,60,1770
+92458,Presidential Skirmish Command Burst,60,1770
 92461,,5,5239
 92462,Darter TP-600-I,10,5239
 92463,Meganeura TP-900-I,25,5239
@@ -3578,6 +3578,7 @@ type_id,name,volume,group_id
 98712,,5,65
 98715,,25,40
 98716,Cryonic Medium Capacitor Booster,,
+98717,,5,46
 98839,Cryonic Component,0.001,1194
 98840,True Cryonic Component,0.001,1194
 98845,Imperial Navy Stasis Webifier,5,65
