@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0593,
- "buy_orders": 5866,
- "buy_orders_reaching_jita": 5790,
+ "buy_orders": 5862,
+ "buy_orders_reaching_jita": 5786,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6201,
- "sell_orders": 335,
- "share_ask_below_jita": 0.3132,
+ "orders": 6196,
+ "sell_orders": 334,
+ "share_ask_below_jita": 0.306,
  "structure_id": 1042508032148,
- "t": 1797357650.3989642,
+ "t": 1797364871.4989564,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -66,8 +66,8 @@
    "type_id": 53365
   },
   {
-   "best_ask": 24.98,
-   "gap": 0.5733,
+   "best_ask": 24.9,
+   "gap": 0.5719,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
@@ -117,35 +117,49 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 214100000.0,
+   "best_bid": 10810000.0,
+   "gap": 0.0009,
+   "name": "Unstable Ice Harvester Mutaplasmid",
+   "s_bid_reach": 10820000.0,
+   "type_id": 90523
+  },
+  {
+   "best_bid": 2143000.0,
    "gap": 0.0005,
-   "name": "Mackinaw",
-   "s_bid_reach": 214200000.0,
-   "type_id": 22548
+   "name": "Gravid Stasis Webifier Mutaplasmid",
+   "s_bid_reach": 2144000.0,
+   "type_id": 47701
   },
   {
-   "best_bid": 5304000.0,
+   "best_bid": 44900000.0,
    "gap": 0.0002,
-   "name": "Orbweaver SW-300-I",
-   "s_bid_reach": 5305000.0,
-   "type_id": 92033
+   "name": "Unstable Heat Sink Mutaplasmid",
+   "s_bid_reach": 44910000.0,
+   "type_id": 49729
   },
   {
-   "best_bid": 57170000.0,
+   "best_bid": 4937000.0,
    "gap": 0.0002,
-   "name": "Worm",
-   "s_bid_reach": 57180000.0,
-   "type_id": 17930
+   "name": "Gist X-Type Thermal Shield Hardener",
+   "s_bid_reach": 4938000.0,
+   "type_id": 19283
   },
   {
-   "best_bid": 68280000.0,
+   "best_bid": 79590000.0,
    "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 68290000.0,
-   "type_id": 18668
+   "name": "Pithum C-Type Medium Shield Booster",
+   "s_bid_reach": 79600000.0,
+   "type_id": 19187
+  },
+  {
+   "best_bid": 8282000.0,
+   "gap": 0.0001,
+   "name": "Raging Gamma Filament",
+   "s_bid_reach": 8283000.0,
+   "type_id": 47902
   }
  ],
- "types": 3829,
- "types_also_in_jita": 3829,
- "types_bid_over_jita_reaching": 4
+ "types": 3831,
+ "types_also_in_jita": 3831,
+ "types_bid_over_jita_reaching": 6
 }
