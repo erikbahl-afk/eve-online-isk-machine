@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.08,
- "buy_orders": 5860,
- "buy_orders_reaching_jita": 5786,
+ "buy_orders": 5851,
+ "buy_orders_reaching_jita": 5777,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6177,
- "sell_orders": 317,
+ "orders": 6169,
+ "sell_orders": 318,
  "share_ask_below_jita": 0.2586,
  "structure_id": 1042508032148,
- "t": 1797292875.9255347,
+ "t": 1797300066.6066835,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -38,13 +38,6 @@
    "type_id": 3301
   },
   {
-   "best_ask": 68.11,
-   "gap": 0.6899,
-   "name": "",
-   "s_ask": 21.12,
-   "type_id": 21587
-  },
-  {
    "best_ask": 24.99,
    "gap": 0.5734,
    "name": "",
@@ -59,8 +52,8 @@
    "type_id": 90480
   },
   {
-   "best_ask": 59.99,
-   "gap": 0.4994,
+   "best_ask": 59.98,
+   "gap": 0.4993,
    "name": "",
    "s_ask": 30.03,
    "type_id": 23164
@@ -113,25 +106,25 @@
    "name": "",
    "s_ask": 60000000.0,
    "type_id": 47320
+  },
+  {
+   "best_ask": 29.95,
+   "gap": 0.3923,
+   "name": "",
+   "s_ask": 18.2,
+   "type_id": 21592
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 225000000.0,
-   "gap": 0.0004,
-   "name": "Pith X-Type X-Large Shield Booster",
-   "s_bid_reach": 225100000.0,
-   "type_id": 19208
-  },
-  {
-   "best_bid": 3739000.0,
-   "gap": 0.0003,
-   "name": "Torpedo Launcher II",
-   "s_bid_reach": 3740000.0,
-   "type_id": 2420
+   "best_bid": 7322.0,
+   "gap": 0.0016,
+   "name": "Platinum",
+   "s_bid_reach": 7334.0,
+   "type_id": 16644
   }
  ],
- "types": 3829,
- "types_also_in_jita": 3829,
- "types_bid_over_jita_reaching": 2
+ "types": 3827,
+ "types_also_in_jita": 3827,
+ "types_bid_over_jita_reaching": 1
 }
