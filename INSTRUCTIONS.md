@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Mon 14 Dec 18:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Mon 14 Dec 20:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 34 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -22,26 +22,26 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 1 | ☐ Hyperspherical Housing | 62,620 | **82,950** | 62,620 | 82,960 |
-| 2 | ☐ Wightstorm Vitarka Booster IV | 38,990,000 | **29,990,000** | 26,540,000 | 30,000,000 |
+| 1 | ☐ Hyperspherical Housing | 62,620 | **82,940** | 62,620 | 82,950 |
+| 2 | ☐ Wightstorm Vitarka Booster IV | 38,990,000 | **31,890,000** | 26,540,000 | 31,900,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 3 | ☐ Cryostatic Suppressor | 7 | **8,348,000** | 6,246,000 | 8,349,000 |
+| 3 | ☐ Cryostatic Suppressor | 7 | **8,345,000** | 6,246,000 | 8,346,000 |
 | 4 | ☐ Gravid Vorton Tuning System Mutaplasmid | 3 | **88,990,000** | 60,970,000 | 89,000,000 |
-| 5 | ☐ Wightstorm Sunyata Booster IV | 10 | **30,090,000** | 28,680,000 | 30,100,000 |
-| 6 | ☐ Wightstorm Vitarka Booster IV | 5 | **29,990,000** | 26,640,000 | 30,000,000 |
+| 5 | ☐ Wightstorm Sunyata Booster IV | 10 | **29,990,000** | 28,680,000 | 30,000,000 |
+| 6 | ☐ Wightstorm Vitarka Booster IV | 5 | **31,890,000** | 26,640,000 | 31,900,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 7 | ☐ Compressed Hezorime | 650.70 | **494.40** | 814.10 | 494.30 |
-| 8 | ☐ Cryograph Resolver | 5,602,000 | **6,134,000** | 8,834,000 | 6,133,000 |
+| 7 | ☐ Compressed Hezorime | 650.70 | **497.20** | 814.10 | 497.10 |
+| 8 | ☐ Cryograph Resolver | 5,602,000 | **6,141,000** | 7,955,000 | 6,140,000 |
 | 9 | ☐ Wightstorm Rapture Booster IV | 20,940,000 | **21,520,000** | 23,380,000 | 21,510,000 |
 
 #### New buy orders
@@ -49,9 +49,9 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 10 | ☐ Compressed Kernite IV-Grade | 25,503 | **192.10** | 243.40 | 192.00 |
-| 11 | ☐ Compressed Omber IV-Grade | 1 | **137.30** | 148.30 | 137.20 |
-| 12 | ☐ Historic Yoiul Festival SKIN Crate | 9 | **7,009,000** | 10,520,000 | 7,008,000 |
+| 10 | ☐ Arch Angel EMP XL | 1,401 | **3,501** | 3,946 | 3,500 |
+| 11 | ☐ Compressed Kernite IV-Grade | 17 | **192.10** | 243.40 | 192.00 |
+| 12 | ☐ Historic Yoiul Festival SKIN Crate | 9 | **7,008,000** | 10,520,000 | 7,007,000 |
 
 ### Block 2 · should do · about 6 min
 _Short on time? Skip to the jump (step 26): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -69,7 +69,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 15 | ☐ Cryostatic Suppressor | 6,005,000 | **6,102,000** | 7,380,000 | 6,101,000 |
+| 15 | ☐ Cryostatic Suppressor | 6,005,000 | **6,102,000** | 7,378,000 | 6,101,000 |
 
 #### Buy for import
 _Market → search item → Buy. Only take sell orders in this station, never above the max._
@@ -83,7 +83,7 @@ Crystalline Carbonide Armor Plate	34643
 
 | # | Item | Qty | Max price per unit | Lowest when written |
 |---|---|---|---|---|
-| 16 | ☐ Caldari Navy Mjolnir Heavy Missile | 1 | **1,394** | 1,198 |
+| 16 | ☐ Caldari Navy Mjolnir Heavy Missile | 1 | **1,322** | 1,198 |
 | 17 | ☐ Crystalline Carbonide Armor Plate | 34,643 | **9,313** | 7,365 |
 
 #### Ship to the other hub
@@ -108,16 +108,16 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 22 | ☐ Cryograph Resolver | 1 | **9,992,000** | 5,827,000 | 9,993,000 |
+| 22 | ☐ Cryograph Resolver | 1 | **8,998,000** | 5,827,000 | 8,999,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 23 | ☐ Arabellata SW-900-I | 4,401,000 | **4,567,000** | 5,624,000 | 4,566,000 |
-| 24 | ☐ Dread Guristas Inferno Heavy Assault Missile | 30,310 | **30,310** | 62,860 | 30,300 |
-| 25 | ☐ Heat Sink II | 711,400 | **714,000** | 714,000 | 724,000 |
+| 23 | ☐ Arabellata SW-900-I | 4,401,000 | **4,571,000** | 5,624,000 | 4,570,000 |
+| 24 | ☐ Dread Guristas Inferno Heavy Assault Missile | 30,310 | **30,320** | 62,860 | 30,310 |
+| 25 | ☐ Heat Sink II | 711,400 | **714,100** | 714,100 | 724,000 |
 
 ## 26. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
@@ -132,9 +132,9 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 27 | ☐ 'Cartel' Power Diagnostic System I | 67,300,000 | **67,270,000** | 30,280,000 | 67,280,000 |
-| 28 | ☐ Exigent Medium Drone Firepower Mutaplasmid | 33,740,000 | **33,480,000** | 28,210,000 | 33,490,000 |
+| 28 | ☐ Exigent Medium Drone Firepower Mutaplasmid | 33,740,000 | **33,460,000** | 28,210,000 | 33,470,000 |
 | 29 | ☐ Limited Expanded 'Archiver' Cargo | 48,130,000 | **48,120,000** | 25,080,000 | 48,130,000 |
-| 30 | ☐ Torrent | 257,300,000 | **254,300,000** | 250,900,000 | 254,400,000 |
+| 30 | ☐ Torrent | 257,300,000 | **254,200,000** | 250,900,000 | 254,300,000 |
 
 ### Block 2 · should do · about 1 min
 
@@ -143,7 +143,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 31 | ☐ Dual Heavy Pulse Laser II | 6,345,000 | **5,786,000** | 4,075,000 | 5,787,000 |
+| 31 | ☐ Dual Heavy Pulse Laser II | 6,345,000 | **5,784,000** | 4,075,000 | 5,785,000 |
 | 32 | ☐ Naga Navy Issue | 187,000,000 | **187,000,000** | 187,000,000 | 179,900,000 |
 
 ### Block 3 · if there's time · about 1 min
@@ -154,7 +154,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 33 | ☐ Caldari Drone Specialization | 1,899,000 | **1,709,000** | 1,099,000 | 4,430,000 |
-| 34 | ☐ Huntsman SW-600-I | 9,318,000 | **9,307,000** | 7,337,000 | 9,308,000 |
+| 34 | ☐ Huntsman SW-600-I | 9,318,000 | **9,294,000** | 7,337,000 | 9,295,000 |
 
 ---
 Wallet 495.32M · escrow 546.16M · stock 2.66B · in transit 1.41B · net worth 5.11B (liquidation 3.42B)

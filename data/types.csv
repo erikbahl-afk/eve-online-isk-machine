@@ -2234,6 +2234,7 @@ type_id,name,volume,group_id
 33956,Low-grade Amulet Epsilon,1,300
 33957,Low-grade Amulet Gamma,1,300
 33958,,1,300
+33959,Low-grade Snake Alpha,,
 33960,Low-grade Snake Beta,1,300
 33961,Low-grade Snake Delta,1,300
 33962,,1,300
@@ -3596,3 +3597,4 @@ type_id,name,volume,group_id
 99268,,0.01,1950
 99271,,0.01,1950
 99273,,0.01,1950
+99327,LAD Foundry Background,,
