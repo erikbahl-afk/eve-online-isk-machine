@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0593,
- "buy_orders": 5862,
- "buy_orders_reaching_jita": 5786,
+ "ask_ratio_median": 1.0609,
+ "buy_orders": 5878,
+ "buy_orders_reaching_jita": 5802,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6196,
- "sell_orders": 334,
- "share_ask_below_jita": 0.306,
+ "orders": 6213,
+ "sell_orders": 335,
+ "share_ask_below_jita": 0.3025,
  "structure_id": 1042508032148,
- "t": 1797364871.4989564,
+ "t": 1797372062.5059369,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -52,15 +52,15 @@
    "type_id": 52281
   },
   {
-   "best_ask": 65.98,
-   "gap": 0.6799,
+   "best_ask": 65.95,
+   "gap": 0.6798,
    "name": "",
    "s_ask": 21.12,
    "type_id": 21587
   },
   {
-   "best_ask": 3000000.0,
-   "gap": 0.6097,
+   "best_ask": 3497000.0,
+   "gap": 0.6651,
    "name": "",
    "s_ask": 1171000.0,
    "type_id": 53365
@@ -87,13 +87,6 @@
    "type_id": 23158
   },
   {
-   "best_ask": 1726000.0,
-   "gap": 0.5365,
-   "name": "",
-   "s_ask": 800000.0,
-   "type_id": 45934
-  },
-  {
    "best_ask": 14770000.0,
    "gap": 0.5261,
    "name": "",
@@ -113,53 +106,74 @@
    "name": "",
    "s_ask": 8000000.0,
    "type_id": 47635
+  },
+  {
+   "best_ask": 6971000.0,
+   "gap": 0.5138,
+   "name": "",
+   "s_ask": 3389000.0,
+   "type_id": 45887
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 10810000.0,
-   "gap": 0.0009,
-   "name": "Unstable Ice Harvester Mutaplasmid",
-   "s_bid_reach": 10820000.0,
-   "type_id": 90523
+   "best_bid": 136000000.0,
+   "gap": 0.0007,
+   "name": "Inherent Implants 'Highwall' Mining MX-1005",
+   "s_bid_reach": 136100000.0,
+   "type_id": 22535
   },
   {
-   "best_bid": 2143000.0,
+   "best_bid": 15040000.0,
+   "gap": 0.0007,
+   "name": "Capsule Aurora Universalis SKIN",
+   "s_bid_reach": 15050000.0,
+   "type_id": 57004
+  },
+  {
+   "best_bid": 19180000.0,
    "gap": 0.0005,
-   "name": "Gravid Stasis Webifier Mutaplasmid",
-   "s_bid_reach": 2144000.0,
-   "type_id": 47701
+   "name": "Capsule YC119 Capsuleer Day SKIN",
+   "s_bid_reach": 19190000.0,
+   "type_id": 45482
   },
   {
-   "best_bid": 44900000.0,
+   "best_bid": 3507000.0,
+   "gap": 0.0003,
+   "name": "425mm Railgun II",
+   "s_bid_reach": 3508000.0,
+   "type_id": 3090
+  },
+  {
+   "best_bid": 405900.0,
    "gap": 0.0002,
-   "name": "Unstable Heat Sink Mutaplasmid",
-   "s_bid_reach": 44910000.0,
-   "type_id": 49729
+   "name": "Small Cap Battery II",
+   "s_bid_reach": 406000.0,
+   "type_id": 3488
   },
   {
-   "best_bid": 4937000.0,
+   "best_bid": 5445000.0,
    "gap": 0.0002,
-   "name": "Gist X-Type Thermal Shield Hardener",
-   "s_bid_reach": 4938000.0,
-   "type_id": 19283
+   "name": "Inshore EC-300-I",
+   "s_bid_reach": 5446000.0,
+   "type_id": 92039
   },
   {
-   "best_bid": 79590000.0,
-   "gap": 0.0001,
-   "name": "Pithum C-Type Medium Shield Booster",
-   "s_bid_reach": 79600000.0,
-   "type_id": 19187
+   "best_bid": 544700000.0,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 544800000.0,
+   "type_id": 19539
   },
   {
-   "best_bid": 8282000.0,
-   "gap": 0.0001,
-   "name": "Raging Gamma Filament",
-   "s_bid_reach": 8283000.0,
-   "type_id": 47902
+   "best_bid": 5607000.0,
+   "gap": 0.0002,
+   "name": "Orbweaver SW-300-I",
+   "s_bid_reach": 5608000.0,
+   "type_id": 92033
   }
  ],
- "types": 3831,
- "types_also_in_jita": 3831,
- "types_bid_over_jita_reaching": 6
+ "types": 3839,
+ "types_also_in_jita": 3839,
+ "types_bid_over_jita_reaching": 8
 }

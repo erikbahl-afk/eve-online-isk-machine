@@ -846,6 +846,7 @@ type_id,name,volume,group_id
 15751,Republic Fleet 50MN Microwarpdrive,10,46
 15753,Republic Fleet 10MN Afterburner,5,46
 15757,,5,46
+15759,Federation Navy 5MN Microwarpdrive,10,46
 15761,,5,46
 15764,Federation Navy 50MN Microwarpdrive,10,46
 15766,Federation Navy 10MN Afterburner,5,46
@@ -1466,6 +1467,7 @@ type_id,name,volume,group_id
 22126,Mid-grade Snake Beta,1,300
 22127,Mid-grade Snake Delta,1,300
 22128,Mid-grade Snake Epsilon,1,300
+22137,,1,300
 22229,Ice Harvester II,5,464
 22242,,0.01,268
 22291,Ballistic Control System II,5,367
