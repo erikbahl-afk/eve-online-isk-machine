@@ -1,4 +1,4 @@
-# Summary · Wed 16 Dec 12:00 PST
+# Summary · Wed 16 Dec 14:00 PST
 
 Updated every ~2 hours. **Your real character** is the first section; everything after it is the **practice trader** (pretend ISK, real market data). Each section starts with a line on how to read it.
 
@@ -37,11 +37,11 @@ _Read from the game over SSO. Shows how far the skill plan is and what needs you
 ## 2. Practice portfolio
 _The paper trader started with 5.00B on 28 Oct. Net worth counts stock at what we paid; liquidation is the worst case if we dumped everything into buy orders right now._
 
-- **Net worth:** 5.10B (+2.00% in 49.1 days) · liquidation 3.20B
-- **Where the ISK is:** cash 466.60M · locked in buy orders 292.05M · stock 2.43B · on a courier 1.91B
+- **Net worth:** 5.10B (+2.00% in 49.2 days) · liquidation 3.20B
+- **Where the ISK is:** cash 466.60M · locked in buy orders 285.79M · stock 2.44B · on a courier 1.91B
 - **Profit so far (realized):** 100.12M. That's completed sales minus every fee paid. Fees: broker 262.77M, relist 114.73M, sales tax 122.51M, courier 483.00M
 - **Location:** amarr · import hub amarr · shipments on the way 2
-- **What's limiting profit** (near 100% = the bottleneck): order slots 39/113 · ISK in use 91% · your time last plan 24 of 25 min
+- **What's limiting profit** (near 100% = the bottleneck): order slots 39/113 · ISK in use 91% · your time last plan 23 of 25 min
 
 ## 3. Results by strategy
 _station = buy and sell in the same hub · import = buy in Jita, ship, sell elsewhere · spec = bets ahead of patches. Realized stays at 0 until items actually sell._
@@ -49,7 +49,7 @@ _station = buy and sell in the same hub · import = buy in Jita, ship, sell else
 | Strategy | Spent buying | Sold for | Fees | Realized profit |
 |---|---|---|---|---|
 | import | 4.86B | 2.51B | 717.30M | 159.17M |
-| station | 2.03B | 1.13B | 143.21M | -59.05M |
+| station | 2.04B | 1.13B | 143.21M | -59.05M |
 
 ## 4. Strategy experiments
 _Separate pretend portfolios trading the same market with the same logins but different settings. Whichever wins for about 2 weeks gets adopted by the main one._
@@ -62,7 +62,7 @@ _Separate pretend portfolios trading the same market with the same logins but di
 | imports_only | bold | 5.16B | +3.25% | 83% | 162.32M | BOLD (clock restarts 12-04: 0 trades to 12-03, see journal): no Jita station bids at all, so cash stays free for full import contracts (main: station -52M, import +173M) |
 | start_1b_defer | regular | 1.01B | +1.03% | 100% | 10.31M | flex probe (12-10): 1B start + maint_defer_rate 5M/min: upkeep under 5 M/min waits until after new buys (start_1b spends 27-34% of capped sessions on it) |
 | stale_step_20 | regular | 5.17B | +3.40% | 88% | 170.03M | risk probe: stale_step 0.20 (vs 0.10): faster step-down of stale sells frees capital sooner; judged on liq, unsold, realized |
-| min_history_30 | regular | 4.98B | -0.47% | 85% | -23.60M | audit probe (12-14): pick_min_history_days 30: no new buys in items with <30 d of official history (main holds 0.96B = 19% NW in 6-day-old Wightstorm/Cryo items); judged vs control_fresh on realized, liq, worst position |
+| min_history_30 | regular | 4.98B | -0.47% | 91% | -23.60M | audit probe (12-14): pick_min_history_days 30: no new buys in items with <30 d of official history (main holds 0.96B = 19% NW in 6-day-old Wightstorm/Cryo items); judged vs control_fresh on realized, liq, worst position |
 
 ## 5. Recent simulated logins
 _When the practice 'you' logged in, which hubs it visited, and how much of the checklist it got through. Partial = the session was cut short on purpose, to test that._
@@ -102,73 +102,73 @@ _Market size = ISK spent per day buying from sell orders in that station. Items 
 
 | Hub | Market size/day | Station items | Station profit/day | Import items | Import profit/day |
 |---|---|---|---|---|---|
-| jita | 5.52T | 767 | 279.63M | - | - |
-| amarr | 624.02B | 148 | 138.72M | 108 | 357.91M |
-| dodixie | 188.01B | 14 | 27.35M | 100 | 261.19M |
-| rens | 32.50B | 2 | 4.27M | 21 | 113.17M |
-| hek | 76.81B | 3 | 5.69M | 37 | 164.39M |
+| jita | 5.52T | 780 | 273.90M | - | - |
+| amarr | 626.66B | 150 | 141.01M | 110 | 390.16M |
+| dodixie | 189.90B | 13 | 27.05M | 102 | 286.49M |
+| rens | 32.56B | 2 | 4.98M | 25 | 129.88M |
+| hek | 76.76B | 5 | 8.37M | 35 | 161.56M |
 
 ## 8. Best items to trade inside Jita
 _Buy at the highest buy price + 1 tick, sell at the lowest sell price − 1 tick. Margin is after all fees. On top = how much of the time between your logins our order would stay the best price before a rival undercuts it (sell side / buy side). Limited by = which resource it eats most: order slots, ISK, or your time._
 
 | Item | Buy → sell price | Margin | Sold per day | On top (sell/buy) | Profit/day | Limited by |
 |---|---|---|---|---|---|---|
-| Arabellata SW-900-I | 5.14M → 7.65M | 40.0% | 7.5 | 23% / 21% | 15.03M | time |
-| Corpum C-Type Medium Energy Neutralizer | 79.98M → 121.30M | 42.8% | 0.4 | 22% / 21% | 12.32M | time |
-| 'Aergia' Hobgoblin SW-300 | 2.00M → 3.47M | 63.4% | 7.5 | 45% / 78% | 9.39M | time |
-| Mid-grade Rapture Gamma | 122.10M → 153.90M | 18.4% | 0.4 | 48% / 71% | 9.26M | time |
-| Cryograph Exactor | 2.46M → 3.60M | 37.7% | 13.0 | 21% / 22% | 11.79M | time |
-| Compact Compounds | 206.60k → 311.20k | 41.8% | 135.3 | 22% / 21% | 11.44M | time |
-| Centum C-Type Medium Armor Repairer | 90.75M → 123.00M | 27.4% | 0.5 | 23% / 21% | 11.77M | ISK |
-| 50000MN Quad LiF Restrained Microwarpdrive | 70.34M → 95.53M | 27.7% | 0.5 | 45% / 55% | 9.47M | time |
-| Shadow Serpentis Neutron Blaster Cannon | 29.84M → 53.64M | 69.5% | 0.4 | 51% / 50% | 9.24M | time |
-| Syndicate 800mm Steel Plates | 72.57M → 95.98M | 24.3% | 0.5 | 46% / 52% | 8.98M | time |
-| ORE White Salvage Package | 16.78M → 21.00M | 17.5% | 3.0 | 61% / 47% | 8.65M | time |
-| Low-grade Virtue Beta | 31.11M → 64.73M | 96.4% | 0.3 | 46% / 50% | 8.78M | time |
+| Arabellata SW-900-I | 5.15M → 7.64M | 39.7% | 7.5 | 23% / 21% | 14.94M | time |
+| Corpum C-Type Medium Energy Neutralizer | 80.17M → 121.30M | 42.4% | 0.4 | 22% / 21% | 12.12M | time |
+| Mid-grade Rapture Gamma | 122.10M → 153.80M | 18.3% | 0.4 | 48% / 72% | 9.15M | time |
+| 50000MN Quad LiF Restrained Microwarpdrive | 70.34M → 95.53M | 27.7% | 0.5 | 45% / 55% | 9.38M | time |
+| Centum C-Type Medium Armor Repairer | 91.17M → 123.00M | 26.8% | 0.5 | 23% / 21% | 11.44M | ISK |
+| Shadow Serpentis Neutron Blaster Cannon | 29.85M → 53.64M | 69.4% | 0.4 | 51% / 49% | 9.18M | time |
+| Kerr Sequencer | 401.80 → 649.90 | 52.4% | 52540.2 | 22% / 23% | 10.86M | time |
+| Syndicate 800mm Steel Plates | 72.57M → 95.98M | 24.3% | 0.5 | 46% / 52% | 8.83M | time |
+| Low-grade Virtue Beta | 31.11M → 64.73M | 96.4% | 0.3 | 46% / 50% | 8.70M | time |
+| Centus A-Type EM Armor Hardener | 117.30M → 210.10M | 68.9% | 0.1 | 45% / 48% | 8.74M | time |
+| Compressed Hezorime | 505.40 → 919.80 | 71.6% | 25541.0 | 51% / 25% | 9.15M | time |
+| 19280 | 94.96M → 117.40M | 16.1% | 0.5 | 49% / 88% | 7.13M | time |
 
 ## 9. Best items to import Jita → Amarr
 _Buy from Jita sellers, ship by courier, sell just under the cheapest seller there. Margin is after shipping and fees. m³ = cargo volume per unit._
 
 | Item | Jita price → sell price | m³ | Margin | Sold per day | On top | Profit/day | Limited by |
 |---|---|---|---|---|---|---|---|
-| Triplot Scan Acquisition Array | 280.90M → 397.90M | 5.0 | 30.1% | 0.2 | 68% | 17.50M | ISK |
-| Loki Defensive - Adaptive Defense Node | 42.45M → 80.62M | 40.0 | 76.1% | 0.5 | 26% | 14.94M | time |
-| Limited Expanded 'Archiver' Cargo | 21.85M → 48.08M | 5.0 | 104.7% | 0.6 | 51% | 13.21M | time |
-| True Sansha Reactor Control Unit | 9.00M → 20.88M | 5.0 | 116.2% | 1.3 | 48% | 13.15M | time |
-| Hound | 13.29M → 22.44M | 2,500.0 | 39.8% | 2.2 | 45% | 11.54M | time |
-| Mid-grade Virtue Epsilon | 399.80M → 524.30M | 1.0 | 20.1% | 0.3 | 47% | 26.38M | ISK |
-| Crystalline Carbonide Armor Plate | 7.36k → 11.77k | 1.0 | 37.1% | 3888.9 | 27% | 10.53M | time |
-| Imperial Navy Infiltrator | 1.94M → 2.55M | 10.0 | 20.6% | 52.7 | 45% | 20.82M | ISK |
-| Mid-grade Virtue Alpha | 75.00M → 107.80M | 1.0 | 32.1% | 0.4 | 53% | 9.63M | ISK |
-| Republic Fleet 1MN Afterburner | 43.02M → 83.93M | 5.0 | 81.0% | 0.2 | 87% | 7.84M | time |
-| Heavy Assault Missile Launcher II | 1.13M → 1.54M | 10.0 | 25.0% | 31.6 | 26% | 8.82M | time |
-| 'Interruptive' Warp Disruptor | 28.42M → 44.61M | 5.0 | 44.7% | 0.6 | 70% | 7.84M | time |
+| Imperial Navy Infiltrator | 1.64M → 2.56M | 10.0 | 44.2% | 52.5 | 45% | 37.72M | ISK |
+| Triplot Scan Acquisition Array | 280.00M → 397.90M | 5.0 | 30.6% | 0.2 | 69% | 17.56M | ISK |
+| Loki Defensive - Adaptive Defense Node | 42.47M → 80.62M | 40.0 | 76.0% | 0.5 | 26% | 14.67M | time |
+| Limited Expanded 'Archiver' Cargo | 21.85M → 48.08M | 5.0 | 104.7% | 0.6 | 51% | 13.09M | time |
+| True Sansha Reactor Control Unit | 8.89M → 19.99M | 5.0 | 109.3% | 1.2 | 47% | 12.06M | time |
+| Mid-grade Virtue Epsilon | 399.70M → 523.80M | 1.0 | 20.1% | 0.3 | 47% | 25.86M | ISK |
+| Federation Navy 5MN Microwarpdrive | 28.49M → 43.98M | 10.0 | 42.2% | 0.7 | 93% | 8.94M | time |
+| Crystalline Carbonide Armor Plate | 7.36k → 11.75k | 1.0 | 36.9% | 3876.3 | 27% | 10.42M | time |
+| Sisters Combat Scanner Probe | 470.00k → 617.50k | 1.0 | 20.4% | 164.6 | 23% | 15.53M | ISK |
+| Republic Fleet 1MN Afterburner | 43.02M → 83.93M | 5.0 | 81.0% | 0.2 | 87% | 7.76M | time |
+| 'Interruptive' Warp Disruptor | 28.42M → 44.61M | 5.0 | 44.7% | 0.6 | 70% | 7.77M | time |
+| Heavy Assault Missile Launcher II | 1.14M → 1.52M | 10.0 | 22.2% | 31.6 | 26% | 7.89M | time |
 
 ## 10. Cornering watchlist (read-only, nothing is traded)
 _Items where buying out the cheapest few sell orders and relisting higher would pay on paper. We only watch them, to learn whether such prices hold or get undercut._
 
 | Hub | Item | Cheapest now | Buy out | Cost | Relist at | Paper profit | Return | Days to sell | Rival updates/day |
 |---|---|---|---|---|---|---|---|---|---|
-| jita | Zainou 'Deadeye' Target Navigation Prediction TN-902 | 6.80M | 5 orders / 53 units | 391.70M | 11.33M | 179.51M | 46% | 7.2 | 1.5 |
-| jita | Eifyr and Co. 'Gunslinger' Motion Prediction MR-702 | 7.49M | 5 orders / 44 units | 349.33M | 12.49M | 173.44M | 50% | 4.8 | 1.9 |
+| jita | Zainou 'Deadeye' Target Navigation Prediction TN-902 | 6.80M | 5 orders / 53 units | 391.70M | 11.33M | 179.51M | 46% | 7.3 | 1.5 |
+| jita | Eifyr and Co. 'Gunslinger' Motion Prediction MR-702 | 7.49M | 5 orders / 42 units | 334.35M | 12.49M | 164.66M | 49% | 4.5 | 1.9 |
 | jita | Heavy Interdiction Cruisers | 37.40M | 1 orders / 10 units | 374.00M | 55.00M | 149.19M | 40% | 5.1 | 0.9 |
-| jita | Abyssal Ore Processing | 24.50M | 3 orders / 15 units | 369.10M | 36.30M | 148.86M | 40% | 1.9 | 1.5 |
-| jita | Felsic Magma | 6.47 | 5 orders / 61,051,975 units | 397.77M | 9.23 | 138.27M | 35% | 8.4 | 2.9 |
-| jita | Advanced Armor Layering | 15.81M | 3 orders / 22 units | 367.55M | 23.80M | 130.52M | 36% | 4.2 | 2.1 |
+| jita | Felsic Magma | 6.47 | 5 orders / 61,051,975 units | 397.77M | 9.23 | 138.27M | 35% | 9.0 | 2.9 |
+| jita | Advanced Armor Layering | 15.80M | 3 orders / 21 units | 351.53M | 23.79M | 123.70M | 35% | 4.0 | 2.3 |
 | jita | Zainou 'Snapshot' Light Missiles LM-902 | 6.46M | 4 orders / 48 units | 310.34M | 9.25M | 112.01M | 36% | 9.7 | 0.6 |
-| jita | Blood Multifrequency M | 1.73M | 4 orders / 132 units | 250.73M | 2.87M | 109.77M | 44% | 9.7 | 2.3 |
-| jita | Medium Auxiliary Thrusters I | 1.14M | 9 orders / 261 units | 299.89M | 1.65M | 109.02M | 36% | 10.0 | 2.8 |
-| jita | Heavy Compact Entropic Disintegrator | 19.77M | 8 orders / 15 units | 298.02M | 28.49M | 108.50M | 36% | 7.5 | 1.4 |
+| jita | Blood Multifrequency M | 1.73M | 4 orders / 132 units | 250.73M | 2.87M | 109.77M | 44% | 9.8 | 2.3 |
+| jita | Heavy Compact Entropic Disintegrator | 19.77M | 8 orders / 15 units | 298.02M | 28.49M | 108.50M | 36% | 7.8 | 1.4 |
+| jita | Vindicator Penumbral Shadows SKIN | 50.00M | 6 orders / 6 units | 375.88M | 84.55M | 106.69M | 28% | 8.3 | 1.5 |
+| jita | Torpedo Specialization | 5.45M | 8 orders / 63 units | 375.32M | 7.88M | 97.04M | 26% | 8.3 | 1.6 |
 
 ## 11. Data health
 _Is the market data flowing? Orders = orders seen in the station · Hours today = hours of data collected since 00:00 UTC · Trades seen = trades inferred since the last snapshot. Any note means something went wrong._
 
 | Hub | Orders | Hours today | Trades seen | Note |
 |---|---|---|---|---|
-| jita | 381,705 | 22.0 | 8,220 |  |
-| amarr | 132,111 | 22.0 | 2,986 |  |
-| dodixie | 72,617 | 22.0 | 1,096 |  |
-| rens | 34,396 | 22.0 | 519 |  |
-| hek | 43,430 | 22.0 | 601 |  |
+| jita | 382,407 | 24.0 | 8,933 |  |
+| amarr | 132,230 | 24.0 | 2,914 |  |
+| dodixie | 72,536 | 24.0 | 1,560 |  |
+| rens | 34,385 | 24.0 | 501 |  |
+| hek | 43,488 | 24.0 | 684 |  |
 
-_This run took 57 s (market data 23 s, stats and character 8 s, experiments 24 s, main portfolio 2 s, cornering scan 0 s, ESI back-off 0 s; 1,476 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._
+_This run took 58 s (market data 25 s, stats and character 5 s, experiments 26 s, main portfolio 2 s, cornering scan 0 s, ESI back-off 0 s; 1,482 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._

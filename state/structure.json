@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0773,
- "buy_orders": 5832,
- "buy_orders_reaching_jita": 5757,
+ "buy_orders": 5798,
+ "buy_orders_reaching_jita": 5723,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6163,
- "sell_orders": 331,
- "share_ask_below_jita": 0.2903,
+ "orders": 6128,
+ "sell_orders": 330,
+ "share_ask_below_jita": 0.2796,
  "structure_id": 1042508032148,
- "t": 1797451269.4923172,
+ "t": 1797458457.2270381,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -17,7 +17,7 @@
    "type_id": 84408
   },
   {
-   "best_ask": 94.98,
+   "best_ask": 94.97,
    "gap": 0.8878,
    "name": "",
    "s_ask": 10.66,
@@ -38,8 +38,8 @@
    "type_id": 3301
   },
   {
-   "best_ask": 2998000.0,
-   "gap": 0.6094,
+   "best_ask": 2900000.0,
+   "gap": 0.5962,
    "name": "",
    "s_ask": 1171000.0,
    "type_id": 53365
@@ -80,8 +80,8 @@
    "type_id": 45954
   },
   {
-   "best_ask": 36640000.0,
-   "gap": 0.5087,
+   "best_ask": 36630000.0,
+   "gap": 0.5086,
    "name": "",
    "s_ask": 18000000.0,
    "type_id": 48219
@@ -117,28 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 171300000.0,
-   "gap": 0.0012,
-   "name": "Nightmare Media Miasma SKIN",
-   "s_bid_reach": 171500000.0,
-   "type_id": 84131
-  },
-  {
-   "best_bid": 53270000.0,
-   "gap": 0.0008,
-   "name": "Corelum C-Type Multispectrum Energized Membrane",
-   "s_bid_reach": 53310000.0,
-   "type_id": 18799
-  },
-  {
-   "best_bid": 4852.0,
-   "gap": 0.0002,
-   "name": "Powdered C-540 Graphite",
-   "s_bid_reach": 4853.0,
-   "type_id": 30019
+   "best_bid": 95070000.0,
+   "gap": 0.0001,
+   "name": "",
+   "s_bid_reach": 95080000.0,
+   "type_id": 19145
   }
  ],
- "types": 3824,
- "types_also_in_jita": 3824,
- "types_bid_over_jita_reaching": 3
+ "types": 3812,
+ "types_also_in_jita": 3812,
+ "types_bid_over_jita_reaching": 1
 }

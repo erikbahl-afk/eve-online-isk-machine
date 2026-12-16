@@ -1916,7 +1916,7 @@ type_id,name,volume,group_id
 28813,Mid-grade Virtue Omega,1,300
 28844,Rhea,,
 28848,,1300000,902
-28850,,1300000,902
+28850,Ark,1300000,902
 28974,Vaccines,3,1040
 29015,Targeting Range Dampening Script,,
 29336,Scythe Fleet Issue,10000,26
@@ -2507,6 +2507,7 @@ type_id,name,volume,group_id
 42210,,1,300
 42212,High-grade Asklepian Gamma,1,300
 42213,High-grade Asklepian Delta,1,300
+42214,,1,300
 42215,High-grade Asklepian Omega,1,300
 42244,Porpoise,50000,941
 42685,Sunesis,5000,420
@@ -3550,6 +3551,7 @@ type_id,name,volume,group_id
 98279,Cryostorm Reconciler,0.1,4972
 98283,ORE Green Salvage Package,1,1194
 98284,ORE White Salvage Package,1,1194
+98286,,1,1194
 98296,Gradated Sunrise - Unlimited,,
 98306,Minmatar Republic Emblem - Unlimited,,
 98317,Carmine Chrome Metallic - Unlimited,,
