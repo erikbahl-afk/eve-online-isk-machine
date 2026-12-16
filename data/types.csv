@@ -368,6 +368,7 @@ type_id,name,volume,group_id
 8529,,20,38
 8635,Large Murky Compact Remote Shield Booster,25,41
 8639,,25,41
+8641,,25,41
 8759,,5,55
 8863,200mm Light 'Scout' Autocannon I,5,55
 9127,220mm Medium 'Scout' Autocannon I,10,55
@@ -2905,6 +2906,7 @@ type_id,name,volume,group_id
 56716,Protective Equipment Patterns,0.1,526
 57004,Capsule Aurora Universalis SKIN,0.01,1950
 57064,Rifter Zakura Shumyu SKIN,,
+57111,,1,300
 57112,Low-grade Rapture Gamma,,
 57113,Low-grade Rapture Delta,1,300
 57117,Mid-grade Rapture Alpha,1,300
@@ -3529,6 +3531,7 @@ type_id,name,volume,group_id
 98241,Wightstorm Rapture Booster II,1,303
 98243,Wightstorm Rapture Booster IV,1,303
 98245,Wightstorm Cetana Booster II,1,303
+98246,,1,303
 98251,Wightstorm Vitarka Booster IV,1,303
 98268,Akoman Sanguinary Savant SKIN,0.01,1950
 98271,Cryograph Diffractor,0.1,4972
