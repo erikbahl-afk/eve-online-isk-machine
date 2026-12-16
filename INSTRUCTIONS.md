@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Tue 15 Dec 21:57 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Tue 15 Dec 22:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 31 · **Est. time:** 21 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -58,8 +58,8 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 7 | ☐ Cryostatic Suppressor | 7,495,000 | **7,398,000** | 6,246,000 | 7,399,000 |
-| 8 | ☐ Hyperspherical Housing | 62,620 | **69,990** | 62,620 | 70,000 |
+| 7 | ☐ Cryostatic Suppressor | 7,495,000 | **7,397,000** | 6,246,000 | 7,398,000 |
+| 8 | ☐ Hyperspherical Housing | 62,620 | **69,980** | 62,620 | 69,990 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -74,7 +74,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Wightstorm Nirvana Booster IV | 18,410,000 | **18,600,000** | 22,090,000 | 18,590,000 |
+| 11 | ☐ Wightstorm Nirvana Booster IV | 18,410,000 | **18,590,000** | 22,090,000 | 18,580,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
@@ -103,7 +103,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 20 | ☐ Cryostatic Suppressor | 9 | **7,398,000** | 6,436,000 | 7,399,000 |
+| 20 | ☐ Cryostatic Suppressor | 9 | **7,397,000** | 6,436,000 | 7,398,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -130,8 +130,8 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 25 | ☐ Bomb Launcher II | 2,849,000 | **2,856,000** | 2,341,000 | 2,857,000 |
 | 26 | ☐ Compressed Hezorime | 920.80 | **920.90** | 653.30 | 921.00 |
-| 27 | ☐ Wightstorm Vitarka Booster IV | 27,980,000 | **26,640,000** | 26,640,000 | 25,870,000 |
-| 28 | ☐ Wightstorm Vitarka Booster IV | 27,980,000 | **26,540,000** | 26,540,000 | 25,870,000 |
+| 27 | ☐ Wightstorm Vitarka Booster IV | 27,980,000 | **26,640,000** | 26,640,000 | 25,320,000 |
+| 28 | ☐ Wightstorm Vitarka Booster IV | 27,980,000 | **26,540,000** | 26,540,000 | 25,320,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
