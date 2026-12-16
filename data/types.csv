@@ -118,7 +118,7 @@ type_id,name,volume,group_id
 2303,Thermal Shield Hardener II,5,77
 2305,Autotrophs,,
 2306,Non-CS Crystals,0.005,1032
-2307,Felsic Magma,,
+2307,Felsic Magma,0.005,1032
 2309,Ionic Solutions,0.005,1033
 2310,Noble Gas,0.005,1033
 2311,Reactive Gas,0.005,1033
@@ -3532,6 +3532,7 @@ type_id,name,volume,group_id
 98243,Wightstorm Rapture Booster IV,1,303
 98245,Wightstorm Cetana Booster II,1,303
 98246,,1,303
+98250,,1,303
 98251,Wightstorm Vitarka Booster IV,1,303
 98268,Akoman Sanguinary Savant SKIN,0.01,1950
 98271,Cryograph Diffractor,0.1,4972
@@ -3544,7 +3545,7 @@ type_id,name,volume,group_id
 98278,Cryostorm Mapper,0.1,4972
 98279,Cryostorm Reconciler,0.1,4972
 98283,ORE Green Salvage Package,1,1194
-98284,,1,1194
+98284,ORE White Salvage Package,1,1194
 98296,Gradated Sunrise - Unlimited,,
 98306,Minmatar Republic Emblem - Unlimited,,
 98317,Carmine Chrome Metallic - Unlimited,,
