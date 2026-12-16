@@ -642,7 +642,7 @@ type_id,name,volume,group_id
 13782,Domination 425mm Autocannon,10,55
 13783,,10,
 13784,Domination 720mm Howitzer Artillery,,
-13785,Domination 800mm Repeating Cannon,20,
+13785,Domination 800mm Repeating Cannon,20,55
 13791,Dark Blood Dual Heavy Pulse Laser,20,
 13801,Dark Blood Focused Medium Pulse Laser,,
 13809,Dark Blood Small Focused Beam Laser,5,53
@@ -1367,7 +1367,7 @@ type_id,name,volume,group_id
 20532,Minmatar Dreadnought,,
 20533,Capital Ships,0.01,257
 20561,Prototype 'Poncho' Cloaking Device I,100,330
-20563,,100,330
+20563,'Smokescreen' Covert Ops Cloaking Device II,100,330
 20565,Improved 'Guise' Cloaking Device II,100,330
 20567,'Dyad' Co-Processor I,5,
 20569,,5,285
@@ -2905,7 +2905,7 @@ type_id,name,volume,group_id
 57064,Rifter Zakura Shumyu SKIN,,
 57112,Low-grade Rapture Gamma,,
 57113,Low-grade Rapture Delta,1,300
-57117,Mid-grade Rapture Alpha,,
+57117,Mid-grade Rapture Alpha,1,300
 57118,,1,
 57119,Mid-grade Rapture Gamma,1,300
 57120,Mid-grade Rapture Delta,1,300
@@ -3593,7 +3593,7 @@ type_id,name,volume,group_id
 98657,Ibis Copper Lightning SKIN,,
 98658,,0.01,1950
 98659,,0.01,1950
-98712,,5,65
+98712,Cryonic Stasis Webifier,5,65
 98715,,25,40
 98716,Cryonic Medium Capacitor Booster,,
 98717,,5,46

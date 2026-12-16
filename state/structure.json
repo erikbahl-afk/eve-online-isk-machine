@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0607,
- "buy_orders": 5874,
- "buy_orders_reaching_jita": 5798,
+ "ask_ratio_median": 1.0631,
+ "buy_orders": 5884,
+ "buy_orders_reaching_jita": 5809,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6206,
- "sell_orders": 332,
- "share_ask_below_jita": 0.3071,
+ "orders": 6212,
+ "sell_orders": 328,
+ "share_ask_below_jita": 0.2914,
  "structure_id": 1042508032148,
- "t": 1797386455.8943913,
+ "t": 1797393654.4157634,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -24,11 +24,25 @@
    "type_id": 45833
   },
   {
+   "best_ask": 94.99,
+   "gap": 0.8878,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
+  {
    "best_ask": 950000.0,
    "gap": 0.8579,
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
+  },
+  {
+   "best_ask": 88.51,
+   "gap": 0.8472,
+   "name": "",
+   "s_ask": 13.52,
+   "type_id": 21594
   },
   {
    "best_ask": 169800.0,
@@ -38,25 +52,25 @@
    "type_id": 3301
   },
   {
-   "best_ask": 70000.0,
-   "gap": 0.8143,
+   "best_ask": 65.94,
+   "gap": 0.6797,
+   "name": "",
+   "s_ask": 21.12,
+   "type_id": 21587
+  },
+  {
+   "best_ask": 40000.0,
+   "gap": 0.675,
    "name": "Rogue Anoikis Telemetry",
    "s_ask": 13000.0,
    "type_id": 97546
   },
   {
-   "best_ask": 3497000.0,
-   "gap": 0.6651,
+   "best_ask": 3000000.0,
+   "gap": 0.6097,
    "name": "",
    "s_ask": 1171000.0,
    "type_id": 53365
-  },
-  {
-   "best_ask": 24.89,
-   "gap": 0.5717,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
   },
   {
    "best_ask": 13710000.0,
@@ -99,32 +113,18 @@
    "name": "",
    "s_ask": 2500000.0,
    "type_id": 45954
-  },
-  {
-   "best_ask": 36650000.0,
-   "gap": 0.5089,
-   "name": "",
-   "s_ask": 18000000.0,
-   "type_id": 48219
-  },
-  {
-   "best_ask": 500.0,
-   "gap": 0.5,
-   "name": "",
-   "s_ask": 250.0,
-   "type_id": 90480
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 2222000.0,
-   "gap": 0.0005,
-   "name": "Republic Hardpoint Booster II",
-   "s_bid_reach": 2223000.0,
-   "type_id": 98454
+   "best_bid": 32290.0,
+   "gap": 0.0003,
+   "name": "Interface Circuit",
+   "s_bid_reach": 32300.0,
+   "type_id": 25620
   }
  ],
- "types": 3832,
- "types_also_in_jita": 3832,
+ "types": 3842,
+ "types_also_in_jita": 3842,
  "types_bid_over_jita_reaching": 1
 }

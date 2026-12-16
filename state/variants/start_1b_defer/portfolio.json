@@ -1,5 +1,5 @@
 {
- "cash": 51702896.04964999,
+ "cash": 52078110.249649994,
  "created": 1796947236.157461,
  "import_hub": "amarr",
  "in_transit": [],
@@ -54,8 +54,8 @@
     "tag": "station"
    },
    "3685": {
-    "cost": 501.38031520395543,
-    "qty": 6472,
+    "cost": 501.38037282390997,
+    "qty": 6491,
     "since": 1797211232.0,
     "tag": "station"
    },
@@ -74,7 +74,7 @@
   }
  },
  "last_jump": null,
- "last_t": 1797386431.1577387,
+ "last_t": 1797393638.077489,
  "location": "jita",
  "next_oid": 46,
  "orders": [
@@ -288,7 +288,7 @@
    "oid": 22,
    "price": 501.4,
    "qty": 88938,
-   "remain": 79732,
+   "remain": 79713,
    "side": "buy",
    "tag": "station",
    "type_id": 3685,
@@ -388,7 +388,7 @@
    "oid": 36,
    "price": 32360.0,
    "qty": 326,
-   "remain": 220,
+   "remain": 208,
    "side": "sell",
    "since": 1797228033.0,
    "tag": "station",
@@ -439,10 +439,10 @@
  ],
  "per_strategy": {
   "station": {
-   "buys": 168115837.85,
+   "buys": 168125364.45,
    "fees": 24785859.609099995,
-   "realized": 9578674.77965,
-   "sales": 138454507.0
+   "realized": 9783608.97965,
+   "sales": 138842827.0
   }
  },
  "per_type": {
@@ -538,9 +538,9 @@
    "bought_isk": 6909900.0,
    "bought_units": 487,
    "fees": 655917.4500000001,
-   "realized": 1513599.5,
-   "sold_net": 3971016.95,
-   "sold_units": 127
+   "realized": 1718533.7,
+   "sold_net": 4346231.15,
+   "sold_units": 139
   },
   "jita:21937": {
    "bought_isk": 1264234.2,
@@ -615,8 +615,8 @@
    "sold_units": 0
   },
   "jita:3685": {
-   "bought_isk": 4609332.199999999,
-   "bought_units": 9206,
+   "bought_isk": 4618858.799999999,
+   "bought_units": 9225,
    "fees": 964484.4371999999,
    "realized": -14937.69094999983,
    "sold_net": 2313945.54625,
@@ -697,12 +697,12 @@
  },
  "pnl": {
   "broker": 18566585.822499998,
-  "buys": 168115837.85,
+  "buys": 168125364.45,
   "courier": 0.0,
-  "realized": 9578674.77965,
+  "realized": 9783608.97965,
   "relist": 6219273.786599997,
-  "sales": 138454507.0,
-  "tax": 4672839.61125
+  "sales": 138842827.0,
+  "tax": 4685945.41125
  },
  "start_isk": 1000000000,
  "version": 2,
