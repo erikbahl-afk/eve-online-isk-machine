@@ -104,6 +104,7 @@ type_id,name,volume,group_id
 2117,,5,80
 2175,Infiltrator II,10,100
 2185,Hammerhead II,10,100
+2193,,25,100
 2195,Praetor II,25,100
 2205,Acolyte II,5,100
 2268,Aqueous Liquids,,
@@ -845,7 +846,7 @@ type_id,name,volume,group_id
 15743,Ammatar Navy Large Armor Repairer,,
 15746,Federation Navy Large Armor Repairer,,
 15747,Republic Fleet 5MN Microwarpdrive,10,46
-15749,,5,
+15749,Republic Fleet 1MN Afterburner,5,46
 15751,Republic Fleet 50MN Microwarpdrive,10,46
 15753,Republic Fleet 10MN Afterburner,5,46
 15757,,5,46
@@ -2631,6 +2632,7 @@ type_id,name,volume,group_id
 47123,,3600,4779
 47133,Standup Dromi I,,
 47136,Standup Siren II,6000,4778
+47138,,2000,4777
 47139,,2000,4777
 47141,,2000,4777
 47258,Shadow Serpentis Assault Damage Control,5,60
