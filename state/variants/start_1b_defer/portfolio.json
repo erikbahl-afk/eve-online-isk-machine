@@ -31,7 +31,7 @@
    },
    "20779": {
     "cost": 14190.0,
-    "qty": 380,
+    "qty": 529,
     "since": 1797371863.0,
     "tag": "station"
    },
@@ -74,7 +74,7 @@
   }
  },
  "last_jump": null,
- "last_t": 1797445465.7610805,
+ "last_t": 1797451244.3971515,
  "location": "jita",
  "next_oid": 46,
  "orders": [
@@ -204,7 +204,7 @@
    "oid": 14,
    "price": 14190.0,
    "qty": 1896,
-   "remain": 1169,
+   "remain": 1020,
    "side": "buy",
    "tag": "station",
    "type_id": 20779,
@@ -439,7 +439,7 @@
  ],
  "per_strategy": {
   "station": {
-   "buys": 171542496.65,
+   "buys": 173656806.65,
    "fees": 24785859.609099995,
    "realized": 10307357.72965,
    "sales": 145125827.0
@@ -535,8 +535,8 @@
    "sold_units": 0
   },
   "jita:20779": {
-   "bought_isk": 10315500.0,
-   "bought_units": 727,
+   "bought_isk": 12429810.0,
+   "bought_units": 876,
    "fees": 655917.4500000001,
    "realized": 1718533.7,
    "sold_net": 4346231.15,
@@ -697,7 +697,7 @@
  },
  "pnl": {
   "broker": 18566585.822499998,
-  "buys": 171542496.65,
+  "buys": 173656806.65,
   "courier": 0.0,
   "realized": 10307357.72965,
   "relist": 6219273.786599997,

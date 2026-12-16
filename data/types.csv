@@ -1152,7 +1152,7 @@ type_id,name,volume,group_id
 18973,Core X-Type EM Armor Hardener,5,328
 18975,Core X-Type Explosive Armor Hardener,5,328
 18977,Core X-Type Kinetic Armor Hardener,5,328
-18979,,5,328
+18979,Core X-Type Thermal Armor Hardener,5,328
 18983,Coreli B-Type Small Remote Armor Repairer,5,325
 18985,Coreli A-Type Small Remote Armor Repairer,5,325
 18987,Corelum C-Type Medium Remote Armor Repairer,10,325
@@ -2177,7 +2177,7 @@ type_id,name,volume,group_id
 33446,Caldari Navy Rapid Heavy Missile Launcher,20,1245
 33450,Rapid Heavy Missile Launcher II,20,1245
 33452,Domination Rapid Heavy Missile Launcher,20,1245
-33453,,20,1245
+33453,Dread Guristas Rapid Heavy Missile Launcher,20,1245
 33468,Astero,2500,25
 33470,Stratios,10000,26
 33472,Nestor,50000,27
