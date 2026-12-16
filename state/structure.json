@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0621,
- "buy_orders": 5881,
- "buy_orders_reaching_jita": 5808,
+ "ask_ratio_median": 1.0618,
+ "buy_orders": 5866,
+ "buy_orders_reaching_jita": 5793,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6214,
- "sell_orders": 333,
- "share_ask_below_jita": 0.319,
+ "orders": 6201,
+ "sell_orders": 335,
+ "share_ask_below_jita": 0.305,
  "structure_id": 1042508032148,
- "t": 1797422456.617378,
+ "t": 1797429653.0843685,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -24,7 +24,7 @@
    "type_id": 45833
   },
   {
-   "best_ask": 94.99,
+   "best_ask": 94.98,
    "gap": 0.8878,
    "name": "",
    "s_ask": 10.66,
@@ -38,25 +38,11 @@
    "type_id": 25719
   },
   {
-   "best_ask": 150.0,
-   "gap": 0.8481,
-   "name": "",
-   "s_ask": 22.79,
-   "type_id": 21593
-  },
-  {
    "best_ask": 169800.0,
    "gap": 0.8233,
    "name": "",
    "s_ask": 30000.0,
    "type_id": 3301
-  },
-  {
-   "best_ask": 64.0,
-   "gap": 0.67,
-   "name": "",
-   "s_ask": 21.12,
-   "type_id": 21587
   },
   {
    "best_ask": 3000000.0,
@@ -113,32 +99,24 @@
    "name": "",
    "s_ask": 18000000.0,
    "type_id": 48219
-  }
- ],
- "top_bid_over_jita": [
+  },
   {
-   "best_bid": 1612000.0,
-   "gap": 0.0006,
+   "best_ask": 19990000.0,
+   "gap": 0.4997,
    "name": "",
-   "s_bid_reach": 1613000.0,
-   "type_id": 17205
+   "s_ask": 10000000.0,
+   "type_id": 44906
   },
   {
-   "best_bid": 3025000.0,
-   "gap": 0.0003,
-   "name": "Sansha Copper Tag",
-   "s_bid_reach": 3026000.0,
-   "type_id": 17210
-  },
-  {
-   "best_bid": 356700.0,
-   "gap": 0.0003,
-   "name": "Sansha Silver Tag",
-   "s_bid_reach": 356800.0,
-   "type_id": 12548
+   "best_ask": 5974000.0,
+   "gap": 0.4978,
+   "name": "",
+   "s_ask": 3000000.0,
+   "type_id": 47503
   }
  ],
- "types": 3847,
- "types_also_in_jita": 3847,
- "types_bid_over_jita_reaching": 3
+ "top_bid_over_jita": [],
+ "types": 3844,
+ "types_also_in_jita": 3844,
+ "types_bid_over_jita_reaching": 0
 }
