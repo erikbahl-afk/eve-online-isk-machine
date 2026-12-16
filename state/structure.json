@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0609,
- "buy_orders": 5878,
- "buy_orders_reaching_jita": 5802,
+ "ask_ratio_median": 1.0634,
+ "buy_orders": 5863,
+ "buy_orders_reaching_jita": 5787,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6213,
- "sell_orders": 335,
- "share_ask_below_jita": 0.3025,
+ "orders": 6194,
+ "sell_orders": 331,
+ "share_ask_below_jita": 0.2964,
  "structure_id": 1042508032148,
- "t": 1797372062.5059369,
+ "t": 1797379256.9565275,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -31,32 +31,11 @@
    "type_id": 25719
   },
   {
-   "best_ask": 88.52,
-   "gap": 0.8473,
-   "name": "",
-   "s_ask": 13.52,
-   "type_id": 21594
-  },
-  {
    "best_ask": 169800.0,
    "gap": 0.8233,
    "name": "",
    "s_ask": 30000.0,
    "type_id": 3301
-  },
-  {
-   "best_ask": 3062000.0,
-   "gap": 0.7259,
-   "name": "",
-   "s_ask": 839200.0,
-   "type_id": 52281
-  },
-  {
-   "best_ask": 65.95,
-   "gap": 0.6798,
-   "name": "",
-   "s_ask": 21.12,
-   "type_id": 21587
   },
   {
    "best_ask": 3497000.0,
@@ -66,8 +45,8 @@
    "type_id": 53365
   },
   {
-   "best_ask": 24.9,
-   "gap": 0.5719,
+   "best_ask": 24.89,
+   "gap": 0.5717,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
@@ -78,13 +57,6 @@
    "name": "",
    "s_ask": 6000000.0,
    "type_id": 45785
-  },
-  {
-   "best_ask": 63.8,
-   "gap": 0.5578,
-   "name": "",
-   "s_ask": 28.21,
-   "type_id": 23158
   },
   {
    "best_ask": 14770000.0,
@@ -113,67 +85,46 @@
    "name": "",
    "s_ask": 3389000.0,
    "type_id": 45887
+  },
+  {
+   "best_ask": 5108000.0,
+   "gap": 0.5106,
+   "name": "",
+   "s_ask": 2500000.0,
+   "type_id": 45954
+  },
+  {
+   "best_ask": 36650000.0,
+   "gap": 0.5089,
+   "name": "",
+   "s_ask": 18000000.0,
+   "type_id": 48219
+  },
+  {
+   "best_ask": 500.0,
+   "gap": 0.5,
+   "name": "",
+   "s_ask": 250.0,
+   "type_id": 90480
+  },
+  {
+   "best_ask": 19990000.0,
+   "gap": 0.4997,
+   "name": "",
+   "s_ask": 10000000.0,
+   "type_id": 44906
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 136000000.0,
-   "gap": 0.0007,
-   "name": "Inherent Implants 'Highwall' Mining MX-1005",
-   "s_bid_reach": 136100000.0,
-   "type_id": 22535
-  },
-  {
-   "best_bid": 15040000.0,
-   "gap": 0.0007,
-   "name": "Capsule Aurora Universalis SKIN",
-   "s_bid_reach": 15050000.0,
-   "type_id": 57004
-  },
-  {
-   "best_bid": 19180000.0,
-   "gap": 0.0005,
-   "name": "Capsule YC119 Capsuleer Day SKIN",
-   "s_bid_reach": 19190000.0,
-   "type_id": 45482
-  },
-  {
-   "best_bid": 3507000.0,
-   "gap": 0.0003,
-   "name": "425mm Railgun II",
-   "s_bid_reach": 3508000.0,
-   "type_id": 3090
-  },
-  {
-   "best_bid": 405900.0,
-   "gap": 0.0002,
-   "name": "Small Cap Battery II",
-   "s_bid_reach": 406000.0,
-   "type_id": 3488
-  },
-  {
-   "best_bid": 5445000.0,
-   "gap": 0.0002,
-   "name": "Inshore EC-300-I",
-   "s_bid_reach": 5446000.0,
-   "type_id": 92039
-  },
-  {
-   "best_bid": 544700000.0,
-   "gap": 0.0002,
-   "name": "",
-   "s_bid_reach": 544800000.0,
-   "type_id": 19539
-  },
-  {
-   "best_bid": 5607000.0,
-   "gap": 0.0002,
-   "name": "Orbweaver SW-300-I",
-   "s_bid_reach": 5608000.0,
-   "type_id": 92033
+   "best_bid": 691100000.0,
+   "gap": 0.0029,
+   "name": "Large Skill Injector",
+   "s_bid_reach": 693100000.0,
+   "type_id": 40520
   }
  ],
- "types": 3839,
- "types_also_in_jita": 3839,
- "types_bid_over_jita_reaching": 8
+ "types": 3830,
+ "types_also_in_jita": 3830,
+ "types_bid_over_jita_reaching": 1
 }

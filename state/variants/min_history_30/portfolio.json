@@ -91,7 +91,7 @@
    },
    "75283": {
     "cost": 1814.0,
-    "qty": 442,
+    "qty": 454,
     "since": 1797357462.0,
     "tag": "station"
    },
@@ -104,7 +104,7 @@
   }
  },
  "last_jump": null,
- "last_t": 1797372039.1958,
+ "last_t": 1797379230.0716152,
  "location": "jita",
  "next_oid": 10,
  "orders": [
@@ -186,7 +186,7 @@
    "oid": 7,
    "price": 1814.0,
    "qty": 41530,
-   "remain": 41088,
+   "remain": 41076,
    "side": "buy",
    "tag": "station",
    "type_id": 75283,
@@ -225,7 +225,7 @@
    "sales": 0.0
   },
   "station": {
-   "buys": 73965788.0,
+   "buys": 73987556.0,
    "fees": 23601332.34,
    "realized": -23601332.34,
    "sales": 0.0
@@ -353,8 +353,8 @@
    "sold_units": 0
   },
   "jita:75283": {
-   "bought_isk": 801788.0,
-   "bought_units": 442,
+   "bought_isk": 823556.0,
+   "bought_units": 454,
    "fees": 1130031.2999999998,
    "realized": -1130031.2999999998,
    "sold_net": 0.0,
@@ -395,7 +395,7 @@
  },
  "pnl": {
   "broker": 23601332.34,
-  "buys": 3072231948.0,
+  "buys": 3072253716.0,
   "courier": 48000000.0,
   "realized": -23601332.34,
   "relist": 0.0,

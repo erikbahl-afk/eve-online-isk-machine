@@ -225,7 +225,7 @@ type_id,name,volume,group_id
 3119,Eifyr and Co. 'Rogue' Warp Drive Speed WS-618,1,747
 3122,Electron Blaster Cannon II,,
 3126,Zainou 'Deadeye' Guided Missile Precision GP-804,1,746
-3127,,1,746
+3127,Zainou 'Deadeye' Guided Missile Precision GP-806,1,746
 3130,Heavy Electron Blaster II,10,74
 3134,Zainou 'Deadeye' Missile Projection MP-704,,
 3135,Zainou 'Deadeye' Missile Projection MP-706,1,
@@ -537,6 +537,7 @@ type_id,name,volume,group_id
 12084,500MN Microwarpdrive II,10,46
 12102,Large Remote Capacitor Transmitter II,25,67
 12108,Deep Core Mining Laser I,5,54
+12199,Mobile Medium Warp Disruptor I,,
 12200,Mobile Large Warp Disruptor I,585,361
 12203,Large Artillery Specialization,,
 12209,Large Autocannon Specialization,,
@@ -821,7 +822,7 @@ type_id,name,volume,group_id
 15613,Imperial Navy Major Insignia I,0.1,409
 15614,Imperial Navy Colonel Insignia I,0.1,409
 15615,Imperial Navy General Insignia I,0.1,409
-15631,,0.1,409
+15631,Republic Fleet High Captain Insignia I,0.1,409
 15632,Republic Fleet Commander Insignia I,0.1,409
 15646,Federation Navy Command Sergeant Major Insignia I,0.1,409
 15656,Caldari Navy Commodore Insignia II,0.1,409
@@ -1272,6 +1273,7 @@ type_id,name,volume,group_id
 19335,Core X-Type 500MN Microwarpdrive,10,46
 19337,Gistii C-Type 5MN Microwarpdrive,10,46
 19339,Gistum C-Type 50MN Microwarpdrive,10,46
+19343,,10,46
 19345,Gistum B-Type 50MN Microwarpdrive,10,46
 19347,Gist B-Type 500MN Microwarpdrive,,
 19349,,10,46
@@ -1373,7 +1375,7 @@ type_id,name,volume,group_id
 20599,'Undertaker' Heavy Missile Launcher,10,
 20613,'Glycerine' Shield Boost Amplifier,5,338
 20623,,50,
-20629,,10,
+20629,,10,38
 20631,Large 'Sheriff' Shield Extender,20,38
 20700,,1,1229
 20741,Arch Angel EMP XL,0.125,83
@@ -1400,6 +1402,7 @@ type_id,name,volume,group_id
 21021,,2000,873
 21023,Capital Shield Emitter,2000,873
 21027,Capital Cargo Bay,2000,873
+21035,Capital Computer System,,
 21037,Capital Construction Parts,2000,873
 21041,Capital Launcher Hardpoint,,
 21074,,1,735
@@ -1553,6 +1556,7 @@ type_id,name,volume,group_id
 23149,,0.1,528
 23152,,0.1,528
 23172,Yan Jung Singularity Fact Sheet,1,733
+23174,Takmahl Fractal Sheet,,
 23177,Takmahl Astral Treatment,,
 23416,'Peace' Large Remote Armor Repairer,25,325
 23473,Wasp EC-900,,
@@ -1969,6 +1973,7 @@ type_id,name,volume,group_id
 31003,Small EM Armor Reinforcer II,5,
 31005,Medium EM Armor Reinforcer II,10,773
 31011,Medium Explosive Armor Reinforcer I,10,773
+31015,Small Explosive Armor Reinforcer II,5,773
 31017,Medium Explosive Armor Reinforcer II,10,773
 31023,Medium Kinetic Armor Reinforcer I,,
 31027,,5,
@@ -2385,6 +2390,7 @@ type_id,name,volume,group_id
 40350,25000mm Rolled Tungsten Compact Plates,1000,329
 40351,25000mm Steel Plates II,1000,329
 40354,Capital Shield Extender I,1000,38
+40355,,1000,38
 40356,Capital F-S9 Regolith Compact Shield Extender,1000,38
 40357,Capital Shield Extender II,1000,38
 40361,,800,1652
@@ -2771,6 +2777,7 @@ type_id,name,volume,group_id
 49774,Perun Heavy Mutadaptive Remote Armor Repairer,10,2018
 49790,ML-EKP 'Polybolos' Ballistic Control System,5,367
 49791,Frostline 'Clavicula' Integrated Analyzer,5,538
+49796,,0.01,1950
 49924,Vedmak Blackfire Steel SKIN,0.01,1950
 50149,Kronos Caille Neon SKIN,0.01,
 50153,Nemesis Caille Neon SKIN,,
@@ -2935,7 +2942,7 @@ type_id,name,volume,group_id
 57466,,10,
 57470,U-C Trigger Neurolink Conduit,16,334
 57472,,16,
-57473,,16,334
+57473,G-O Trigger Neurolink Conduit,16,334
 57474,Radar-FTL Interlink Communicator,100,913
 57475,,100,913
 57476,Magnetometric-FTL Interlink Communicator,100,913
@@ -3284,7 +3291,7 @@ type_id,name,volume,group_id
 90469,Unstable Modulated Strip Miner Mutaplasmid,1,1964
 90475,,1000,1706
 90491,Unstable Strip Miner Mutaplasmid,1,1964
-90501,,1,1964
+90501,Unstable Ice Mining Laser Mutaplasmid,1,1964
 90522,Gravid Ice Harvester Mutaplasmid,,
 90523,Unstable Ice Harvester Mutaplasmid,1,1964
 90528,Unstable Gas Cloud Scoop Mutaplasmid,1,1964
@@ -3604,6 +3611,7 @@ type_id,name,volume,group_id
 99262,True Chaos - Unlimited,,
 99264,Cryo-Convergence - Unlimited,,
 99268,,0.01,1950
+99269,,0.01,1950
 99271,,0.01,1950
 99273,,0.01,1950
 99327,LAD Foundry Background,,
