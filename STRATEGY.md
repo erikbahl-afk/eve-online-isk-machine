@@ -92,8 +92,12 @@ same sessions but different settings (at most 6: 1 bold slot, 1 flex, the rest r
 - Prices are limited to 4 significant figures (tick).
 
 ## Open questions and experiments (update as results come in)
-1. **Which import hub?** The summary's hub comparison shows it. Move the second clone only if
-   another hub beats the current one for two weeks running.
+1. ~~**Which import hub?**~~: closed 2026-12-16, keep Amarr. Rule: move the second clone only if another hub beats
+   the current one for two weeks running. On 13 days of post-top_floor `state/hubs.csv` rows (12-02..12-16) Amarr led
+   7 days and Dodixie 6 (by run 95 vs 104 of 199), never more than 2 days in a row; Hek and Rens trail at 40-60%.
+   The fresh 5B variants that auto-picked Dodixie made +3.3-3.9% from 12-03 (main is skewed by the legacy lot), and
+   start_1b in Amarr made +7.6%, so there's no evidence either way. `import_hub = "auto"` stays for go-live. Reopen if
+   one hub leads the summary comparison for 14 days in a row.
 2. ~~**Standings**~~: closed 2026-11-11, not worth it before ~15B. Each Caldari State point saves 0.03 pp of broker
    (2% of the fee at 1.5%), each Caldari Navy point 0.02 pp (1.3%); a realistic corp 5 / faction 2 saves 0.16 pp = 11%
    of Jita broker fees, max 10/10 saves 0.5 pp (floor 1%). Paper Jita broker fees run 1.0B/yr (start_1b) to 2.6B/yr

@@ -863,3 +863,17 @@
   (Jita bid 65.8M on 12-12 = exit 0.48). Accepted at the cap with the step-down running; Sat re-checks it. Shrapnel Bomb / Cartel / Void XL / Archiver / Drone Spec / Nomad: step-down working.
   Stale Jita ore stock: dust. 10k SP: waiting on the user. No push lines hit. Thresholds kept.
 - Next: Sun fill check: ToT obs vs the new two-floor prediction; Thu: watch the share of new orders on bot books (target ≤ 1 in 10).
+
+## 2026-12-16 · open questions: import hub (Q1) re-judged → closed (Wednesday)
+- Q1 on post-top_floor `state/hubs.csv` only (12-02..12-16, 13 days, 199 runs; bot gap 12-06/07): top-30 import profit/day by daily mean,
+  Amarr led 7 days and Dodixie 6 (runs 95 vs 104). Longest streak 2 days. Levels: Amarr 155–468M, Dodixie 172–411M, Hek 101–208M, Rens 54–166M.
+  Both hubs rose ~2× since 12-08 (new-release items and the 12-15 quiet-book floor 0.4), and they rose together.
+- Realized cross-check, 12-03→now: fresh 5B variants that auto-picked Dodixie: control_fresh +3.93% (197M), stale_step_20 +3.94%, imports_only +3.25%.
+  start_1b (Amarr, 1B) +7.59%. Main (Amarr) −1.09%, all from the legacy lot. Different capital and books, so no hub signal.
+- **Closed Q1: keep Amarr** (the 2-weeks-running rule isn't met). `import_hub = "auto"` stays for go-live. STRATEGY.md updated, reopen at a 14-day streak.
+  Idea for Thu (slots 6/6): a start_1b_dodixie probe, if a slot frees up, to settle the hub question at the likely live capital.
+- Open-question list: exhausted pre-go-live (Q4 parked, Q5/6/9 live-only), so Wednesdays stay on time efficiency. No new session logs to test secs_*.
+- Alerts (17), unchanged since Tue: liquidation 63% / Typhoon 8.6% / Golem 8.0%: the 1.34B move courier is in transit and arrives ~12-17 10:40 UTC.
+  Valdimar 8.0%: accepted Tue (step-down). Shrapnel Bomb: real demand, break-even. New: Compressed Brimful Bitumens 629 units = 0.73M, dust (info).
+  Other stale sells: step-down working or dust. 10k SP: waiting on the user. No push lines hit (liq ≥ 50%, no position > 15%). Thresholds kept.
+- Changed: STRATEGY.md only. Next: Thu: courier listed in Jita? liq should rise. start_1b_defer vs start_1b; share of new orders on bot books (≤ 1 in 10).

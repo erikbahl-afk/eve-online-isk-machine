@@ -40,3 +40,4 @@ date,topic,tool_calls,notes
 2026-12-13,fill model,15,"Jita calib 0.79 Amarr 0.76; optimistic fill ISK 2.7%->1.5% (reach_days 5 confirmed); ToT floor fit 0.27 (keep 0.3); move courier 1.34B sent; no changes"
 2026-12-14,audit the picks,24,new-release cluster 19% NW; min_history_30 probe + guard; 3 avoids; idle dust alerts off
 2026-12-15,competition,19,"bots in new-release books; 5/24 new orders on bot books; split top_floor: quiet 0.4 / busy 0.2 (2-wk ToT fit); Valdimar 8% accepted"
+2026-12-16,open questions + time,20,"Q1 closed: Amarr 7 / Dodixie 6 days lead on 13 d post-floor hubs.csv, no 2-wk streak -> keep Amarr; start_1b_dodixie probe idea; alerts unchanged (move courier lands 12-17)"
