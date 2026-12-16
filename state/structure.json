@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0656,
- "buy_orders": 5876,
- "buy_orders_reaching_jita": 5803,
+ "ask_ratio_median": 1.0714,
+ "buy_orders": 5870,
+ "buy_orders_reaching_jita": 5797,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6203,
- "sell_orders": 327,
- "share_ask_below_jita": 0.2888,
+ "orders": 6196,
+ "sell_orders": 326,
+ "share_ask_below_jita": 0.2971,
  "structure_id": 1042508032148,
- "t": 1797400845.869159,
+ "t": 1797403710.6382756,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -45,7 +45,7 @@
    "type_id": 21593
   },
   {
-   "best_ask": 88.51,
+   "best_ask": 88.5,
    "gap": 0.8472,
    "name": "",
    "s_ask": 13.52,
@@ -115,51 +115,8 @@
    "type_id": 45954
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 9.2,
-   "gap": 0.0011,
-   "name": "",
-   "s_bid_reach": 9.21,
-   "type_id": 17470
-  },
-  {
-   "best_bid": 9.6,
-   "gap": 0.001,
-   "name": "",
-   "s_bid_reach": 9.61,
-   "type_id": 17471
-  },
-  {
-   "best_bid": 9.62,
-   "gap": 0.001,
-   "name": "Veldspar",
-   "s_bid_reach": 9.63,
-   "type_id": 1230
-  },
-  {
-   "best_bid": 16150000.0,
-   "gap": 0.0006,
-   "name": "",
-   "s_bid_reach": 16160000.0,
-   "type_id": 98870
-  },
-  {
-   "best_bid": 17.0,
-   "gap": 0.0006,
-   "name": "",
-   "s_bid_reach": 17.01,
-   "type_id": 17463
-  },
-  {
-   "best_bid": 17.0,
-   "gap": 0.0006,
-   "name": "",
-   "s_bid_reach": 17.01,
-   "type_id": 17464
-  }
- ],
+ "top_bid_over_jita": [],
  "types": 3838,
  "types_also_in_jita": 3838,
- "types_bid_over_jita_reaching": 6
+ "types_bid_over_jita_reaching": 0
 }
