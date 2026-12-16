@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.062,
- "buy_orders": 5851,
- "buy_orders_reaching_jita": 5776,
+ "ask_ratio_median": 1.0621,
+ "buy_orders": 5850,
+ "buy_orders_reaching_jita": 5775,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6183,
+ "orders": 6182,
  "sell_orders": 332,
- "share_ask_below_jita": 0.3011,
+ "share_ask_below_jita": 0.2975,
  "structure_id": 1042508032148,
- "t": 1797444051.9281657,
+ "t": 1797445490.6171305,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -115,37 +115,8 @@
    "type_id": 48226
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 212500.0,
-   "gap": 0.0005,
-   "name": "Imperial Defense Booster II",
-   "s_bid_reach": 212600.0,
-   "type_id": 98412
-  },
-  {
-   "best_bid": 70110.0,
-   "gap": 0.0003,
-   "name": "",
-   "s_bid_reach": 70130.0,
-   "type_id": 98408
-  },
-  {
-   "best_bid": 9364.0,
-   "gap": 0.0001,
-   "name": "Rogue Anoikis Telemetry",
-   "s_bid_reach": 9365.0,
-   "type_id": 97546
-  },
-  {
-   "best_bid": 9814.0,
-   "gap": 0.0001,
-   "name": "Stereo-Collapse Signal",
-   "s_bid_reach": 9815.0,
-   "type_id": 97547
-  }
- ],
- "types": 3832,
- "types_also_in_jita": 3832,
- "types_bid_over_jita_reaching": 4
+ "top_bid_over_jita": [],
+ "types": 3833,
+ "types_also_in_jita": 3833,
+ "types_bid_over_jita_reaching": 0
 }

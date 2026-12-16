@@ -71,7 +71,7 @@ type_id,name,volume,group_id
 1230,Veldspar,0.1,462
 1231,Hemorphite,,
 1236,Overdrive Injector System II,5,764
-1248,,5,768
+1248,Capacitor Flux Coil II,5,768
 1319,Expanded Cargohold II,5,765
 1355,Reactor Control Unit II,5,769
 1405,Inertial Stabilizers II,5,762
@@ -1249,6 +1249,7 @@ type_id,name,volume,group_id
 19263,Gist C-Type EM Shield Hardener,5,77
 19268,,5,
 19279,,5,77
+19280,,5,77
 19281,Gist X-Type EM Shield Hardener,5,77
 19282,Pith X-Type EM Shield Hardener,5,77
 19283,Gist X-Type Thermal Shield Hardener,5,77
@@ -1284,6 +1285,7 @@ type_id,name,volume,group_id
 19353,,10,46
 19359,Gist X-Type 500MN Microwarpdrive,10,46
 19363,Centum B-Type EM Energized Membrane,5,326
+19419,,0.1,493
 19421,,0.1,493
 19538,High-grade Talisman Epsilon,1,300
 19540,High-grade Snake Alpha,1,300
