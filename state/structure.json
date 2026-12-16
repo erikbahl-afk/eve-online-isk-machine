@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0634,
- "buy_orders": 5863,
- "buy_orders_reaching_jita": 5787,
+ "ask_ratio_median": 1.0607,
+ "buy_orders": 5874,
+ "buy_orders_reaching_jita": 5798,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6194,
- "sell_orders": 331,
- "share_ask_below_jita": 0.2964,
+ "orders": 6206,
+ "sell_orders": 332,
+ "share_ask_below_jita": 0.3071,
  "structure_id": 1042508032148,
- "t": 1797379256.9565275,
+ "t": 1797386455.8943913,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -36,6 +36,13 @@
    "name": "",
    "s_ask": 30000.0,
    "type_id": 3301
+  },
+  {
+   "best_ask": 70000.0,
+   "gap": 0.8143,
+   "name": "Rogue Anoikis Telemetry",
+   "s_ask": 13000.0,
+   "type_id": 97546
   },
   {
    "best_ask": 3497000.0,
@@ -106,25 +113,18 @@
    "name": "",
    "s_ask": 250.0,
    "type_id": 90480
-  },
-  {
-   "best_ask": 19990000.0,
-   "gap": 0.4997,
-   "name": "",
-   "s_ask": 10000000.0,
-   "type_id": 44906
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 691100000.0,
-   "gap": 0.0029,
-   "name": "Large Skill Injector",
-   "s_bid_reach": 693100000.0,
-   "type_id": 40520
+   "best_bid": 2222000.0,
+   "gap": 0.0005,
+   "name": "Republic Hardpoint Booster II",
+   "s_bid_reach": 2223000.0,
+   "type_id": 98454
   }
  ],
- "types": 3830,
- "types_also_in_jita": 3830,
+ "types": 3832,
+ "types_also_in_jita": 3832,
  "types_bid_over_jita_reaching": 1
 }
