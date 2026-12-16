@@ -3508,7 +3508,7 @@ type_id,name,volume,group_id
 97898,,0.1,5082
 97899,Gila Penumbral Shadows SKIN,0.01,1950
 97901,Vigilant Penumbral Shadows SKIN,,
-97902,,0.01,1950
+97902,Vindicator Penumbral Shadows SKIN,0.01,1950
 97955,Imperial Navy Stasis Webifier,5,65
 97956,,5,52
 97957,Imperial Navy Warp Disruptor,5,52
@@ -3544,6 +3544,7 @@ type_id,name,volume,group_id
 98278,Cryostorm Mapper,0.1,4972
 98279,Cryostorm Reconciler,0.1,4972
 98283,ORE Green Salvage Package,1,1194
+98284,,1,1194
 98296,Gradated Sunrise - Unlimited,,
 98306,Minmatar Republic Emblem - Unlimited,,
 98317,Carmine Chrome Metallic - Unlimited,,
