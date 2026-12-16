@@ -11,7 +11,7 @@ type_id,name,volume,group_id
 193,EMP M,0.0125,83
 200,,0.025,83
 201,,0.025,83
-202,,0.05,386
+202,Mjolnir Cruise Missile,0.05,386
 203,,0.05,386
 204,Inferno Cruise Missile,0.05,386
 207,Mjolnir Heavy Missile,0.03,385
@@ -118,6 +118,7 @@ type_id,name,volume,group_id
 2303,Thermal Shield Hardener II,5,77
 2305,Autotrophs,,
 2306,Non-CS Crystals,0.005,1032
+2307,Felsic Magma,,
 2309,Ionic Solutions,0.005,1033
 2310,Noble Gas,0.005,1033
 2311,Reactive Gas,0.005,1033
@@ -1618,6 +1619,7 @@ type_id,name,volume,group_id
 25252,Pure Standard Frentix Booster,1,712
 25266,Gas Cloud Scoop I,5,737
 25267,,0.01,
+25274,,10,711
 25277,,10,711
 25278,,10,711
 25349,Strong Exile Booster,1,303

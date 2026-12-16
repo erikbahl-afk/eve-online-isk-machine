@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0631,
- "buy_orders": 5884,
- "buy_orders_reaching_jita": 5809,
+ "ask_ratio_median": 1.0656,
+ "buy_orders": 5876,
+ "buy_orders_reaching_jita": 5802,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6212,
- "sell_orders": 328,
- "share_ask_below_jita": 0.2914,
+ "orders": 6203,
+ "sell_orders": 327,
+ "share_ask_below_jita": 0.2888,
  "structure_id": 1042508032148,
- "t": 1797393654.4157634,
+ "t": 1797400676.7558076,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -38,6 +38,13 @@
    "type_id": 25719
   },
   {
+   "best_ask": 150.0,
+   "gap": 0.8481,
+   "name": "",
+   "s_ask": 22.79,
+   "type_id": 21593
+  },
+  {
    "best_ask": 88.51,
    "gap": 0.8472,
    "name": "",
@@ -57,13 +64,6 @@
    "name": "",
    "s_ask": 21.12,
    "type_id": 21587
-  },
-  {
-   "best_ask": 40000.0,
-   "gap": 0.675,
-   "name": "Rogue Anoikis Telemetry",
-   "s_ask": 13000.0,
-   "type_id": 97546
   },
   {
    "best_ask": 3000000.0,
@@ -117,14 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 32290.0,
-   "gap": 0.0003,
-   "name": "Interface Circuit",
-   "s_bid_reach": 32300.0,
-   "type_id": 25620
+   "best_bid": 75710.0,
+   "gap": 0.0005,
+   "name": "",
+   "s_bid_reach": 75750.0,
+   "type_id": 81068
+  },
+  {
+   "best_bid": 44750.0,
+   "gap": 0.0002,
+   "name": "Carbon-86 Epoxy Resin",
+   "s_bid_reach": 44760.0,
+   "type_id": 30310
+  },
+  {
+   "best_bid": 59.53,
+   "gap": 0.0002,
+   "name": "Mexallon",
+   "s_bid_reach": 59.54,
+   "type_id": 36
   }
  ],
- "types": 3842,
- "types_also_in_jita": 3842,
- "types_bid_over_jita_reaching": 1
+ "types": 3839,
+ "types_also_in_jita": 3839,
+ "types_bid_over_jita_reaching": 3
 }

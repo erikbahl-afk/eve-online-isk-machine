@@ -26,7 +26,7 @@
    },
    "2506": {
     "cost": 448.4,
-    "qty": 33483,
+    "qty": 34180,
     "since": 1797357462.0,
     "tag": "station"
    },
@@ -60,6 +60,12 @@
     "since": 1797371863.0,
     "tag": "station"
    },
+   "98243": {
+    "cost": 20940000.0,
+    "qty": 1,
+    "since": 1797400364.0,
+    "tag": "station"
+   },
    "98251": {
     "cost": 25610000.0,
     "qty": 1,
@@ -68,7 +74,7 @@
    },
    "98273": {
     "cost": 6207000.0,
-    "qty": 19,
+    "qty": 22,
     "since": 1797357462.0,
     "tag": "station"
    },
@@ -81,7 +87,7 @@
   }
  },
  "last_jump": 1797350432.187008,
- "last_t": 1797393638.077489,
+ "last_t": 1797400639.4451056,
  "location": "dodixie",
  "next_oid": 72,
  "orders": [
@@ -317,7 +323,7 @@
    "oid": 40,
    "price": 20940000.0,
    "qty": 8,
-   "remain": 7,
+   "remain": 6,
    "side": "buy",
    "tag": "station",
    "type_id": 98243,
@@ -367,7 +373,7 @@
    "oid": 46,
    "price": 448.4,
    "qty": 270770,
-   "remain": 190237,
+   "remain": 189540,
    "side": "buy",
    "tag": "station",
    "type_id": 2506,
@@ -417,7 +423,7 @@
    "oid": 51,
    "price": 6207000.0,
    "qty": 46,
-   "remain": 26,
+   "remain": 23,
    "side": "buy",
    "tag": "station",
    "type_id": 98273,
@@ -588,7 +594,7 @@
    "sales": 1635134490.0
   },
   "station": {
-   "buys": 1568448682.8200002,
+   "buys": 1608322217.6200001,
    "fees": 118653331.361,
    "realized": -77563553.45099999,
    "sales": 580133336.0
@@ -820,8 +826,8 @@
    "sold_units": 0
   },
   "jita:2506": {
-   "bought_isk": 36035717.199999996,
-   "bought_units": 80533,
+   "bought_isk": 36348251.99999999,
+   "bought_units": 81230,
    "fees": 2864921.922,
    "realized": -2864921.922,
    "sold_net": 0.0,
@@ -1044,8 +1050,8 @@
    "sold_units": 0
   },
   "jita:98243": {
-   "bought_isk": 20940000.0,
-   "bought_units": 1,
+   "bought_isk": 41880000.0,
+   "bought_units": 2,
    "fees": 3395910.0,
    "realized": 177852.5,
    "sold_net": 24513762.5,
@@ -1060,8 +1066,8 @@
    "sold_units": 2
   },
   "jita:98273": {
-   "bought_isk": 123535000.0,
-   "bought_units": 20,
+   "bought_isk": 142156000.0,
+   "bought_units": 23,
    "fees": 5260185.0,
    "realized": -1297276.25,
    "sold_net": 9564908.75,
@@ -1102,7 +1108,7 @@
  },
  "pnl": {
   "broker": 153630942.59,
-  "buys": 4556668802.820001,
+  "buys": 4596542337.620001,
   "courier": 48000000.0,
   "realized": 176367675.6617452,
   "relist": 34146143.87099999,
