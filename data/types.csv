@@ -2104,6 +2104,7 @@ type_id,name,volume,group_id
 31900,Imperial Navy 1600mm Steel Plates,20,329
 31902,Federation Navy 1600mm Steel Plates,20,329
 31904,Imperial Navy 200mm Steel Plates,10,329
+31906,,10,329
 31908,Imperial Navy 400mm Steel Plates,10,329
 31910,Federation Navy 400mm Steel Plates,10,329
 31916,Imperial Navy 800mm Steel Plates,20,329
@@ -3243,7 +3244,7 @@ type_id,name,volume,group_id
 85750,Deathless Circle Relic Analyzer,5,538
 85755,Bujan Blue Steel Metallic - Limited,0.1,4726
 85846,,0.1,4726
-85929,,0.01,1950
+85929,Thanatos Arkombine Arisen SKIN,0.01,1950
 85930,Archon Arkombine Arisen SKIN,0.01,1950
 85931,Chimera Arkombine Arisen SKIN,0.01,1950
 85932,,0.01,1950
