@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0788,
- "buy_orders": 5869,
- "buy_orders_reaching_jita": 5795,
+ "buy_orders": 5870,
+ "buy_orders_reaching_jita": 5796,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6201,
- "sell_orders": 332,
- "share_ask_below_jita": 0.2989,
+ "orders": 6205,
+ "sell_orders": 335,
+ "share_ask_below_jita": 0.306,
  "structure_id": 1042508032148,
- "t": 1797534060.0656533,
+ "t": 1797537657.8030643,
  "top_ask_below_jita": [
   {
    "best_ask": 44880.0,
@@ -31,8 +31,15 @@
    "type_id": 25719
   },
   {
-   "best_ask": 13700000.0,
-   "gap": 0.562,
+   "best_ask": 61.88,
+   "gap": 0.6587,
+   "name": "",
+   "s_ask": 21.12,
+   "type_id": 21587
+  },
+  {
+   "best_ask": 13710000.0,
+   "gap": 0.5624,
    "name": "",
    "s_ask": 6000000.0,
    "type_id": 45785
@@ -106,60 +113,32 @@
    "name": "",
    "s_ask": 190000000.0,
    "type_id": 34650
-  },
-  {
-   "best_ask": 38950000.0,
-   "gap": 0.4865,
-   "name": "",
-   "s_ask": 20000000.0,
-   "type_id": 44913
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 109600000.0,
+   "best_bid": 2224000.0,
    "gap": 0.0009,
-   "name": "Unstable Stasis Webifier Mutaplasmid",
-   "s_bid_reach": 109700000.0,
-   "type_id": 47700
+   "name": "Guristas NET Resonator",
+   "s_bid_reach": 2226000.0,
+   "type_id": 83469
   },
   {
-   "best_bid": 13190000.0,
-   "gap": 0.0008,
-   "name": "Chaotic Dark Filament",
-   "s_bid_reach": 13200000.0,
-   "type_id": 47895
+   "best_bid": 152200000.0,
+   "gap": 0.0007,
+   "name": "Raven",
+   "s_bid_reach": 152300000.0,
+   "type_id": 638
   },
   {
-   "best_bid": 2215000.0,
-   "gap": 0.0005,
-   "name": "Gravid Stasis Webifier Mutaplasmid",
-   "s_bid_reach": 2216000.0,
-   "type_id": 47701
-  },
-  {
-   "best_bid": 27480000.0,
-   "gap": 0.0004,
-   "name": "Vorton Tuning System II",
-   "s_bid_reach": 27490000.0,
-   "type_id": 54975
-  },
-  {
-   "best_bid": 36850000.0,
+   "best_bid": 38110000.0,
    "gap": 0.0003,
-   "name": "Loki Defensive - Covert Reconfiguration",
-   "s_bid_reach": 36860000.0,
-   "type_id": 45595
-  },
-  {
-   "best_bid": 9001000.0,
-   "gap": 0.0001,
-   "name": "Chaotic Firestorm Filament",
-   "s_bid_reach": 9002000.0,
-   "type_id": 47899
+   "name": "Tengu Offensive - Accelerated Ejection Bay",
+   "s_bid_reach": 38120000.0,
+   "type_id": 45601
   }
  ],
- "types": 3869,
- "types_also_in_jita": 3869,
- "types_bid_over_jita_reaching": 6
+ "types": 3861,
+ "types_also_in_jita": 3861,
+ "types_bid_over_jita_reaching": 3
 }
