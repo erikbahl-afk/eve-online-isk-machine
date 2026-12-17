@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.08,
- "buy_orders": 5845,
+ "ask_ratio_median": 1.0732,
+ "buy_orders": 5844,
  "buy_orders_reaching_jita": 5771,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6178,
+ "orders": 6177,
  "sell_orders": 333,
  "share_ask_below_jita": 0.3011,
  "structure_id": 1042508032148,
- "t": 1797543107.2821038,
+ "t": 1797544862.5413496,
  "top_ask_below_jita": [
   {
    "best_ask": 44880.0,
@@ -117,21 +117,63 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 242500000.0,
-   "gap": 0.0008,
-   "name": "Coreli A-Type Multispectrum Coating",
-   "s_bid_reach": 242700000.0,
-   "type_id": 18789
+   "best_bid": 17840.0,
+   "gap": 0.0006,
+   "name": "",
+   "s_bid_reach": 17850.0,
+   "type_id": 4312
   },
   {
-   "best_bid": 80480000.0,
+   "best_bid": 3145.0,
+   "gap": 0.0003,
+   "name": "Vanadium",
+   "s_bid_reach": 3146.0,
+   "type_id": 16642
+  },
+  {
+   "best_bid": 36120.0,
+   "gap": 0.0003,
+   "name": "Zero-Point Condensate",
+   "s_bid_reach": 36130.0,
+   "type_id": 48112
+  },
+  {
+   "best_bid": 4600.0,
+   "gap": 0.0002,
+   "name": "Cadmium",
+   "s_bid_reach": 4601.0,
+   "type_id": 16643
+  },
+  {
+   "best_bid": 4746000.0,
+   "gap": 0.0002,
+   "name": "Mega Pulse Laser II",
+   "s_bid_reach": 4747000.0,
+   "type_id": 3057
+  },
+  {
+   "best_bid": 47890000.0,
+   "gap": 0.0002,
+   "name": "Drake",
+   "s_bid_reach": 47900000.0,
+   "type_id": 24698
+  },
+  {
+   "best_bid": 8252.0,
    "gap": 0.0001,
-   "name": "Pithum C-Type Medium Shield Booster",
-   "s_bid_reach": 80490000.0,
-   "type_id": 19187
+   "name": "Platinum",
+   "s_bid_reach": 8253.0,
+   "type_id": 16644
+  },
+  {
+   "best_bid": 9950000.0,
+   "gap": 0.0001,
+   "name": "Agency 'Hardshell' TB7 Dose III",
+   "s_bid_reach": 9951000.0,
+   "type_id": 46003
   }
  ],
- "types": 3846,
- "types_also_in_jita": 3846,
- "types_bid_over_jita_reaching": 2
+ "types": 3850,
+ "types_also_in_jita": 3850,
+ "types_bid_over_jita_reaching": 8
 }
