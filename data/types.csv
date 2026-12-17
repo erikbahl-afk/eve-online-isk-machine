@@ -1615,7 +1615,7 @@ type_id,name,volume,group_id
 24663,Zor's Custom Navigation Hyper-Link,1,747
 24688,Rokh,50000,27
 24690,Hyperion,50000,27
-24692,,50000,
+24692,Abaddon,50000,27
 24694,Maelstrom,50000,27
 24696,Harbinger,15000,419
 24698,Drake,15000,419
@@ -2314,6 +2314,7 @@ type_id,name,volume,group_id
 35795,Missile Precision Script,1,1400
 35825,Raitaru,8000,1404
 35826,Azbel,80000,1404
+35827,,800000,1404
 35832,Astrahus,8000,1657
 35833,Fortizar,80000,1657
 35835,Athanor,8000,1406
@@ -2638,7 +2639,7 @@ type_id,name,volume,group_id
 47123,,3600,4779
 47133,Standup Dromi I,,
 47136,Standup Siren II,6000,4778
-47138,,2000,4777
+47138,Standup Dragonfly I,2000,4777
 47139,,2000,4777
 47141,,2000,4777
 47258,Shadow Serpentis Assault Damage Control,5,60
@@ -3319,6 +3320,7 @@ type_id,name,volume,group_id
 91105,,0.1,4843
 91174,Perseverance,5000,420
 91233,Perseverance Blueprint Crate,1,1194
+91238,Paladin Aurora Universalis SKIN,,
 91251,Pioneer Consortium Issue Aurora Universalis SKIN,,
 91260,Odysseus Aurora Universalis SKIN,,
 91283,Hulk Refined Resourcer SKIN,,
