@@ -1397,6 +1397,7 @@ type_id,name,volume,group_id
 20847,,1,86
 20855,True Sanshas Standard S,,
 20865,True Sanshas Radio M,,
+20891,True Sanshas Xray L,1,86
 20895,,1,86
 20929,,0.125,85
 21009,Capital Propulsion Engine,2000,
@@ -1684,7 +1685,7 @@ type_id,name,volume,group_id
 26068,Large Hyperspatial Velocity Optimizer I,20,782
 26070,,20,
 26076,Large EM Shield Reinforcer I,,
-26084,Large Core Defense Field Purger I,20,
+26084,Large Core Defense Field Purger I,20,774
 26088,Large Core Defense Field Extender I,20,774
 26288,Large Explosive Armor Reinforcer II,20,773
 26290,,20,
@@ -2913,7 +2914,7 @@ type_id,name,volume,group_id
 56716,Protective Equipment Patterns,0.1,526
 57004,Capsule Aurora Universalis SKIN,0.01,1950
 57064,Rifter Zakura Shumyu SKIN,,
-57111,,1,300
+57111,Low-grade Rapture Beta,1,300
 57112,Low-grade Rapture Gamma,,
 57113,Low-grade Rapture Delta,1,300
 57117,Mid-grade Rapture Alpha,1,300
@@ -3073,7 +3074,7 @@ type_id,name,volume,group_id
 62558,Compressed Dark Ochre III-Grade,0.08,453
 62559,Compressed Dark Ochre IV-Grade,0.08,453
 62560,Compressed Crokite,0.16,452
-62561,,0.16,452
+62561,Compressed Crokite II-Grade,0.16,452
 62562,,0.16,452
 62563,Compressed Crokite IV-Grade,0.16,452
 62564,Compressed Bistot,0.16,451
@@ -3540,7 +3541,7 @@ type_id,name,volume,group_id
 98243,Wightstorm Rapture Booster IV,1,303
 98245,Wightstorm Cetana Booster II,1,303
 98246,,1,303
-98250,,1,303
+98250,Wightstorm Vitarka Booster III,1,303
 98251,Wightstorm Vitarka Booster IV,1,303
 98268,Akoman Sanguinary Savant SKIN,0.01,1950
 98271,Cryograph Diffractor,0.1,4972
