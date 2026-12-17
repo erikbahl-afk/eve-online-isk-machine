@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.08,
- "buy_orders": 5901,
- "buy_orders_reaching_jita": 5828,
+ "ask_ratio_median": 1.0831,
+ "buy_orders": 5895,
+ "buy_orders_reaching_jita": 5822,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6233,
+ "orders": 6227,
  "sell_orders": 332,
- "share_ask_below_jita": 0.2883,
+ "share_ask_below_jita": 0.2989,
  "structure_id": 1042508032148,
- "t": 1797512791.45916,
+ "t": 1797516047.4793615,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -17,8 +17,8 @@
    "type_id": 84408
   },
   {
-   "best_ask": 93.0,
-   "gap": 0.8854,
+   "best_ask": 94.97,
+   "gap": 0.8878,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
@@ -38,8 +38,8 @@
    "type_id": 21593
   },
   {
-   "best_ask": 15610.0,
-   "gap": 0.7679,
+   "best_ask": 15500.0,
+   "gap": 0.7663,
    "name": "",
    "s_ask": 3623.0,
    "type_id": 606
@@ -117,28 +117,56 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 12680000.0,
+   "best_bid": 500100.0,
    "gap": 0.0008,
-   "name": "Republic Fleet Small Cap Battery",
-   "s_bid_reach": 12690000.0,
-   "type_id": 41212
-  },
-  {
-   "best_bid": 1917000.0,
-   "gap": 0.0005,
-   "name": "Small Hyperspatial Velocity Optimizer II",
-   "s_bid_reach": 1918000.0,
-   "type_id": 31165
-  },
-  {
-   "best_bid": 628200.0,
-   "gap": 0.0003,
    "name": "",
-   "s_bid_reach": 628400.0,
-   "type_id": 98238
+   "s_bid_reach": 500500.0,
+   "type_id": 91567
+  },
+  {
+   "best_bid": 8063.0,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 8065.0,
+   "type_id": 3691
+  },
+  {
+   "best_bid": 424300.0,
+   "gap": 0.0002,
+   "name": "Small Memetic Algorithm Bank II",
+   "s_bid_reach": 424400.0,
+   "type_id": 31244
+  },
+  {
+   "best_bid": 500900.0,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 501000.0,
+   "type_id": 33915
+  },
+  {
+   "best_bid": 50600.0,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 50610.0,
+   "type_id": 3528
+  },
+  {
+   "best_bid": 558200.0,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 558300.0,
+   "type_id": 31222
+  },
+  {
+   "best_bid": 5592000.0,
+   "gap": 0.0002,
+   "name": "Inshore EC-300-I",
+   "s_bid_reach": 5593000.0,
+   "type_id": 92039
   }
  ],
- "types": 3883,
- "types_also_in_jita": 3883,
- "types_bid_over_jita_reaching": 3
+ "types": 3877,
+ "types_also_in_jita": 3877,
+ "types_bid_over_jita_reaching": 7
 }

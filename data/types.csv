@@ -310,6 +310,7 @@ type_id,name,volume,group_id
 3898,Quafe Zero Classic,1,303
 3962,Customs Office Gantry,7600,1106
 3966,Men's 'Precision' Boots,0.1,
+3981,Large Graviton Smartbomb I,,
 3989,Large Plasma Smartbomb II,,
 3993,Large EMP Smartbomb I,50,72
 3995,Large EMP Smartbomb II,50,72
@@ -661,6 +662,7 @@ type_id,name,volume,group_id
 13865,Dread Guristas 125mm Railgun,,
 13868,Shadow Serpentis 200mm Railgun,,
 13872,Shadow Serpentis 250mm Railgun,,
+13878,,20,74
 13879,Dread Guristas 425mm Railgun,,
 13888,Shadow Serpentis Light Neutron Blaster,5,74
 13891,Shadow Serpentis Neutron Blaster Cannon,20,74
@@ -3199,7 +3201,7 @@ type_id,name,volume,group_id
 84422,Unstable Large EMP Smartbomb Mutaplasmid,1,1964
 84687,Mammoth Mabebu Exchange SKIN,,
 84689,,0.01,1950
-84741,,5,68
+84741,Megaera's Modified Medium Energy Nosferatu,5,68
 84742,Tisiphone's Modified Target Painter,5,379
 85084,Small Breacher Pod Launcher,5,4807
 85085,Medium Breacher Pod Launcher,10,4807
