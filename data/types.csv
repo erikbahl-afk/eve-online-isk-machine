@@ -540,6 +540,7 @@ type_id,name,volume,group_id
 12068,100MN Afterburner II,5,46
 12076,50MN Microwarpdrive II,10,46
 12084,500MN Microwarpdrive II,10,46
+12098,Interdictors,,
 12102,Large Remote Capacitor Transmitter II,25,67
 12108,Deep Core Mining Laser I,5,54
 12199,Mobile Medium Warp Disruptor I,,
@@ -1353,7 +1354,7 @@ type_id,name,volume,group_id
 20417,,0.1,333
 20418,Datacore - Electronic Engineering,0.1,333
 20419,Datacore - Graviton Physics,0.1,333
-20420,,0.1,333
+20420,Datacore - Rocket Science,0.1,333
 20421,Datacore - Amarrian Starship Engineering,0.1,333
 20423,Datacore - Nuclear Physics,0.1,333
 20424,Datacore - Mechanical Engineering,0.1,333
@@ -1914,6 +1915,7 @@ type_id,name,volume,group_id
 28801,Mid-grade Nomad Omega,1,300
 28802,Mid-grade Harvest Alpha,1,300
 28803,Mid-grade Harvest Beta,,
+28806,,1,300
 28808,Mid-grade Virtue Alpha,1,300
 28809,Mid-grade Virtue Beta,1,300
 28810,Mid-grade Virtue Delta,1,300
@@ -2781,7 +2783,7 @@ type_id,name,volume,group_id
 49712,Rodiva,10000,26
 49713,Zarmazd,10000,832
 49724,,1,1964
-49725,,1,1964
+49725,Unstable Magnetic Field Stabilizer Mutaplasmid,1,1964
 49727,,1,1964
 49728,Gravid Heat Sink Mutaplasmid,1,1964
 49729,Unstable Heat Sink Mutaplasmid,1,1964

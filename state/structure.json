@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0792,
- "buy_orders": 5883,
- "buy_orders_reaching_jita": 5809,
+ "ask_ratio_median": 1.0722,
+ "buy_orders": 5875,
+ "buy_orders_reaching_jita": 5801,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6214,
- "sell_orders": 331,
- "share_ask_below_jita": 0.2954,
+ "orders": 6207,
+ "sell_orders": 332,
+ "share_ask_below_jita": 0.2989,
  "structure_id": 1042508032148,
- "t": 1797523509.9816668,
+ "t": 1797530457.2617712,
  "top_ask_below_jita": [
   {
    "best_ask": 44880.0,
@@ -17,8 +17,8 @@
    "type_id": 84408
   },
   {
-   "best_ask": 94.97,
-   "gap": 0.8878,
+   "best_ask": 93.97,
+   "gap": 0.8866,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
@@ -29,20 +29,6 @@
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
-  },
-  {
-   "best_ask": 15400.0,
-   "gap": 0.7647,
-   "name": "",
-   "s_ask": 3623.0,
-   "type_id": 606
-  },
-  {
-   "best_ask": 61.89,
-   "gap": 0.6587,
-   "name": "",
-   "s_ask": 21.12,
-   "type_id": 21587
   },
   {
    "best_ask": 13700000.0,
@@ -113,53 +99,67 @@
    "name": "",
    "s_ask": 35000000.0,
    "type_id": 48220
+  },
+  {
+   "best_ask": 375000000.0,
+   "gap": 0.4933,
+   "name": "",
+   "s_ask": 190000000.0,
+   "type_id": 34650
+  },
+  {
+   "best_ask": 38950000.0,
+   "gap": 0.4865,
+   "name": "",
+   "s_ask": 20000000.0,
+   "type_id": 44913
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 211000000.0,
-   "gap": 0.0005,
-   "name": "Radical Drone Damage Amplifier Mutaplasmid",
-   "s_bid_reach": 211100000.0,
-   "type_id": 60476
+   "best_bid": 109100.0,
+   "gap": 0.0018,
+   "name": "",
+   "s_bid_reach": 109300.0,
+   "type_id": 98445
   },
   {
-   "best_bid": 21640000.0,
-   "gap": 0.0005,
-   "name": "Cataclysmic Gamma Filament",
-   "s_bid_reach": 21650000.0,
-   "type_id": 56143
+   "best_bid": 15400000.0,
+   "gap": 0.0006,
+   "name": "Chaotic Gamma Filament",
+   "s_bid_reach": 15410000.0,
+   "type_id": 47903
   },
   {
-   "best_bid": 227600000.0,
-   "gap": 0.0004,
-   "name": "Centii A-Type Multispectrum Coating",
-   "s_bid_reach": 227700000.0,
-   "type_id": 18710
-  },
-  {
-   "best_bid": 37920000.0,
-   "gap": 0.0003,
-   "name": "Tengu Offensive - Accelerated Ejection Bay",
-   "s_bid_reach": 37930000.0,
-   "type_id": 45601
-  },
-  {
-   "best_bid": 5710000.0,
+   "best_bid": 8646000.0,
    "gap": 0.0002,
-   "name": "Orbweaver SW-300-I",
-   "s_bid_reach": 5711000.0,
-   "type_id": 92033
+   "name": "Chaotic Firestorm Filament",
+   "s_bid_reach": 8648000.0,
+   "type_id": 47899
   },
   {
-   "best_bid": 58250000.0,
+   "best_bid": 61140000.0,
    "gap": 0.0002,
-   "name": "Dread Guristas Heavy Assault Missile Launcher",
-   "s_bid_reach": 58260000.0,
-   "type_id": 28381
+   "name": "ORE Ice Mining Laser",
+   "s_bid_reach": 61150000.0,
+   "type_id": 37452
+  },
+  {
+   "best_bid": 938.0,
+   "gap": 0.0001,
+   "name": "Zydrine",
+   "s_bid_reach": 938.1,
+   "type_id": 39
+  },
+  {
+   "best_bid": 944200.0,
+   "gap": 0.0001,
+   "name": "Federation Defense Booster II",
+   "s_bid_reach": 944300.0,
+   "type_id": 98436
   }
  ],
- "types": 3865,
- "types_also_in_jita": 3865,
+ "types": 3868,
+ "types_also_in_jita": 3868,
  "types_bid_over_jita_reaching": 6
 }
