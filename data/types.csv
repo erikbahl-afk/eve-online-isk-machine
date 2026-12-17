@@ -892,6 +892,7 @@ type_id,name,volume,group_id
 15905,Caldari Navy Shield Boost Amplifier,5,338
 15907,Republic Fleet Shield Boost Amplifier,5,338
 15909,Caldari Navy EM Shield Amplifier,5,295
+15925,,5,72
 15931,Caldari Navy Large Graviton Smartbomb,50,72
 15935,Republic Fleet Small Proton Smartbomb,5,72
 15937,Republic Fleet Medium Proton Smartbomb,,
@@ -2820,6 +2821,7 @@ type_id,name,volume,group_id
 53301,Tetryon Exotic Plasma XL,,
 53302,Meson Exotic Plasma XL,0.01,1987
 53374,,0.01,
+53436,,0.01,1950
 53704,Mid-grade Nirvana Alpha,1,300
 53706,Mid-grade Nirvana Delta,1,300
 53707,Mid-grade Nirvana Epsilon,1,300
@@ -3009,7 +3011,7 @@ type_id,name,volume,group_id
 61199,Ubiquitous Moon Mining Crystal Type B II,10,
 62379,,1,4168
 62380,Compressed Celadon Mykoserocin,1,4168
-62382,,1,4168
+62382,Compressed Lime Mykoserocin,1,4168
 62383,Compressed Malachite Mykoserocin,1,4168
 62384,Compressed Vermillion Mykoserocin,1,4168
 62385,Compressed Viridian Mykoserocin,,
@@ -3352,6 +3354,7 @@ type_id,name,volume,group_id
 92282,Tenzin YC128 Campaign Bus,10000,5087
 92283,Moreau YC128 Campaign Bus,10000,5087
 92284,Roden YC128 Campaign Bus,10000,5087
+92387,Vedmak Unbridled Glory SKIN,,
 92453,Moreau’s Modified Expanded Scan Probe Launcher,5,481
 92454,Roden’s Modified Nanofiber Internal Structure,5,763
 92455,,60,1770
