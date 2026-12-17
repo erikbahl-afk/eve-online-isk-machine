@@ -1,16 +1,16 @@
 {
- "ask_ratio_median": 1.0831,
- "buy_orders": 5895,
- "buy_orders_reaching_jita": 5822,
+ "ask_ratio_median": 1.0792,
+ "buy_orders": 5888,
+ "buy_orders_reaching_jita": 5814,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6227,
- "sell_orders": 332,
- "share_ask_below_jita": 0.2989,
+ "orders": 6219,
+ "sell_orders": 331,
+ "share_ask_below_jita": 0.2883,
  "structure_id": 1042508032148,
- "t": 1797516047.4793615,
+ "t": 1797523253.6374557,
  "top_ask_below_jita": [
   {
-   "best_ask": 44870.0,
+   "best_ask": 44880.0,
    "gap": 0.9252,
    "name": "",
    "s_ask": 3356.0,
@@ -31,25 +31,11 @@
    "type_id": 25719
   },
   {
-   "best_ask": 150.0,
-   "gap": 0.8481,
-   "name": "",
-   "s_ask": 22.79,
-   "type_id": 21593
-  },
-  {
-   "best_ask": 15500.0,
-   "gap": 0.7663,
+   "best_ask": 15400.0,
+   "gap": 0.7647,
    "name": "",
    "s_ask": 3623.0,
    "type_id": 606
-  },
-  {
-   "best_ask": 62.0,
-   "gap": 0.6594,
-   "name": "",
-   "s_ask": 21.12,
-   "type_id": 21587
   },
   {
    "best_ask": 13700000.0,
@@ -113,60 +99,60 @@
    "name": "",
    "s_ask": 15000000.0,
    "type_id": 48226
+  },
+  {
+   "best_ask": 69390000.0,
+   "gap": 0.4956,
+   "name": "",
+   "s_ask": 35000000.0,
+   "type_id": 48220
+  },
+  {
+   "best_ask": 375000000.0,
+   "gap": 0.4933,
+   "name": "",
+   "s_ask": 190000000.0,
+   "type_id": 34650
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 500100.0,
-   "gap": 0.0008,
+   "best_bid": 18570.0,
+   "gap": 0.0005,
+   "name": "Compressed Mercoxit II-Grade",
+   "s_bid_reach": 18580.0,
+   "type_id": 62587
+  },
+  {
+   "best_bid": 19920.0,
+   "gap": 0.0005,
    "name": "",
-   "s_bid_reach": 500500.0,
-   "type_id": 91567
+   "s_bid_reach": 19930.0,
+   "type_id": 62588
   },
   {
-   "best_bid": 8063.0,
-   "gap": 0.0002,
-   "name": "",
-   "s_bid_reach": 8065.0,
-   "type_id": 3691
-  },
-  {
-   "best_bid": 424300.0,
-   "gap": 0.0002,
-   "name": "Small Memetic Algorithm Bank II",
-   "s_bid_reach": 424400.0,
-   "type_id": 31244
-  },
-  {
-   "best_bid": 500900.0,
+   "best_bid": 4522.0,
    "gap": 0.0002,
    "name": "",
-   "s_bid_reach": 501000.0,
-   "type_id": 33915
+   "s_bid_reach": 4523.0,
+   "type_id": 62557
   },
   {
-   "best_bid": 50600.0,
+   "best_bid": 4725000.0,
    "gap": 0.0002,
-   "name": "",
-   "s_bid_reach": 50610.0,
-   "type_id": 3528
+   "name": "Mega Pulse Laser II",
+   "s_bid_reach": 4726000.0,
+   "type_id": 3057
   },
   {
-   "best_bid": 558200.0,
+   "best_bid": 4758.0,
    "gap": 0.0002,
-   "name": "",
-   "s_bid_reach": 558300.0,
-   "type_id": 31222
-  },
-  {
-   "best_bid": 5592000.0,
-   "gap": 0.0002,
-   "name": "Inshore EC-300-I",
-   "s_bid_reach": 5593000.0,
-   "type_id": 92039
+   "name": "Compressed Dark Ochre IV-Grade",
+   "s_bid_reach": 4759.0,
+   "type_id": 62559
   }
  ],
- "types": 3877,
- "types_also_in_jita": 3877,
- "types_bid_over_jita_reaching": 7
+ "types": 3867,
+ "types_also_in_jita": 3867,
+ "types_bid_over_jita_reaching": 5
 }

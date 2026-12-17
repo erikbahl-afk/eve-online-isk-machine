@@ -342,6 +342,7 @@ type_id,name,volume,group_id
 4349,Pithum C-Type Multispectrum Shield Hardener,5,77
 4358,,1,283
 4383,Large Micro Jump Drive,10,1189
+4385,Micro Jump Drive Operation,,
 4395,Medium Processor Overclocking Unit I,,
 4397,Large Processor Overclocking Unit I,,
 4399,,5,781
@@ -1731,6 +1732,7 @@ type_id,name,volume,group_id
 26913,,10,325
 26914,Large Remote Armor Repairer II,25,325
 26931,,5,781
+27064,,40,773
 27081,Eifyr and Co. 'Gunslinger' Surgical Strike SS-901,,
 27094,,1,
 27108,Zainou 'Snapshot' Light Missiles LM-903,1,746
@@ -2831,6 +2833,7 @@ type_id,name,volume,group_id
 53302,Meson Exotic Plasma XL,0.01,1987
 53374,,0.01,
 53436,,0.01,1950
+53437,Stratios Yoiul Star SKIN,,
 53704,Mid-grade Nirvana Alpha,1,300
 53706,Mid-grade Nirvana Delta,1,300
 53707,Mid-grade Nirvana Epsilon,1,300
