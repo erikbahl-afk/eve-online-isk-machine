@@ -2644,6 +2644,7 @@ type_id,name,volume,group_id
 46633,Standup M-Set Asteroid Ore Grading Processor I,10,
 46637,Standup M-Set Moon Ore Grading Processor I,10,1943
 46847,Tengu Glacial Drift SKIN,0.01,1950
+46901,,0.01,1950
 47028,Neural Lace 'Blackglass' Net Intrusion 920-40,1,1230
 47029,Rattlesnake King's Ransom Luecin SKIN,,
 47037,Standup Siren I,6000,4778
@@ -3644,6 +3645,7 @@ type_id,name,volume,group_id
 99218,,0.01,1950
 99219,,0.01,1950
 99220,,0.01,1950
+99227,Retriever Frostline HazOps SKIN,,
 99262,True Chaos - Unlimited,,
 99264,Cryo-Convergence - Unlimited,,
 99268,,0.01,1950

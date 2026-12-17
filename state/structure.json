@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0732,
- "buy_orders": 5844,
- "buy_orders_reaching_jita": 5771,
+ "ask_ratio_median": 1.0873,
+ "buy_orders": 5833,
+ "buy_orders_reaching_jita": 5760,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6177,
- "sell_orders": 333,
- "share_ask_below_jita": 0.3011,
+ "orders": 6165,
+ "sell_orders": 332,
+ "share_ask_below_jita": 0.2975,
  "structure_id": 1042508032148,
- "t": 1797544862.5413496,
+ "t": 1797550749.3655868,
  "top_ask_below_jita": [
   {
    "best_ask": 44880.0,
@@ -17,25 +17,11 @@
    "type_id": 84408
   },
   {
-   "best_ask": 93.97,
-   "gap": 0.8866,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
-  },
-  {
    "best_ask": 950000.0,
    "gap": 0.8579,
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
-  },
-  {
-   "best_ask": 61.0,
-   "gap": 0.6538,
-   "name": "",
-   "s_ask": 21.12,
-   "type_id": 21587
   },
   {
    "best_ask": 13710000.0,
@@ -113,67 +99,24 @@
    "name": "",
    "s_ask": 190000000.0,
    "type_id": 34650
-  }
- ],
- "top_bid_over_jita": [
+  },
   {
-   "best_bid": 17840.0,
-   "gap": 0.0006,
+   "best_ask": 38950000.0,
+   "gap": 0.4865,
    "name": "",
-   "s_bid_reach": 17850.0,
-   "type_id": 4312
+   "s_ask": 20000000.0,
+   "type_id": 44913
   },
   {
-   "best_bid": 3145.0,
-   "gap": 0.0003,
-   "name": "Vanadium",
-   "s_bid_reach": 3146.0,
-   "type_id": 16642
-  },
-  {
-   "best_bid": 36120.0,
-   "gap": 0.0003,
-   "name": "Zero-Point Condensate",
-   "s_bid_reach": 36130.0,
-   "type_id": 48112
-  },
-  {
-   "best_bid": 4600.0,
-   "gap": 0.0002,
-   "name": "Cadmium",
-   "s_bid_reach": 4601.0,
-   "type_id": 16643
-  },
-  {
-   "best_bid": 4746000.0,
-   "gap": 0.0002,
-   "name": "Mega Pulse Laser II",
-   "s_bid_reach": 4747000.0,
-   "type_id": 3057
-  },
-  {
-   "best_bid": 47890000.0,
-   "gap": 0.0002,
-   "name": "Drake",
-   "s_bid_reach": 47900000.0,
-   "type_id": 24698
-  },
-  {
-   "best_bid": 8252.0,
-   "gap": 0.0001,
-   "name": "Platinum",
-   "s_bid_reach": 8253.0,
-   "type_id": 16644
-  },
-  {
-   "best_bid": 9950000.0,
-   "gap": 0.0001,
-   "name": "Agency 'Hardshell' TB7 Dose III",
-   "s_bid_reach": 9951000.0,
-   "type_id": 46003
+   "best_ask": 34980000.0,
+   "gap": 0.4854,
+   "name": "",
+   "s_ask": 18000000.0,
+   "type_id": 46564
   }
  ],
- "types": 3850,
- "types_also_in_jita": 3850,
- "types_bid_over_jita_reaching": 8
+ "top_bid_over_jita": [],
+ "types": 3845,
+ "types_also_in_jita": 3845,
+ "types_bid_over_jita_reaching": 0
 }
