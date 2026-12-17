@@ -27,7 +27,7 @@
   "key": "stale_sell:52",
   "severity": "medium",
   "since": 1795536033.3301058,
-  "text": "Sell order for Shrapnel Bomb in amarr still has 24 left after 30 days."
+  "text": "Sell order for Shrapnel Bomb in amarr still has 22 left after 30 days."
  },
  {
   "key": "char_unallocated",

@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0722,
- "buy_orders": 5875,
- "buy_orders_reaching_jita": 5801,
+ "ask_ratio_median": 1.0788,
+ "buy_orders": 5869,
+ "buy_orders_reaching_jita": 5795,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6207,
+ "orders": 6201,
  "sell_orders": 332,
  "share_ask_below_jita": 0.2989,
  "structure_id": 1042508032148,
- "t": 1797530457.2617712,
+ "t": 1797534060.0656533,
  "top_ask_below_jita": [
   {
    "best_ask": 44880.0,
@@ -117,49 +117,49 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 109100.0,
-   "gap": 0.0018,
-   "name": "",
-   "s_bid_reach": 109300.0,
-   "type_id": 98445
+   "best_bid": 109600000.0,
+   "gap": 0.0009,
+   "name": "Unstable Stasis Webifier Mutaplasmid",
+   "s_bid_reach": 109700000.0,
+   "type_id": 47700
   },
   {
-   "best_bid": 15400000.0,
-   "gap": 0.0006,
-   "name": "Chaotic Gamma Filament",
-   "s_bid_reach": 15410000.0,
-   "type_id": 47903
+   "best_bid": 13190000.0,
+   "gap": 0.0008,
+   "name": "Chaotic Dark Filament",
+   "s_bid_reach": 13200000.0,
+   "type_id": 47895
   },
   {
-   "best_bid": 8646000.0,
-   "gap": 0.0002,
+   "best_bid": 2215000.0,
+   "gap": 0.0005,
+   "name": "Gravid Stasis Webifier Mutaplasmid",
+   "s_bid_reach": 2216000.0,
+   "type_id": 47701
+  },
+  {
+   "best_bid": 27480000.0,
+   "gap": 0.0004,
+   "name": "Vorton Tuning System II",
+   "s_bid_reach": 27490000.0,
+   "type_id": 54975
+  },
+  {
+   "best_bid": 36850000.0,
+   "gap": 0.0003,
+   "name": "Loki Defensive - Covert Reconfiguration",
+   "s_bid_reach": 36860000.0,
+   "type_id": 45595
+  },
+  {
+   "best_bid": 9001000.0,
+   "gap": 0.0001,
    "name": "Chaotic Firestorm Filament",
-   "s_bid_reach": 8648000.0,
+   "s_bid_reach": 9002000.0,
    "type_id": 47899
-  },
-  {
-   "best_bid": 61140000.0,
-   "gap": 0.0002,
-   "name": "ORE Ice Mining Laser",
-   "s_bid_reach": 61150000.0,
-   "type_id": 37452
-  },
-  {
-   "best_bid": 938.0,
-   "gap": 0.0001,
-   "name": "Zydrine",
-   "s_bid_reach": 938.1,
-   "type_id": 39
-  },
-  {
-   "best_bid": 944200.0,
-   "gap": 0.0001,
-   "name": "Federation Defense Booster II",
-   "s_bid_reach": 944300.0,
-   "type_id": 98436
   }
  ],
- "types": 3868,
- "types_also_in_jita": 3868,
+ "types": 3869,
+ "types_also_in_jita": 3869,
  "types_bid_over_jita_reaching": 6
 }
