@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0784,
- "buy_orders": 5804,
- "buy_orders_reaching_jita": 5729,
+ "ask_ratio_median": 1.0705,
+ "buy_orders": 5810,
+ "buy_orders_reaching_jita": 5735,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6136,
- "sell_orders": 332,
- "share_ask_below_jita": 0.2943,
+ "orders": 6143,
+ "sell_orders": 333,
+ "share_ask_below_jita": 0.2908,
  "structure_id": 1042508032148,
- "t": 1797493682.437307,
+ "t": 1797494466.2884827,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -87,8 +87,8 @@
    "type_id": 45887
   },
   {
-   "best_ask": 5108000.0,
-   "gap": 0.5106,
+   "best_ask": 5107000.0,
+   "gap": 0.5105,
    "name": "",
    "s_ask": 2500000.0,
    "type_id": 45954
@@ -115,37 +115,8 @@
    "type_id": 44906
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 37460.0,
-   "gap": 0.0005,
-   "name": "",
-   "s_bid_reach": 37480.0,
-   "type_id": 11445
-  },
-  {
-   "best_bid": 30650.0,
-   "gap": 0.0003,
-   "name": "",
-   "s_bid_reach": 30660.0,
-   "type_id": 11551
-  },
-  {
-   "best_bid": 5569000.0,
-   "gap": 0.0002,
-   "name": "Inshore EC-300-I",
-   "s_bid_reach": 5570000.0,
-   "type_id": 92039
-  },
-  {
-   "best_bid": 6000000.0,
-   "gap": 0.0002,
-   "name": "Republic Silence Token",
-   "s_bid_reach": 6001000.0,
-   "type_id": 96518
-  }
- ],
- "types": 3814,
- "types_also_in_jita": 3814,
- "types_bid_over_jita_reaching": 4
+ "top_bid_over_jita": [],
+ "types": 3820,
+ "types_also_in_jita": 3820,
+ "types_bid_over_jita_reaching": 0
 }
