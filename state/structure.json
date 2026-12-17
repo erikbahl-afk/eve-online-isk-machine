@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0766,
- "buy_orders": 5806,
- "buy_orders_reaching_jita": 5731,
+ "ask_ratio_median": 1.0687,
+ "buy_orders": 5825,
+ "buy_orders_reaching_jita": 5750,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6135,
- "sell_orders": 329,
- "share_ask_below_jita": 0.2832,
+ "orders": 6155,
+ "sell_orders": 330,
+ "share_ask_below_jita": 0.2796,
  "structure_id": 1042508032148,
- "t": 1797469624.8130999,
+ "t": 1797472866.1658723,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -115,30 +115,8 @@
    "type_id": 47503
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 422400000.0,
-   "gap": 0.0076,
-   "name": "Sansha Ship Blueprint Crate",
-   "s_bid_reach": 425600000.0,
-   "type_id": 98869
-  },
-  {
-   "best_bid": 1626000.0,
-   "gap": 0.0031,
-   "name": "",
-   "s_bid_reach": 1631000.0,
-   "type_id": 98246
-  },
-  {
-   "best_bid": 632000.0,
-   "gap": 0.0003,
-   "name": "Republic Mobility Booster II",
-   "s_bid_reach": 632200.0,
-   "type_id": 98451
-  }
- ],
- "types": 3807,
- "types_also_in_jita": 3807,
- "types_bid_over_jita_reaching": 3
+ "top_bid_over_jita": [],
+ "types": 3814,
+ "types_also_in_jita": 3814,
+ "types_bid_over_jita_reaching": 0
 }
