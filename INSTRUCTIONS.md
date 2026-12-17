@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Thu 17 Dec 08:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Thu 17 Dec 08:04 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 38 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -26,7 +26,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 2 | ☐ Cryograph Resolver | 8,999,000 | **8,558,000** | 6,456,000 | 8,559,000 |
 | 3 | ☐ Hyperspherical Housing | 62,620 | **89,950** | 62,620 | 89,960 |
 | 4 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I | 374,700,000 | **374,700,000** | 374,700,000 | 350,000,000 |
-| 5 | ☐ Wightstorm Sunyata Booster IV | 28,680,000 | **28,680,000** | 28,680,000 | 15,640,000 |
+| 5 | ☐ Wightstorm Sunyata Booster IV | 28,680,000 | **28,680,000** | 28,680,000 | 15,630,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -57,7 +57,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 14 | ☐ Compressed Eifyrium | 3,982 | **3,978** | 1,887 | 3,979 |
-| 15 | ☐ Cryostatic Suppressor | 6,547,000 | **7,747,000** | 6,246,000 | 7,748,000 |
+| 15 | ☐ Cryostatic Suppressor | 6,547,000 | **7,746,000** | 6,246,000 | 7,747,000 |
 | 16 | ☐ Gravid Vorton Tuning System Mutaplasmid | 88,970,000 | **88,960,000** | 60,970,000 | 88,970,000 |
 | 17 | ☐ Wightstorm Rapture Booster IV | 21,780,000 | **21,780,000** | 21,780,000 | 13,000,000 |
 | 18 | ☐ Wightstorm Vitarka Booster IV | 26,640,000 | **26,640,000** | 26,640,000 | 19,670,000 |
@@ -70,7 +70,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 | 19 | ☐ Dread Guristas Rocket Launcher | 6 | **51,510,000** | 51,510,000 | 39,000,000 |
 | 20 | ☐ Golem Exoplanets Hunter SKIN | 3 | **141,900,000** | 141,900,000 | 112,700,000 |
 | 21 | ☐ Men's 'Precision' Boots | 5 | **54,210,000** | 54,210,000 | 34,700,000 |
-| 22 | ☐ ORE Green Salvage Package | 3 | **3,899,000** | 3,122,000 | 3,900,000 |
+| 22 | ☐ ORE Green Salvage Package | 3 | **4,049,000** | 3,122,000 | 4,050,000 |
 | 23 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 1 | **457,800,000** | 457,800,000 | 392,000,000 |
 
 #### Fix outbid buy orders
@@ -96,7 +96,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 27 | ☐ Compact Compounds | 11 | **294,600** | 215,500 | 294,700 |
+| 27 | ☐ Compact Compounds | 11 | **294,500** | 215,500 | 294,600 |
 | 28 | ☐ Wightstorm Nirvana Booster IV | 3 | **19,430,000** | 19,430,000 | 10,160,000 |
 
 #### Fix outbid buy orders
