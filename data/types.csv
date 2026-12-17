@@ -651,6 +651,7 @@ type_id,name,volume,group_id
 13785,Domination 800mm Repeating Cannon,20,55
 13791,Dark Blood Dual Heavy Pulse Laser,20,
 13801,Dark Blood Focused Medium Pulse Laser,,
+13807,Dark Blood Heavy Pulse Laser,,
 13809,Dark Blood Small Focused Beam Laser,5,53
 13815,Dark Blood Mega Pulse Laser,20,53
 13824,,10,
@@ -1252,6 +1253,7 @@ type_id,name,volume,group_id
 19253,Gistum A-Type Kinetic Shield Amplifier,5,295
 19255,,5,295
 19263,Gist C-Type EM Shield Hardener,5,77
+19265,Gist B-Type EM Shield Hardener,,
 19268,,5,
 19279,,5,77
 19280,Pith A-Type EM Shield Hardener,5,77
@@ -1762,6 +1764,7 @@ type_id,name,volume,group_id
 27192,Poteque 'Prospector' Astrometric Acquisition AQ-710,1,1230
 27194,Poteque 'Prospector' Astrometric Rangefinding AR-810,1,1230
 27196,Poteque 'Prospector' Archaeology AC-905,1,1230
+27197,Poteque 'Prospector' Hacking HC-905,,
 27238,Eifyr and Co. 'Alchemist' Gas Harvesting GH-803,1,1229
 27239,Eifyr and Co. 'Alchemist' Gas Harvesting GH-805,1,1229
 27245,Zainou 'Snapshot' Heavy Assault Missiles AM-705,1,746
@@ -2599,7 +2602,7 @@ type_id,name,volume,group_id
 45622,Legion Core - Dissolution Sequencer,40,958
 45623,Legion Core - Augmented Antimatter Reactor,40,958
 45624,,40,958
-45625,,40,958
+45625,Tengu Core - Electronic Efficiency Gate,40,958
 45626,Tengu Core - Augmented Graviton Reactor,40,958
 45627,,40,958
 45628,,40,
@@ -3570,6 +3573,7 @@ type_id,name,volume,group_id
 98279,Cryostorm Reconciler,0.1,4972
 98283,ORE Green Salvage Package,1,1194
 98284,ORE White Salvage Package,1,1194
+98285,ORE Red Salvage Package,,
 98286,Peculiar Icebound Salvage,1,1194
 98296,Gradated Sunrise - Unlimited,,
 98306,Minmatar Republic Emblem - Unlimited,,

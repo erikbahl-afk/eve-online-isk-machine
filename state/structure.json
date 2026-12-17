@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0788,
- "buy_orders": 5870,
- "buy_orders_reaching_jita": 5796,
+ "ask_ratio_median": 1.08,
+ "buy_orders": 5845,
+ "buy_orders_reaching_jita": 5771,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6205,
- "sell_orders": 335,
- "share_ask_below_jita": 0.306,
+ "orders": 6178,
+ "sell_orders": 333,
+ "share_ask_below_jita": 0.3011,
  "structure_id": 1042508032148,
- "t": 1797537657.8030643,
+ "t": 1797543107.2821038,
  "top_ask_below_jita": [
   {
    "best_ask": 44880.0,
@@ -31,8 +31,8 @@
    "type_id": 25719
   },
   {
-   "best_ask": 61.88,
-   "gap": 0.6587,
+   "best_ask": 61.0,
+   "gap": 0.6538,
    "name": "",
    "s_ask": 21.12,
    "type_id": 21587
@@ -117,28 +117,21 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 2224000.0,
-   "gap": 0.0009,
-   "name": "Guristas NET Resonator",
-   "s_bid_reach": 2226000.0,
-   "type_id": 83469
+   "best_bid": 242500000.0,
+   "gap": 0.0008,
+   "name": "Coreli A-Type Multispectrum Coating",
+   "s_bid_reach": 242700000.0,
+   "type_id": 18789
   },
   {
-   "best_bid": 152200000.0,
-   "gap": 0.0007,
-   "name": "Raven",
-   "s_bid_reach": 152300000.0,
-   "type_id": 638
-  },
-  {
-   "best_bid": 38110000.0,
-   "gap": 0.0003,
-   "name": "Tengu Offensive - Accelerated Ejection Bay",
-   "s_bid_reach": 38120000.0,
-   "type_id": 45601
+   "best_bid": 80480000.0,
+   "gap": 0.0001,
+   "name": "Pithum C-Type Medium Shield Booster",
+   "s_bid_reach": 80490000.0,
+   "type_id": 19187
   }
  ],
- "types": 3861,
- "types_also_in_jita": 3861,
- "types_bid_over_jita_reaching": 3
+ "types": 3846,
+ "types_also_in_jita": 3846,
+ "types_bid_over_jita_reaching": 2
 }
