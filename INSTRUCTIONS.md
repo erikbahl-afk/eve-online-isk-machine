@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Thu 17 Dec 04:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Thu 17 Dec 05:06 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 38 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -23,20 +23,20 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 1 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 | 141,600,000 | **141,600,000** | 141,600,000 | 100,000,000 |
-| 2 | ☐ Cryograph Resolver | 8,999,000 | **8,898,000** | 6,456,000 | 8,899,000 |
-| 3 | ☐ Cryostatic Suppressor | 6,547,000 | **8,594,000** | 6,246,000 | 8,595,000 |
-| 4 | ☐ Hyperspherical Housing | 62,620 | **89,990** | 62,620 | 90,000 |
-| 5 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I | 374,700,000 | **374,700,000** | 374,700,000 | 350,000,000 |
+| 2 | ☐ Cryograph Resolver | 8,999,000 | **8,899,000** | 6,456,000 | 8,900,000 |
+| 3 | ☐ Hyperspherical Housing | 62,620 | **89,980** | 62,620 | 89,990 |
+| 4 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I | 374,700,000 | **374,700,000** | 374,700,000 | 350,000,000 |
+| 5 | ☐ Wightstorm Sunyata Booster IV | 28,680,000 | **28,680,000** | 28,680,000 | 14,980,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 6 | ☐ Compressed Hezorime | 650.70 | **506.90** | 812.80 | 506.80 |
-| 7 | ☐ Corpum C-Type Medium Energy Neutralizer | 80,470,000 | **80,890,000** | 120,800,000 | 80,880,000 |
-| 8 | ☐ Cryograph Resolver | 6,702,000 | **6,709,000** | 7,867,000 | 6,708,000 |
-| 9 | ☐ Unstable Heat Sink Mutaplasmid | 46,560,000 | **46,660,000** | 60,040,000 | 46,650,000 |
+| 6 | ☐ Compressed Hezorime | 650.70 | **507.10** | 812.80 | 507.00 |
+| 7 | ☐ Corpum C-Type Medium Energy Neutralizer | 80,470,000 | **80,930,000** | 120,900,000 | 80,920,000 |
+| 8 | ☐ Cryograph Resolver | 6,702,000 | **6,753,000** | 7,867,000 | 6,752,000 |
+| 9 | ☐ Unstable Heat Sink Mutaplasmid | 46,560,000 | **46,680,000** | 60,040,000 | 46,670,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
@@ -44,8 +44,8 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 10 | ☐ Energy Neutralization Burst Projector | 1 | **97,380,000** | 126,100,000 | 97,370,000 |
-| 11 | ☐ Inherent Implants 'Squire' Capacitor Management EM-804 | 1 | **76,270,000** | 119,200,000 | 76,260,000 |
-| 12 | ☐ Large Core Defense Field Purger I | 20 | **2,558,000** | 4,017,000 | 2,557,000 |
+| 11 | ☐ Inherent Implants 'Squire' Capacitor Management EM-804 | 1 | **76,280,000** | 119,200,000 | 76,270,000 |
+| 12 | ☐ Large Core Defense Field Purger I | 20 | **2,558,000** | 4,016,000 | 2,557,000 |
 | 13 | ☐ True Sanshas Xray L | 7 | **5,002,000** | 9,327,000 | 5,001,000 |
 
 ### Block 2 · should do · about 6 min
@@ -59,9 +59,9 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 14 | ☐ Compressed Eifyrium | 3,982 | **3,982** | 1,887 | 3,983 |
 | 15 | ☐ Compressed Hezorime | 919.80 | **919.40** | 676.80 | 919.50 |
 | 16 | ☐ Compressed Hezorime | 919.80 | **919.40** | 653.30 | 919.50 |
-| 17 | ☐ Wightstorm Rapture Booster IV | 21,780,000 | **21,780,000** | 21,780,000 | 15,800,000 |
-| 18 | ☐ Wightstorm Sunyata Booster IV | 28,680,000 | **28,680,000** | 28,680,000 | 15,630,000 |
-| 19 | ☐ Wightstorm Vitarka Booster IV | 26,640,000 | **26,640,000** | 26,640,000 | 20,170,000 |
+| 17 | ☐ Cryostatic Suppressor | 6,547,000 | **8,584,000** | 6,246,000 | 8,585,000 |
+| 18 | ☐ Wightstorm Rapture Booster IV | 21,780,000 | **21,780,000** | 21,780,000 | 15,000,000 |
+| 19 | ☐ Wightstorm Vitarka Booster IV | 26,640,000 | **26,640,000** | 26,640,000 | 20,000,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -78,7 +78,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 24 | ☐ Arabellata SW-900-I | 5,177,000 | **5,521,000** | 6,753,000 | 5,520,000 |
+| 24 | ☐ Arabellata SW-900-I | 5,177,000 | **5,537,000** | 6,752,000 | 5,536,000 |
 | 25 | ☐ Compressed Eifyrium | 1,816 | **2,085** | 2,840 | 2,084 |
 
 ### Block 3 · if there's time · about 4 min
@@ -89,24 +89,24 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 26 | ☐ Arch Angel EMP XL | 4,440 | **4,429** | 3,640 | 4,430 |
-| 27 | ☐ Wightstorm Vitarka Booster IV | 26,540,000 | **26,540,000** | 26,540,000 | 20,170,000 |
+| 26 | ☐ Arch Angel EMP XL | 4,440 | **4,428** | 3,640 | 4,429 |
+| 27 | ☐ Wightstorm Vitarka Booster IV | 26,540,000 | **26,540,000** | 26,540,000 | 20,000,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 28 | ☐ Compact Compounds | 11 | **294,900** | 215,500 | 295,000 |
-| 29 | ☐ ORE Green Salvage Package | 3 | **3,399,000** | 3,122,000 | 3,400,000 |
-| 30 | ☐ Wightstorm Nirvana Booster IV | 3 | **19,430,000** | 19,430,000 | 18,800,000 |
+| 28 | ☐ Compact Compounds | 11 | **294,800** | 215,500 | 294,900 |
+| 29 | ☐ ORE Green Salvage Package | 3 | **3,777,000** | 3,122,000 | 3,778,000 |
+| 30 | ☐ Wightstorm Nirvana Booster IV | 3 | **19,430,000** | 19,430,000 | 17,960,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 31 | ☐ Heat Sink II | 712,200 | **712,000** | 712,000 | 725,500 |
+| 31 | ☐ Heat Sink II | 712,200 | **711,900** | 711,900 | 725,700 |
 
 ## 32. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
@@ -147,7 +147,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 38 | ☐ Dual Heavy Pulse Laser II | 5,732,000 | **4,783,000** | 4,075,000 | 4,784,000 |
+| 38 | ☐ Dual Heavy Pulse Laser II | 5,732,000 | **4,782,000** | 4,075,000 | 4,783,000 |
 
 ---
-Wallet 489.54M · escrow 496.30M · stock 3.58B · in transit 505.60M · net worth 5.07B (liquidation 3.24B)
+Wallet 495.87M · escrow 496.30M · stock 3.57B · in transit 505.60M · net worth 5.07B (liquidation 3.24B)
