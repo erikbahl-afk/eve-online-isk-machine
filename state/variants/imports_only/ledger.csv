@@ -167,3 +167,4 @@ t,event,hub,type_id,qty,price,cash_delta,note
 1797480029,market_buy,jita,16672,1286340,96.85,-124582029.0,
 1797480029,market_buy,jita,39,1,945.0,-945.0,
 1797480029,courier,dodixie,0,9,0.0,-24000000,jita->dodixie 36790m3
+1797486521,sell_fill,dodixie,89647,1,88980000.0,85976925.0,o6

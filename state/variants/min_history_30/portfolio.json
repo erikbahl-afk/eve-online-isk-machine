@@ -1,5 +1,5 @@
 {
- "cash": 118790027.18040012,
+ "cash": 159788014.68040013,
  "created": 1797292831.4626558,
  "import_hub": "dodixie",
  "in_transit": [
@@ -82,10 +82,17 @@
   }
  ],
  "inventory": {
-  "jita": {}
+  "jita": {
+   "62534": {
+    "cost": 133.5,
+    "qty": 15,
+    "since": 1797486543.0,
+    "tag": "station"
+   }
+  }
  },
  "last_jump": null,
- "last_t": 1797480029.1695554,
+ "last_t": 1797486775.3915339,
  "location": "jita",
  "next_oid": 17,
  "orders": [
@@ -203,7 +210,7 @@
    "oid": 10,
    "price": 42430000.0,
    "qty": 3,
-   "remain": 3,
+   "remain": 2,
    "side": "sell",
    "since": 1797357462.0,
    "tag": "station",
@@ -233,18 +240,6 @@
    "side": "buy",
    "tag": "station",
    "type_id": 62561,
-   "updated": 1797480029.1695554
-  },
-  {
-   "created": 1797480029.1695554,
-   "hub": "jita",
-   "oid": 13,
-   "price": 133.5,
-   "qty": 15,
-   "remain": 15,
-   "side": "buy",
-   "tag": "station",
-   "type_id": 62534,
    "updated": 1797480029.1695554
   },
   {
@@ -296,10 +291,10 @@
    "sales": 0.0
   },
   "station": {
-   "buys": 107169400.0,
+   "buys": 107171402.5,
    "fees": 32354648.729599997,
-   "realized": -32354648.729599997,
-   "sales": 0.0
+   "realized": -23366661.229599997,
+   "sales": 42430000.0
   }
  },
  "per_type": {
@@ -432,8 +427,8 @@
    "sold_units": 0
   },
   "jita:62534": {
-   "bought_isk": 0.0,
-   "bought_units": 0,
+   "bought_isk": 2002.5,
+   "bought_units": 15,
    "fees": 100.0,
    "realized": -100.0,
    "sold_net": 0.0,
@@ -491,19 +486,19 @@
    "bought_isk": 96030000.0,
    "bought_units": 3,
    "fees": 4790250.0,
-   "realized": -4790250.0,
-   "sold_net": 0.0,
-   "sold_units": 0
+   "realized": 4197737.5,
+   "sold_net": 40997987.5,
+   "sold_units": 1
   }
  },
  "pnl": {
   "broker": 28880697.86,
-  "buys": 3105435560.0,
+  "buys": 3105437562.5,
   "courier": 48000000.0,
-  "realized": -32354648.729599997,
+  "realized": -23366661.229599997,
   "relist": 3473950.869599999,
-  "sales": 0.0,
-  "tax": 0.0
+  "sales": 42430000.0,
+  "tax": 1432012.4999999998
  },
  "start_isk": 5000000000,
  "version": 2,

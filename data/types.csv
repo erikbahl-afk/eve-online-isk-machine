@@ -1966,6 +1966,7 @@ type_id,name,volume,group_id
 30486,Sisters Combat Scanner Probe,1,479
 30488,Sisters Core Scanner Probe,0.1,479
 30558,,10,971
+30582,,10,992
 30586,Malfunctioning Power Cores,10,992
 30615,,10,993
 30628,,10,991
@@ -2690,6 +2691,7 @@ type_id,name,volume,group_id
 47783,Unstable Medium Shield Booster Mutaplasmid,,
 47787,Unstable Large Shield Booster Mutaplasmid,1,1964
 47790,Decayed X-Large Shield Booster Mutaplasmid,1,1964
+47791,,1,1964
 47802,Unstable Medium Shield Extender Mutaplasmid,1,1964
 47805,,1,1964
 47806,Unstable Large Shield Extender Mutaplasmid,1,1964
@@ -3106,7 +3108,7 @@ type_id,name,volume,group_id
 72872,Prophecy Navy Issue,15000,419
 72903,Probe Fleet Issue,2500,25
 72904,Heron Navy Issue,2500,25
-72907,,2500,25
+72907,Magnate Navy Issue,2500,25
 72913,Imicus Navy Issue,2500,25
 73404,Gallente Encoder Splice,,
 73455,Prophecy Sanguinary Savant SKIN,,
