@@ -877,3 +877,17 @@
   Valdimar 8.0%: accepted Tue (step-down). Shrapnel Bomb: real demand, break-even. New: Compressed Brimful Bitumens 629 units = 0.73M, dust (info).
   Other stale sells: step-down working or dust. 10k SP: waiting on the user. No push lines hit (liq ≥ 50%, no position > 15%). Thresholds kept.
 - Changed: STRATEGY.md only. Next: Thu: courier listed in Jita? liq should rise. start_1b_defer vs start_1b; share of new orders on bot books (≤ 1 in 10).
+
+## 2026-12-17 · experiments (Thursday)
+- Scoreboard 12-04→12-17 (book NW): main −1.55% (legacy lot; realized −80M), control_fresh **+4.61%** (realized 231M, liq 84%, stock 48% NW), stale_step_20 +4.38% (218M, 85%, 41%),
+  imports_only +3.09% (154M, 79%, 95%), start_1b +8.17% (84M, 86%, 31%). Since 12-15: start_1b_defer +1.31%, min_history_30 −0.47% (entry fees, 1 sell).
+- Robustness (realized minus best and worst item): control_fresh 230→**86M** (one Dodixie item 91174 = 154M), stale_step_20 192→**103M**, imports_only 154→**117M**.
+- **Adopt stale_step 0.20 in main** (2 weeks, consistent with 12-10): profit level with control (−0.23 pt, ahead after removing best/worst, station +14M vs −58M) and less unsold stock (41% vs 48%; 12-10: 45% vs 62%). Probe killed.
+- **imports_only (bold): extend to 12-24.** Behind on return and 95% NW in stock, but best on robust realized and ahead since 12-15 (+1.63% vs +1.16%). Kill if its stock hasn't converted by then.
+- **start_1b_defer: extend to 12-24**, low value so far: its sessions run 915–1390 s, under the 1500 s cap, so deferral never kicks in. It sits on 468M cash (46% NW) with 27 orders vs start_1b's 41 (fresh-start ramp). Kill if still uncapped.
+- min_history_30: 3 days, too early (to ~12-28). control_fresh and start_1b are baselines.
+- **New probe start_1b_imports** (free slot): 1B, import_min_nw 0.5B, hub Dodixie. start_1b has never imported (import_min_nw 4B), so Wed's start_1b_dodixie idea would have been a clone. This one tests whether imports pay at the live capital.
+  Success = return ≥ start_1b with liq ≥ 75% and no position > 15%, judged ~12-31. Slots 6/6 (bold: imports_only; flex: start_1b_defer).
+- Alerts (16): the 1.34B move courier **arrived in Jita 12-17 10:40 UTC** (Typhoon/Golem SKINs, Valdimar etc.). It lists at main's next session, and liquidation stays 61% until then (SKINs have thin bids anywhere). Typhoon 8.7% / Golem 8.1% / Valdimar 8.0% are just over the cap
+  because NW fell, not because we added. Accepted, step-down now 20%. Shrapnel Bomb: real demand, break-even. Other stale sells: step-down or dust. Jita ore stock: dust. 10k SP: waiting on the user. No push lines hit.
+- Projection 1B: start_1b +11.05% in 6 wks ≈ 1.8%/wk → ~78 wks to 4B. Bot-book share of new orders not checked (budget). Next: Fri memo; Sat: did the Jita listings lift liq?

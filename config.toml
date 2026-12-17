@@ -88,7 +88,7 @@ stale_days = 10              # after this, accept a small loss to free capital
 stale_loss = 0.03
 buy_stale_days = 4           # behind-rival buy orders with zero fills this long are cancelled (0 = off); 4 not 5: 11-27, sessions ~3.5/wk
 buy_idle_days = 14           # any buy order (even on top) with zero fills this long is cancelled (0 = off); 12-12: 6 Jita bids idle 19-37 d
-stale_step = 0.10             # sell orders on top past stale_days with no fill: cut 10% per session (not below the floor)
+stale_step = 0.20             # sell orders on top past stale_days with no fill: cut 20% per session (not below the floor); 0.10 -> 0.20 adopted 12-17 (stale_step_20 probe, 2 wks)
 max_price_ratio = 2.5        # skip if ask/bid wider than this (dead or manipulated market)
 vwap_band = 0.25             # recent trade prices must be within +-25% of our target prices
 exclude_types = [44992]      # PLEX (global market)
@@ -194,12 +194,17 @@ start_isk = 1_000_000_000
 [variants.strategy]
 maint_defer_rate = 5_000_000
 
+# stale_step_20 adopted 2026-12-17: 12-04..12-17 vs control_fresh +4.38% vs +4.61%, realized ex best+worst 103M vs 86M, stock 41% vs 48% NW, liq 85% vs 84%
+
 [[variants]]
-name = "stale_step_20"
+name = "start_1b_imports"
 kind = "regular"
-note = "risk probe: stale_step 0.20 (vs 0.10): faster step-down of stale sells frees capital sooner; judged on liq, unsold, realized"
+note = "probe (12-17): 1B start with imports allowed (import_min_nw 0.5B, hub dodixie): do imports pay at the likely live capital, and settle Q1 there? judged vs start_1b on return, liq, worst position"
+[variants.capital]
+start_isk = 1_000_000_000
 [variants.strategy]
-stale_step = 0.20
+import_min_nw = 500_000_000
+import_hub = "dodixie"
 
 [[variants]]
 name = "min_history_30"

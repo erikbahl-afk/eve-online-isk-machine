@@ -41,3 +41,4 @@ date,topic,tool_calls,notes
 2026-12-14,audit the picks,24,new-release cluster 19% NW; min_history_30 probe + guard; 3 avoids; idle dust alerts off
 2026-12-15,competition,19,"bots in new-release books; 5/24 new orders on bot books; split top_floor: quiet 0.4 / busy 0.2 (2-wk ToT fit); Valdimar 8% accepted"
 2026-12-16,open questions + time,20,"Q1 closed: Amarr 7 / Dodixie 6 days lead on 13 d post-floor hubs.csv, no 2-wk streak -> keep Amarr; start_1b_dodixie probe idea; alerts unchanged (move courier lands 12-17)"
+2026-12-17,experiments,14,"adopt stale_step 0.20 (robust realized 103M vs 86M, unsold 41% vs 48%); extend imports_only + start_1b_defer to 12-24; new start_1b_imports probe (1B, imports via Dodixie); move courier landed Jita"
