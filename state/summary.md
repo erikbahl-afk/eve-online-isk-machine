@@ -1,4 +1,4 @@
-# Summary · Wed 16 Dec 16:05 PST
+# Summary · Wed 16 Dec 17:06 PST
 
 Updated every ~2 hours. **Your real character** is the first section; everything after it is the **practice trader** (pretend ISK, real market data). Each section starts with a line on how to read it.
 
@@ -101,73 +101,73 @@ _Market size = ISK spent per day buying from sell orders in that station. Items 
 
 | Hub | Market size/day | Station items | Station profit/day | Import items | Import profit/day |
 |---|---|---|---|---|---|
-| jita | 5.41T | 738 | 259.76M | - | - |
-| amarr | 611.35B | 166 | 161.47M | 98 | 374.38M |
-| dodixie | 179.98B | 14 | 22.19M | 108 | 331.94M |
-| rens | 29.94B | 0 | - | 20 | 100.72M |
-| hek | 69.16B | 6 | 7.89M | 40 | 158.46M |
+| jita | 5.40T | 730 | 255.82M | - | - |
+| amarr | 613.13B | 145 | 143.04M | 98 | 375.45M |
+| dodixie | 179.88B | 14 | 22.81M | 108 | 333.80M |
+| rens | 29.98B | 0 | - | 19 | 100.65M |
+| hek | 68.91B | 7 | 10.06M | 38 | 156.19M |
 
 ## 8. Best items to trade inside Jita
 _Buy at the highest buy price + 1 tick, sell at the lowest sell price − 1 tick. Margin is after all fees. On top = how much of the time between your logins our order would stay the best price before a rival undercuts it (sell side / buy side). Limited by = which resource it eats most: order slots, ISK, or your time._
 
 | Item | Buy → sell price | Margin | Sold per day | On top (sell/buy) | Profit/day | Limited by |
 |---|---|---|---|---|---|---|
-| Arabellata SW-900-I | 5.16M → 7.64M | 39.3% | 7.5 | 23% / 21% | 14.77M | time |
-| Corpum C-Type Medium Energy Neutralizer | 80.37M → 136.70M | 60.3% | 0.3 | 22% / 21% | 13.60M | time |
-| Unstable Heat Sink Mutaplasmid | 46.44M → 65.40M | 32.5% | 1.1 | 21% / 21% | 15.54M | ISK |
-| 19280 | 94.96M → 117.40M | 16.1% | 0.6 | 49% / 93% | 8.51M | ISK |
-| Navy Scan Rangefinding Array | 62.03M → 92.28M | 40.0% | 0.4 | 23% / 22% | 10.18M | time |
-| Syndicate 800mm Steel Plates | 72.58M → 96.76M | 25.3% | 0.5 | 48% / 50% | 8.30M | time |
-| Capital I-a Enduring Armor Repairer | 80.02M → 97.42M | 14.3% | 0.8 | 22% / 69% | 8.52M | ISK |
-| Dread Guristas Heavy Missile Launcher | 95.36M → 118.20M | 16.4% | 0.5 | 46% / 49% | 8.23M | time |
-| 50000MN Quad LiF Restrained Microwarpdrive | 70.34M → 95.32M | 27.4% | 0.5 | 27% / 53% | 8.63M | time |
-| Mid-grade Rapture Gamma | 122.10M → 153.80M | 18.3% | 0.3 | 48% / 76% | 7.66M | ISK |
-| Inherent Implants 'Squire' Capacitor Management EM-804 | 76.23M → 134.90M | 66.8% | 0.2 | 27% / 24% | 9.34M | time |
-| Compact Compounds | 206.90k → 298.90k | 35.9% | 131.1 | 22% / 21% | 9.51M | time |
+| Arabellata SW-900-I | 5.16M → 7.64M | 39.2% | 7.4 | 23% / 21% | 14.68M | time |
+| Corpum C-Type Medium Energy Neutralizer | 80.41M → 136.70M | 60.2% | 0.3 | 22% / 21% | 13.49M | time |
+| Unstable Heat Sink Mutaplasmid | 46.53M → 67.91M | 37.3% | 1.1 | 21% / 21% | 17.96M | ISK |
+| Pith A-Type EM Shield Hardener | 94.96M → 117.40M | 16.1% | 0.6 | 49% / 93% | 8.46M | ISK |
+| Navy Scan Rangefinding Array | 62.03M → 92.25M | 40.0% | 0.4 | 23% / 22% | 10.12M | time |
+| Syndicate 800mm Steel Plates | 72.58M → 96.76M | 25.3% | 0.5 | 48% / 51% | 8.26M | time |
+| Capital I-a Enduring Armor Repairer | 80.02M → 97.41M | 14.3% | 0.8 | 22% / 69% | 8.45M | ISK |
+| 50000MN Quad LiF Restrained Microwarpdrive | 70.34M → 95.31M | 27.4% | 0.5 | 27% / 53% | 8.52M | time |
+| Mid-grade Rapture Gamma | 122.10M → 153.80M | 18.3% | 0.3 | 48% / 76% | 7.62M | ISK |
+| Inherent Implants 'Squire' Capacitor Management EM-804 | 76.23M → 134.90M | 66.8% | 0.2 | 26% / 24% | 9.36M | time |
+| Compact Compounds | 207.10k → 297.90k | 35.3% | 130.3 | 22% / 21% | 9.30M | time |
+| 19343 | 33.19M → 48.24M | 36.8% | 0.6 | 53% / 77% | 6.87M | time |
 
 ## 9. Best items to import Jita → Amarr
 _Buy from Jita sellers, ship by courier, sell just under the cheapest seller there. Margin is after shipping and fees. m³ = cargo volume per unit._
 
 | Item | Jita price → sell price | m³ | Margin | Sold per day | On top | Profit/day | Limited by |
 |---|---|---|---|---|---|---|---|
-| Limited Expanded 'Archiver' Cargo | 21.85M → 48.08M | 5.0 | 104.7% | 0.6 | 54% | 14.58M | time |
-| Federation Navy 5MN Microwarpdrive | 28.48M → 43.98M | 10.0 | 42.3% | 0.8 | 93% | 10.00M | time |
-| Mid-grade Virtue Alpha | 77.97M → 110.80M | 1.0 | 30.6% | 0.6 | 57% | 13.53M | ISK |
-| Mid-grade Virtue Epsilon | 399.60M → 523.70M | 1.0 | 20.1% | 0.3 | 51% | 23.33M | ISK |
-| Loki Defensive - Adaptive Defense Node | 42.46M → 84.84M | 40.0 | 85.5% | 0.3 | 26% | 11.29M | time |
-| Eifyr and Co. 'Gunslinger' Surgical Strike SS-903 | 17.29M → 28.46M | 1.0 | 52.0% | 1.1 | 47% | 10.25M | time |
-| 'Augmented' Acolyte | 16.02M → 23.85M | 5.0 | 37.0% | 3.3 | 47% | 19.17M | ISK |
-| Crystalline Carbonide Armor Plate | 7.33k → 11.75k | 1.0 | 37.4% | 3858.5 | 27% | 10.48M | time |
-| Dread Guristas Rapid Heavy Missile Launcher | 36.20M → 46.39M | 20.0 | 17.3% | 1.4 | 63% | 9.00M | time |
-| True Sansha Reactor Control Unit | 8.99M → 17.99M | 5.0 | 85.8% | 1.2 | 47% | 9.10M | time |
-| Large Asteroid Ore Compressor I | 13.87M → 22.20M | 1,000.0 | 44.3% | 1.5 | 50% | 8.96M | time |
-| Heavy Assault Missile Launcher II | 1.14M → 1.52M | 10.0 | 22.1% | 38.3 | 26% | 9.52M | time |
+| Limited Expanded 'Archiver' Cargo | 21.85M → 48.08M | 5.0 | 104.7% | 0.6 | 54% | 14.52M | time |
+| Federation Navy 5MN Microwarpdrive | 28.48M → 43.98M | 10.0 | 42.3% | 0.8 | 93% | 9.95M | time |
+| Mid-grade Virtue Alpha | 77.97M → 110.80M | 1.0 | 30.6% | 0.6 | 58% | 13.47M | ISK |
+| Mid-grade Virtue Epsilon | 399.50M → 523.70M | 1.0 | 20.1% | 0.3 | 51% | 23.24M | ISK |
+| Loki Defensive - Adaptive Defense Node | 42.46M → 84.84M | 40.0 | 85.5% | 0.3 | 26% | 11.25M | time |
+| Eifyr and Co. 'Gunslinger' Surgical Strike SS-903 | 17.28M → 28.46M | 1.0 | 52.1% | 1.1 | 47% | 10.21M | time |
+| 'Augmented' Acolyte | 16.02M → 23.85M | 5.0 | 37.0% | 3.2 | 46% | 18.98M | ISK |
+| Crystalline Carbonide Armor Plate | 7.36k → 11.75k | 1.0 | 36.8% | 3842.8 | 27% | 10.32M | time |
+| Dread Guristas Rapid Heavy Missile Launcher | 36.20M → 46.39M | 20.0 | 17.3% | 1.4 | 63% | 8.95M | time |
+| True Sansha Reactor Control Unit | 8.90M → 17.99M | 5.0 | 87.7% | 1.2 | 47% | 9.17M | time |
+| Large Asteroid Ore Compressor I | 13.85M → 22.20M | 1,000.0 | 44.5% | 1.5 | 50% | 8.94M | time |
+| 'Interruptive' Warp Disruptor | 28.42M → 44.61M | 5.0 | 44.7% | 0.7 | 68% | 8.45M | time |
 
 ## 10. Cornering watchlist (read-only, nothing is traded)
 _Items where buying out the cheapest few sell orders and relisting higher would pay on paper. We only watch them, to learn whether such prices hold or get undercut._
 
 | Hub | Item | Cheapest now | Buy out | Cost | Relist at | Paper profit | Return | Days to sell | Rival updates/day |
 |---|---|---|---|---|---|---|---|---|---|
-| jita | Vorton Arc Guidance | 32.70M | 5 orders / 12 units | 403.27M | 51.00M | 178.90M | 44% | 2.6 | 2.3 |
-| jita | Eifyr and Co. 'Gunslinger' Motion Prediction MR-702 | 7.49M | 5 orders / 41 units | 326.85M | 12.49M | 160.27M | 49% | 4.1 | 2.1 |
-| jita | Vedmak Unbridled Glory SKIN | 17.99M | 7 orders / 10 units | 239.10M | 40.32M | 144.44M | 60% | 9.4 | 3.0 |
+| jita | Vorton Arc Guidance | 32.70M | 5 orders / 11 units | 370.57M | 51.00M | 163.08M | 44% | 2.3 | 2.2 |
+| jita | Eifyr and Co. 'Gunslinger' Motion Prediction MR-702 | 7.49M | 5 orders / 41 units | 326.85M | 12.49M | 160.27M | 49% | 4.2 | 2.1 |
 | jita | Heavy Compact Entropic Disintegrator | 19.75M | 10 orders / 18 units | 357.29M | 28.49M | 130.53M | 37% | 9.4 | 1.8 |
 | jita | Advanced Armor Layering | 15.80M | 3 orders / 21 units | 351.53M | 23.68M | 121.51M | 35% | 3.9 | 2.1 |
 | jita | Heavy Interdiction Cruisers | 37.40M | 1 orders / 8 units | 299.20M | 55.00M | 119.35M | 40% | 3.6 | 0.6 |
-| jita | Mobile Medium Warp Disruptor I | 5.90M | 4 orders / 53 units | 317.36M | 8.62M | 117.03M | 37% | 4.7 | 3.0 |
-| jita | Advanced Spaceship Command | 52.94M | 4 orders / 7 units | 387.79M | 75.01M | 111.68M | 29% | 1.0 | 3.0 |
-| jita | Caldari Navy Signal Distortion Amplifier | 43.00M | 7 orders / 7 units | 321.06M | 64.97M | 111.56M | 35% | 9.8 | 1.0 |
+| jita | Advanced Spaceship Command | 52.94M | 4 orders / 7 units | 387.79M | 75.01M | 111.68M | 29% | 1.0 | 2.9 |
+| jita | Caldari Navy Signal Distortion Amplifier | 43.00M | 7 orders / 7 units | 321.06M | 64.97M | 111.56M | 35% | 9.9 | 1.0 |
 | jita | Zainou 'Snapshot' Light Missiles LM-902 | 6.46M | 4 orders / 47 units | 303.88M | 9.25M | 109.68M | 36% | 7.6 | 0.6 |
+| jita | Capital Blaster Specialization | 36.00M | 2 orders / 9 units | 325.99M | 50.00M | 102.07M | 31% | 7.4 | 0.4 |
+| jita | Torpedo Specialization | 5.45M | 9 orders / 65 units | 386.22M | 7.88M | 101.14M | 26% | 10.0 | 1.8 |
 
 ## 11. Data health
 _Is the market data flowing? Orders = orders seen in the station · Hours today = hours of data collected since 00:00 UTC · Trades seen = trades inferred since the last snapshot. Any note means something went wrong._
 
 | Hub | Orders | Hours today | Trades seen | Note |
 |---|---|---|---|---|
-| jita | 382,053 | 2.1 | 876 |  |
-| amarr | 132,269 | 2.1 | 175 |  |
-| dodixie | 72,315 | 2.1 | 43 |  |
-| rens | 34,439 | 2.1 | 13 |  |
-| hek | 43,515 | 2.1 | 35 |  |
+| jita | 382,196 | 3.1 | 4,176 |  |
+| amarr | 132,290 | 3.1 | 1,644 |  |
+| dodixie | 72,284 | 3.1 | 573 |  |
+| rens | 34,464 | 3.1 | 119 |  |
+| hek | 43,673 | 3.1 | 264 |  |
 
-_This run took 53 s (market data 25 s, stats and character 6 s, experiments 19 s, main portfolio 1 s, cornering scan 0 s, ESI back-off 0 s; 1,460 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._
+_This run took 53 s (market data 23 s, stats and character 6 s, experiments 22 s, main portfolio 2 s, cornering scan 0 s, ESI back-off 0 s; 1,464 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._

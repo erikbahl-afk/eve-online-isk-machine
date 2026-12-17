@@ -1250,7 +1250,7 @@ type_id,name,volume,group_id
 19263,Gist C-Type EM Shield Hardener,5,77
 19268,,5,
 19279,,5,77
-19280,,5,77
+19280,Pith A-Type EM Shield Hardener,5,77
 19281,Gist X-Type EM Shield Hardener,5,77
 19282,Pith X-Type EM Shield Hardener,5,77
 19283,Gist X-Type Thermal Shield Hardener,5,77
@@ -3554,7 +3554,7 @@ type_id,name,volume,group_id
 98279,Cryostorm Reconciler,0.1,4972
 98283,ORE Green Salvage Package,1,1194
 98284,ORE White Salvage Package,1,1194
-98286,,1,1194
+98286,Peculiar Icebound Salvage,1,1194
 98296,Gradated Sunrise - Unlimited,,
 98306,Minmatar Republic Emblem - Unlimited,,
 98317,Carmine Chrome Metallic - Unlimited,,
