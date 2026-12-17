@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0817,
- "buy_orders": 5850,
- "buy_orders_reaching_jita": 5775,
+ "ask_ratio_median": 1.0847,
+ "buy_orders": 5873,
+ "buy_orders_reaching_jita": 5799,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6184,
+ "orders": 6207,
  "sell_orders": 334,
- "share_ask_below_jita": 0.2943,
+ "share_ask_below_jita": 0.2979,
  "structure_id": 1042508032148,
- "t": 1797501667.506597,
+ "t": 1797508862.1819646,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -117,14 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 562.4,
+   "best_bid": 5098000.0,
    "gap": 0.0002,
-   "name": "Nitrogen Isotopes",
-   "s_bid_reach": 562.5,
-   "type_id": 17888
+   "name": "",
+   "s_bid_reach": 5099000.0,
+   "type_id": 47814
   }
  ],
- "types": 3863,
- "types_also_in_jita": 3863,
+ "types": 3874,
+ "types_also_in_jita": 3874,
  "types_bid_over_jita_reaching": 1
 }

@@ -2419,6 +2419,7 @@ type_id,name,volume,group_id
 40569,Scarab II,3000,1537
 40570,Siren II,3000,1537
 40571,Dromi II,3000,1537
+40636,Energy Neutralization Burst Projector,2000,842
 40659,Capital Energy Neutralizer I,1000,71
 40661,Capital Infectious Scoped Energy Neutralizer,1000,71
 40662,,1000,71
@@ -2563,6 +2564,7 @@ type_id,name,volume,group_id
 45590,Tengu Defensive - Supplemental Screening,40,954
 45591,Tengu Defensive - Amplification Node,40,954
 45592,Proteus Defensive - Covert Reconfiguration,40,954
+45593,,40,954
 45595,Loki Defensive - Covert Reconfiguration,40,954
 45596,,40,954
 45597,Loki Defensive - Adaptive Defense Node,40,954
@@ -2970,6 +2972,7 @@ type_id,name,volume,group_id
 57490,,0.01,1888
 57492,,0.01,1888
 57493,,0.01,1888
+57494,,0.01,1888
 57497,Axosomatic Neurolink Enhancer Reaction Formula,,
 57733,Golem GalNet StreamCast Unit SKIN,0.01,1950
 58876,,0.01,1950
