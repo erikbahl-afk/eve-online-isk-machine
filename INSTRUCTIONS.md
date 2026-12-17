@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Wed 16 Dec 21:52 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Wed 16 Dec 22:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 35 · **Est. time:** 23 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -23,7 +23,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 1 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 | 141,600,000 | **141,600,000** | 141,600,000 | 100,000,000 |
-| 2 | ☐ Cryograph Resolver | 8,999,000 | **8,886,000** | 6,456,000 | 8,887,000 |
+| 2 | ☐ Cryograph Resolver | 8,999,000 | **8,999,000** | 6,456,000 | 9,000,000 |
 | 3 | ☐ Hyperspherical Housing | 62,620 | **66,660** | 62,620 | 66,670 |
 | 4 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I | 374,700,000 | **374,700,000** | 374,700,000 | 350,000,000 |
 
@@ -33,19 +33,19 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 5 | ☐ Compressed Hezorime | 650.70 | **506.40** | 813.20 | 506.30 |
-| 6 | ☐ Corpum C-Type Medium Energy Neutralizer | 80,470,000 | **80,510,000** | 120,800,000 | 80,500,000 |
-| 7 | ☐ Cryograph Resolver | 6,702,000 | **6,707,000** | 7,856,000 | 6,706,000 |
-| 8 | ☐ Unstable Heat Sink Mutaplasmid | 46,560,000 | **46,580,000** | 60,040,000 | 46,570,000 |
+| 6 | ☐ Corpum C-Type Medium Energy Neutralizer | 80,470,000 | **80,610,000** | 120,800,000 | 80,600,000 |
+| 7 | ☐ Cryograph Resolver | 6,702,000 | **6,707,000** | 7,956,000 | 6,706,000 |
+| 8 | ☐ Unstable Heat Sink Mutaplasmid | 46,560,000 | **46,590,000** | 60,040,000 | 46,580,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 9 | ☐ Caldari Navy Antimatter Charge L | 20 | **6,495** | 7,072 | 6,494 |
-| 10 | ☐ Mid-grade Rapture Gamma | 1 | **122,100,000** | 135,800,000 | 122,000,000 |
-| 11 | ☐ Mosquito EV-600-I | 10 | **1,213,000** | 1,537,000 | 1,212,000 |
-| 12 | ☐ True Sanshas Xray L | 7 | **5,001,000** | 9,327,000 | 5,000,000 |
+| 9 | ☐ Caldari Navy Antimatter Charge L | 20 | **6,496** | 7,072 | 6,495 |
+| 10 | ☐ Compressed Kangite X-Grade | 31 | **133.50** | 149.30 | 133.40 |
+| 11 | ☐ Mid-grade Rapture Gamma | 1 | **122,100,000** | 135,800,000 | 122,000,000 |
+| 12 | ☐ Mosquito EV-600-I | 10 | **1,213,000** | 1,537,000 | 1,212,000 |
 
 ### Block 2 · should do · about 6 min
 _Short on time? Skip to the jump (step 29): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -55,33 +55,27 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 13 | ☐ Cryostatic Suppressor | 6,547,000 | **6,246,000** | 6,246,000 | 6,000,000 |
-| 14 | ☐ Wightstorm Rapture Booster IV | 21,780,000 | **21,780,000** | 21,780,000 | 16,990,000 |
-| 15 | ☐ Wightstorm Sunyata Booster IV | 28,680,000 | **28,680,000** | 28,680,000 | 17,850,000 |
-| 16 | ☐ Wightstorm Vitarka Booster IV | 26,640,000 | **26,640,000** | 26,640,000 | 20,910,000 |
-
-#### List new stock
-_Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
-
-| # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
-|---|---|---|---|---|---|
-| 17 | ☐ ORE Green Salvage Package | 3 | **3,899,000** | 3,122,000 | 3,900,000 |
+| 13 | ☐ Cryostatic Suppressor | 6,547,000 | **6,513,000** | 6,246,000 | 6,514,000 |
+| 14 | ☐ Cryostatic Suppressor | 6,547,000 | **6,513,000** | 6,436,000 | 6,514,000 |
+| 15 | ☐ Wightstorm Rapture Booster IV | 21,780,000 | **21,780,000** | 21,780,000 | 16,990,000 |
+| 16 | ☐ Wightstorm Sunyata Booster IV | 28,680,000 | **28,680,000** | 28,680,000 | 17,850,000 |
+| 17 | ☐ Wightstorm Vitarka Booster IV | 26,640,000 | **26,640,000** | 26,640,000 | 20,910,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 18 | ☐ Arabellata SW-900-I | 5,177,000 | **5,501,000** | 6,757,000 | 5,500,000 |
+| 18 | ☐ Arabellata SW-900-I | 5,177,000 | **5,502,000** | 6,757,000 | 5,501,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 19 | ☐ type 2272 | 1 | **2.11** | 2.85 | 2.10 |
-| 20 | ☐ Compressed Omber III-Grade | 31 | **133.70** | 141.90 | 133.60 |
-| 21 | ☐ Felsic Magma | 20 | **3.77** | 5.69 | 3.76 |
+| 19 | ☐ Felsic Magma | 16 | **3.77** | 5.69 | 3.76 |
+| 20 | ☐ Ionic Solutions | 1 | **2.77** | 3.38 | 2.76 |
+| 21 | ☐ True Sanshas Xray L | 7 | **5,001,000** | 9,327,000 | 5,000,000 |
 
 ### Block 3 · if there's time · about 3 min
 _Short on time? Skip to the jump (step 29): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -92,14 +86,14 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 22 | ☐ Arch Angel EMP XL | 4,440 | **4,439** | 3,640 | 4,440 |
-| 23 | ☐ Cryostatic Suppressor | 6,547,000 | **6,436,000** | 6,436,000 | 6,000,000 |
-| 24 | ☐ Wightstorm Vitarka Booster IV | 26,540,000 | **26,540,000** | 26,540,000 | 20,910,000 |
+| 23 | ☐ Wightstorm Vitarka Booster IV | 26,540,000 | **26,540,000** | 26,540,000 | 20,910,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
+| 24 | ☐ ORE Green Salvage Package | 3 | **3,899,000** | 3,122,000 | 3,900,000 |
 | 25 | ☐ Wightstorm Nirvana Booster IV | 2 | **19,980,000** | 19,430,000 | 19,990,000 |
 
 #### Fix outbid buy orders
@@ -107,7 +101,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 26 | ☐ Compact Compounds | 207,100 | **207,100** | 263,200 | 207,000 |
+| 26 | ☐ Compact Compounds | 207,100 | **207,100** | 263,000 | 207,000 |
 | 27 | ☐ Heat Sink II | 712,200 | **712,100** | 712,100 | 725,100 |
 
 #### Cancel orders
@@ -131,7 +125,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 30 | ☐ 'Cartel' Power Diagnostic System I | 67,220,000 | **67,210,000** | 30,280,000 | 67,220,000 |
 | 31 | ☐ Caldari Drone Specialization | 1,709,000 | **8,411,000** | 1,099,000 | 8,412,000 |
-| 32 | ☐ Limited Expanded 'Archiver' Cargo | 48,080,000 | **48,070,000** | 25,080,000 | 48,080,000 |
+| 32 | ☐ Limited Expanded 'Archiver' Cargo | 48,080,000 | **48,030,000** | 25,080,000 | 48,040,000 |
 
 ### Block 2 · should do · about 1 min
 
