@@ -1616,6 +1616,7 @@ type_id,name,volume,group_id
 24560,,2000,873
 24632,Zainou 'Deadeye' Guided Missile Precision GP-803,1,746
 24638,Zainou 'Deadeye' Rapid Launch RL-1005,1,746
+24639,Zainou 'Deadeye' Target Navigation Prediction TN-905,1,746
 24640,Zainou 'Deadeye' Guided Missile Precision GP-805,,
 24644,Capital Tractor Beam I,,
 24663,Zor's Custom Navigation Hyper-Link,1,747
@@ -1745,7 +1746,7 @@ type_id,name,volume,group_id
 27118,Inherent Implants 'Squire' Capacitor Systems Operation EO-605,1,741
 27126,Inherent Implants 'Squire' Power Grid Management EG-605,1,741
 27142,Zainou 'Gypsy' CPU Management EE-605,1,
-27143,Zainou 'Gypsy' CPU Management EE-601,,
+27143,Zainou 'Gypsy' CPU Management EE-601,1,741
 27147,,1,1231
 27148,Eifyr and Co. 'Alchemist' Biology BY-810,1,1231
 27167,Zainou 'Beancounter' Industry BX-802,1,743
@@ -2705,7 +2706,7 @@ type_id,name,volume,group_id
 47783,Unstable Medium Shield Booster Mutaplasmid,,
 47787,Unstable Large Shield Booster Mutaplasmid,1,1964
 47790,Decayed X-Large Shield Booster Mutaplasmid,1,1964
-47791,,1,1964
+47791,Unstable X-Large Shield Booster Mutaplasmid,1,1964
 47802,Unstable Medium Shield Extender Mutaplasmid,1,1964
 47805,,1,1964
 47806,Unstable Large Shield Extender Mutaplasmid,1,1964
@@ -2866,6 +2867,7 @@ type_id,name,volume,group_id
 53986,Signal-15 'Needlejack' Filament,0.1,4041
 54162,Bouquet of Flowers,1,1194
 54376,,0.1,1088
+54382,,0.1,1088
 54393,High-grade Hydra Beta,1,300
 54394,High-grade Hydra Gamma,1,300
 54395,High-grade Hydra Delta,1,300
@@ -3415,7 +3417,7 @@ type_id,name,volume,group_id
 93913,Imperial Navy 'Atonement' Tracking Enhancer,5,211
 93963,'Aergia' Hobgoblin SW-300,5,641
 93998,Federation Navy 'Argyreos' Magnetic Field Stabilizer,5,302
-93999,,200,515
+93999,Imperial Navy Bastion Module,200,515
 94008,Republic Fleet Bastion Module,200,515
 94009,Federation Navy Bastion Module,200,515
 94010,Caldari Navy Bastion Module,200,515
@@ -3605,7 +3607,7 @@ type_id,name,volume,group_id
 98433,Federation Electronics Booster II,1,303
 98434,Federation Electronics Booster III,1,303
 98436,Federation Defense Booster II,,
-98437,,1,303
+98437,Federation Defense Booster III,1,303
 98439,Federation Mobility Booster II,1,303
 98440,Federation Mobility Booster III,1,303
 98441,Federation Hardpoint Booster I,1,303
@@ -3642,6 +3644,7 @@ type_id,name,volume,group_id
 99213,,0.01,1950
 99214,Coercer Navy Issue Frost Thorn SKIN,,
 99215,,0.01,1950
+99217,,0.01,1950
 99218,,0.01,1950
 99219,,0.01,1950
 99220,,0.01,1950
