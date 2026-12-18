@@ -120,6 +120,7 @@ type_id,name,volume,group_id
 2305,Autotrophs,,
 2306,Non-CS Crystals,0.005,1032
 2307,Felsic Magma,0.005,1032
+2308,,0.005,1033
 2309,Ionic Solutions,0.005,1033
 2310,Noble Gas,0.005,1033
 2311,Reactive Gas,0.005,1033
@@ -1300,7 +1301,7 @@ type_id,name,volume,group_id
 19421,,0.1,493
 19538,High-grade Talisman Epsilon,1,300
 19540,High-grade Snake Alpha,1,300
-19547,Inherent Implants 'Noble' Repair Systems RS-605,,
+19547,Inherent Implants 'Noble' Repair Systems RS-605,1,738
 19548,Inherent Implants 'Noble' Remote Armor Repair Systems RA-705,1,
 19549,Inherent Implants 'Noble' Mechanic MC-805,1,738
 19550,Inherent Implants 'Noble' Hull Upgrades HG-1005,1,738
@@ -1318,6 +1319,7 @@ type_id,name,volume,group_id
 19694,Inherent Implants 'Lancer' Large Energy Turret LE-1005,1,742
 19695,,1,742
 19696,,1,742
+19697,,1,742
 19698,Zainou 'Deadeye' Large Hybrid Turret LH-1005,1,
 19699,Zainou 'Deadeye' Medium Hybrid Turret MH-805,1,742
 19719,Transport Ships,,
@@ -1731,6 +1733,7 @@ type_id,name,volume,group_id
 26418,,20,779
 26424,Large Projectile Collision Accelerator II,20,
 26428,Large Projectile Ambit Extension II,20,
+26430,,20,777
 26434,Large Projectile Metastasis Adjuster II,20,
 26436,Large EM Shield Reinforcer II,20,
 26440,Large Kinetic Shield Reinforcer II,,
@@ -2176,6 +2179,7 @@ type_id,name,volume,group_id
 32881,Venture Blueprint,0.01,105
 32947,Unit P-343554's Modified Drone Navigation Computer,,
 33003,Enormous Freight Container,,
+33064,,0.1,1091
 33101,Medium Ancillary Armor Repairer,10,1199
 33138,,0.1,1206
 33139,Clone Soldier Recruiter Tag,0.1,1206
@@ -2928,6 +2932,7 @@ type_id,name,volume,group_id
 55033,Vorton Projector Operation,,
 55652,Loki Biosecurity Responders SKIN,,
 55761,'Dunk' Salvage Drone,5,1159
+55826,,1,303
 55831,Triglavian Transconduit Datacaster,1,1995
 56068,Proximity-5 'Extraction' Filament,0.1,4087
 56069,Proximity-15 'Extraction' Filament,0.1,4087
@@ -3064,7 +3069,7 @@ type_id,name,volume,group_id
 62403,Compressed Fullerite-C72,0.2,4168
 62404,Compressed Fullerite-C32,0.5,4168
 62405,Compressed Fullerite-C540,1,4168
-62406,,0.5,4168
+62406,Compressed Fullerite-C320,0.5,4168
 62450,Shipboard Compression Technology,,
 62451,Capital Shipboard Compression Technology,,
 62454,Compressed Bitumens,0.1,1884

@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0557,
- "buy_orders": 5777,
- "buy_orders_reaching_jita": 5703,
+ "ask_ratio_median": 1.0651,
+ "buy_orders": 5755,
+ "buy_orders_reaching_jita": 5681,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6130,
- "sell_orders": 353,
- "share_ask_below_jita": 0.3402,
+ "orders": 6105,
+ "sell_orders": 350,
+ "share_ask_below_jita": 0.3379,
  "structure_id": 1042508032148,
- "t": 1797631277.793015,
+ "t": 1797637402.3168185,
  "top_ask_below_jita": [
   {
    "best_ask": 44800.0,
@@ -31,18 +31,18 @@
    "type_id": 3301
   },
   {
+   "best_ask": 849.0,
+   "gap": 0.7432,
+   "name": "",
+   "s_ask": 218.0,
+   "type_id": 3446
+  },
+  {
    "best_ask": 100000.0,
    "gap": 0.731,
    "name": "",
    "s_ask": 26900.0,
    "type_id": 3293
-  },
-  {
-   "best_ask": 1497000.0,
-   "gap": 0.666,
-   "name": "",
-   "s_ask": 500000.0,
-   "type_id": 46819
   },
   {
    "best_ask": 17490000.0,
@@ -66,6 +66,13 @@
    "type_id": 45785
   },
   {
+   "best_ask": 1111000.0,
+   "gap": 0.55,
+   "name": "",
+   "s_ask": 500000.0,
+   "type_id": 46819
+  },
+  {
    "best_ask": 19770000.0,
    "gap": 0.5448,
    "name": "",
@@ -80,18 +87,18 @@
    "type_id": 44923
   },
   {
-   "best_ask": 147000000.0,
-   "gap": 0.5238,
-   "name": "",
-   "s_ask": 70000000.0,
-   "type_id": 44909
-  },
-  {
    "best_ask": 3150000.0,
    "gap": 0.5238,
    "name": "",
    "s_ask": 1500000.0,
    "type_id": 45769
+  },
+  {
+   "best_ask": 147000000.0,
+   "gap": 0.5238,
+   "name": "",
+   "s_ask": 70000000.0,
+   "type_id": 44909
   },
   {
    "best_ask": 16680000.0,
@@ -106,53 +113,25 @@
    "name": "",
    "s_ask": 3389000.0,
    "type_id": 45887
-  },
-  {
-   "best_ask": 5106000.0,
-   "gap": 0.5104,
-   "name": "",
-   "s_ask": 2500000.0,
-   "type_id": 45954
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 1672000.0,
-   "gap": 0.0006,
-   "name": "Medium Trimark Armor Pump I",
-   "s_bid_reach": 1673000.0,
-   "type_id": 31055
+   "best_bid": 64000.0,
+   "gap": 0.038,
+   "name": "",
+   "s_bid_reach": 66430.0,
+   "type_id": 261
   },
   {
-   "best_bid": 220700000.0,
-   "gap": 0.0005,
-   "name": "Radical Drone Damage Amplifier Mutaplasmid",
-   "s_bid_reach": 220800000.0,
-   "type_id": 60476
-  },
-  {
-   "best_bid": 28150000.0,
-   "gap": 0.0004,
-   "name": "Sisters Expanded Probe Launcher",
-   "s_bid_reach": 28160000.0,
-   "type_id": 28756
-  },
-  {
-   "best_bid": 48050000.0,
-   "gap": 0.0002,
-   "name": "Caldari Navy Warp Scrambler",
-   "s_bid_reach": 48060000.0,
-   "type_id": 15887
-  },
-  {
-   "best_bid": 62290000.0,
-   "gap": 0.0002,
-   "name": "Dread Guristas Heavy Assault Missile Launcher",
-   "s_bid_reach": 62300000.0,
-   "type_id": 28381
+   "best_bid": 36640000.0,
+   "gap": 0.0003,
+   "name": "Mid-grade Snake Alpha",
+   "s_bid_reach": 36650000.0,
+   "type_id": 22125
   }
  ],
- "types": 3842,
- "types_also_in_jita": 3842,
- "types_bid_over_jita_reaching": 5
+ "types": 3832,
+ "types_also_in_jita": 3832,
+ "types_bid_over_jita_reaching": 2
 }
