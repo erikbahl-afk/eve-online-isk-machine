@@ -1443,7 +1443,7 @@ type_id,name,volume,group_id
 21510,'Interruptive' Warp Disruptor,5,52
 21512,'Delineative' Warp Scrambler,5,52
 21538,'Regressive' Large Proton Smartbomb,50,72
-21540,'Inception' Target Painter,5,
+21540,'Inception' Target Painter,5,379
 21569,Sleeper Profound Research Notes,1,732
 21586,Sleeper Virtual Energizer,1,530
 21640,Valkyrie II,10,100
@@ -1653,6 +1653,7 @@ type_id,name,volume,group_id
 25592,,0.01,754
 25594,Tangled Power Conduit,0.01,754
 25597,Damaged Artificial Neural Network,0.01,754
+25598,,0.01,754
 25599,,0.01,754
 25600,Burned Logic Circuit,0.01,754
 25601,Fried Interface Circuit,0.01,754
@@ -2997,7 +2998,7 @@ type_id,name,volume,group_id
 57488,Neurolink Protection Cell,5500,873
 57490,,0.01,1888
 57492,,0.01,1888
-57493,,0.01,1888
+57493,Reinforced Carbon Fiber Reaction Formula,0.01,1888
 57494,,0.01,1888
 57497,Axosomatic Neurolink Enhancer Reaction Formula,,
 57733,Golem GalNet StreamCast Unit SKIN,0.01,1950

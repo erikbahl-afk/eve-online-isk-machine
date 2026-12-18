@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0557,
- "buy_orders": 5747,
- "buy_orders_reaching_jita": 5674,
+ "ask_ratio_median": 1.0611,
+ "buy_orders": 5741,
+ "buy_orders_reaching_jita": 5668,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6103,
- "sell_orders": 356,
- "share_ask_below_jita": 0.3481,
+ "orders": 6105,
+ "sell_orders": 364,
+ "share_ask_below_jita": 0.339,
  "structure_id": 1042508032148,
- "t": 1797603990.2387733,
+ "t": 1797609668.6992671,
  "top_ask_below_jita": [
   {
    "best_ask": 44800.0,
@@ -108,15 +108,51 @@
    "type_id": 48219
   },
   {
-   "best_ask": 1200000.0,
+   "best_ask": 6000000.0,
    "gap": 0.5,
    "name": "",
-   "s_ask": 600000.0,
-   "type_id": 45814
+   "s_ask": 3000000.0,
+   "type_id": 45890
   }
  ],
- "top_bid_over_jita": [],
- "types": 3841,
- "types_also_in_jita": 3841,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 11980000.0,
+   "gap": 0.0008,
+   "name": "Republic Fleet Small Cap Battery",
+   "s_bid_reach": 11990000.0,
+   "type_id": 41212
+  },
+  {
+   "best_bid": 12180000.0,
+   "gap": 0.0008,
+   "name": "Pithum C-Type EM Shield Amplifier",
+   "s_bid_reach": 12190000.0,
+   "type_id": 19215
+  },
+  {
+   "best_bid": 21810000.0,
+   "gap": 0.0005,
+   "name": "Cataclysmic Gamma Filament",
+   "s_bid_reach": 21820000.0,
+   "type_id": 56143
+  },
+  {
+   "best_bid": 47560000.0,
+   "gap": 0.0002,
+   "name": "Caldari Navy Warp Scrambler",
+   "s_bid_reach": 47570000.0,
+   "type_id": 15887
+  },
+  {
+   "best_bid": 5769000.0,
+   "gap": 0.0002,
+   "name": "Orbweaver SW-300-I",
+   "s_bid_reach": 5770000.0,
+   "type_id": 92033
+  }
+ ],
+ "types": 3828,
+ "types_also_in_jita": 3828,
+ "types_bid_over_jita_reaching": 5
 }
