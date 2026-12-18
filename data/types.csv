@@ -268,6 +268,7 @@ type_id,name,volume,group_id
 3265,Zainou 'Gypsy' CPU Management EE-602,1,
 3266,Zainou 'Gypsy' CPU Management EE-604,1,741
 3334,Caldari Cruiser,,
+3336,Gallente Battleship,,
 3430,Advanced Target Management,,
 3456,Jump Drive Operation,,
 3475,Inherent Implants 'Noble' Mechanic MC-806,1,738
@@ -325,7 +326,7 @@ type_id,name,volume,group_id
 4250,Small Tractor Beam II,50,650
 4254,,20,339
 4256,Bomb Launcher II,50,862
-4260,Expanded Probe Launcher II,5,
+4260,Expanded Probe Launcher II,5,481
 4292,Siege Module II,1000,515
 4294,Triage Module II,1000,515
 4302,Oracle,15000,1201
@@ -1438,7 +1439,7 @@ type_id,name,volume,group_id
 21474,100MN Analog Booster Afterburner,5,46
 21478,50MN Digital Booster Microwarpdrive,10,46
 21484,'Full Duplex' Ballistic Control System,5,367
-21486,,5,
+21486,'Kindred' Gyrostabilizer,5,
 21493,Limited Expanded 'Archiver' Cargo,5,765
 21510,'Interruptive' Warp Disruptor,5,52
 21512,'Delineative' Warp Scrambler,5,52
@@ -1927,7 +1928,7 @@ type_id,name,volume,group_id
 28801,Mid-grade Nomad Omega,1,300
 28802,Mid-grade Harvest Alpha,1,300
 28803,Mid-grade Harvest Beta,,
-28804,,1,300
+28804,Mid-grade Harvest Delta,1,300
 28806,,1,300
 28808,Mid-grade Virtue Alpha,1,300
 28809,Mid-grade Virtue Beta,1,300
@@ -2387,7 +2388,7 @@ type_id,name,volume,group_id
 37454,,2500,
 37456,,2500,
 37457,Deacon,2500,1527
-37458,,2500,1527
+37458,Kirin,2500,1527
 37459,Thalia,2500,1527
 37460,Scalpel,2500,1527
 37479,Micro Jump Field Generator,10,1533

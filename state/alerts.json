@@ -99,7 +99,7 @@
   "key": "stale_stock:jita:30024",
   "severity": "info",
   "since": 1796688032.8351166,
-  "text": "1 \u00d7 Cartesian Temporal Coordinator unsold in the jita hangar for 19 days."
+  "text": "1 \u00d7 Cartesian Temporal Coordinator unsold in the jita hangar for 20 days."
  },
  {
   "key": "stale_stock:jita:62455",
@@ -111,7 +111,7 @@
   "key": "stale_stock:jita:62519",
   "severity": "info",
   "since": 1797314429.0253208,
-  "text": "5 \u00d7 Compressed Veldspar IV-Grade unsold in the jita hangar for 10 days."
+  "text": "5 \u00d7 Compressed Veldspar IV-Grade unsold in the jita hangar for 11 days."
  },
  {
   "key": "stale_stock:jita:62587",
@@ -123,6 +123,6 @@
   "key": "stale_stock:jita:75278",
   "severity": "info",
   "since": 1797314429.0253208,
-  "text": "1 \u00d7 Compressed Mordunium IV-Grade unsold in the jita hangar for 10 days."
+  "text": "1 \u00d7 Compressed Mordunium IV-Grade unsold in the jita hangar for 11 days."
  }
 ]
