@@ -1391,7 +1391,7 @@ type_id,name,volume,group_id
 20623,,50,
 20629,,10,38
 20631,Large 'Sheriff' Shield Extender,20,38
-20637,,5,77
+20637,'Posse' Multispectrum Shield Hardener,5,77
 20700,,1,1229
 20741,Arch Angel EMP XL,0.125,83
 20743,Arch Angel Fusion XL,,
@@ -1897,7 +1897,7 @@ type_id,name,volume,group_id
 28696,Celadon Mykoserocin,10,711
 28697,,10,711
 28698,Lime Mykoserocin,10,711
-28699,,10,711
+28699,Malachite Mykoserocin,10,711
 28700,,10,711
 28701,Viridian Mykoserocin,10,711
 28710,Golem,50000,900
@@ -2875,6 +2875,7 @@ type_id,name,volume,group_id
 53984,Signal-5 'Needlejack' Filament,0.1,4041
 53986,Signal-15 'Needlejack' Filament,0.1,4041
 54162,Bouquet of Flowers,1,1194
+54364,,0.1,1088
 54376,,0.1,1088
 54382,,0.1,1088
 54393,High-grade Hydra Beta,1,300
@@ -3286,6 +3287,7 @@ type_id,name,volume,group_id
 87562,ORE Deep Core Strip Miner,5,464
 87572,,0.1,1088
 87573,,0.1,1088
+87769,Sentinel Grim Satin - Limited,,
 88001,Babaroga,50000,900
 88119,Low-grade Wedge Alpha,,
 88120,Low-grade Wedge Beta,,

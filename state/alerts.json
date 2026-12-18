@@ -3,13 +3,13 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 62% of net worth (3.13B of 5.08B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 62% of net worth (3.17B of 5.09B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
   "severity": "medium",
   "since": 1797271232.4073756,
-  "text": "Golem Exoplanets Hunter SKIN is 8.1% of net worth (409.06M)."
+  "text": "Golem Exoplanets Hunter SKIN is 8.0% of net worth (409.06M)."
  },
  {
   "key": "position:54534",
@@ -21,7 +21,7 @@
   "key": "position:77169",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Typhoon Fleet Issue Capsuleer Elite XX SKIN is 8.7% of net worth (440.10M)."
+  "text": "Typhoon Fleet Issue Capsuleer Elite XX SKIN is 8.6% of net worth (440.10M)."
  },
  {
   "key": "stale_sell:52",
