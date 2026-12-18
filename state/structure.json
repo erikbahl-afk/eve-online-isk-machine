@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0577,
- "buy_orders": 5761,
- "buy_orders_reaching_jita": 5687,
+ "ask_ratio_median": 1.0557,
+ "buy_orders": 5734,
+ "buy_orders_reaching_jita": 5660,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6113,
+ "orders": 6086,
  "sell_orders": 352,
- "share_ask_below_jita": 0.3368,
+ "share_ask_below_jita": 0.3471,
  "structure_id": 1042508032148,
- "t": 1797620132.158841,
+ "t": 1797624405.589785,
  "top_ask_below_jita": [
   {
    "best_ask": 44800.0,
@@ -31,11 +31,11 @@
    "type_id": 3301
   },
   {
-   "best_ask": 850.0,
-   "gap": 0.7435,
+   "best_ask": 1498000.0,
+   "gap": 0.6662,
    "name": "",
-   "s_ask": 218.0,
-   "type_id": 3446
+   "s_ask": 500000.0,
+   "type_id": 46819
   },
   {
    "best_ask": 17490000.0,
@@ -117,21 +117,21 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 36170000.0,
-   "gap": 0.0003,
-   "name": "Imperial Navy Stasis Webifier",
-   "s_bid_reach": 36180000.0,
-   "type_id": 97955
+   "best_bid": 235800000.0,
+   "gap": 0.0004,
+   "name": "Centii A-Type Multispectrum Coating",
+   "s_bid_reach": 235900000.0,
+   "type_id": 18710
   },
   {
-   "best_bid": 64600000.0,
-   "gap": 0.0002,
-   "name": "Veles Heavy Entropic Disintegrator",
-   "s_bid_reach": 64610000.0,
-   "type_id": 47919
+   "best_bid": 8408000.0,
+   "gap": 0.0001,
+   "name": "Raging Gamma Filament",
+   "s_bid_reach": 8409000.0,
+   "type_id": 47902
   }
  ],
- "types": 3830,
- "types_also_in_jita": 3830,
+ "types": 3824,
+ "types_also_in_jita": 3824,
  "types_bid_over_jita_reaching": 2
 }
