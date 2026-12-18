@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0645,
- "buy_orders": 5741,
- "buy_orders_reaching_jita": 5668,
+ "ask_ratio_median": 1.0577,
+ "buy_orders": 5761,
+ "buy_orders_reaching_jita": 5687,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6093,
+ "orders": 6113,
  "sell_orders": 352,
- "share_ask_below_jita": 0.3299,
+ "share_ask_below_jita": 0.3368,
  "structure_id": 1042508032148,
- "t": 1797616855.7460654,
+ "t": 1797620132.158841,
  "top_ask_below_jita": [
   {
    "best_ask": 44800.0,
@@ -22,6 +22,20 @@
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
+  },
+  {
+   "best_ask": 169800.0,
+   "gap": 0.8233,
+   "name": "",
+   "s_ask": 30000.0,
+   "type_id": 3301
+  },
+  {
+   "best_ask": 850.0,
+   "gap": 0.7435,
+   "name": "",
+   "s_ask": 218.0,
+   "type_id": 3446
   },
   {
    "best_ask": 17490000.0,
@@ -99,74 +113,25 @@
    "name": "",
    "s_ask": 18000000.0,
    "type_id": 48219
-  },
-  {
-   "best_ask": 1200000.0,
-   "gap": 0.5,
-   "name": "",
-   "s_ask": 600000.0,
-   "type_id": 45814
-  },
-  {
-   "best_ask": 1000000.0,
-   "gap": 0.5,
-   "name": "",
-   "s_ask": 500000.0,
-   "type_id": 46819
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 170600000.0,
-   "gap": 0.0006,
-   "name": "Unstable 100MN Afterburner Mutaplasmid",
-   "s_bid_reach": 170700000.0,
-   "type_id": 47755
+   "best_bid": 36170000.0,
+   "gap": 0.0003,
+   "name": "Imperial Navy Stasis Webifier",
+   "s_bid_reach": 36180000.0,
+   "type_id": 97955
   },
   {
-   "best_bid": 1995000.0,
-   "gap": 0.0005,
-   "name": "Small Hyperspatial Velocity Optimizer II",
-   "s_bid_reach": 1996000.0,
-   "type_id": 31165
-  },
-  {
-   "best_bid": 219200000.0,
-   "gap": 0.0005,
-   "name": "Pith X-Type X-Large Shield Booster",
-   "s_bid_reach": 219300000.0,
-   "type_id": 19208
-  },
-  {
-   "best_bid": 27850000.0,
-   "gap": 0.0004,
-   "name": "Sisters Expanded Probe Launcher",
-   "s_bid_reach": 27860000.0,
-   "type_id": 28756
-  },
-  {
-   "best_bid": 49210000.0,
+   "best_bid": 64600000.0,
    "gap": 0.0002,
-   "name": "Thukker Large Cap Battery",
-   "s_bid_reach": 49220000.0,
-   "type_id": 41220
-  },
-  {
-   "best_bid": 5699000.0,
-   "gap": 0.0002,
-   "name": "Inshore EC-300-I",
-   "s_bid_reach": 5700000.0,
-   "type_id": 92039
-  },
-  {
-   "best_bid": 61130000.0,
-   "gap": 0.0002,
-   "name": "Jackdaw",
-   "s_bid_reach": 61140000.0,
-   "type_id": 34828
+   "name": "Veles Heavy Entropic Disintegrator",
+   "s_bid_reach": 64610000.0,
+   "type_id": 47919
   }
  ],
- "types": 3827,
- "types_also_in_jita": 3827,
- "types_bid_over_jita_reaching": 7
+ "types": 3830,
+ "types_also_in_jita": 3830,
+ "types_bid_over_jita_reaching": 2
 }
