@@ -891,3 +891,15 @@
 - Alerts (16): the 1.34B move courier **arrived in Jita 12-17 10:40 UTC** (Typhoon/Golem SKINs, Valdimar etc.). It lists at main's next session, and liquidation stays 61% until then (SKINs have thin bids anywhere). Typhoon 8.7% / Golem 8.1% / Valdimar 8.0% are just over the cap
   because NW fell, not because we added. Accepted, step-down now 20%. Shrapnel Bomb: real demand, break-even. Other stale sells: step-down or dust. Jita ore stock: dust. 10k SP: waiting on the user. No push lines hit.
 - Projection 1B: start_1b +11.05% in 6 wks ≈ 1.8%/wk → ~78 wks to 4B. Bot-book share of new orders not checked (budget). Next: Fri memo; Sat: did the Jita listings lift liq?
+
+## 2026-12-18 · weekly review (Friday)
+- Week: main NW 5.13B → 5.09B (−0.61%), realized −31M (138M courier fees: the 12-13 legacy move + the 12-15 import), liq flat at 62%. Fresh variants: control_fresh +6.63%, imports_only +4.54%,
+  stale_step_20 +4.53%, start_1b_defer +4.31%, start_1b +3.29%. Main's realized without its best and worst item is −108M (legacy lot, 79% NW unsold).
+- **Found:** the next plan lists the moved legacy lot in Jita at break-even, far above the market (Typhoon 457.8M vs ask 392.0M, Golem 141.9 vs 110.9, Valdimar 141.6 vs 100.0,
+  13933 51.5 vs 38.0, Boots 54.2 vs 26.8; Jita history: Typhoon trades 270–449M, Golem ~120M, Valdimar 150M → 100M in 2 d). The step-down stops at break-even, so ~1.2B could never sell.
+- **Changed:** overrides `move` can take `then` (exit mode once in the target hub), and any exit can take `min_frac` (floor = cost × frac). Code is in run.load_overrides and the strategy exit floor, with a test; 52 pass.
+  All 5 moved items set to then fast, min_frac 0.75. Typhoon, Golem and 13933 sell at market (~−190M), Valdimar and Boots wait at the floor. Worst case ~−360M (7% NW). The user is asked in the memo.
+- Alerts (21): liq 62% and Typhoon/Golem/Valdimar 8.0–8.6% are the same lot and clear as it sells (no push: 50%/15% lines not hit). Shrapnel Bomb: break-even, real demand, kept.
+  Stale Amarr components (13 Quantum Microprocessor etc.), Jita ore, Cartesian 1 unit: dust. 10k SP: user (memo). Thresholds kept.
+- Grades: Sat/Mon/Tue/Thu/Fri changed, Wed marginal, Sun nothing (1st week): no reassignment. Usage week average 18.5 calls (baseline 22).
+- Next: Sat: did the moved items list at market and sell? Liquidation up? Tue: bot-book share of new orders. Thu 12-24: imports_only / start_1b_defer kill-or-keep.

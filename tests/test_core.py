@@ -722,3 +722,30 @@ def test_surv_busy_floor():
     quiet, busy = surv_avg([[0.2] * 4, [0.3] * 4], 48, w, sc)
     assert quiet > busy + 0.15  # the step at the busy rate shows in planning too
     assert abs(float(surv(1e6, {"top_floor": 0.3}, 5.0)) - 0.3) < 1e-9  # busy floor unset: unchanged
+
+
+def test_move_then_fast_sells_at_market_with_loss_floor(tmp_path, monkeypatch):
+    # 12-18: moved legacy stock landed in Jita and was listed at break-even (Typhoon SKIN 457.8M vs Jita ask 392M),
+    # so the move never sold. "then" turns it into an exit at the target hub; "min_frac" caps the loss.
+    import json
+    from trader import run
+    from trader.strategy import Planner
+    (tmp_path / "overrides.json").write_text(json.dumps({"exit": [
+        {"type_id": 7, "mode": "move", "to": "jita", "then": "fast", "min_frac": 0.75},
+        {"type_id": 8, "mode": "move", "to": "jita"}]}))
+    monkeypatch.setattr(run, "STATE", tmp_path)
+    avoid, exits, moves, floor = run.load_overrides(0)
+    assert exits == {7: "fast"} and moves == {7: "jita", 8: "jita"} and floor == {7: 0.75}
+    pl = Planner.__new__(Planner)
+    pl.cfg = {**CFG, "strategy": {**CFG["strategy"], "stale_step": 0.1, "stale_days": 10}}
+    pl.t, pl.specs, pl.exits, pl.fees, pl.home, pl.s = 12 * 86400, {}, exits, Fees(CFG), "jita", pl.cfg["strategy"]
+    pl.c, pl.station, pl.moves, pl.exit_floor, pl.nw = CFG["sim"], {}, moves, floor, 5e9
+    pl.lam = lambda hub, ty, side: 1.0
+    for ask, want in ((120.0e6, tick_down(120.0e6)), (60.0e6, 0.75 * 150.0e6)):
+        pl.pf = {"orders": [], "in_transit": [],
+                 "inventory": {"jita": {"7": {"qty": 3, "cost": 150.0e6, "since": 11 * 86400, "tag": "import"}}}}
+        pl.best = lambda hub, ty, col, a=ask: a if col == "best_ask" else 10.0e6
+        out = pl.maintenance("jita")
+        steps = [s for tier in (out if isinstance(out, tuple) else (out,)) for s in tier if isinstance(s, dict)]
+        sell = [s for s in steps if s["kind"] == "new_sell" and s["type_id"] == 7]
+        assert sell and abs(sell[0]["target"] - want) < 1e6, (ask, sell)

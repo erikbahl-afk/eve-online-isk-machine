@@ -248,9 +248,13 @@ def load_overrides(now):
     o = load_json(STATE / "overrides.json", {})
     live = [e for e in o.get("avoid", []) if e.get("until", "9999") >= today]
     ex = [e for e in o.get("exit", []) if e.get("until", "9999") >= today]
-    return ({int(e["type_id"]) for e in live},
-            {int(e["type_id"]): e.get("mode", "fast") for e in ex if e.get("mode") != "move"},
-            {int(e["type_id"]): e["to"] for e in ex if e.get("mode") == "move"})  # move: ship stock to e["to"]
+    # move entries may carry "then" (12-18: moved stock sat listed at break-even far above the target hub's
+    # market): once the stock is in e["to"] it exits in that mode. "min_frac" caps the loss: never below cost x frac.
+    exits = {int(e["type_id"]): e.get("mode", "fast") for e in ex if e.get("mode") != "move"}
+    exits.update({int(e["type_id"]): e["then"] for e in ex if e.get("mode") == "move" and e.get("then")})
+    return ({int(e["type_id"]) for e in live}, exits,
+            {int(e["type_id"]): e["to"] for e in ex if e.get("mode") == "move"},  # move: ship stock to e["to"]
+            {int(e["type_id"]): float(e["min_frac"]) for e in ex if e.get("min_frac")})
 
 
 def skip_run(now, why):
@@ -310,7 +314,7 @@ def run_portfolio(cfg, sdir, sh):
     val = sim.valuation(tops)
     spec = load_json(STATE / "spec.json", [])
     spec_types = {int(e["type_id"]) for e in spec if e.get("active", True)}
-    avoid, exits, moves = load_overrides(now)
+    avoid, exits, moves, exit_floor = load_overrides(now)
     types = sh["types"]
     station = {h: candidates(cfg, fees, stats[h], tops[h], sh["start_w"], spec_types) for h in tops}
     pool = {int(i) for df in station.values() for i in df.index[:300]}
@@ -372,7 +376,8 @@ def run_portfolio(cfg, sdir, sh):
                     "tops": tops, "stats": stats, "books": books, "vols": vols, "start_w": sh["start_w"],
                     "station": station, "imports": imports, "import_hub": pf["import_hub"],
                     "import_hubs": import_hubs, "exports": exports,
-                    "spec": spec, "exits": exits, "avoid": avoid, "moves": moves}).plan()
+                    "spec": spec, "exits": exits, "avoid": avoid, "moves": moves,
+                     "exit_floor": exit_floor}).plan()
     pf["last_t"] = now
     save_json(sdir / "portfolio.json", pf)
     save_json(sdir / "plan.json", plan)

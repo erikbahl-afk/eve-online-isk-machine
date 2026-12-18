@@ -253,6 +253,7 @@ class Planner:
         self.exits = getattr(self, "exits", {}) or {}
         self.avoid = getattr(self, "avoid", set()) or set()
         self.moves = getattr(self, "moves", {}) or {}  # type_id -> hub: pull stock off this market, ship it there
+        self.exit_floor = getattr(self, "exit_floor", {}) or {}  # type_id -> min price as a fraction of unit cost
         self.station = {h: add_density(df, self.cfg, self.nw) for h, df in self.station.items()}
         hubs = getattr(self, "import_hubs", None) or ([self.import_hub] if self.import_hub else [])
         self.import_hubs = [h for h in hubs if h in self.tops]
@@ -304,7 +305,8 @@ class Planner:
             ba = self.best(hub, o["type_id"], "best_ask")
             stale = self.lam(hub, o["type_id"], "a") * (t - o["updated"]) / 3600 > 0.7
             sp = self.specs.get((hub, o["type_id"]), {})
-            fl = 0.01 if o["type_id"] in self.exits else floor_price(
+            fl = (o["unit_cost"] * (getattr(self, "exit_floor", {}) or {}).get(o["type_id"], 0.0) or 0.01) \
+                if o["type_id"] in self.exits else floor_price(
                 self.fees, self.cfg, o["unit_cost"], o.get("since"), t, sp.get("min_sell", 0.0))
             target = max(fl, tick_down(ba)) if not np.isnan(ba) else o["price"]
             # an undercut/refresh that would leave the price unchanged (e.g. we're the only seller) is not a
@@ -341,7 +343,7 @@ class Planner:
                     tier1.append(self.step("instant_sell", hub, it["qty"] * it["cost"], type_id=ty, qty=it["qty"],
                                            min_price=valid_up(bb * 0.98), ref=bb))
                     continue
-                fl = 0.01
+                fl = it["cost"] * (getattr(self, "exit_floor", {}) or {}).get(ty, 0.0) or 0.01
             list_net = tick_down(ba) * (1 - self.fees.tax - self.fees.broker) if not np.isnan(ba) else 0.0
             if not np.isnan(bb) and bb >= fl and bb * (1 - self.fees.tax) >= list_net * self.s["instant_sell_ratio"]:
                 tier1.append(self.step("instant_sell", hub, it["qty"] * it["cost"], type_id=ty, qty=it["qty"],
