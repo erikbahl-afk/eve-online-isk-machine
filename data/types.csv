@@ -452,7 +452,7 @@ type_id,name,volume,group_id
 11371,Wolf,2500,324
 11377,Nemesis,2500,834
 11379,Hawk,2500,324
-11381,,2500,324
+11381,Harpy,2500,324
 11387,,2500,893
 11393,Retribution,2500,324
 11399,Morphite,0.01,18
@@ -1767,6 +1767,7 @@ type_id,name,volume,group_id
 27194,Poteque 'Prospector' Astrometric Rangefinding AR-810,1,1230
 27196,Poteque 'Prospector' Archaeology AC-905,1,1230
 27197,Poteque 'Prospector' Hacking HC-905,,
+27198,Poteque 'Prospector' Salvaging SV-905,,
 27238,Eifyr and Co. 'Alchemist' Gas Harvesting GH-803,1,1229
 27239,Eifyr and Co. 'Alchemist' Gas Harvesting GH-805,1,1229
 27245,Zainou 'Snapshot' Heavy Assault Missiles AM-705,1,746
@@ -1894,6 +1895,7 @@ type_id,name,volume,group_id
 28696,Celadon Mykoserocin,10,711
 28697,,10,711
 28698,Lime Mykoserocin,10,711
+28699,,10,711
 28700,,10,711
 28701,Viridian Mykoserocin,10,711
 28710,Golem,50000,900
