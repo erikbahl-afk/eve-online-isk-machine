@@ -993,6 +993,7 @@ type_id,name,volume,group_id
 17187,,4000,444
 17190,Angel Bronze Tag,,
 17200,,0.1,370
+17205,,0.1,370
 17207,Guristas Brass Tag,0.1,370
 17210,Sansha Copper Tag,0.1,370
 17217,Serpentis Brass Tag,0.1,370
@@ -1198,6 +1199,7 @@ type_id,name,volume,group_id
 19057,Centum A-Type Medium Remote Armor Repairer,10,325
 19081,Corpum A-Type Medium Remote Capacitor Transmitter,10,
 19087,Centum A-Type Medium Remote Capacitor Transmitter,10,67
+19101,Corpii C-Type Small Energy Nosferatu,,
 19105,,5,68
 19107,Corpum C-Type Medium Energy Nosferatu,5,68
 19109,Corpum B-Type Medium Energy Nosferatu,5,68
@@ -1650,7 +1652,7 @@ type_id,name,volume,group_id
 25591,Contaminated Lorentz Fluid,0.01,754
 25592,,0.01,754
 25594,Tangled Power Conduit,0.01,754
-25597,,0.01,754
+25597,Damaged Artificial Neural Network,0.01,754
 25599,,0.01,754
 25600,Burned Logic Circuit,0.01,754
 25601,Fried Interface Circuit,0.01,754

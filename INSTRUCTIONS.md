@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Fri 18 Dec 06:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Fri 18 Dec 06:26 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 36 · **Est. time:** 24 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -32,8 +32,8 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 5 | ☐ Corpum C-Type Medium Energy Neutralizer | 80,470,000 | **85,790,000** | 108,100,000 | 85,780,000 |
-| 6 | ☐ Unstable Heat Sink Mutaplasmid | 46,560,000 | **47,290,000** | 60,590,000 | 47,280,000 |
+| 5 | ☐ Corpum C-Type Medium Energy Neutralizer | 80,470,000 | **85,800,000** | 108,100,000 | 85,790,000 |
+| 6 | ☐ Unstable Heat Sink Mutaplasmid | 46,560,000 | **47,310,000** | 60,590,000 | 47,300,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
@@ -44,7 +44,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 | 8 | ☐ Inherent Implants 'Squire' Capacitor Management EM-804 | 2 | **76,490,000** | 123,600,000 | 76,480,000 |
 | 9 | ☐ Kerr Sequencer | 1,131 | **401.90** | 531.10 | 401.80 |
 | 10 | ☐ Megaera's Modified Medium Energy Nosferatu | 1 | **285,600,000** | 428,000,000 | 285,500,000 |
-| 11 | ☐ Tracking Enhancer II | 7 | **613,000** | 705,100 | 612,900 |
+| 11 | ☐ Tracking Enhancer II | 7 | **613,000** | 705,200 | 612,900 |
 
 ### Block 2 · should do · about 6 min
 _Short on time? Skip to the jump (step 29): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -55,7 +55,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 12 | ☐ Gravid Vorton Tuning System Mutaplasmid | 88,970,000 | **87,990,000** | 60,970,000 | 88,000,000 |
-| 13 | ☐ Wightstorm Rapture Booster IV | 21,780,000 | **21,780,000** | 21,780,000 | 19,120,000 |
+| 13 | ☐ Wightstorm Rapture Booster IV | 21,780,000 | **21,780,000** | 21,780,000 | 19,110,000 |
 | 14 | ☐ Wightstorm Vitarka Booster IV | 26,640,000 | **26,640,000** | 26,640,000 | 16,500,000 |
 
 #### List new stock
@@ -66,7 +66,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 | 15 | ☐ Dread Guristas Rocket Launcher | 6 | **51,510,000** | 51,510,000 | 38,560,000 |
 | 16 | ☐ Golem Exoplanets Hunter SKIN | 3 | **141,900,000** | 141,900,000 | 112,200,000 |
 | 17 | ☐ Men's 'Precision' Boots | 5 | **54,210,000** | 54,210,000 | 26,760,000 |
-| 18 | ☐ ORE Green Salvage Package | 3 | **4,897,000** | 3,122,000 | 4,898,000 |
+| 18 | ☐ ORE Green Salvage Package | 3 | **4,799,000** | 3,122,000 | 4,800,000 |
 | 19 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 1 | **457,800,000** | 457,800,000 | 392,000,000 |
 
 #### Fix outbid buy orders
@@ -75,7 +75,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 20 | ☐ Compressed Eifyrium | 1,816 | **2,092** | 2,832 | 2,091 |
-| 21 | ☐ Cryograph Resolver | 6,702,000 | **6,822,000** | 7,072,000 | 6,821,000 |
+| 21 | ☐ Cryograph Resolver | 6,702,000 | **6,824,000** | 7,072,000 | 6,823,000 |
 
 ### Block 3 · if there's time · about 4 min
 _Short on time? Skip to the jump (step 29): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -85,9 +85,9 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 22 | ☐ Arch Angel EMP XL | 4,440 | **4,422** | 3,640 | 4,423 |
+| 22 | ☐ Arch Angel EMP XL | 4,440 | **4,424** | 3,640 | 4,425 |
 | 23 | ☐ Bomb Launcher II | 2,861,000 | **2,861,000** | 2,341,000 | 2,862,000 |
-| 24 | ☐ Compressed Eifyrium | 3,982 | **3,300** | 1,887 | 3,301 |
+| 24 | ☐ Compressed Eifyrium | 3,982 | **3,284** | 1,887 | 3,285 |
 | 25 | ☐ Wightstorm Vitarka Booster IV | 26,540,000 | **26,540,000** | 26,540,000 | 16,500,000 |
 
 #### List new stock
@@ -95,15 +95,15 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 26 | ☐ Compact Compounds | 11 | **288,100** | 215,500 | 288,200 |
-| 27 | ☐ Wightstorm Nirvana Booster IV | 3 | **19,430,000** | 19,430,000 | 8,725,000 |
+| 26 | ☐ Compact Compounds | 11 | **288,000** | 215,500 | 288,100 |
+| 27 | ☐ Wightstorm Nirvana Booster IV | 3 | **19,430,000** | 19,430,000 | 8,724,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 28 | ☐ Heat Sink II | 712,200 | **712,000** | 712,000 | 726,900 |
+| 28 | ☐ Heat Sink II | 712,200 | **712,400** | 712,400 | 726,900 |
 
 ## 29. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
@@ -124,7 +124,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 31 | ☐ Thukker Large Cap Battery | 1 | **40,610,000** | 56,540,000 | 40,600,000 |
+| 31 | ☐ Thukker Large Cap Battery | 1 | **40,610,000** | 56,530,000 | 40,600,000 |
 
 ### Block 2 · should do · about 1 min
 
