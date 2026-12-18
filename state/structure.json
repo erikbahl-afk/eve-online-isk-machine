@@ -1,17 +1,24 @@
 {
- "ask_ratio_median": 1.0656,
- "buy_orders": 5738,
- "buy_orders_reaching_jita": 5665,
+ "ask_ratio_median": 1.0624,
+ "buy_orders": 5753,
+ "buy_orders_reaching_jita": 5680,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6095,
- "sell_orders": 357,
- "share_ask_below_jita": 0.3367,
+ "orders": 6109,
+ "sell_orders": 356,
+ "share_ask_below_jita": 0.3345,
  "structure_id": 1042508032148,
- "t": 1797597980.487222,
+ "t": 1797602452.9557326,
  "top_ask_below_jita": [
   {
-   "best_ask": 92.0,
-   "gap": 0.8841,
+   "best_ask": 44800.0,
+   "gap": 0.9251,
+   "name": "",
+   "s_ask": 3356.0,
+   "type_id": 84408
+  },
+  {
+   "best_ask": 91.0,
+   "gap": 0.8829,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
@@ -38,13 +45,6 @@
    "type_id": 44899
   },
   {
-   "best_ask": 49.0,
-   "gap": 0.569,
-   "name": "",
-   "s_ask": 21.12,
-   "type_id": 21587
-  },
-  {
    "best_ask": 13710000.0,
    "gap": 0.5624,
    "name": "",
@@ -66,8 +66,8 @@
    "type_id": 44923
   },
   {
-   "best_ask": 3152000.0,
-   "gap": 0.5241,
+   "best_ask": 3151000.0,
+   "gap": 0.524,
    "name": "",
    "s_ask": 1500000.0,
    "type_id": 45769
@@ -108,15 +108,44 @@
    "type_id": 48219
   },
   {
-   "best_ask": 6000000.0,
+   "best_ask": 1200000.0,
    "gap": 0.5,
    "name": "",
-   "s_ask": 3000000.0,
-   "type_id": 45890
+   "s_ask": 600000.0,
+   "type_id": 45814
   }
  ],
- "top_bid_over_jita": [],
- "types": 3829,
- "types_also_in_jita": 3829,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 2014.0,
+   "gap": 0.0005,
+   "name": "",
+   "s_bid_reach": 2015.0,
+   "type_id": 6003
+  },
+  {
+   "best_bid": 218100000.0,
+   "gap": 0.0005,
+   "name": "Pith X-Type X-Large Shield Booster",
+   "s_bid_reach": 218200000.0,
+   "type_id": 19208
+  },
+  {
+   "best_bid": 27630000.0,
+   "gap": 0.0004,
+   "name": "Sisters Expanded Probe Launcher",
+   "s_bid_reach": 27640000.0,
+   "type_id": 28756
+  },
+  {
+   "best_bid": 51430000.0,
+   "gap": 0.0002,
+   "name": "Metamorphosis",
+   "s_bid_reach": 51440000.0,
+   "type_id": 77114
+  }
+ ],
+ "types": 3839,
+ "types_also_in_jita": 3839,
+ "types_bid_over_jita_reaching": 4
 }

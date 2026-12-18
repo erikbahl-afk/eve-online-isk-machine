@@ -66,6 +66,24 @@
   "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 128 left after 31 days (small: under the dust line)."
  },
  {
+  "key": "stale_stock:amarr:11540",
+  "severity": "info",
+  "since": 1797602437.4760602,
+  "text": "13 \u00d7 Quantum Microprocessor unsold in the amarr hangar for 7 days."
+ },
+ {
+  "key": "stale_stock:amarr:33359",
+  "severity": "info",
+  "since": 1797602437.4760602,
+  "text": "2 \u00d7 Photonic Metamaterials unsold in the amarr hangar for 7 days."
+ },
+ {
+  "key": "stale_stock:amarr:97564",
+  "severity": "info",
+  "since": 1797602437.4760602,
+  "text": "1 \u00d7 Compressed Raspite X-Grade unsold in the amarr hangar for 7 days."
+ },
+ {
   "key": "stale_stock:jita:30024",
   "severity": "info",
   "since": 1796688032.8351166,
