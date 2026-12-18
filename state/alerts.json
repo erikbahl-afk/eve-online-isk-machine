@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 62% of net worth (3.12B of 5.08B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 61% of net worth (3.12B of 5.08B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
@@ -39,7 +39,7 @@
   "key": "stale_sell:101",
   "severity": "info",
   "since": 1797012036.4043248,
-  "text": "Sell order for State Security Token in jita still has 1 left after 13 days (small: under the dust line)."
+  "text": "Sell order for State Security Token in jita still has 1 left after 14 days (small: under the dust line)."
  },
  {
   "key": "stale_sell:17",

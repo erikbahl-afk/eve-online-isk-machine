@@ -1726,7 +1726,7 @@ type_id,name,volume,group_id
 26434,Large Projectile Metastasis Adjuster II,20,
 26436,Large EM Shield Reinforcer II,20,
 26440,Large Kinetic Shield Reinforcer II,,
-26442,,20,774
+26442,Large Thermal Shield Reinforcer II,20,774
 26444,Large Core Defense Capacitor Safeguard II,20,774
 26448,Large Core Defense Field Extender II,20,774
 26450,Large Core Defense Field Purger II,20,774
@@ -2038,6 +2038,7 @@ type_id,name,volume,group_id
 31292,Small Particle Dispersion Augmentor II,,
 31298,Small Particle Dispersion Projector I,,
 31306,Medium Particle Dispersion Projector II,,
+31312,Medium Signal Focusing Kit I,,
 31316,Small Signal Focusing Kit II,5,1233
 31330,Medium Targeting System Subcontroller II,10,1234
 31340,Small Targeting Systems Stabilizer II,5,786
