@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0873,
- "buy_orders": 5801,
- "buy_orders_reaching_jita": 5728,
+ "ask_ratio_median": 1.0875,
+ "buy_orders": 5810,
+ "buy_orders_reaching_jita": 5737,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6134,
- "sell_orders": 333,
- "share_ask_below_jita": 0.3011,
+ "orders": 6154,
+ "sell_orders": 344,
+ "share_ask_below_jita": 0.3036,
  "structure_id": 1042508032148,
- "t": 1797559252.0783176,
+ "t": 1797566457.0785446,
  "top_ask_below_jita": [
   {
    "best_ask": 44870.0,
@@ -87,13 +87,6 @@
    "type_id": 48219
   },
   {
-   "best_ask": 500.0,
-   "gap": 0.5,
-   "name": "",
-   "s_ask": 250.0,
-   "type_id": 90480
-  },
-  {
    "best_ask": 19990000.0,
    "gap": 0.4997,
    "name": "",
@@ -113,18 +106,17 @@
    "name": "",
    "s_ask": 35000000.0,
    "type_id": 48220
-  }
- ],
- "top_bid_over_jita": [
+  },
   {
-   "best_bid": 113600000.0,
-   "gap": 0.0044,
-   "name": "Republic Fleet Ballistic Control System",
-   "s_bid_reach": 114100000.0,
-   "type_id": 15683
+   "best_ask": 375000000.0,
+   "gap": 0.4933,
+   "name": "",
+   "s_ask": 190000000.0,
+   "type_id": 34650
   }
  ],
+ "top_bid_over_jita": [],
  "types": 3838,
  "types_also_in_jita": 3838,
- "types_bid_over_jita_reaching": 1
+ "types_bid_over_jita_reaching": 0
 }

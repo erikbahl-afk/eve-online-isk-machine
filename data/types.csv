@@ -1284,6 +1284,7 @@ type_id,name,volume,group_id
 19335,Core X-Type 500MN Microwarpdrive,10,46
 19337,Gistii C-Type 5MN Microwarpdrive,10,46
 19339,Gistum C-Type 50MN Microwarpdrive,10,46
+19341,,10,46
 19343,,10,46
 19345,Gistum B-Type 50MN Microwarpdrive,10,46
 19347,Gist B-Type 500MN Microwarpdrive,,
@@ -1333,7 +1334,7 @@ type_id,name,volume,group_id
 20160,High-grade Crystal Epsilon,1,300
 20161,High-grade Crystal Omega,,
 20171,Datacore - Hydromagnetic Physics,0.1,333
-20172,,0.1,333
+20172,Datacore - Minmatar Starship Engineering,0.1,333
 20183,Providence,1300000,513
 20185,Charon,1300000,513
 20187,,1300000,513
@@ -1365,7 +1366,7 @@ type_id,name,volume,group_id
 20445,Dual Giga Pulse Laser I Blueprint,,
 20446,Dual Giga Beam Laser I,,
 20498,High-grade Halo Alpha,,
-20499,,1,
+20499,,1,300
 20500,,1,300
 20501,High-grade Amulet Beta,1,300
 20503,High-grade Amulet Delta,1,300
