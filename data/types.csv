@@ -1811,7 +1811,7 @@ type_id,name,volume,group_id
 27441,Caldari Navy Scourge Heavy Missile,0.03,385
 27447,Caldari Navy Inferno Heavy Missile,0.03,385
 27449,Dread Guristas Inferno Heavy Missile,,
-27453,,0.03,385
+27453,Caldari Navy Nova Heavy Missile,0.03,385
 27455,Dread Guristas Nova Heavy Missile,,
 27459,,0.05,
 27465,Legion Scourge Auto-Targeting Cruise Missile,,
@@ -2467,6 +2467,7 @@ type_id,name,volume,group_id
 41238,10000MN Monopropellant Enduring Afterburner,1000,46
 41239,10000MN Afterburner II,1000,46
 41249,50000MN Microwarpdrive I,1000,
+41250,,1000,46
 41251,50000MN Quad LiF Restrained Microwarpdrive,1000,46
 41267,Compact Compounds,0.001,1676
 41268,Compact Conductors,0.001,1676
@@ -3652,6 +3653,7 @@ type_id,name,volume,group_id
 99227,Retriever Frostline HazOps SKIN,,
 99262,True Chaos - Unlimited,,
 99264,Cryo-Convergence - Unlimited,,
+99267,,0.01,1950
 99268,,0.01,1950
 99269,,0.01,1950
 99271,,0.01,1950
