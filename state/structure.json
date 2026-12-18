@@ -1,41 +1,20 @@
 {
- "ask_ratio_median": 1.0652,
- "buy_orders": 5794,
- "buy_orders_reaching_jita": 5721,
+ "ask_ratio_median": 1.0693,
+ "buy_orders": 5782,
+ "buy_orders_reaching_jita": 5709,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6150,
- "sell_orders": 356,
- "share_ask_below_jita": 0.3311,
+ "orders": 6137,
+ "sell_orders": 355,
+ "share_ask_below_jita": 0.3345,
  "structure_id": 1042508032148,
- "t": 1797580851.2529306,
+ "t": 1797588065.5160012,
  "top_ask_below_jita": [
-  {
-   "best_ask": 44870.0,
-   "gap": 0.9252,
-   "name": "",
-   "s_ask": 3356.0,
-   "type_id": 84408
-  },
-  {
-   "best_ask": 92.0,
-   "gap": 0.8841,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
-  },
   {
    "best_ask": 950000.0,
    "gap": 0.8579,
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
-  },
-  {
-   "best_ask": 75.0,
-   "gap": 0.8197,
-   "name": "",
-   "s_ask": 13.52,
-   "type_id": 21594
   },
   {
    "best_ask": 17490000.0,
@@ -108,15 +87,44 @@
    "type_id": 48219
   },
   {
+   "best_ask": 6000000.0,
+   "gap": 0.5,
+   "name": "",
+   "s_ask": 3000000.0,
+   "type_id": 45890
+  },
+  {
    "best_ask": 1000000.0,
    "gap": 0.5,
    "name": "",
    "s_ask": 500000.0,
    "type_id": 46819
+  },
+  {
+   "best_ask": 2800000.0,
+   "gap": 0.5,
+   "name": "",
+   "s_ask": 1400000.0,
+   "type_id": 45877
+  },
+  {
+   "best_ask": 1200000.0,
+   "gap": 0.5,
+   "name": "",
+   "s_ask": 600000.0,
+   "type_id": 45814
   }
  ],
- "top_bid_over_jita": [],
- "types": 3846,
- "types_also_in_jita": 3846,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 23010000.0,
+   "gap": 0.0139,
+   "name": "Domination Small Shield Booster",
+   "s_bid_reach": 23330000.0,
+   "type_id": 13952
+  }
+ ],
+ "types": 3841,
+ "types_also_in_jita": 3841,
+ "types_bid_over_jita_reaching": 1
 }

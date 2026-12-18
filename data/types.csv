@@ -1314,6 +1314,7 @@ type_id,name,volume,group_id
 19689,,1,742
 19694,Inherent Implants 'Lancer' Large Energy Turret LE-1005,1,742
 19695,,1,742
+19696,,1,742
 19698,Zainou 'Deadeye' Large Hybrid Turret LH-1005,1,
 19699,Zainou 'Deadeye' Medium Hybrid Turret MH-805,1,742
 19719,Transport Ships,,
@@ -1390,6 +1391,7 @@ type_id,name,volume,group_id
 20623,,50,
 20629,,10,38
 20631,Large 'Sheriff' Shield Extender,20,38
+20637,,5,77
 20700,,1,1229
 20741,Arch Angel EMP XL,0.125,83
 20743,Arch Angel Fusion XL,,
