@@ -109,7 +109,7 @@ type_id,name,volume,group_id
 2205,Acolyte II,5,100
 2268,Aqueous Liquids,,
 2270,,0.005,1032
-2272,,0.005,1032
+2272,Heavy Metals,0.005,1032
 2281,Multispectrum Shield Hardener II,5,77
 2286,,0.005,
 2287,,0.005,
@@ -1559,6 +1559,7 @@ type_id,name,volume,group_id
 23089,Imperial Navy Multifrequency M,1,86
 23093,Imperial Navy Xray M,1,86
 23097,Imperial Navy Standard M,1,86
+23103,,1,86
 23105,Imperial Navy Multifrequency L,1,86
 23107,Imperial Navy Gamma L,1,86
 23109,Imperial Navy Xray L,1,86
@@ -1621,6 +1622,7 @@ type_id,name,volume,group_id
 24558,,2000,873
 24560,,2000,873
 24632,Zainou 'Deadeye' Guided Missile Precision GP-803,1,746
+24637,Zainou 'Deadeye' Missile Projection MP-705,1,746
 24638,Zainou 'Deadeye' Rapid Launch RL-1005,1,746
 24639,Zainou 'Deadeye' Target Navigation Prediction TN-905,1,746
 24640,Zainou 'Deadeye' Guided Missile Precision GP-805,,
@@ -2910,6 +2912,7 @@ type_id,name,volume,group_id
 54754,Large Consortium Vorton Projector,50,
 54773,GalvaSurge Condenser Pack M,0.0125,4062
 54779,,0.025,4062
+54781,,0.0025,4061
 54782,,0.025,
 54783,ElectroPunch Ultra L,0.025,4061
 54785,StrikeSnipe Ultra M,0.0125,4061

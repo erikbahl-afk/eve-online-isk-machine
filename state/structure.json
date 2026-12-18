@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0557,
- "buy_orders": 5734,
- "buy_orders_reaching_jita": 5660,
+ "buy_orders": 5777,
+ "buy_orders_reaching_jita": 5703,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6086,
- "sell_orders": 352,
- "share_ask_below_jita": 0.3471,
+ "orders": 6130,
+ "sell_orders": 353,
+ "share_ask_below_jita": 0.3402,
  "structure_id": 1042508032148,
- "t": 1797624405.589785,
+ "t": 1797631277.793015,
  "top_ask_below_jita": [
   {
    "best_ask": 44800.0,
@@ -31,8 +31,15 @@
    "type_id": 3301
   },
   {
-   "best_ask": 1498000.0,
-   "gap": 0.6662,
+   "best_ask": 100000.0,
+   "gap": 0.731,
+   "name": "",
+   "s_ask": 26900.0,
+   "type_id": 3293
+  },
+  {
+   "best_ask": 1497000.0,
+   "gap": 0.666,
    "name": "",
    "s_ask": 500000.0,
    "type_id": 46819
@@ -106,32 +113,46 @@
    "name": "",
    "s_ask": 2500000.0,
    "type_id": 45954
-  },
-  {
-   "best_ask": 36630000.0,
-   "gap": 0.5086,
-   "name": "",
-   "s_ask": 18000000.0,
-   "type_id": 48219
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 235800000.0,
-   "gap": 0.0004,
-   "name": "Centii A-Type Multispectrum Coating",
-   "s_bid_reach": 235900000.0,
-   "type_id": 18710
+   "best_bid": 1672000.0,
+   "gap": 0.0006,
+   "name": "Medium Trimark Armor Pump I",
+   "s_bid_reach": 1673000.0,
+   "type_id": 31055
   },
   {
-   "best_bid": 8408000.0,
-   "gap": 0.0001,
-   "name": "Raging Gamma Filament",
-   "s_bid_reach": 8409000.0,
-   "type_id": 47902
+   "best_bid": 220700000.0,
+   "gap": 0.0005,
+   "name": "Radical Drone Damage Amplifier Mutaplasmid",
+   "s_bid_reach": 220800000.0,
+   "type_id": 60476
+  },
+  {
+   "best_bid": 28150000.0,
+   "gap": 0.0004,
+   "name": "Sisters Expanded Probe Launcher",
+   "s_bid_reach": 28160000.0,
+   "type_id": 28756
+  },
+  {
+   "best_bid": 48050000.0,
+   "gap": 0.0002,
+   "name": "Caldari Navy Warp Scrambler",
+   "s_bid_reach": 48060000.0,
+   "type_id": 15887
+  },
+  {
+   "best_bid": 62290000.0,
+   "gap": 0.0002,
+   "name": "Dread Guristas Heavy Assault Missile Launcher",
+   "s_bid_reach": 62300000.0,
+   "type_id": 28381
   }
  ],
- "types": 3824,
- "types_also_in_jita": 3824,
- "types_bid_over_jita_reaching": 2
+ "types": 3842,
+ "types_also_in_jita": 3842,
+ "types_bid_over_jita_reaching": 5
 }
