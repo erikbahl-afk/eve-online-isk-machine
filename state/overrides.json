@@ -108,6 +108,30 @@
    "type_id": 33951,
    "mode": "fast",
    "reason": "12-12 risk: Jita station buy 12-02 (1 at 92.5M); trade price 30 d avg 95M -> 7 d 65M (-32%), best bid 0.16M so no exit at the bid; our ask 96.2M is 48% over the best ask. Sell at ask-1 tick, ~30M loss before it falls further"
+  },
+  {
+   "type_id": 98235,
+   "mode": "fast",
+   "min_frac": 0.5,
+   "reason": "12-19 risk: Wightstorm Sunyata Booster IV (new 12-09 release), Jita 9 at 27.6M, ask 25.9M, trades 37.2M (12-12) -> 15.6M (12-18), ~100 trades/day. The four Wightstorm IV lots are 516M = 10% NW and halved in 5 days; our break-even asks sit above the market. Sell at ask-1 tick while it is liquid, floor 0.5x cost. Remove once sold"
+  },
+  {
+   "type_id": 98251,
+   "mode": "fast",
+   "min_frac": 0.5,
+   "reason": "12-19 risk: Wightstorm Vitarka Booster IV (new 12-09 release), Jita 5 at 25.6M, ask 19.6M, trades 34.0M (12-13) -> 14.7M, ~100 trades/day. The four Wightstorm IV lots are 516M = 10% NW and halved in 5 days; our break-even asks sit above the market. Sell at ask-1 tick while it is liquid, floor 0.5x cost. Remove once sold"
+  },
+  {
+   "type_id": 98243,
+   "mode": "fast",
+   "min_frac": 0.5,
+   "reason": "12-19 risk: Wightstorm Rapture Booster IV (new 12-09 release), Jita 4 at 20.9M, ask 24.0M, trades 31.0M (12-13) -> 17.0M, ~100 trades/day. The four Wightstorm IV lots are 516M = 10% NW and halved in 5 days; our break-even asks sit above the market. Sell at ask-1 tick while it is liquid, floor 0.5x cost. Remove once sold"
+  },
+  {
+   "type_id": 98239,
+   "mode": "fast",
+   "min_frac": 0.5,
+   "reason": "12-19 risk: Wightstorm Nirvana Booster IV (new 12-09 release), Jita 3 at 18.7M, ask 26.4M, trades 26.0M (12-13) -> 8.7M, ~100 trades/day. The four Wightstorm IV lots are 516M = 10% NW and halved in 5 days; our break-even asks sit above the market. Sell at ask-1 tick while it is liquid, floor 0.5x cost. Remove once sold"
   }
  ]
 }

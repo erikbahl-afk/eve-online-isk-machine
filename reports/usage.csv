@@ -43,3 +43,4 @@ date,topic,tool_calls,notes
 2026-12-16,open questions + time,20,"Q1 closed: Amarr 7 / Dodixie 6 days lead on 13 d post-floor hubs.csv, no 2-wk streak -> keep Amarr; start_1b_dodixie probe idea; alerts unchanged (move courier lands 12-17)"
 2026-12-17,experiments,14,"adopt stale_step 0.20 (robust realized 103M vs 86M, unsold 41% vs 48%); extend imports_only + start_1b_defer to 12-24; new start_1b_imports probe (1B, imports via Dodixie); move courier landed Jita"
 2026-12-18,weekly review,25,"memo; moved legacy lot relisted at break-even above Jita market (never sells) -> move then=fast + min_frac exit floor (0.75) + test; week main -0.61%, control_fresh +6.63%"
+2026-12-19,risk,16,"legacy lot still unlisted (no session since 12-16; next Sun 22:41 PT); Wightstorm IV boosters 516M (10% NW) halved in 5 d -> exit fast min_frac 0.5; liq 62% flat; no push"

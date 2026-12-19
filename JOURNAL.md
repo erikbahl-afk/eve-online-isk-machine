@@ -903,3 +903,17 @@
   Stale Amarr components (13 Quantum Microprocessor etc.), Jita ore, Cartesian 1 unit: dust. 10k SP: user (memo). Thresholds kept.
 - Grades: Sat/Mon/Tue/Thu/Fri changed, Wed marginal, Sun nothing (1st week): no reassignment. Usage week average 18.5 calls (baseline 22).
 - Next: Sat: did the moved items list at market and sell? Liquidation up? Tue: bot-book share of new orders. Thu 12-24: imports_only / start_1b_defer kill-or-keep.
+
+## 2026-12-19 · risk and concentration (Saturday)
+- Liquidation 62% of NW (Saturdays: 11-28 54%, 12-05 54%, 12-12 62%, 12-19 62%). Stock 3.90B at cost. **The moved legacy lot is not listed yet:** main's last session was Wed 12-16 19:17 PT,
+  before the courier landed (12-17), and the next one is Sun 12-20 22:41 PT. So Fri's then=fast / min_frac 0.75 fix hasn't run yet. That's the logon schedule, not a bug.
+- Live Jita vs the 0.75 floors: Typhoon ask 392.0M (floor 330M; 16 trades in 14 d at 254M avg, so it may not fill), Golem 109.6M (floor 102M) and 13933 38.1M (floor 37.1M) sell at market.
+  Valdimar 99.0M (floor 102M) and Boots 24.6M (floor 39.1M) hold. Standup M-Set: our 374.7M ask is the cheapest (next real ask 599.7M, 26 trades in 14 d at 376M): fine.
+- Top 5 = 37% NW: Typhoon 8.6%, Golem 8.0%, Valdimar 8.0%, M-Set 7.1%, 13933 5.8%. All are the legacy lot and over the cap because NW fell. Stress test: top 3 −30% = 377M = 7.4% NW. Nothing over 15%, and liq is over 50%, so no push.
+- **New risk: the Wightstorm IV boosters** (Sunyata 9, Vitarka 5, Rapture 4, Nirvana 3 = 516M = 10% NW, all bought 12-13..15). Jita trade averages halved in 5 days
+  (Sunyata 37.2 → 15.6M, Vitarka 34.0 → 14.7M, Rapture 31.0 → 17.0M, Nirvana 26.0 → 8.7M) on ~100 trades/day. Bids 0.15–0.44× cost. Our break-even asks sit above the market.
+  **Exit fast, min_frac 0.5** for all four (liquid now, still falling). Guard review: bought at the day-4..6 peak of a new release, when prices were rising, so the falling-price filter couldn't fire.
+  That's the case min_history_30 tests (judged ~12-28 vs control_fresh). Exit ratios at the bid elsewhere: Boots 0.33, State Sec Token 0.36 (avoided), and the rest ≥ 0.72.
+- Age: sells >14 d: Cartel PDS 46 d (station trades at our ask), Archiver/Shrapnel 33 d, State Sec Token 21 d: step-down or dust. Bids with 0 fills >5 d: ore dust, cancel skipped as low value. Accepted.
+- Alerts (20): liq / Typhoon / Golem: legacy lot, sells from Sun's session. Other stale sells/stock: step-down or dust (Amarr components 13 Quantum Microprocessor etc. <1M). 10k SP: user. Thresholds kept.
+- No probe: slots 6/6. Next: Sun/Mon: did the legacy lot and Wightstorm list at market and sell? Liq should rise. Thu 12-24: imports_only / start_1b_defer decision.
