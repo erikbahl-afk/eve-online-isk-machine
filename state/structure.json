@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0651,
- "buy_orders": 5755,
- "buy_orders_reaching_jita": 5681,
+ "ask_ratio_median": 1.0646,
+ "buy_orders": 5752,
+ "buy_orders_reaching_jita": 5678,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6105,
- "sell_orders": 350,
- "share_ask_below_jita": 0.3379,
+ "orders": 6103,
+ "sell_orders": 351,
+ "share_ask_below_jita": 0.3402,
  "structure_id": 1042508032148,
- "t": 1797637402.3168185,
+ "t": 1797638458.3722901,
  "top_ask_below_jita": [
   {
    "best_ask": 44800.0,
@@ -117,21 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 64000.0,
-   "gap": 0.038,
-   "name": "",
-   "s_bid_reach": 66430.0,
-   "type_id": 261
+   "best_bid": 7320000.0,
+   "gap": 0.0001,
+   "name": "Unstable Magnetic Field Stabilizer Mutaplasmid",
+   "s_bid_reach": 7321000.0,
+   "type_id": 49725
   },
   {
-   "best_bid": 36640000.0,
-   "gap": 0.0003,
-   "name": "Mid-grade Snake Alpha",
-   "s_bid_reach": 36650000.0,
-   "type_id": 22125
+   "best_bid": 86090.0,
+   "gap": 0.0001,
+   "name": "Datacore - Hydromagnetic Physics",
+   "s_bid_reach": 86100.0,
+   "type_id": 20171
+  },
+  {
+   "best_bid": 951.0,
+   "gap": 0.0001,
+   "name": "",
+   "s_bid_reach": 951.1,
+   "type_id": 6569
   }
  ],
- "types": 3832,
- "types_also_in_jita": 3832,
- "types_bid_over_jita_reaching": 2
+ "types": 3831,
+ "types_also_in_jita": 3831,
+ "types_bid_over_jita_reaching": 3
 }

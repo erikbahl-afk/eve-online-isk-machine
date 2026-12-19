@@ -1733,7 +1733,7 @@ type_id,name,volume,group_id
 26418,,20,779
 26424,Large Projectile Collision Accelerator II,20,
 26428,Large Projectile Ambit Extension II,20,
-26430,,20,777
+26430,Large Projectile Burst Aerator II,20,777
 26434,Large Projectile Metastasis Adjuster II,20,
 26436,Large EM Shield Reinforcer II,20,
 26440,Large Kinetic Shield Reinforcer II,,
@@ -1805,6 +1805,7 @@ type_id,name,volume,group_id
 27375,,0.015,384
 27377,Caldari Navy Mjolnir Cruise Missile,0.05,386
 27381,Caldari Navy Nova Light Missile,0.015,384
+27387,,0.015,384
 27389,,0.05,386
 27391,,0.05,386
 27395,Caldari Navy Scourge Cruise Missile,0.05,386
@@ -3660,7 +3661,9 @@ type_id,name,volume,group_id
 98715,,25,40
 98716,Cryonic Medium Capacitor Booster,,
 98717,,5,46
+98721,,5,212
 98722,Cryonic 100MN Afterburner,5,46
+98831,Kattar’s Modified Tracking Disruptor,5,291
 98839,Cryonic Component,0.001,1194
 98840,True Cryonic Component,0.001,1194
 98845,Imperial Navy Stasis Webifier,5,65
