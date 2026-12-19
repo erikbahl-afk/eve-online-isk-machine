@@ -1,16 +1,16 @@
 {
  "ask_ratio_median": 1.0659,
- "buy_orders": 5742,
- "buy_orders_reaching_jita": 5665,
+ "buy_orders": 5740,
+ "buy_orders_reaching_jita": 5663,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6078,
+ "orders": 6076,
  "sell_orders": 336,
- "share_ask_below_jita": 0.3082,
+ "share_ask_below_jita": 0.3118,
  "structure_id": 1042508032148,
- "t": 1797717672.5736275,
+ "t": 1797719678.571829,
  "top_ask_below_jita": [
   {
-   "best_ask": 34960.0,
+   "best_ask": 34950.0,
    "gap": 0.904,
    "name": "",
    "s_ask": 3356.0,
@@ -45,8 +45,8 @@
    "type_id": 606
   },
   {
-   "best_ask": 100100.0,
-   "gap": 0.7313,
+   "best_ask": 100000.0,
+   "gap": 0.731,
    "name": "",
    "s_ask": 26900.0,
    "type_id": 3293
@@ -115,8 +115,37 @@
    "type_id": 45954
   }
  ],
- "top_bid_over_jita": [],
- "types": 3833,
- "types_also_in_jita": 3833,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 2267000.0,
+   "gap": 0.0013,
+   "name": "",
+   "s_bid_reach": 2270000.0,
+   "type_id": 57740
+  },
+  {
+   "best_bid": 1013000.0,
+   "gap": 0.001,
+   "name": "",
+   "s_bid_reach": 1014000.0,
+   "type_id": 20579
+  },
+  {
+   "best_bid": 17390.0,
+   "gap": 0.0006,
+   "name": "",
+   "s_bid_reach": 17400.0,
+   "type_id": 19931
+  },
+  {
+   "best_bid": 7005000.0,
+   "gap": 0.0003,
+   "name": "Golem GalNet StreamCast Unit SKIN",
+   "s_bid_reach": 7007000.0,
+   "type_id": 57733
+  }
+ ],
+ "types": 3830,
+ "types_also_in_jita": 3830,
+ "types_bid_over_jita_reaching": 4
 }
