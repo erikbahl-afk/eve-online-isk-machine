@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0645,
- "buy_orders": 5739,
- "buy_orders_reaching_jita": 5664,
+ "ask_ratio_median": 1.0666,
+ "buy_orders": 5750,
+ "buy_orders_reaching_jita": 5675,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6079,
- "sell_orders": 340,
- "share_ask_below_jita": 0.3357,
+ "orders": 6088,
+ "sell_orders": 338,
+ "share_ask_below_jita": 0.3369,
  "structure_id": 1042508032148,
- "t": 1797682139.3204618,
+ "t": 1797687443.6798198,
  "top_ask_below_jita": [
   {
    "best_ask": 34980.0,
@@ -31,6 +31,13 @@
    "type_id": 3301
   },
   {
+   "best_ask": 73.5,
+   "gap": 0.8161,
+   "name": "",
+   "s_ask": 13.52,
+   "type_id": 21594
+  },
+  {
    "best_ask": 15300.0,
    "gap": 0.7632,
    "name": "",
@@ -43,13 +50,6 @@
    "name": "",
    "s_ask": 26900.0,
    "type_id": 3293
-  },
-  {
-   "best_ask": 45.0,
-   "gap": 0.6996,
-   "name": "",
-   "s_ask": 13.52,
-   "type_id": 21594
   },
   {
    "best_ask": 17490000.0,
@@ -117,21 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 2263000.0,
-   "gap": 0.0013,
+   "best_bid": 31120.0,
+   "gap": 0.001,
    "name": "",
-   "s_bid_reach": 2266000.0,
-   "type_id": 57740
+   "s_bid_reach": 31150.0,
+   "type_id": 11551
   },
   {
-   "best_bid": 3000000.0,
-   "gap": 0.0003,
-   "name": "",
-   "s_bid_reach": 3001000.0,
-   "type_id": 76488
+   "best_bid": 115900000.0,
+   "gap": 0.0009,
+   "name": "Republic Fleet Ballistic Control System",
+   "s_bid_reach": 116000000.0,
+   "type_id": 15683
+  },
+  {
+   "best_bid": 143300000.0,
+   "gap": 0.0007,
+   "name": "Inherent Implants 'Highwall' Mining MX-1005",
+   "s_bid_reach": 143400000.0,
+   "type_id": 22535
   }
  ],
- "types": 3823,
- "types_also_in_jita": 3823,
- "types_bid_over_jita_reaching": 2
+ "types": 3830,
+ "types_also_in_jita": 3830,
+ "types_bid_over_jita_reaching": 3
 }

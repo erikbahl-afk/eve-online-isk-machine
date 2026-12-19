@@ -121,7 +121,7 @@ type_id,name,volume,group_id
 2305,Autotrophs,,
 2306,Non-CS Crystals,0.005,1032
 2307,Felsic Magma,0.005,1032
-2308,,0.005,1033
+2308,Suspended Plasma,0.005,1033
 2309,Ionic Solutions,0.005,1033
 2310,Noble Gas,0.005,1033
 2311,Reactive Gas,0.005,1033
@@ -1453,7 +1453,7 @@ type_id,name,volume,group_id
 21586,Sleeper Virtual Energizer,1,530
 21640,Valkyrie II,10,100
 21667,Capital Projectile Turret,,
-21720,Sleeper Thermal Regulator,,
+21720,Sleeper Thermal Regulator,0.1,528
 21721,,0.1,528
 21722,,0.1,528
 21725,Guristas Medium Weapon Console,0.1,528
@@ -2982,7 +2982,7 @@ type_id,name,volume,group_id
 57319,Mobile Cynosural Beacon,400,4093
 57442,Counter-Subversion Sensor Array,2,526
 57443,Meta-Molecular Combiner,1,526
-57444,,1,526
+57444,Nanoscale Filter Plate,1,526
 57445,LM-Composite Molecular Condenser,1,526
 57446,AG-Composite Molecular Condenser,1,526
 57447,CV-Composite Molecular Condenser,1,526
