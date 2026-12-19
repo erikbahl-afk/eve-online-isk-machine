@@ -1,4 +1,4 @@
-# Summary · Sat 19 Dec 04:00 PST
+# Summary · Sat 19 Dec 04:08 PST
 
 Updated every ~2 hours. **Your real character** is the first section; everything after it is the **practice trader** (pretend ISK, real market data). Each section starts with a line on how to read it.
 
@@ -105,47 +105,47 @@ _Market size = ISK spent per day buying from sell orders in that station. Items 
 
 | Hub | Market size/day | Station items | Station profit/day | Import items | Import profit/day |
 |---|---|---|---|---|---|
-| jita | 5.39T | 723 | 302.28M | - | - |
-| amarr | 605.71B | 151 | 136.24M | 108 | 375.03M |
-| dodixie | 176.47B | 14 | 31.12M | 85 | 342.62M |
-| rens | 28.13B | 0 | - | 22 | 106.20M |
-| hek | 65.43B | 3 | 6.46M | 39 | 188.04M |
+| jita | 5.39T | 723 | 286.23M | - | - |
+| amarr | 606.28B | 149 | 136.09M | 108 | 374.90M |
+| dodixie | 176.44B | 14 | 31.06M | 86 | 342.35M |
+| rens | 28.12B | 0 | - | 22 | 106.17M |
+| hek | 65.49B | 3 | 6.46M | 40 | 188.01M |
 
 ## 8. Best items to trade inside Jita
 _Buy at the highest buy price + 1 tick, sell at the lowest sell price − 1 tick. Margin is after all fees. On top = how much of the time between your logins our order would stay the best price before a rival undercuts it (sell side / buy side). Limited by = which resource it eats most: order slots, ISK, or your time._
 
 | Item | Buy → sell price | Margin | Sold per day | On top (sell/buy) | Profit/day | Limited by |
 |---|---|---|---|---|---|---|
-| Glorified Unstable Entropic Radiation Sink Mutaplasmid | 241.40M → 359.60M | 40.2% | 0.1 | 48% / 47% | 12.35M | time |
-| XL Torpedo Launcher II | 148.00M → 197.40M | 25.4% | 0.5 | 24% / 22% | 19.81M | ISK |
-| Vigilance Resonance Key | 18.13M → 24.06M | 24.7% | 4.0 | 23% / 23% | 17.31M | ISK |
-| Large Moon Ore Compressor I | 75.24M → 93.59M | 16.8% | 0.9 | 24% / 47% | 10.56M | time |
+| Glorified Unstable Entropic Radiation Sink Mutaplasmid | 241.40M → 359.60M | 40.2% | 0.1 | 48% / 47% | 12.34M | time |
+| XL Torpedo Launcher II | 148.00M → 197.40M | 25.4% | 0.5 | 24% / 22% | 19.80M | ISK |
+| Vigilance Resonance Key | 18.13M → 24.06M | 24.7% | 4.0 | 23% / 23% | 17.30M | ISK |
+| Large Moon Ore Compressor I | 75.24M → 93.59M | 16.8% | 0.9 | 24% / 47% | 10.55M | time |
 | Mid-grade Talisman Omega | 242.40M → 306.20M | 18.7% | 0.2 | 67% / 59% | 8.39M | time |
-| Gravid 100MN Afterburner Mutaplasmid | 15.53M → 26.03M | 57.9% | 1.2 | 22% / 22% | 10.78M | time |
+| Gravid 100MN Afterburner Mutaplasmid | 15.53M → 26.03M | 57.9% | 1.2 | 22% / 22% | 10.77M | time |
 | Inherent Implants 'Squire' Capacitor Management EM-804 | 76.65M → 140.60M | 73.0% | 0.2 | 25% / 23% | 10.32M | time |
-| Heavy Metals | 2.23 → 4.07 | 72.1% | 5471886.3 | 48% / 51% | 8.72M | time |
-| Unstable Heat Sink Mutaplasmid | 48.56M → 70.67M | 36.9% | 0.9 | 21% / 21% | 15.35M | ISK |
+| Heavy Metals | 2.23 → 4.07 | 72.1% | 5471559.0 | 48% / 51% | 8.72M | time |
+| Unstable Heat Sink Mutaplasmid | 48.56M → 70.67M | 36.9% | 0.9 | 21% / 21% | 15.34M | ISK |
 | Blood Silver Tag | 1.51M → 3.00M | 87.2% | 6.6 | 48% / 49% | 8.62M | time |
 | Energy Neutralization Burst Projector | 97.38M → 142.60M | 37.8% | 0.2 | 51% / 77% | 7.63M | time |
-| Compressed Ytirium IV-Grade | 408.30 → 512.90 | 18.0% | 116350.7 | 56% / 49% | 8.32M | time |
+| Compressed Ytirium IV-Grade | 408.30 → 512.90 | 18.0% | 116360.3 | 56% / 49% | 8.32M | time |
 
 ## 9. Best items to import Jita → Amarr
 _Buy from Jita sellers, ship by courier, sell just under the cheapest seller there. Margin is after shipping and fees. m³ = cargo volume per unit._
 
 | Item | Jita price → sell price | m³ | Margin | Sold per day | On top | Profit/day | Limited by |
 |---|---|---|---|---|---|---|---|
-| Medium Auxiliary Nano Pump II | 14.00M → 21.12M | 10.0 | 38.9% | 3.5 | 21% | 19.16M | time |
-| Loki Defensive - Adaptive Defense Node | 41.72M → 83.85M | 40.0 | 86.6% | 0.5 | 24% | 19.01M | time |
-| Outrider | 59.99M → 91.95M | 5,000.0 | 36.6% | 0.9 | 24% | 19.87M | ISK |
-| Legion Mjolnir Auto-Targeting Heavy Missile | 1.79k → 3.99k | 0.0 | 107.6% | 8016.2 | 51% | 15.37M | time |
-| Tornado Fleet Issue | 146.90M → 212.60M | 15,000.0 | 26.4% | 0.6 | 64% | 23.12M | ISK |
+| Medium Auxiliary Nano Pump II | 14.00M → 21.12M | 10.0 | 38.9% | 3.5 | 21% | 19.15M | time |
+| Loki Defensive - Adaptive Defense Node | 41.71M → 83.85M | 40.0 | 86.6% | 0.5 | 24% | 19.01M | time |
+| Outrider | 59.99M → 91.95M | 5,000.0 | 36.6% | 0.9 | 24% | 19.86M | ISK |
+| Legion Mjolnir Auto-Targeting Heavy Missile | 1.79k → 3.99k | 0.0 | 107.6% | 8013.5 | 51% | 15.37M | time |
+| Tornado Fleet Issue | 146.90M → 212.60M | 15,000.0 | 26.4% | 0.6 | 64% | 23.11M | ISK |
 | Heavy Pulse Laser II | 1.90M → 2.94M | 10.0 | 42.7% | 15.8 | 24% | 12.68M | time |
-| Large Disintegrator Specialization | 101.50M → 139.60M | 0.0 | 26.2% | 0.8 | 51% | 19.97M | ISK |
+| Large Disintegrator Specialization | 101.50M → 139.60M | 0.0 | 26.2% | 0.8 | 51% | 19.96M | ISK |
 | Mid-grade Virtue Alpha | 77.74M → 116.60M | 1.0 | 38.1% | 0.4 | 27% | 11.83M | time |
-| Federation Navy 5MN Microwarpdrive | 28.00M → 43.95M | 10.0 | 44.7% | 0.7 | 87% | 8.98M | time |
-| Core Temperature Regulator | 3.37M → 4.36M | 180.0 | 17.4% | 22.2 | 46% | 12.84M | ISK |
+| Federation Navy 5MN Microwarpdrive | 28.00M → 43.95M | 10.0 | 44.7% | 0.7 | 87% | 8.97M | time |
+| Core Temperature Regulator | 3.37M → 4.36M | 180.0 | 17.4% | 22.2 | 46% | 12.83M | ISK |
 | Pilgrim | 117.70M → 161.10M | 10,000.0 | 20.8% | 0.4 | 47% | 10.09M | ISK |
-| Legion Defensive - Nanobot Injector | 45.97M → 58.35M | 40.0 | 16.1% | 1.5 | 48% | 11.09M | ISK |
+| Legion Defensive - Nanobot Injector | 45.97M → 58.35M | 40.0 | 16.1% | 1.5 | 48% | 11.08M | ISK |
 
 ## 10. Cornering watchlist (read-only, nothing is traded)
 _Items where buying out the cheapest few sell orders and relisting higher would pay on paper. We only watch them, to learn whether such prices hold or get undercut._
@@ -168,10 +168,10 @@ _Is the market data flowing? Orders = orders seen in the station · Hours today 
 
 | Hub | Orders | Hours today | Trades seen | Note |
 |---|---|---|---|---|
-| jita | 379,260 | 12.3 | 8,294 |  |
-| amarr | 133,927 | 12.3 | 2,243 |  |
-| dodixie | 73,730 | 12.3 | 1,057 |  |
-| rens | 34,892 | 12.3 | 349 |  |
-| hek | 43,366 | 12.3 | 804 |  |
+| jita | 379,259 | 12.4 | 1,221 |  |
+| amarr | 133,928 | 12.4 | 285 |  |
+| dodixie | 73,746 | 12.4 | 119 |  |
+| rens | 34,901 | 12.4 | 134 |  |
+| hek | 43,341 | 12.4 | 109 |  |
 
-_This run took 68 s (market data 29 s, stats and character 13 s, experiments 24 s, main portfolio 2 s, cornering scan 0 s, ESI back-off 0 s; 1,470 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._
+_This run took 55 s (market data 21 s, stats and character 4 s, experiments 26 s, main portfolio 3 s, cornering scan 0 s, ESI back-off 0 s; 1,468 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._

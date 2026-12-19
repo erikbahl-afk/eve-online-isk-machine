@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sat 19 Dec 04:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Sat 19 Dec 04:08 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 36 · **Est. time:** 24 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -23,17 +23,23 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 1 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 | 141,600,000 | **102,038,970** | 102,038,970 | 99,000,000 |
-| 2 | ☐ Cryograph Resolver | 8,999,000 | **8,989,000** | 6,456,000 | 8,990,000 |
+| 2 | ☐ Cryograph Resolver | 8,999,000 | **9,293,000** | 6,456,000 | 9,294,000 |
 | 3 | ☐ Gravid Vorton Tuning System Mutaplasmid | 88,970,000 | **87,020,000** | 60,970,000 | 87,030,000 |
 | 4 | ☐ Wightstorm Sunyata Booster IV | 28,680,000 | **28,680,000** | 28,680,000 | 25,980,000 |
+
+#### List new stock
+_Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
+
+| # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
+|---|---|---|---|---|---|
+| 5 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 1 | **391,900,000** | 330,074,574 | 392,000,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 5 | ☐ Corpum C-Type Medium Energy Neutralizer | 80,470,000 | **89,170,000** | 107,100,000 | 89,160,000 |
-| 6 | ☐ Cryograph Resolver | 6,702,000 | **6,855,000** | 7,947,000 | 6,854,000 |
+| 6 | ☐ Corpum C-Type Medium Energy Neutralizer | 80,470,000 | **89,170,000** | 107,100,000 | 89,160,000 |
 | 7 | ☐ Unstable Heat Sink Mutaplasmid | 46,560,000 | **48,560,000** | 62,480,000 | 48,550,000 |
 
 #### New buy orders
@@ -46,7 +52,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 | 10 | ☐ Vigilance Resonance Key | 2 | **18,130,000** | 21,270,000 | 18,120,000 |
 | 11 | ☐ XL Torpedo Launcher II | 1 | **148,000,000** | 174,500,000 | 147,900,000 |
 
-### Block 2 · should do · about 6 min
+### Block 2 · should do · about 5 min
 _Short on time? Skip to the jump (step 27): the next hub's Block 1 is worth more per minute than the rest of this hub._
 
 #### Fix undercut sell orders
@@ -67,8 +73,14 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 | 16 | ☐ Golem Exoplanets Hunter SKIN | 3 | **110,600,000** | 102,266,166 | 110,700,000 |
 | 17 | ☐ Men's 'Precision' Boots | 5 | **39,087,301** | 39,087,301 | 26,760,000 |
 | 18 | ☐ ORE Green Salvage Package | 3 | **4,054,000** | 3,122,000 | 4,055,000 |
-| 19 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 1 | **391,900,000** | 330,074,574 | 392,000,000 |
-| 20 | ☐ Wightstorm Nirvana Booster IV | 3 | **19,430,000** | 19,430,000 | 9,990,000 |
+| 19 | ☐ Wightstorm Nirvana Booster IV | 3 | **19,430,000** | 19,430,000 | 10,000,000 |
+
+#### Fix outbid buy orders
+_My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
+
+| # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
+|---|---|---|---|---|---|
+| 20 | ☐ Cryograph Resolver | 6,702,000 | **6,855,000** | 8,216,000 | 6,854,000 |
 
 ### Block 3 · if there's time · about 3 min
 _Short on time? Skip to the jump (step 27): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -141,7 +153,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 34 | ☐ Thukker Large Cap Battery | 4 | **41,150,000** | 55,810,000 | 41,140,000 |
+| 34 | ☐ Thukker Large Cap Battery | 4 | **41,150,000** | 55,780,000 | 41,140,000 |
 
 ### Block 3 · if there's time · about 1 min
 

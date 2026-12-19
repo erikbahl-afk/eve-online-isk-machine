@@ -1628,7 +1628,7 @@ type_id,name,volume,group_id
 24558,,2000,873
 24560,,2000,873
 24632,Zainou 'Deadeye' Guided Missile Precision GP-803,1,746
-24636,,1,746
+24636,Zainou 'Deadeye' Missile Bombardment MB-705,1,746
 24637,Zainou 'Deadeye' Missile Projection MP-705,1,746
 24638,Zainou 'Deadeye' Rapid Launch RL-1005,1,746
 24639,Zainou 'Deadeye' Target Navigation Prediction TN-905,1,746
@@ -2570,6 +2570,7 @@ type_id,name,volume,group_id
 42890,Capital Industrial Core II,1000,515
 43551,Mining Foreman Burst II,60,1770
 43552,Armor Command Burst II,60,1770
+43554,,60,1770
 43555,Shield Command Burst II,60,1770
 43556,Skirmish Command Burst II,60,1770
 43662,Gallente Phenomena Generator,,
