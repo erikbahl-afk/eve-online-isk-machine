@@ -18,12 +18,6 @@
   "text": "Typhoon Fleet Issue Capsuleer Elite XX SKIN is 8.6% of net worth (440.10M)."
  },
  {
-  "key": "stale_sell:52",
-  "severity": "medium",
-  "since": 1795536033.3301058,
-  "text": "Sell order for Shrapnel Bomb in amarr still has 21 left after 32 days."
- },
- {
   "key": "char_unallocated",
   "severity": "info",
   "since": 1796241637.073004,
@@ -70,6 +64,12 @@
   "severity": "info",
   "since": 1795536033.3301058,
   "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 128 left after 32 days (small: under the dust line)."
+ },
+ {
+  "key": "stale_sell:52",
+  "severity": "info",
+  "since": 1795536033.3301058,
+  "text": "Sell order for Shrapnel Bomb in amarr still has 20 left after 32 days (small: under the dust line)."
  },
  {
   "key": "stale_stock:amarr:11540",

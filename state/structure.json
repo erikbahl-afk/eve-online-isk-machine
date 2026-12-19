@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0728,
- "buy_orders": 5761,
- "buy_orders_reaching_jita": 5684,
+ "ask_ratio_median": 1.0654,
+ "buy_orders": 5741,
+ "buy_orders_reaching_jita": 5664,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6097,
+ "orders": 6077,
  "sell_orders": 336,
- "share_ask_below_jita": 0.325,
+ "share_ask_below_jita": 0.3107,
  "structure_id": 1042508032148,
- "t": 1797710467.2344134,
+ "t": 1797715153.1648607,
  "top_ask_below_jita": [
   {
    "best_ask": 34960.0,
@@ -15,6 +15,13 @@
    "name": "",
    "s_ask": 3356.0,
    "type_id": 84408
+  },
+  {
+   "best_ask": 1250000.0,
+   "gap": 0.892,
+   "name": "",
+   "s_ask": 135000.0,
+   "type_id": 25719
   },
   {
    "best_ask": 169800.0,
@@ -106,17 +113,53 @@
    "name": "",
    "s_ask": 3389000.0,
    "type_id": 45887
-  },
-  {
-   "best_ask": 5106000.0,
-   "gap": 0.5104,
-   "name": "",
-   "s_ask": 2500000.0,
-   "type_id": 45954
   }
  ],
- "top_bid_over_jita": [],
- "types": 3840,
- "types_also_in_jita": 3840,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 13690000.0,
+   "gap": 0.0007,
+   "name": "Polarized Neutron Blaster Cannon",
+   "s_bid_reach": 13700000.0,
+   "type_id": 34282
+  },
+  {
+   "best_bid": 147000000.0,
+   "gap": 0.0007,
+   "name": "Dread Guristas Large Graviton Smartbomb",
+   "s_bid_reach": 147100000.0,
+   "type_id": 14204
+  },
+  {
+   "best_bid": 29060000.0,
+   "gap": 0.0003,
+   "name": "Sisters Expanded Probe Launcher",
+   "s_bid_reach": 29070000.0,
+   "type_id": 28756
+  },
+  {
+   "best_bid": 41820000.0,
+   "gap": 0.0002,
+   "name": "Coreli A-Type Small Remote Armor Repairer",
+   "s_bid_reach": 41830000.0,
+   "type_id": 18985
+  },
+  {
+   "best_bid": 65990000.0,
+   "gap": 0.0002,
+   "name": "Prototype Hyperspatial Accelerator",
+   "s_bid_reach": 66000000.0,
+   "type_id": 33985
+  },
+  {
+   "best_bid": 85160000.0,
+   "gap": 0.0001,
+   "name": "Pith X-Type EM Shield Hardener",
+   "s_bid_reach": 85170000.0,
+   "type_id": 19282
+  }
+ ],
+ "types": 3834,
+ "types_also_in_jita": 3834,
+ "types_bid_over_jita_reaching": 6
 }
