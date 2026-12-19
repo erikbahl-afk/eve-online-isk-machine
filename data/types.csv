@@ -132,7 +132,7 @@ type_id,name,volume,group_id
 2327,Microfiber Shielding,0.75,1034
 2328,Water-Cooled CPU,0.75,1034
 2329,Biocells,0.75,1034
-2333,,5,49
+2333,Mining Survey Chipset II,5,49
 2344,,3,1040
 2345,Camera Drones,3,1040
 2346,Synthetic Synapses,3,1040
@@ -865,7 +865,7 @@ type_id,name,volume,group_id
 15766,Federation Navy 10MN Afterburner,5,46
 15768,,10,46
 15770,Federation Navy 100MN Afterburner,5,46
-15780,,5,76
+15780,Imperial Navy Small Capacitor Booster,5,76
 15784,Imperial Navy Medium Capacitor Booster,10,76
 15786,,20,76
 15788,,5,43
@@ -2074,7 +2074,7 @@ type_id,name,volume,group_id
 31376,,5,781
 31378,Medium Capacitor Control Circuit II,10,781
 31380,Capital Capacitor Control Circuit II,40,781
-31390,Medium Egress Port Maximizer II,,
+31390,Medium Egress Port Maximizer II,10,781
 31410,Capital Semiconductor Memory Cell I,40,
 31412,,5,781
 31414,Medium Semiconductor Memory Cell II,10,781
