@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0666,
- "buy_orders": 5750,
- "buy_orders_reaching_jita": 5675,
+ "ask_ratio_median": 1.0654,
+ "buy_orders": 5759,
+ "buy_orders_reaching_jita": 5684,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6088,
+ "orders": 6097,
  "sell_orders": 338,
- "share_ask_below_jita": 0.3369,
+ "share_ask_below_jita": 0.3333,
  "structure_id": 1042508032148,
- "t": 1797687443.6798198,
+ "t": 1797688873.7870502,
  "top_ask_below_jita": [
   {
    "best_ask": 34980.0,
@@ -117,28 +117,63 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 31120.0,
-   "gap": 0.001,
-   "name": "",
-   "s_bid_reach": 31150.0,
-   "type_id": 11551
+   "best_bid": 40250000.0,
+   "gap": 0.0015,
+   "name": "Federation Navy Stasis Webifier",
+   "s_bid_reach": 40310000.0,
+   "type_id": 17559
   },
   {
-   "best_bid": 115900000.0,
-   "gap": 0.0009,
-   "name": "Republic Fleet Ballistic Control System",
-   "s_bid_reach": 116000000.0,
-   "type_id": 15683
+   "best_bid": 4944000.0,
+   "gap": 0.0008,
+   "name": "Mega Pulse Laser II",
+   "s_bid_reach": 4948000.0,
+   "type_id": 3057
   },
   {
-   "best_bid": 143300000.0,
-   "gap": 0.0007,
-   "name": "Inherent Implants 'Highwall' Mining MX-1005",
-   "s_bid_reach": 143400000.0,
-   "type_id": 22535
+   "best_bid": 212200000.0,
+   "gap": 0.0005,
+   "name": "Dread Guristas Multispectrum Shield Hardener",
+   "s_bid_reach": 212300000.0,
+   "type_id": 13969
+  },
+  {
+   "best_bid": 467300000.0,
+   "gap": 0.0004,
+   "name": "Sansha Ship Blueprint Crate",
+   "s_bid_reach": 467500000.0,
+   "type_id": 98869
+  },
+  {
+   "best_bid": 900000000.0,
+   "gap": 0.0003,
+   "name": "Golem",
+   "s_bid_reach": 900300000.0,
+   "type_id": 28710
+  },
+  {
+   "best_bid": 37040000.0,
+   "gap": 0.0003,
+   "name": "Coreli A-Type 5MN Microwarpdrive",
+   "s_bid_reach": 37050000.0,
+   "type_id": 19325
+  },
+  {
+   "best_bid": 39490000.0,
+   "gap": 0.0003,
+   "name": "Coreli A-Type 1MN Afterburner",
+   "s_bid_reach": 39500000.0,
+   "type_id": 18692
+  },
+  {
+   "best_bid": 93570000.0,
+   "gap": 0.0001,
+   "name": "Zor's Custom Navigation Hyper-Link",
+   "s_bid_reach": 93580000.0,
+   "type_id": 24663
   }
  ],
- "types": 3830,
- "types_also_in_jita": 3830,
- "types_bid_over_jita_reaching": 3
+ "types": 3828,
+ "types_also_in_jita": 3828,
+ "types_bid_over_jita_reaching": 8
 }
