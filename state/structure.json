@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0649,
- "buy_orders": 5780,
- "buy_orders_reaching_jita": 5704,
+ "ask_ratio_median": 1.0659,
+ "buy_orders": 5776,
+ "buy_orders_reaching_jita": 5700,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6116,
- "sell_orders": 336,
- "share_ask_below_jita": 0.3393,
+ "orders": 6113,
+ "sell_orders": 337,
+ "share_ask_below_jita": 0.3345,
  "structure_id": 1042508032148,
- "t": 1797696074.5640302,
+ "t": 1797700001.3277116,
  "top_ask_below_jita": [
   {
    "best_ask": 34980.0,
@@ -29,13 +29,6 @@
    "name": "",
    "s_ask": 30000.0,
    "type_id": 3301
-  },
-  {
-   "best_ask": 73.5,
-   "gap": 0.8161,
-   "name": "",
-   "s_ask": 13.52,
-   "type_id": 21594
   },
   {
    "best_ask": 15300.0,
@@ -113,46 +106,32 @@
    "name": "",
    "s_ask": 8000000.0,
    "type_id": 47635
+  },
+  {
+   "best_ask": 6968000.0,
+   "gap": 0.5136,
+   "name": "",
+   "s_ask": 3389000.0,
+   "type_id": 45887
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 208600.0,
-   "gap": 0.0019,
-   "name": "Neurovisual Input Matrix",
-   "s_bid_reach": 209000.0,
-   "type_id": 30251
-  },
-  {
-   "best_bid": 30080.0,
-   "gap": 0.0017,
+   "best_bid": 1832000.0,
+   "gap": 0.0655,
    "name": "",
-   "s_bid_reach": 30130.0,
-   "type_id": 30259
+   "s_bid_reach": 1952000.0,
+   "type_id": 76495
   },
   {
-   "best_bid": 10100000.0,
-   "gap": 0.001,
-   "name": "Agency 'Hardshell' TB7 Dose III",
-   "s_bid_reach": 10110000.0,
-   "type_id": 46003
-  },
-  {
-   "best_bid": 14000.0,
-   "gap": 0.0007,
-   "name": "Emergent Combat Analyzer",
-   "s_bid_reach": 14010.0,
-   "type_id": 30248
-  },
-  {
-   "best_bid": 28390000.0,
-   "gap": 0.0004,
-   "name": "Tengu Propulsion - Fuel Catalyst",
-   "s_bid_reach": 28400000.0,
-   "type_id": 45615
+   "best_bid": 4675000.0,
+   "gap": 0.0002,
+   "name": "Templar I",
+   "s_bid_reach": 4676000.0,
+   "type_id": 23055
   }
  ],
- "types": 3841,
- "types_also_in_jita": 3841,
- "types_bid_over_jita_reaching": 5
+ "types": 3836,
+ "types_also_in_jita": 3836,
+ "types_bid_over_jita_reaching": 2
 }

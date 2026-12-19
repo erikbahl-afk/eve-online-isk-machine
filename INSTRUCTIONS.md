@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sat 19 Dec 08:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Sat 19 Dec 09:06 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 35 · **Est. time:** 24 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -23,27 +23,32 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 1 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 | 141,600,000 | **102,038,970** | 102,038,970 | 99,000,000 |
-| 2 | ☐ Cryograph Resolver | 8,999,000 | **8,493,000** | 6,456,000 | 8,494,000 |
-| 3 | ☐ Wightstorm Sunyata Booster IV | 28,680,000 | **28,680,000** | 28,680,000 | 25,880,000 |
+| 2 | ☐ Cryograph Resolver | 8,999,000 | **7,974,000** | 6,456,000 | 7,975,000 |
+| 3 | ☐ Wightstorm Sunyata Booster IV | 28,680,000 | **28,680,000** | 28,680,000 | 25,800,000 |
+
+#### List new stock
+_Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
+
+| # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
+|---|---|---|---|---|---|
+| 4 | ☐ Wightstorm Nirvana Booster IV | 3 | **24,490,000** | 19,430,000 | 24,500,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 4 | ☐ Compressed Eifyrium | 1,816 | **2,092** | 2,837 | 2,091 |
-| 5 | ☐ Cryograph Resolver | 6,702,000 | **6,863,000** | 7,509,000 | 6,862,000 |
-| 6 | ☐ Unstable Heat Sink Mutaplasmid | 46,560,000 | **49,130,000** | 60,990,000 | 49,120,000 |
+| 5 | ☐ Unstable Heat Sink Mutaplasmid | 46,560,000 | **49,240,000** | 62,520,000 | 49,230,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 7 | ☐ Glorified Unstable Entropic Radiation Sink Mutaplasmid | 1 | **241,400,000** | 317,600,000 | 241,300,000 |
-| 8 | ☐ Heavy Metals | 51,116 | **2.24** | 3.59 | 2.23 |
+| 6 | ☐ Blood Silver Tag | 7 | **1,511,000** | 2,648,000 | 1,510,000 |
+| 7 | ☐ Glorified Unstable Entropic Radiation Sink Mutaplasmid | 1 | **241,500,000** | 317,600,000 | 241,400,000 |
+| 8 | ☐ Heavy Metals | 408,590 | **2.27** | 3.59 | 2.26 |
 | 9 | ☐ Large Moon Ore Compressor I | 1 | **75,240,000** | 82,410,000 | 75,230,000 |
-| 10 | ☐ Standard Blue Pill Booster | 10 | **1,149,000** | 1,412,000 | 1,148,000 |
 
 ### Block 2 · should do · about 5 min
 _Short on time? Skip to the jump (step 25): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -53,26 +58,27 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Gravid Vorton Tuning System Mutaplasmid | 88,970,000 | **87,020,000** | 60,970,000 | 87,030,000 |
-| 12 | ☐ Wightstorm Vitarka Booster IV | 26,640,000 | **26,640,000** | 26,640,000 | 18,330,000 |
+| 10 | ☐ Gravid Vorton Tuning System Mutaplasmid | 88,970,000 | **87,020,000** | 60,970,000 | 87,030,000 |
+| 11 | ☐ Wightstorm Vitarka Booster IV | 26,640,000 | **26,640,000** | 26,640,000 | 19,800,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 13 | ☐ Dread Guristas Rocket Launcher | 6 | **37,141,300** | 37,141,300 | 34,550,000 |
-| 14 | ☐ Golem Exoplanets Hunter SKIN | 3 | **109,800,000** | 102,266,166 | 109,900,000 |
-| 15 | ☐ Men's 'Precision' Boots | 5 | **39,087,301** | 39,087,301 | 24,900,000 |
-| 16 | ☐ ORE Green Salvage Package | 3 | **4,897,000** | 3,122,000 | 4,898,000 |
-| 17 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 1 | **391,900,000** | 330,074,574 | 392,000,000 |
+| 12 | ☐ Dread Guristas Rocket Launcher | 6 | **37,141,300** | 37,141,300 | 34,550,000 |
+| 13 | ☐ Golem Exoplanets Hunter SKIN | 3 | **109,800,000** | 102,266,166 | 109,900,000 |
+| 14 | ☐ ORE Green Salvage Package | 3 | **4,897,000** | 3,122,000 | 4,898,000 |
+| 15 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 1 | **391,900,000** | 330,074,574 | 392,000,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 18 | ☐ Corpum C-Type Medium Energy Neutralizer | 80,470,000 | **89,310,000** | 106,000,000 | 89,300,000 |
+| 16 | ☐ Compressed Eifyrium | 1,816 | **2,091** | 2,837 | 2,090 |
+| 17 | ☐ Corpum C-Type Medium Energy Neutralizer | 80,470,000 | **89,340,000** | 106,100,000 | 89,330,000 |
+| 18 | ☐ Cryograph Resolver | 6,702,000 | **6,872,000** | 7,050,000 | 6,871,000 |
 
 ### Block 3 · if there's time · about 3 min
 _Short on time? Skip to the jump (step 25): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -82,24 +88,24 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 19 | ☐ Arch Angel EMP XL | 4,440 | **4,415** | 3,640 | 4,416 |
+| 19 | ☐ Arch Angel EMP XL | 4,440 | **4,413** | 3,640 | 4,414 |
 | 20 | ☐ Compressed Eifyrium | 3,982 | **3,262** | 1,887 | 3,263 |
-| 21 | ☐ Wightstorm Rapture Booster IV | 21,780,000 | **21,780,000** | 21,780,000 | 17,890,000 |
-| 22 | ☐ Wightstorm Vitarka Booster IV | 26,540,000 | **26,540,000** | 26,540,000 | 18,330,000 |
+| 21 | ☐ Wightstorm Rapture Booster IV | 21,780,000 | **21,780,000** | 21,780,000 | 19,120,000 |
+| 22 | ☐ Wightstorm Vitarka Booster IV | 26,540,000 | **26,540,000** | 26,540,000 | 19,800,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 23 | ☐ Wightstorm Nirvana Booster IV | 3 | **19,430,000** | 19,430,000 | 11,590,000 |
+| 23 | ☐ Men's 'Precision' Boots | 5 | **39,087,301** | 39,087,301 | 24,900,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 24 | ☐ Heat Sink II | 712,200 | **711,900** | 711,900 | 727,300 |
+| 24 | ☐ Heat Sink II | 712,200 | **712,400** | 712,400 | 727,500 |
 
 ## 25. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
@@ -128,7 +134,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 28 | ☐ Thukker Large Cap Battery | 4 | **41,150,000** | 55,680,000 | 41,140,000 |
-| 29 | ☐ True Sansha Medium Armor Repairer | 2 | **51,730,000** | 79,510,000 | 51,720,000 |
+| 29 | ☐ True Sansha Medium Armor Repairer | 2 | **51,730,000** | 79,540,000 | 51,720,000 |
 
 ### Block 2 · should do · about 2 min
 
@@ -154,7 +160,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 33 | ☐ Dual Heavy Pulse Laser II | 5,732,000 | **4,436,000** | 4,075,000 | 4,437,000 |
+| 33 | ☐ Dual Heavy Pulse Laser II | 5,732,000 | **4,432,000** | 4,075,000 | 4,433,000 |
 | 34 | ☐ Limited Expanded 'Archiver' Cargo | 48,080,000 | **47,780,000** | 25,080,000 | 47,790,000 |
 
 #### Fix outbid buy orders
