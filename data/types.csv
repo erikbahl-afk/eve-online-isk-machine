@@ -2607,6 +2607,7 @@ type_id,name,volume,group_id
 45597,Loki Defensive - Adaptive Defense Node,40,954
 45598,Legion Offensive - Liquid Crystal Magnifiers,40,956
 45599,Legion Offensive - Assault Optimization,40,956
+45600,,40,956
 45601,Tengu Offensive - Accelerated Ejection Bay,40,956
 45602,Tengu Offensive - Magnetic Infusion Basin,40,956
 45604,Proteus Offensive - Hybrid Encoding Platform,40,956
@@ -3342,6 +3343,7 @@ type_id,name,volume,group_id
 89689,Advanced Armor Layering,,
 90022,Babaroga Deathglow Remnant SKIN,0.01,1950
 90037,Mobile Phase Anchor,50,
+90122,Stork Cold Wind's Call SKIN,,
 90134,Historic Crimson Harvest SKIN Crate,1,1194
 90135,Crimson Harvest SKINR Crate,,
 90137,,1,1194

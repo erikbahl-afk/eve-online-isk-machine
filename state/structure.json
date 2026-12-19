@@ -1,27 +1,20 @@
 {
  "ask_ratio_median": 1.0728,
- "buy_orders": 5766,
- "buy_orders_reaching_jita": 5689,
+ "buy_orders": 5761,
+ "buy_orders_reaching_jita": 5684,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6103,
- "sell_orders": 337,
- "share_ask_below_jita": 0.3214,
+ "orders": 6097,
+ "sell_orders": 336,
+ "share_ask_below_jita": 0.325,
  "structure_id": 1042508032148,
- "t": 1797703276.7375345,
+ "t": 1797710467.2344134,
  "top_ask_below_jita": [
   {
-   "best_ask": 34980.0,
-   "gap": 0.9041,
+   "best_ask": 34960.0,
+   "gap": 0.904,
    "name": "",
    "s_ask": 3356.0,
    "type_id": 84408
-  },
-  {
-   "best_ask": 1250000.0,
-   "gap": 0.892,
-   "name": "",
-   "s_ask": 135000.0,
-   "type_id": 25719
   },
   {
    "best_ask": 169800.0,
@@ -29,6 +22,13 @@
    "name": "",
    "s_ask": 30000.0,
    "type_id": 3301
+  },
+  {
+   "best_ask": 73.5,
+   "gap": 0.8161,
+   "name": "",
+   "s_ask": 13.52,
+   "type_id": 21594
   },
   {
    "best_ask": 15300.0,
@@ -115,37 +115,8 @@
    "type_id": 45954
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 685200000.0,
-   "gap": 0.0015,
-   "name": "Large Skill Injector",
-   "s_bid_reach": 686200000.0,
-   "type_id": 40520
-  },
-  {
-   "best_bid": 10070000.0,
-   "gap": 0.001,
-   "name": "Agency 'Hardshell' TB7 Dose III",
-   "s_bid_reach": 10080000.0,
-   "type_id": 46003
-  },
-  {
-   "best_bid": 208600.0,
-   "gap": 0.0005,
-   "name": "Neurovisual Input Matrix",
-   "s_bid_reach": 208700.0,
-   "type_id": 30251
-  },
-  {
-   "best_bid": 926.9,
-   "gap": 0.0001,
-   "name": "Zydrine",
-   "s_bid_reach": 927.0,
-   "type_id": 39
-  }
- ],
- "types": 3830,
- "types_also_in_jita": 3830,
- "types_bid_over_jita_reaching": 4
+ "top_bid_over_jita": [],
+ "types": 3840,
+ "types_also_in_jita": 3840,
+ "types_bid_over_jita_reaching": 0
 }
