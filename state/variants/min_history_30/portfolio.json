@@ -87,7 +87,7 @@
    },
    "98452": {
     "cost": 36150000.0,
-    "qty": 1,
+    "qty": 2,
     "since": 1797542880.0,
     "tag": "station"
    },
@@ -100,7 +100,7 @@
   }
  },
  "last_jump": null,
- "last_t": 1797641669.1824071,
+ "last_t": 1797645634.1054287,
  "location": "jita",
  "next_oid": 17,
  "orders": [
@@ -206,7 +206,7 @@
    "oid": 9,
    "price": 36150000.0,
    "qty": 7,
-   "remain": 6,
+   "remain": 5,
    "side": "buy",
    "tag": "station",
    "type_id": 98452,
@@ -299,7 +299,7 @@
    "sales": 0.0
   },
   "station": {
-   "buys": 227637202.5,
+   "buys": 263787202.5,
    "fees": 32354648.729599997,
    "realized": -23366661.229599997,
    "sales": 42430000.0
@@ -483,8 +483,8 @@
    "sold_units": 0
   },
   "jita:98452": {
-   "bought_isk": 36150000.0,
-   "bought_units": 1,
+   "bought_isk": 72300000.0,
+   "bought_units": 2,
    "fees": 3795750.0,
    "realized": -3795750.0,
    "sold_net": 0.0,
@@ -501,7 +501,7 @@
  },
  "pnl": {
   "broker": 28880697.86,
-  "buys": 3225903362.5,
+  "buys": 3262053362.5,
   "courier": 48000000.0,
   "realized": -23366661.229599997,
   "relist": 3473950.869599999,

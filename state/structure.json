@@ -1,21 +1,14 @@
 {
- "ask_ratio_median": 1.0561,
- "buy_orders": 5747,
- "buy_orders_reaching_jita": 5673,
+ "ask_ratio_median": 1.0641,
+ "buy_orders": 5727,
+ "buy_orders_reaching_jita": 5653,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6097,
- "sell_orders": 350,
- "share_ask_below_jita": 0.3345,
+ "orders": 6075,
+ "sell_orders": 348,
+ "share_ask_below_jita": 0.3391,
  "structure_id": 1042508032148,
- "t": 1797641688.1179554,
+ "t": 1797645651.4937673,
  "top_ask_below_jita": [
-  {
-   "best_ask": 44800.0,
-   "gap": 0.9251,
-   "name": "",
-   "s_ask": 3356.0,
-   "type_id": 84408
-  },
   {
    "best_ask": 950000.0,
    "gap": 0.8579,
@@ -31,7 +24,7 @@
    "type_id": 3301
   },
   {
-   "best_ask": 849.0,
+   "best_ask": 848.8,
    "gap": 0.7432,
    "name": "",
    "s_ask": 218.0,
@@ -87,13 +80,6 @@
    "type_id": 44923
   },
   {
-   "best_ask": 3150000.0,
-   "gap": 0.5238,
-   "name": "",
-   "s_ask": 1500000.0,
-   "type_id": 45769
-  },
-  {
    "best_ask": 147000000.0,
    "gap": 0.5238,
    "name": "",
@@ -113,32 +99,24 @@
    "name": "",
    "s_ask": 3389000.0,
    "type_id": 45887
-  }
- ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 3.63,
-   "gap": 0.022,
-   "name": "Tritanium",
-   "s_bid_reach": 3.71,
-   "type_id": 34
   },
   {
-   "best_bid": 14.53,
-   "gap": 0.0193,
-   "name": "Pyerite",
-   "s_bid_reach": 14.81,
-   "type_id": 35
+   "best_ask": 5106000.0,
+   "gap": 0.5104,
+   "name": "",
+   "s_ask": 2500000.0,
+   "type_id": 45954
   },
   {
-   "best_bid": 7750000.0,
-   "gap": 0.0001,
-   "name": "Cybernetic Subprocessor - Basic",
-   "s_bid_reach": 7751000.0,
-   "type_id": 9943
+   "best_ask": 36630000.0,
+   "gap": 0.5086,
+   "name": "",
+   "s_ask": 18000000.0,
+   "type_id": 48219
   }
  ],
- "types": 3830,
- "types_also_in_jita": 3830,
- "types_bid_over_jita_reaching": 3
+ "top_bid_over_jita": [],
+ "types": 3824,
+ "types_also_in_jita": 3824,
+ "types_bid_over_jita_reaching": 0
 }
