@@ -3,19 +3,13 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 62% of net worth (3.16B of 5.10B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 63% of net worth (3.20B of 5.10B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
   "severity": "medium",
   "since": 1797271232.4073756,
   "text": "Golem Exoplanets Hunter SKIN is 8.0% of net worth (409.06M)."
- },
- {
-  "key": "position:54534",
-  "severity": "medium",
-  "since": 1797350432.187008,
-  "text": "Black Market 'Valdimar' Drone Navigation DN-701 is 8.0% of net worth (408.16M)."
  },
  {
   "key": "position:77169",
@@ -69,7 +63,7 @@
   "key": "stale_sell:49",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Caldari Drone Specialization in amarr still has 4 left after 32 days (repriced 4 d ago: step-down working)."
+  "text": "Sell order for Caldari Drone Specialization in amarr still has 3 left after 32 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_sell:50",

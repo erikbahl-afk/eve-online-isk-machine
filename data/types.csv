@@ -813,6 +813,7 @@ type_id,name,volume,group_id
 14299,,1,745
 15317,Genetically Enhanced Livestock,0.75,1034
 15457,,1,
+15462,,1,303
 15463,Standard Mindflood Booster,1,303
 15464,Improved Mindflood Booster,1,303
 15465,Strong Mindflood Booster,1,303
@@ -1805,7 +1806,7 @@ type_id,name,volume,group_id
 27363,,0.05,89
 27365,,0.015,384
 27369,Dread Guristas Inferno Light Missile,0.015,384
-27375,,0.015,384
+27375,Dread Guristas Nova Light Missile,0.015,384
 27377,Caldari Navy Mjolnir Cruise Missile,0.05,386
 27381,Caldari Navy Nova Light Missile,0.015,384
 27387,,0.015,384
@@ -3103,7 +3104,7 @@ type_id,name,volume,group_id
 62526,,0.003,
 62528,,0.0035,458
 62529,Compressed Plagioclase II-Grade,0.0035,458
-62530,,0.0035,458
+62530,Compressed Plagioclase III-Grade,0.0035,458
 62532,Compressed Omber,0.006,469
 62533,Compressed Omber II-Grade,0.006,469
 62534,Compressed Omber III-Grade,0.006,469
