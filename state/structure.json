@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0659,
- "buy_orders": 5776,
- "buy_orders_reaching_jita": 5700,
+ "ask_ratio_median": 1.0728,
+ "buy_orders": 5761,
+ "buy_orders_reaching_jita": 5684,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6113,
+ "orders": 6098,
  "sell_orders": 337,
- "share_ask_below_jita": 0.3345,
+ "share_ask_below_jita": 0.3214,
  "structure_id": 1042508032148,
- "t": 1797700001.3277116,
+ "t": 1797702997.5400112,
  "top_ask_below_jita": [
   {
    "best_ask": 34980.0,
@@ -73,8 +73,8 @@
    "type_id": 45785
   },
   {
-   "best_ask": 1111000.0,
-   "gap": 0.55,
+   "best_ask": 1110000.0,
+   "gap": 0.5495,
    "name": "",
    "s_ask": 500000.0,
    "type_id": 46819
@@ -117,21 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 1832000.0,
-   "gap": 0.0655,
-   "name": "",
-   "s_bid_reach": 1952000.0,
-   "type_id": 76495
+   "best_bid": 12850000.0,
+   "gap": 0.0008,
+   "name": "Chaotic Dark Filament",
+   "s_bid_reach": 12860000.0,
+   "type_id": 47895
   },
   {
-   "best_bid": 4675000.0,
-   "gap": 0.0002,
-   "name": "Templar I",
-   "s_bid_reach": 4676000.0,
-   "type_id": 23055
+   "best_bid": 44990.0,
+   "gap": 0.0004,
+   "name": "Carbon-86 Epoxy Resin",
+   "s_bid_reach": 45010.0,
+   "type_id": 30310
+  },
+  {
+   "best_bid": 73950000.0,
+   "gap": 0.0001,
+   "name": "Hecate",
+   "s_bid_reach": 73960000.0,
+   "type_id": 35683
   }
  ],
- "types": 3836,
- "types_also_in_jita": 3836,
- "types_bid_over_jita_reaching": 2
+ "types": 3828,
+ "types_also_in_jita": 3828,
+ "types_bid_over_jita_reaching": 3
 }
