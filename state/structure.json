@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0646,
- "buy_orders": 5752,
- "buy_orders_reaching_jita": 5678,
+ "ask_ratio_median": 1.0561,
+ "buy_orders": 5747,
+ "buy_orders_reaching_jita": 5673,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6103,
- "sell_orders": 351,
- "share_ask_below_jita": 0.3402,
+ "orders": 6097,
+ "sell_orders": 350,
+ "share_ask_below_jita": 0.3345,
  "structure_id": 1042508032148,
- "t": 1797638458.3722901,
+ "t": 1797641688.1179554,
  "top_ask_below_jita": [
   {
    "best_ask": 44800.0,
@@ -117,28 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 7320000.0,
-   "gap": 0.0001,
-   "name": "Unstable Magnetic Field Stabilizer Mutaplasmid",
-   "s_bid_reach": 7321000.0,
-   "type_id": 49725
+   "best_bid": 3.63,
+   "gap": 0.022,
+   "name": "Tritanium",
+   "s_bid_reach": 3.71,
+   "type_id": 34
   },
   {
-   "best_bid": 86090.0,
-   "gap": 0.0001,
-   "name": "Datacore - Hydromagnetic Physics",
-   "s_bid_reach": 86100.0,
-   "type_id": 20171
+   "best_bid": 14.53,
+   "gap": 0.0193,
+   "name": "Pyerite",
+   "s_bid_reach": 14.81,
+   "type_id": 35
   },
   {
-   "best_bid": 951.0,
+   "best_bid": 7750000.0,
    "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 951.1,
-   "type_id": 6569
+   "name": "Cybernetic Subprocessor - Basic",
+   "s_bid_reach": 7751000.0,
+   "type_id": 9943
   }
  ],
- "types": 3831,
- "types_also_in_jita": 3831,
+ "types": 3830,
+ "types_also_in_jita": 3830,
  "types_bid_over_jita_reaching": 3
 }

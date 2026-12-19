@@ -2280,7 +2280,7 @@ type_id,name,volume,group_id
 33955,Low-grade Amulet Delta,1,300
 33956,Low-grade Amulet Epsilon,1,300
 33957,Low-grade Amulet Gamma,1,300
-33958,,1,300
+33958,Low-grade Amulet Omega,1,300
 33959,Low-grade Snake Alpha,,
 33960,Low-grade Snake Beta,1,300
 33961,Low-grade Snake Delta,1,300
@@ -2597,7 +2597,7 @@ type_id,name,volume,group_id
 45592,Proteus Defensive - Covert Reconfiguration,40,954
 45593,,40,954
 45595,Loki Defensive - Covert Reconfiguration,40,954
-45596,,40,954
+45596,Loki Defensive - Augmented Durability,40,954
 45597,Loki Defensive - Adaptive Defense Node,40,954
 45598,Legion Offensive - Liquid Crystal Magnifiers,40,956
 45599,Legion Offensive - Assault Optimization,40,956
@@ -2647,6 +2647,7 @@ type_id,name,volume,group_id
 46005,Agency 'Overclocker' SB5 Dose II,1,303
 46006,Agency 'Overclocker' SB7 Dose III,1,303
 46174,,0.01,1888
+46181,,0.01,1888
 46182,,0.01,1888
 46204,,0.01,1888
 46207,,0.01,1888
