@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0668,
- "buy_orders": 5719,
- "buy_orders_reaching_jita": 5646,
+ "buy_orders": 5706,
+ "buy_orders_reaching_jita": 5633,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6067,
+ "orders": 6054,
  "sell_orders": 348,
- "share_ask_below_jita": 0.3333,
+ "share_ask_below_jita": 0.316,
  "structure_id": 1042508032148,
- "t": 1797657226.912785,
+ "t": 1797660051.340517,
  "top_ask_below_jita": [
   {
    "best_ask": 950000.0,
@@ -22,13 +22,6 @@
    "name": "",
    "s_ask": 30000.0,
    "type_id": 3301
-  },
-  {
-   "best_ask": 74.9,
-   "gap": 0.8195,
-   "name": "",
-   "s_ask": 13.52,
-   "type_id": 21594
   },
   {
    "best_ask": 848.7,
@@ -113,18 +106,25 @@
    "name": "",
    "s_ask": 3389000.0,
    "type_id": 45887
+  },
+  {
+   "best_ask": 5106000.0,
+   "gap": 0.5104,
+   "name": "",
+   "s_ask": 2500000.0,
+   "type_id": 45954
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 480000.0,
-   "gap": 0.0002,
-   "name": "",
-   "s_bid_reach": 480100.0,
-   "type_id": 30745
+   "best_bid": 9100000.0,
+   "gap": 0.0011,
+   "name": "Chaotic Firestorm Filament",
+   "s_bid_reach": 9110000.0,
+   "type_id": 47899
   }
  ],
- "types": 3818,
- "types_also_in_jita": 3818,
+ "types": 3811,
+ "types_also_in_jita": 3811,
  "types_bid_over_jita_reaching": 1
 }

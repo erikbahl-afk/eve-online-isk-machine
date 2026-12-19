@@ -1061,7 +1061,7 @@ type_id,name,volume,group_id
 17895,High-Tech Manufacturing Tools,0.01,314
 17912,Modulated Strip Miner II,5,483
 17918,Rattlesnake,50000,27
-17920,,50000,27
+17920,Bhaalgorn,50000,27
 17922,Ashimmu,10000,26
 17924,Succubus,2500,25
 17926,Cruor,2500,25
@@ -1626,6 +1626,7 @@ type_id,name,volume,group_id
 24558,,2000,873
 24560,,2000,873
 24632,Zainou 'Deadeye' Guided Missile Precision GP-803,1,746
+24636,,1,746
 24637,Zainou 'Deadeye' Missile Projection MP-705,1,746
 24638,Zainou 'Deadeye' Rapid Launch RL-1005,1,746
 24639,Zainou 'Deadeye' Target Navigation Prediction TN-905,1,746
@@ -3000,7 +3001,7 @@ type_id,name,volume,group_id
 57465,,8,4096
 57466,,10,
 57470,U-C Trigger Neurolink Conduit,16,334
-57472,,16,
+57472,,16,334
 57473,G-O Trigger Neurolink Conduit,16,334
 57474,Radar-FTL Interlink Communicator,100,913
 57475,,100,913
