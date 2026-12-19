@@ -181,7 +181,7 @@ type_id,name,volume,group_id
 2629,,0.03,655
 2637,,0.05,656
 2655,,0.03,655
-2679,,0.015,654
+2679,Scourge Rage Heavy Assault Missile,0.015,654
 2801,Nova Javelin Torpedo,0.05,657
 2811,Inferno Rage Torpedo,0.05,657
 2867,Broadcast Node,50,1041
@@ -232,7 +232,7 @@ type_id,name,volume,group_id
 3127,Zainou 'Deadeye' Guided Missile Precision GP-806,1,746
 3130,Heavy Electron Blaster II,10,74
 3134,Zainou 'Deadeye' Missile Projection MP-704,,
-3135,Zainou 'Deadeye' Missile Projection MP-706,1,
+3135,Zainou 'Deadeye' Missile Projection MP-706,1,746
 3137,Zainou 'Deadeye' Rapid Launch RL-1004,,
 3138,,10,74
 3140,Zainou 'Deadeye' Rapid Launch RL-1006,1,746
@@ -502,7 +502,7 @@ type_id,name,volume,group_id
 11644,Kinetic Armor Hardener II,5,328
 11646,Explosive Armor Hardener II,5,328
 11648,Thermal Armor Hardener II,5,328
-11688,,1,334
+11688,Particle Accelerator Unit,1,334
 11689,Laser Focusing Crystals,1,334
 11690,Superconductor Rails,1,334
 11691,,1,334
