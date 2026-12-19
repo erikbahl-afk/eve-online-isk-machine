@@ -21,6 +21,7 @@ type_id,name,volume,group_id
 238,,0.025,85
 254,,1,86
 267,,0.05,89
+380,,5,38
 421,,5,43
 438,,5,46
 440,5MN Microwarpdrive II,10,46
@@ -1491,7 +1492,7 @@ type_id,name,volume,group_id
 22126,Mid-grade Snake Beta,1,300
 22127,Mid-grade Snake Delta,1,300
 22128,Mid-grade Snake Epsilon,1,300
-22137,,1,300
+22137,Mid-grade Talisman Omega,1,300
 22229,Ice Harvester II,5,464
 22242,,0.01,268
 22291,Ballistic Control System II,5,367
@@ -1667,7 +1668,7 @@ type_id,name,volume,group_id
 25604,Conductive Polymer,0.01,754
 25605,Armor Plates,0.01,754
 25606,Ward Console,0.01,754
-25607,,0.01,754
+25607,Telemetry Processor,0.01,754
 25608,Intact Shield Emitter,0.01,754
 25609,Nanite Compound,0.01,754
 25610,,0.01,754

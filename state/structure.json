@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.066,
- "buy_orders": 5716,
- "buy_orders_reaching_jita": 5642,
+ "ask_ratio_median": 1.0668,
+ "buy_orders": 5719,
+ "buy_orders_reaching_jita": 5646,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6063,
- "sell_orders": 347,
- "share_ask_below_jita": 0.3368,
+ "orders": 6067,
+ "sell_orders": 348,
+ "share_ask_below_jita": 0.3333,
  "structure_id": 1042508032148,
- "t": 1797652870.7520442,
+ "t": 1797657226.912785,
  "top_ask_below_jita": [
   {
    "best_ask": 950000.0,
@@ -31,8 +31,8 @@
    "type_id": 21594
   },
   {
-   "best_ask": 848.8,
-   "gap": 0.7432,
+   "best_ask": 848.7,
+   "gap": 0.7431,
    "name": "",
    "s_ask": 218.0,
    "type_id": 3446
@@ -117,35 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 18870000.0,
-   "gap": 0.0011,
-   "name": "Republic Fleet Heavy Missile Launcher",
-   "s_bid_reach": 18890000.0,
-   "type_id": 17487
-  },
-  {
-   "best_bid": 307200000.0,
-   "gap": 0.0007,
-   "name": "Core X-Type Large Armor Repairer",
-   "s_bid_reach": 307400000.0,
-   "type_id": 19038
-  },
-  {
-   "best_bid": 1934.0,
-   "gap": 0.0005,
-   "name": "Megacyte",
-   "s_bid_reach": 1935.0,
-   "type_id": 40
-  },
-  {
-   "best_bid": 7957.0,
-   "gap": 0.0001,
-   "name": "Rogue Anoikis Telemetry",
-   "s_bid_reach": 7958.0,
-   "type_id": 97546
+   "best_bid": 480000.0,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 480100.0,
+   "type_id": 30745
   }
  ],
- "types": 3817,
- "types_also_in_jita": 3817,
- "types_bid_over_jita_reaching": 4
+ "types": 3818,
+ "types_also_in_jita": 3818,
+ "types_bid_over_jita_reaching": 1
 }
