@@ -1128,7 +1128,7 @@ type_id,name,volume,group_id
 18869,Corpum A-Type EM Energized Membrane,5,326
 18871,Centum A-Type EM Energized Membrane,5,326
 18873,,5,326
-18875,,5,326
+18875,Centum A-Type Explosive Energized Membrane,5,326
 18877,Corpum A-Type Kinetic Energized Membrane,5,326
 18879,Centum A-Type Kinetic Energized Membrane,5,326
 18881,Corpum A-Type Multispectrum Energized Membrane,5,326
@@ -1530,6 +1530,7 @@ type_id,name,volume,group_id
 22895,,5,212
 22929,,5,
 22933,'Investor' Tracking Disruptor I,5,291
+22945,'Executive' Remote Sensor Dampener,,
 22953,'Cartel' Power Diagnostic System I,5,
 22961,,0.0025,85
 22977,Federation Navy Antimatter Charge M,0.0125,85
@@ -3134,7 +3135,7 @@ type_id,name,volume,group_id
 62571,Compressed Arkonor IV-Grade,0.16,450
 62572,Compressed Spodumain,0.16,461
 62573,Compressed Spodumain II-Grade,0.16,
-62586,,0.4,468
+62586,Compressed Mercoxit,0.4,468
 62587,Compressed Mercoxit II-Grade,0.4,468
 62588,,0.4,468
 62590,Medium Industrial Core I,3500,515
