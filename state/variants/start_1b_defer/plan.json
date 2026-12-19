@@ -1,6 +1,6 @@
 {
  "est_secs": 1500,
- "generated": 1797702975.4529147,
+ "generated": 1797703231.0528111,
  "hub": "amarr",
  "location": "amarr",
  "min_isk_per_min": 205888,
@@ -8,7 +8,7 @@
  "skipped_low_value": 12,
  "steps": [
   {
-   "benefit": 24591465.595252555,
+   "benefit": 24582166.80393962,
    "block": 1,
    "cap": 79540000.0,
    "group": 6,
@@ -21,10 +21,10 @@
    "tag": "station",
    "target": 51730000.0,
    "type_id": 13959,
-   "value": 12295732.797626277
+   "value": 12291083.40196981
   },
   {
-   "benefit": 9981252.858440017,
+   "benefit": 9981829.696314273,
    "block": 2,
    "cap": 30330000.0,
    "group": 4,
@@ -40,20 +40,20 @@
    "value": 27340000.0
   },
   {
-   "benefit": 7517621.730237826,
+   "benefit": 8585497.318065282,
    "block": 2,
-   "cap": 68.07,
+   "cap": 7072.0,
    "group": 6,
    "hub": "amarr",
    "kind": "new_buy",
    "n": 3,
-   "qty": 2,
-   "ref": 45.0,
+   "qty": 1,
+   "ref": 5306.0,
    "secs": 60,
    "tag": "station",
-   "target": 45.01,
-   "type_id": 1818,
-   "value": 3758810.865118913
+   "target": 5307.0,
+   "type_id": 21740,
+   "value": 4292748.659032641
   },
   {
    "block": 0,
@@ -82,7 +82,7 @@
    "value": 10857630.0
   },
   {
-   "benefit": 15655805.337111734,
+   "benefit": 15649846.152719064,
    "block": 1,
    "fallback": 13130000.0,
    "floor": 10100000.0,
@@ -98,7 +98,7 @@
    "value": 38804000.0
   },
   {
-   "benefit": 11379943.09423998,
+   "benefit": 11375942.785975419,
    "block": 1,
    "fallback": 19201.0,
    "floor": 14770.0,
@@ -114,7 +114,7 @@
    "value": 14484000.0
   },
   {
-   "benefit": 6873399.778401408,
+   "benefit": 6870530.256152028,
    "block": 1,
    "cap": 591.4,
    "group": 4,
@@ -130,7 +130,7 @@
    "value": 41025011.0
   },
   {
-   "benefit": 16938129.76812894,
+   "benefit": 16931646.34597217,
    "block": 1,
    "cap": 2648000.0,
    "group": 6,
@@ -143,90 +143,90 @@
    "tag": "station",
    "target": 1511000.0,
    "type_id": 12533,
-   "value": 8469064.88406447
+   "value": 8465823.172986085
   },
   {
-   "benefit": 14409644.022846133,
-   "block": 1,
-   "cap": 3533000.0,
-   "group": 6,
-   "hub": "jita",
-   "kind": "new_buy",
-   "n": 10,
-   "qty": 18,
-   "ref": 2101000.0,
-   "secs": 60,
-   "tag": "station",
-   "target": 2102000.0,
-   "type_id": 98433,
-   "value": 7204822.011423066
-  },
-  {
-   "benefit": 20869087.495919693,
+   "benefit": 20860211.221969575,
    "block": 1,
    "cap": 22980000.0,
    "group": 6,
    "hub": "jita",
    "kind": "new_buy",
-   "n": 11,
+   "n": 10,
    "qty": 5,
    "ref": 15700000.0,
    "secs": 60,
    "tag": "station",
    "target": 15710000.0,
    "type_id": 47756,
-   "value": 10434543.747959847
+   "value": 10430105.610984787
   },
   {
-   "benefit": 16216521.094169129,
+   "benefit": 17997389.733561534,
    "block": 1,
    "cap": 3.59,
    "group": 6,
    "hub": "jita",
    "kind": "new_buy",
-   "n": 12,
-   "qty": 20886388,
+   "n": 11,
+   "qty": 23180078,
    "ref": 2.26,
    "secs": 60,
    "tag": "station",
    "target": 2.27,
    "type_id": 2272,
-   "value": 8108260.547084564
+   "value": 8998694.866780767
   },
   {
-   "benefit": 20727242.501285672,
+   "benefit": 20716267.734768618,
    "block": 1,
    "cap": 124700000.0,
    "group": 6,
    "hub": "jita",
    "kind": "new_buy",
-   "n": 13,
+   "n": 12,
    "qty": 1,
-   "ref": 76800000.0,
+   "ref": 76810000.0,
    "secs": 60,
    "tag": "station",
-   "target": 76810000.0,
+   "target": 76820000.0,
    "type_id": 3238,
-   "value": 10363621.250642836
+   "value": 10358133.867384309
   },
   {
-   "benefit": 19526611.536119558,
+   "benefit": 18425450.17373141,
+   "block": 1,
+   "cap": 612000.0,
+   "group": 6,
+   "hub": "jita",
+   "kind": "new_buy",
+   "n": 13,
+   "qty": 1,
+   "ref": 438500.0,
+   "secs": 60,
+   "tag": "station",
+   "target": 438600.0,
+   "type_id": 8635,
+   "value": 9212725.086865705
+  },
+  {
+   "benefit": 19520140.146178793,
    "block": 1,
    "cap": 4.37,
    "group": 6,
    "hub": "jita",
    "kind": "new_buy",
    "n": 14,
-   "qty": 21350000,
+   "qty": 21342901,
    "ref": 2.81,
    "secs": 60,
    "tag": "station",
    "target": 2.82,
    "type_id": 2308,
-   "value": 9763305.768059779
+   "value": 9760070.073089397
   },
   {
-   "benefit": 5955582.500000002,
+   "benefit": 5953552.500000002,
    "block": 2,
    "cap": 7618000.0,
    "group": 4,
@@ -235,14 +235,14 @@
    "mine": 5042000.0,
    "n": 15,
    "oid": 50,
-   "ref": 5141000.0,
+   "ref": 5142000.0,
    "secs": 25,
-   "target": 5142000.0,
+   "target": 5143000.0,
    "type_id": 53986,
    "value": 10084000.0
   },
   {
-   "benefit": 13391854.991689898,
+   "benefit": 13387695.090578068,
    "block": 2,
    "cap": 12990000.0,
    "group": 6,
@@ -255,26 +255,26 @@
    "tag": "station",
    "target": 7101000.0,
    "type_id": 15925,
-   "value": 6695927.495844949
+   "value": 6693847.545289034
   },
   {
-   "benefit": 10337092.055079281,
+   "benefit": 10251100.609297384,
    "block": 2,
    "cap": 28270.0,
    "group": 6,
    "hub": "jita",
    "kind": "new_buy",
    "n": 17,
-   "qty": 14,
-   "ref": 16610.0,
+   "qty": 15,
+   "ref": 16620.0,
    "secs": 60,
    "tag": "station",
-   "target": 16620.0,
+   "target": 16630.0,
    "type_id": 54776,
-   "value": 5168546.027539641
+   "value": 5125550.304648692
   },
   {
-   "benefit": 11018719.85202972,
+   "benefit": 11018728.424433557,
    "block": 2,
    "cap": 14120000.0,
    "group": 6,
@@ -287,55 +287,55 @@
    "tag": "station",
    "target": 8003000.0,
    "type_id": 41485,
-   "value": 5509359.92601486
+   "value": 5509364.212216779
   },
   {
-   "benefit": 11976222.990067007,
+   "benefit": 11971354.203617616,
    "block": 2,
    "cap": 5123000.0,
    "group": 6,
    "hub": "jita",
    "kind": "new_buy",
    "n": 19,
-   "qty": 4,
+   "qty": 2,
    "ref": 2821000.0,
    "secs": 60,
    "tag": "station",
    "target": 2822000.0,
    "type_id": 19087,
-   "value": 5988111.4950335035
+   "value": 5985677.101808808
   },
   {
-   "benefit": 9672013.068614615,
+   "benefit": 14403659.750691053,
+   "block": 2,
+   "cap": 3533000.0,
+   "group": 6,
+   "hub": "jita",
+   "kind": "new_buy",
+   "n": 20,
+   "qty": 18,
+   "ref": 2101000.0,
+   "secs": 60,
+   "tag": "station",
+   "target": 2102000.0,
+   "type_id": 98433,
+   "value": 7201829.875345526
+  },
+  {
+   "benefit": 9668126.274310088,
    "block": 2,
    "cap": 484.9,
    "group": 6,
    "hub": "jita",
    "kind": "new_buy",
-   "n": 20,
+   "n": 21,
    "qty": 1,
    "ref": 352.6,
    "secs": 60,
    "tag": "station",
    "target": 352.7,
    "type_id": 42830,
-   "value": 4836006.534307308
-  },
-  {
-   "benefit": 13546699.46661401,
-   "block": 2,
-   "cap": 16210.0,
-   "group": 6,
-   "hub": "jita",
-   "kind": "new_buy",
-   "n": 21,
-   "qty": 1,
-   "ref": 12000.0,
-   "secs": 60,
-   "tag": "station",
-   "target": 12010.0,
-   "type_id": 11688,
-   "value": 6773349.733307005
+   "value": 4834063.137155044
   },
   {
    "benefit": 489388.75,
@@ -400,36 +400,36 @@
    "value": 76200000.0
   },
   {
-   "benefit": 6858121.760887405,
-   "block": 3,
-   "cap": 1028.0,
-   "group": 6,
-   "hub": "jita",
-   "kind": "new_buy",
-   "n": 26,
-   "qty": 2,
-   "ref": 615.9,
-   "secs": 60,
-   "tag": "station",
-   "target": 616.0,
-   "type_id": 20008,
-   "value": 3429060.8804437025
-  },
-  {
-   "benefit": 7201066.568320587,
+   "benefit": 7198310.207529616,
    "block": 3,
    "cap": 3.85,
    "group": 6,
    "hub": "jita",
    "kind": "new_buy",
-   "n": 27,
-   "qty": 7,
+   "n": 26,
+   "qty": 6,
    "ref": 3.13,
    "secs": 60,
    "tag": "station",
    "target": 3.14,
    "type_id": 2309,
-   "value": 3600533.2841602936
+   "value": 3599155.103764808
+  },
+  {
+   "benefit": 5400020.400154001,
+   "block": 3,
+   "cap": 2.81,
+   "group": 6,
+   "hub": "jita",
+   "kind": "new_buy",
+   "n": 27,
+   "qty": 1,
+   "ref": 1.59,
+   "secs": 60,
+   "tag": "station",
+   "target": 1.6,
+   "type_id": 2310,
+   "value": 2700010.2000770005
   }
  ]
 }

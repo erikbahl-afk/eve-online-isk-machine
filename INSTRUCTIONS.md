@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sat 19 Dec 09:56 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Sat 19 Dec 10:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 35 · **Est. time:** 24 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -24,31 +24,32 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 1 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 | 141,600,000 | **102,038,970** | 102,038,970 | 99,000,000 |
 | 2 | ☐ Cryograph Resolver | 8,999,000 | **7,896,000** | 6,456,000 | 7,897,000 |
-| 3 | ☐ Wightstorm Sunyata Booster IV | 28,680,000 | **28,680,000** | 28,680,000 | 25,830,000 |
+| 3 | ☐ Gravid Vorton Tuning System Mutaplasmid | 88,970,000 | **87,020,000** | 60,970,000 | 87,030,000 |
+| 4 | ☐ Wightstorm Sunyata Booster IV | 28,680,000 | **28,680,000** | 28,680,000 | 25,830,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 4 | ☐ Wightstorm Nirvana Booster IV | 3 | **26,490,000** | 19,430,000 | 26,500,000 |
+| 5 | ☐ Wightstorm Nirvana Booster IV | 3 | **26,490,000** | 19,430,000 | 26,500,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 5 | ☐ Unstable Heat Sink Mutaplasmid | 46,560,000 | **49,300,000** | 62,520,000 | 49,290,000 |
+| 6 | ☐ Compressed Eifyrium | 1,816 | **2,091** | 2,837 | 2,090 |
+| 7 | ☐ Unstable Heat Sink Mutaplasmid | 46,560,000 | **49,300,000** | 62,630,000 | 49,290,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 6 | ☐ Glorified Unstable Entropic Radiation Sink Mutaplasmid | 1 | **241,500,000** | 317,600,000 | 241,400,000 |
-| 7 | ☐ Heavy Metals | 448,238 | **2.27** | 3.59 | 2.26 |
-| 8 | ☐ Standard Blue Pill Booster | 22 | **1,160,000** | 1,433,000 | 1,159,000 |
-| 9 | ☐ Suspended Plasma | 21,350,000 | **2.82** | 4.37 | 2.81 |
+| 8 | ☐ Glorified Unstable Entropic Radiation Sink Mutaplasmid | 1 | **241,500,000** | 317,600,000 | 241,400,000 |
+| 9 | ☐ Heavy Metals | 11,699,347 | **2.27** | 3.59 | 2.26 |
+| 10 | ☐ Suspended Plasma | 21,342,901 | **2.82** | 4.37 | 2.81 |
 
 ### Block 2 · should do · about 5 min
 _Short on time? Skip to the jump (step 25): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -58,7 +59,6 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 10 | ☐ Gravid Vorton Tuning System Mutaplasmid | 88,970,000 | **87,020,000** | 60,970,000 | 87,030,000 |
 | 11 | ☐ Wightstorm Vitarka Booster IV | 26,640,000 | **26,640,000** | 26,640,000 | 19,970,000 |
 
 #### List new stock
@@ -76,9 +76,15 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 16 | ☐ Compressed Eifyrium | 1,816 | **2,091** | 2,837 | 2,090 |
-| 17 | ☐ Corpum C-Type Medium Energy Neutralizer | 80,470,000 | **89,370,000** | 106,100,000 | 89,360,000 |
-| 18 | ☐ Cryograph Resolver | 6,702,000 | **6,855,000** | 6,981,000 | 6,854,000 |
+| 16 | ☐ Corpum C-Type Medium Energy Neutralizer | 80,470,000 | **89,370,000** | 106,100,000 | 89,360,000 |
+| 17 | ☐ Cryograph Resolver | 6,702,000 | **6,855,000** | 6,981,000 | 6,854,000 |
+
+#### New buy orders
+_Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
+
+| # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
+|---|---|---|---|---|---|
+| 18 | ☐ Noble Gas | 1 | **1.60** | 2.81 | 1.59 |
 
 ### Block 3 · if there's time · about 3 min
 _Short on time? Skip to the jump (step 25): the next hub's Block 1 is worth more per minute than the rest of this hub._
