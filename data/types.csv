@@ -279,7 +279,7 @@ type_id,name,volume,group_id
 3504,Large Cap Battery II,15,61
 3512,Focused Medium Pulse Laser II,10,53
 3520,Heavy Pulse Laser II,10,53
-3530,,10,62
+3530,Medium Armor Repairer II,10,62
 3532,Echelon,2500,25
 3534,CONCORD Capital Armor Repairer,1000,62
 3536,CONCORD Capital Remote Armor Repairer,1000,325
@@ -1603,6 +1603,7 @@ type_id,name,volume,group_id
 24438,Omnidirectional Tracking Link II,,
 24486,Inferno Rage Heavy Assault Missile,,
 24490,Mjolnir Rage Heavy Assault Missile,0.015,654
+24492,,0.015,654
 24495,,0.015,653
 24499,,0.015,
 24507,,0.03,655
@@ -2684,6 +2685,7 @@ type_id,name,volume,group_id
 47271,Leshak,50000,27
 47272,,5,1986
 47273,,10,1986
+47274,Supratidal Entropic Disintegrator I,,
 47286,,0.1,1088
 47297,Unstable 50MN Microwarpdrive Mutaplasmid,1,1964
 47298,Standup Multirole Missile Launcher II,4000,1562
