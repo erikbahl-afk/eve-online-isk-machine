@@ -188,7 +188,7 @@ type_id,name,volume,group_id
 2868,Integrity Response Drones,50,1041
 2869,Nano-Factory,50,1041
 2870,Organic Mortar Applicators,,
-2871,,50,1041
+2871,Recursive Computing Module,50,1041
 2872,Self-Harmonizing Power Core,50,1041
 2875,Sterile Conduits,50,1041
 2876,,50,1041
@@ -233,7 +233,7 @@ type_id,name,volume,group_id
 3130,Heavy Electron Blaster II,10,74
 3134,Zainou 'Deadeye' Missile Projection MP-704,,
 3135,Zainou 'Deadeye' Missile Projection MP-706,1,746
-3137,Zainou 'Deadeye' Rapid Launch RL-1004,,
+3137,Zainou 'Deadeye' Rapid Launch RL-1004,1,746
 3138,Heavy Ion Blaster II,10,74
 3140,Zainou 'Deadeye' Rapid Launch RL-1006,1,746
 3141,Zainou 'Deadeye' Target Navigation Prediction TN-902,,
@@ -538,6 +538,7 @@ type_id,name,volume,group_id
 12038,Purifier,2500,834
 12042,Ishkur,2500,324
 12044,Enyo,2500,324
+12052,50MN Microwarpdrive I,,
 12054,,50,
 12058,,5,46
 12066,100MN Afterburner I,50,46
