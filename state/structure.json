@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0876,
- "buy_orders": 5830,
- "buy_orders_reaching_jita": 5756,
+ "ask_ratio_median": 1.0865,
+ "buy_orders": 5834,
+ "buy_orders_reaching_jita": 5760,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6158,
- "sell_orders": 328,
- "share_ask_below_jita": 0.2989,
+ "orders": 6160,
+ "sell_orders": 326,
+ "share_ask_below_jita": 0.2926,
  "structure_id": 1042508032148,
- "t": 1797804098.0088277,
+ "t": 1797807171.9707868,
  "top_ask_below_jita": [
   {
    "best_ask": 9899.0,
@@ -22,13 +22,6 @@
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
-  },
-  {
-   "best_ask": 91.93,
-   "gap": 0.884,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
   },
   {
    "best_ask": 19990.0,
@@ -57,13 +50,6 @@
    "name": "",
    "s_ask": 6000000.0,
    "type_id": 44939
-  },
-  {
-   "best_ask": 7499000.0,
-   "gap": 0.6553,
-   "name": "Clone Soldier Recruiter Tag",
-   "s_ask": 2585000.0,
-   "type_id": 33139
   },
   {
    "best_ask": 84750000.0,
@@ -101,15 +87,29 @@
    "type_id": 47635
   },
   {
-   "best_ask": 6948000.0,
+   "best_ask": 6947000.0,
    "gap": 0.5122,
    "name": "",
    "s_ask": 3389000.0,
    "type_id": 45887
   },
   {
-   "best_ask": 5100000.0,
-   "gap": 0.5098,
+   "best_ask": 36620000.0,
+   "gap": 0.5085,
+   "name": "",
+   "s_ask": 18000000.0,
+   "type_id": 48219
+  },
+  {
+   "best_ask": 2800000.0,
+   "gap": 0.5,
+   "name": "",
+   "s_ask": 1400000.0,
+   "type_id": 45877
+  },
+  {
+   "best_ask": 4999000.0,
+   "gap": 0.4999,
    "name": "",
    "s_ask": 2500000.0,
    "type_id": 45954
@@ -117,14 +117,35 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 9000.0,
+   "best_bid": 2559000.0,
+   "gap": 0.0023,
+   "name": "",
+   "s_bid_reach": 2565000.0,
+   "type_id": 93667
+  },
+  {
+   "best_bid": 4388000.0,
+   "gap": 0.0021,
+   "name": "Large Warhead Flare Catalyst I",
+   "s_bid_reach": 4397000.0,
+   "type_id": 26028
+  },
+  {
+   "best_bid": 59220000.0,
+   "gap": 0.0002,
+   "name": "Gist X-Type EM Shield Hardener",
+   "s_bid_reach": 59230000.0,
+   "type_id": 19281
+  },
+  {
+   "best_bid": 76160000.0,
    "gap": 0.0001,
-   "name": "Stereo-Collapse Signal",
-   "s_bid_reach": 9001.0,
-   "type_id": 97547
+   "name": "Pithum A-Type EM Shield Amplifier",
+   "s_bid_reach": 76170000.0,
+   "type_id": 19231
   }
  ],
- "types": 3865,
- "types_also_in_jita": 3865,
- "types_bid_over_jita_reaching": 1
+ "types": 3867,
+ "types_also_in_jita": 3867,
+ "types_bid_over_jita_reaching": 4
 }

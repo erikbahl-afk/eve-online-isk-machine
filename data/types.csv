@@ -1328,7 +1328,7 @@ type_id,name,volume,group_id
 19694,Inherent Implants 'Lancer' Large Energy Turret LE-1005,1,742
 19695,,1,742
 19696,,1,742
-19697,,1,742
+19697,Zainou 'Deadeye' Trajectory Analysis TA-705,1,742
 19698,Zainou 'Deadeye' Large Hybrid Turret LH-1005,1,
 19699,Zainou 'Deadeye' Medium Hybrid Turret MH-805,1,742
 19719,Transport Ships,,
@@ -3614,7 +3614,7 @@ type_id,name,volume,group_id
 98243,Wightstorm Rapture Booster IV,1,303
 98245,Wightstorm Cetana Booster II,1,303
 98246,,1,303
-98247,,1,303
+98247,Wightstorm Cetana Booster IV,1,303
 98250,Wightstorm Vitarka Booster III,1,303
 98251,Wightstorm Vitarka Booster IV,1,303
 98268,Akoman Sanguinary Savant SKIN,0.01,1950
