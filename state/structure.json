@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.065,
- "buy_orders": 5789,
- "buy_orders_reaching_jita": 5712,
+ "ask_ratio_median": 1.0654,
+ "buy_orders": 5795,
+ "buy_orders_reaching_jita": 5718,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6127,
+ "orders": 6133,
  "sell_orders": 338,
- "share_ask_below_jita": 0.3177,
+ "share_ask_below_jita": 0.3141,
  "structure_id": 1042508032148,
- "t": 1797775304.4209933,
+ "t": 1797777214.7884495,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -117,56 +117,49 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 12350000.0,
-   "gap": 0.0008,
-   "name": "Republic Fleet Small Cap Battery",
-   "s_bid_reach": 12360000.0,
-   "type_id": 41212
+   "best_bid": 148100000.0,
+   "gap": 0.0068,
+   "name": "",
+   "s_bid_reach": 149100000.0,
+   "type_id": 32260
   },
   {
-   "best_bid": 152900.0,
+   "best_bid": 116200000.0,
+   "gap": 0.0026,
+   "name": "Republic Fleet Large Shield Booster",
+   "s_bid_reach": 116500000.0,
+   "type_id": 15904
+  },
+  {
+   "best_bid": 180800000.0,
+   "gap": 0.0022,
+   "name": "Standup Heavy Energy Neutralizer II",
+   "s_bid_reach": 181200000.0,
+   "type_id": 47332
+  },
+  {
+   "best_bid": 82050000.0,
    "gap": 0.0007,
-   "name": "",
-   "s_bid_reach": 153000.0,
-   "type_id": 32772
+   "name": "Prototype 'Poncho' Cloaking Device I",
+   "s_bid_reach": 82110000.0,
+   "type_id": 20561
   },
   {
-   "best_bid": 17840000.0,
+   "best_bid": 17650000.0,
    "gap": 0.0006,
-   "name": "Shadow Serpentis Thermal Armor Hardener",
-   "s_bid_reach": 17850000.0,
-   "type_id": 14065
+   "name": "Republic Fleet Medium Cap Battery",
+   "s_bid_reach": 17660000.0,
+   "type_id": 41215
   },
   {
-   "best_bid": 260100.0,
-   "gap": 0.0004,
-   "name": "",
-   "s_bid_reach": 260200.0,
-   "type_id": 4391
-  },
-  {
-   "best_bid": 44660000.0,
+   "best_bid": 50030000.0,
    "gap": 0.0002,
-   "name": "True Sansha Capacitor Power Relay",
-   "s_bid_reach": 44670000.0,
-   "type_id": 14146
-  },
-  {
-   "best_bid": 6127000.0,
-   "gap": 0.0002,
-   "name": "True Sansha EM Armor Hardener",
-   "s_bid_reach": 6128000.0,
-   "type_id": 13970
-  },
-  {
-   "best_bid": 95880000.0,
-   "gap": 0.0001,
-   "name": "Shadow Serpentis Inertial Stabilizers",
-   "s_bid_reach": 95890000.0,
-   "type_id": 34483
+   "name": "Caldari Navy Warp Scrambler",
+   "s_bid_reach": 50040000.0,
+   "type_id": 15887
   }
  ],
- "types": 3867,
- "types_also_in_jita": 3867,
- "types_bid_over_jita_reaching": 7
+ "types": 3868,
+ "types_also_in_jita": 3868,
+ "types_bid_over_jita_reaching": 6
 }
