@@ -1,21 +1,14 @@
 {
- "ask_ratio_median": 1.0745,
- "buy_orders": 5820,
- "buy_orders_reaching_jita": 5745,
+ "ask_ratio_median": 1.0805,
+ "buy_orders": 5813,
+ "buy_orders_reaching_jita": 5738,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6156,
- "sell_orders": 336,
+ "orders": 6148,
+ "sell_orders": 335,
  "share_ask_below_jita": 0.3116,
  "structure_id": 1042508032148,
- "t": 1797789690.2469978,
+ "t": 1797795421.3133757,
  "top_ask_below_jita": [
-  {
-   "best_ask": 14000.0,
-   "gap": 0.9144,
-   "name": "",
-   "s_ask": 1199.0,
-   "type_id": 90499
-  },
   {
    "best_ask": 1250000.0,
    "gap": 0.892,
@@ -24,8 +17,8 @@
    "type_id": 25719
   },
   {
-   "best_ask": 20000.0,
-   "gap": 0.8322,
+   "best_ask": 19990.0,
+   "gap": 0.8321,
    "name": "",
    "s_ask": 3356.0,
    "type_id": 84408
@@ -38,11 +31,32 @@
    "type_id": 3301
   },
   {
-   "best_ask": 72.0,
-   "gap": 0.8122,
+   "best_ask": 4999.0,
+   "gap": 0.7602,
    "name": "",
-   "s_ask": 13.52,
-   "type_id": 21594
+   "s_ask": 1199.0,
+   "type_id": 90499
+  },
+  {
+   "best_ask": 853.0,
+   "gap": 0.7444,
+   "name": "",
+   "s_ask": 218.0,
+   "type_id": 3446
+  },
+  {
+   "best_ask": 8000000.0,
+   "gap": 0.6887,
+   "name": "",
+   "s_ask": 2490000.0,
+   "type_id": 46708
+  },
+  {
+   "best_ask": 7777000.0,
+   "gap": 0.6676,
+   "name": "Clone Soldier Recruiter Tag",
+   "s_ask": 2585000.0,
+   "type_id": 33139
   },
   {
    "best_ask": 17490000.0,
@@ -50,13 +64,6 @@
    "name": "",
    "s_ask": 6000000.0,
    "type_id": 44939
-  },
-  {
-   "best_ask": 7500000.0,
-   "gap": 0.6553,
-   "name": "Clone Soldier Recruiter Tag",
-   "s_ask": 2585000.0,
-   "type_id": 33139
   },
   {
    "best_ask": 84750000.0,
@@ -106,32 +113,39 @@
    "name": "",
    "s_ask": 2500000.0,
    "type_id": 45954
-  },
-  {
-   "best_ask": 36620000.0,
-   "gap": 0.5085,
-   "name": "",
-   "s_ask": 18000000.0,
-   "type_id": 48219
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 17500.0,
-   "gap": 0.0097,
-   "name": "Morphite",
-   "s_bid_reach": 17670.0,
-   "type_id": 11399
+   "best_bid": 150000000.0,
+   "gap": 0.0307,
+   "name": "'Peace' Large Remote Armor Repairer",
+   "s_bid_reach": 154600000.0,
+   "type_id": 23416
   },
   {
-   "best_bid": 92400000.0,
+   "best_bid": 1962000.0,
+   "gap": 0.0005,
+   "name": "Polarized Rocket Launcher",
+   "s_bid_reach": 1963000.0,
+   "type_id": 34290
+  },
+  {
+   "best_bid": 40800000.0,
+   "gap": 0.0002,
+   "name": "Federation Navy Stasis Webifier",
+   "s_bid_reach": 40810000.0,
+   "type_id": 17559
+  },
+  {
+   "best_bid": 7257000.0,
    "gap": 0.0001,
-   "name": "Shadow Serpentis Tracking Computer",
-   "s_bid_reach": 92410000.0,
-   "type_id": 14238
+   "name": "Gravid Modulated Strip Miner Mutaplasmid",
+   "s_bid_reach": 7258000.0,
+   "type_id": 90468
   }
  ],
- "types": 3867,
- "types_also_in_jita": 3867,
- "types_bid_over_jita_reaching": 2
+ "types": 3870,
+ "types_also_in_jita": 3870,
+ "types_bid_over_jita_reaching": 4
 }

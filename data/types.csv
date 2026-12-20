@@ -46,6 +46,7 @@ type_id,name,volume,group_id
 631,Scythe,10000,26
 632,,10000,26
 633,,10000,26
+634,,10000,26
 638,Raven,50000,27
 639,Tempest,50000,27
 640,Scorpion,50000,27
@@ -3389,7 +3390,7 @@ type_id,name,volume,group_id
 91251,Pioneer Consortium Issue Aurora Universalis SKIN,,
 91260,Odysseus Aurora Universalis SKIN,,
 91283,Hulk Refined Resourcer SKIN,,
-91619,,0.01,1950
+91619,Golem Media Miasma SKIN,0.01,1950
 91636,,0.01,1950
 91773,Rampancy Data Dump,0.01,5067
 91775,Dragoon Navy Issue,5000,420
