@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0654,
+ "ask_ratio_median": 1.078,
  "buy_orders": 5795,
- "buy_orders_reaching_jita": 5718,
+ "buy_orders_reaching_jita": 5719,
  "name": "Perimeter - Tranquility Trading Tower",
  "orders": 6133,
  "sell_orders": 338,
- "share_ask_below_jita": 0.3141,
+ "share_ask_below_jita": 0.3069,
  "structure_id": 1042508032148,
- "t": 1797777214.7884495,
+ "t": 1797780469.4772222,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -43,6 +43,13 @@
    "name": "",
    "s_ask": 13.52,
    "type_id": 21594
+  },
+  {
+   "best_ask": 7777000.0,
+   "gap": 0.6676,
+   "name": "Clone Soldier Recruiter Tag",
+   "s_ask": 2585000.0,
+   "type_id": 33139
   },
   {
    "best_ask": 17490000.0,
@@ -106,60 +113,18 @@
    "name": "",
    "s_ask": 18000000.0,
    "type_id": 48219
-  },
-  {
-   "best_ask": 6000000.0,
-   "gap": 0.5,
-   "name": "",
-   "s_ask": 3000000.0,
-   "type_id": 45890
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 148100000.0,
-   "gap": 0.0068,
-   "name": "",
-   "s_bid_reach": 149100000.0,
-   "type_id": 32260
-  },
-  {
-   "best_bid": 116200000.0,
-   "gap": 0.0026,
-   "name": "Republic Fleet Large Shield Booster",
-   "s_bid_reach": 116500000.0,
-   "type_id": 15904
-  },
-  {
-   "best_bid": 180800000.0,
-   "gap": 0.0022,
-   "name": "Standup Heavy Energy Neutralizer II",
-   "s_bid_reach": 181200000.0,
-   "type_id": 47332
-  },
-  {
-   "best_bid": 82050000.0,
-   "gap": 0.0007,
-   "name": "Prototype 'Poncho' Cloaking Device I",
-   "s_bid_reach": 82110000.0,
-   "type_id": 20561
-  },
-  {
-   "best_bid": 17650000.0,
-   "gap": 0.0006,
-   "name": "Republic Fleet Medium Cap Battery",
-   "s_bid_reach": 17660000.0,
-   "type_id": 41215
-  },
-  {
-   "best_bid": 50030000.0,
-   "gap": 0.0002,
-   "name": "Caldari Navy Warp Scrambler",
-   "s_bid_reach": 50040000.0,
-   "type_id": 15887
+   "best_bid": 7702000.0,
+   "gap": 0.0001,
+   "name": "Memory Augmentation - Basic",
+   "s_bid_reach": 7703000.0,
+   "type_id": 9941
   }
  ],
- "types": 3868,
- "types_also_in_jita": 3868,
- "types_bid_over_jita_reaching": 6
+ "types": 3867,
+ "types_also_in_jita": 3867,
+ "types_bid_over_jita_reaching": 1
 }
