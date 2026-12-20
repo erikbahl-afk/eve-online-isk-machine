@@ -1,14 +1,21 @@
 {
- "ask_ratio_median": 1.0797,
- "buy_orders": 5810,
- "buy_orders_reaching_jita": 5736,
+ "ask_ratio_median": 1.0876,
+ "buy_orders": 5830,
+ "buy_orders_reaching_jita": 5756,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6144,
- "sell_orders": 334,
- "share_ask_below_jita": 0.3018,
+ "orders": 6158,
+ "sell_orders": 328,
+ "share_ask_below_jita": 0.2989,
  "structure_id": 1042508032148,
- "t": 1797797195.3681846,
+ "t": 1797804098.0088277,
  "top_ask_below_jita": [
+  {
+   "best_ask": 9899.0,
+   "gap": 0.899,
+   "name": "",
+   "s_ask": 999.9,
+   "type_id": 84402
+  },
   {
    "best_ask": 1250000.0,
    "gap": 0.892,
@@ -45,18 +52,18 @@
    "type_id": 46708
   },
   {
-   "best_ask": 7777000.0,
-   "gap": 0.6676,
-   "name": "Clone Soldier Recruiter Tag",
-   "s_ask": 2585000.0,
-   "type_id": 33139
-  },
-  {
    "best_ask": 17490000.0,
    "gap": 0.6569,
    "name": "",
    "s_ask": 6000000.0,
    "type_id": 44939
+  },
+  {
+   "best_ask": 7499000.0,
+   "gap": 0.6553,
+   "name": "Clone Soldier Recruiter Tag",
+   "s_ask": 2585000.0,
+   "type_id": 33139
   },
   {
    "best_ask": 84750000.0,
@@ -106,22 +113,15 @@
    "name": "",
    "s_ask": 2500000.0,
    "type_id": 45954
-  },
-  {
-   "best_ask": 36620000.0,
-   "gap": 0.5085,
-   "name": "",
-   "s_ask": 18000000.0,
-   "type_id": 48219
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 2607000.0,
-   "gap": 0.155,
-   "name": "",
-   "s_bid_reach": 3011000.0,
-   "type_id": 57736
+   "best_bid": 9000.0,
+   "gap": 0.0001,
+   "name": "Stereo-Collapse Signal",
+   "s_bid_reach": 9001.0,
+   "type_id": 97547
   }
  ],
  "types": 3865,
