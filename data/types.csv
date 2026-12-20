@@ -444,7 +444,7 @@ type_id,name,volume,group_id
 11200,,2500,
 11202,,2500,831
 11229,Explosive Energized Membrane II,,
-11269,,5,326
+11269,Multispectrum Energized Membrane II,5,326
 11279,,20,329
 11285,,8,87
 11297,400mm Steel Plates I,,
@@ -2470,7 +2470,7 @@ type_id,name,volume,group_id
 40730,Heavy Warp Disruptor I,100,52
 40734,,100,
 40758,Heavy Warp Scrambler II,100,52
-41030,,1100,101
+41030,'Excavator' Mining Drone,1100,101
 41038,Republic Fleet Stasis Webifier,5,65
 41057,Heavy Stasis Grappler II,50,
 41058,Shadow Serpentis Heavy Stasis Grappler,50,1672
@@ -2498,7 +2498,7 @@ type_id,name,volume,group_id
 41237,10000MN Y-S8 Compact Afterburner,1000,46
 41238,10000MN Monopropellant Enduring Afterburner,1000,46
 41239,10000MN Afterburner II,1000,46
-41249,50000MN Microwarpdrive I,1000,
+41249,50000MN Microwarpdrive I,1000,46
 41250,,1000,46
 41251,50000MN Quad LiF Restrained Microwarpdrive,1000,46
 41267,Compact Compounds,0.001,1676

@@ -5,9 +5,9 @@
  "name": "Perimeter - Tranquility Trading Tower",
  "orders": 6133,
  "sell_orders": 338,
- "share_ask_below_jita": 0.3069,
+ "share_ask_below_jita": 0.3105,
  "structure_id": 1042508032148,
- "t": 1797780469.4772222,
+ "t": 1797782501.8663526,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -15,13 +15,6 @@
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
-  },
-  {
-   "best_ask": 148.8,
-   "gap": 0.8468,
-   "name": "",
-   "s_ask": 22.79,
-   "type_id": 21593
   },
   {
    "best_ask": 20000.0,
@@ -45,8 +38,8 @@
    "type_id": 21594
   },
   {
-   "best_ask": 7777000.0,
-   "gap": 0.6676,
+   "best_ask": 7700000.0,
+   "gap": 0.6643,
    "name": "Clone Soldier Recruiter Tag",
    "s_ask": 2585000.0,
    "type_id": 33139
@@ -113,18 +106,39 @@
    "name": "",
    "s_ask": 18000000.0,
    "type_id": 48219
+  },
+  {
+   "best_ask": 2800000.0,
+   "gap": 0.5,
+   "name": "",
+   "s_ask": 1400000.0,
+   "type_id": 45877
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 7702000.0,
-   "gap": 0.0001,
-   "name": "Memory Augmentation - Basic",
-   "s_bid_reach": 7703000.0,
-   "type_id": 9941
+   "best_bid": 446.6,
+   "gap": 0.0188,
+   "name": "Water",
+   "s_bid_reach": 455.0,
+   "type_id": 3645
+  },
+  {
+   "best_bid": 37300000.0,
+   "gap": 0.0008,
+   "name": "Coreli A-Type 5MN Microwarpdrive",
+   "s_bid_reach": 37330000.0,
+   "type_id": 19325
+  },
+  {
+   "best_bid": 148200000.0,
+   "gap": 0.0007,
+   "name": "Inherent Implants 'Highwall' Mining MX-1005",
+   "s_bid_reach": 148300000.0,
+   "type_id": 22535
   }
  ],
- "types": 3867,
- "types_also_in_jita": 3867,
- "types_bid_over_jita_reaching": 1
+ "types": 3865,
+ "types_also_in_jita": 3865,
+ "types_bid_over_jita_reaching": 3
 }
