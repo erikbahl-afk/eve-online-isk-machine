@@ -1,4 +1,4 @@
-# Summary · Sun 20 Dec 01:45 PST
+# Summary · Sun 20 Dec 02:00 PST
 
 Updated every ~2 hours. **Your real character** is the first section; everything after it is the **practice trader** (pretend ISK, real market data). Each section starts with a line on how to read it.
 
@@ -6,9 +6,9 @@ Updated every ~2 hours. **Your real character** is the first section; everything
 _Automatic red flags from this run. The daily analysis must deal with each one: fix it, or explain why it's fine._
 
 
-- 🟠 Liquidation value is 63% of net worth (3.23B of 5.11B): much of the stock couldn't be sold quickly without a big loss. _(open 44 days)_
+- 🟠 Liquidation value is 63% of net worth (3.23B of 5.11B): much of the stock couldn't be sold quickly without a big loss. _(open 45 days)_
 - 🟠 Golem Exoplanets Hunter SKIN is 8.0% of net worth (409.06M). _(open 6 days)_
-- 🟠 Typhoon Fleet Issue Capsuleer Elite XX SKIN is 8.6% of net worth (440.10M). _(open 44 days)_
+- 🟠 Typhoon Fleet Issue Capsuleer Elite XX SKIN is 8.6% of net worth (440.10M). _(open 45 days)_
 - 🔵 10,000 unallocated SP on the trading character. _(open 18 days)_
 - 🔵 Sell order for State Security Token in jita still has 1 left after 16 days (small: under the dust line). _(open 9 days)_
 - 🔵 Sell order for Dual Heavy Pulse Laser II in amarr still has 12 left after 9 days (repriced 3 d ago: step-down working). _(open 2 days)_
@@ -105,47 +105,47 @@ _Market size = ISK spent per day buying from sell orders in that station. Items 
 
 | Hub | Market size/day | Station items | Station profit/day | Import items | Import profit/day |
 |---|---|---|---|---|---|
-| jita | 5.47T | 842 | 281.40M | - | - |
-| amarr | 597.50B | 147 | 142.35M | 79 | 303.10M |
-| dodixie | 175.54B | 12 | 19.73M | 81 | 367.19M |
-| rens | 30.28B | 0 | - | 18 | 85.11M |
-| hek | 63.88B | 8 | 18.72M | 42 | 144.91M |
+| jita | 5.48T | 843 | 284.22M | - | - |
+| amarr | 598.21B | 148 | 139.77M | 80 | 307.82M |
+| dodixie | 176.02B | 12 | 19.77M | 80 | 367.28M |
+| rens | 30.25B | 0 | - | 18 | 85.02M |
+| hek | 63.82B | 8 | 18.63M | 42 | 142.83M |
 
 ## 8. Best items to trade inside Jita
 _Buy at the highest buy price + 1 tick, sell at the lowest sell price − 1 tick. Margin is after all fees. On top = how much of the time between your logins our order would stay the best price before a rival undercuts it (sell side / buy side). Limited by = which resource it eats most: order slots, ISK, or your time._
 
 | Item | Buy → sell price | Margin | Sold per day | On top (sell/buy) | Profit/day | Limited by |
 |---|---|---|---|---|---|---|
-| Vigilance Resonance Key | 18.06M → 24.32M | 26.6% | 3.1 | 23% / 23% | 14.25M | ISK |
-| Cryostatic Estimator | 2.15M → 3.18M | 39.3% | 14.1 | 21% / 21% | 11.62M | time |
+| Vigilance Resonance Key | 18.06M → 24.32M | 26.6% | 3.1 | 23% / 23% | 14.23M | ISK |
 | Mid-grade Talisman Omega | 243.00M → 306.20M | 18.4% | 0.2 | 70% / 61% | 8.52M | time |
-| XL Torpedo Launcher II | 151.00M → 196.10M | 22.0% | 0.5 | 24% / 22% | 16.70M | ISK |
-| Angel Dynamic Calibrator | 6.61M → 10.49M | 49.5% | 2.9 | 46% / 52% | 9.27M | time |
-| Low-grade Nomad Epsilon | 85.45M → 141.70M | 56.2% | 0.2 | 53% / 25% | 9.71M | time |
+| Cryostatic Estimator | 2.15M → 3.17M | 39.1% | 14.1 | 21% / 21% | 11.52M | time |
+| XL Torpedo Launcher II | 151.00M → 196.10M | 22.0% | 0.5 | 24% / 22% | 16.68M | ISK |
+| Angel Dynamic Calibrator | 6.61M → 10.49M | 49.5% | 2.9 | 46% / 52% | 9.26M | time |
+| Low-grade Nomad Epsilon | 85.45M → 141.70M | 56.2% | 0.2 | 53% / 25% | 9.70M | time |
 | Standup Layered Armor Plating II | 152.70M → 202.50M | 24.6% | 0.2 | 46% / 50% | 8.85M | time |
 | 93839 | 22.65M → 33.69M | 40.0% | 0.9 | 55% / 56% | 8.23M | time |
-| Mid-grade Rapture Gamma | 121.90M → 153.60M | 18.4% | 0.3 | 50% / 82% | 7.46M | time |
-| Warp Disrupt Probe | 95.42k → 116.90k | 15.0% | 733.7 | 24% / 24% | 9.99M | time |
-| Large Murky Compact Remote Shield Booster | 437.50k → 735.70k | 58.5% | 39.8 | 22% / 23% | 10.03M | time |
-| 'Augmented' Mining Drone | 9.27M → 11.79M | 19.5% | 5.7 | 26% / 22% | 9.84M | time |
+| Unstable Medium Energy Neutralizer Mutaplasmid | 17.77M → 24.73M | 30.9% | 1.9 | 24% / 24% | 10.03M | time |
+| Warp Disrupt Probe | 95.42k → 116.90k | 15.0% | 733.8 | 24% / 24% | 10.00M | time |
+| Mid-grade Rapture Gamma | 121.90M → 153.60M | 18.4% | 0.3 | 50% / 82% | 7.45M | time |
+| Large Murky Compact Remote Shield Booster | 437.60k → 735.70k | 58.4% | 39.7 | 22% / 23% | 9.99M | time |
 
 ## 9. Best items to import Jita → Amarr
 _Buy from Jita sellers, ship by courier, sell just under the cheapest seller there. Margin is after shipping and fees. m³ = cargo volume per unit._
 
 | Item | Jita price → sell price | m³ | Margin | Sold per day | On top | Profit/day | Limited by |
 |---|---|---|---|---|---|---|---|
-| Low-grade Amulet Omega | 167.00M → 319.50M | 1.0 | 77.4% | 0.2 | 81% | 30.16M | time |
-| Outrider | 59.00M → 101.40M | 5,000.0 | 54.1% | 0.9 | 24% | 29.93M | ISK |
-| Tornado Fleet Issue | 147.20M → 216.90M | 15,000.0 | 28.9% | 0.6 | 64% | 25.55M | ISK |
-| Standup Cloning Center I | 225.00M → 298.90M | 4,000.0 | 21.8% | 0.3 | 25% | 12.29M | time |
-| Medium Core Defense Field Purger II | 18.82M → 26.10M | 10.0 | 27.3% | 4.4 | 23% | 22.24M | ISK |
-| Medium Semiconductor Memory Cell II | 24.85M → 34.10M | 10.0 | 25.9% | 1.8 | 22% | 11.39M | time |
-| Jackdaw | 67.99M → 88.74M | 5,000.0 | 16.0% | 1.0 | 22% | 10.91M | ISK |
-| Federation Navy 5MN Microwarpdrive | 27.90M → 43.90M | 10.0 | 45.1% | 0.6 | 71% | 8.08M | time |
-| Legion Defensive - Covert Reconfiguration | 39.76M → 58.30M | 40.0 | 34.9% | 0.6 | 23% | 8.91M | time |
-| Core Temperature Regulator | 3.36M → 4.35M | 180.0 | 17.1% | 14.8 | 27% | 8.38M | time |
-| Legion Defensive - Nanobot Injector | 45.89M → 59.68M | 40.0 | 19.1% | 0.9 | 47% | 7.84M | time |
-| Mobile Cynosural Beacon | 32.00M → 40.78M | 400.0 | 16.6% | 3.5 | 46% | 18.60M | ISK |
+| Low-grade Amulet Omega | 167.00M → 319.50M | 1.0 | 77.4% | 0.2 | 81% | 30.13M | time |
+| Outrider | 59.00M → 101.40M | 5,000.0 | 54.1% | 0.9 | 24% | 29.90M | ISK |
+| Tornado Fleet Issue | 147.20M → 216.90M | 15,000.0 | 28.9% | 0.6 | 64% | 25.51M | ISK |
+| Standup Cloning Center I | 225.10M → 298.90M | 4,000.0 | 21.7% | 0.3 | 25% | 12.25M | time |
+| Medium Core Defense Field Purger II | 18.82M → 26.10M | 10.0 | 27.3% | 4.4 | 23% | 22.21M | ISK |
+| Medium Semiconductor Memory Cell II | 24.85M → 34.10M | 10.0 | 25.9% | 1.8 | 22% | 11.37M | time |
+| Legion Mjolnir Auto-Targeting Heavy Missile | 2.20k → 3.98k | 0.0 | 67.7% | 6607.3 | 50% | 9.80M | time |
+| Jackdaw | 67.99M → 88.74M | 5,000.0 | 16.0% | 1.0 | 22% | 10.89M | ISK |
+| Federation Navy 5MN Microwarpdrive | 27.90M → 43.90M | 10.0 | 45.1% | 0.6 | 71% | 8.07M | time |
+| Legion Defensive - Covert Reconfiguration | 39.77M → 58.30M | 40.0 | 34.8% | 0.6 | 23% | 8.90M | time |
+| Core Temperature Regulator | 3.36M → 4.35M | 180.0 | 17.1% | 14.8 | 27% | 8.37M | time |
+| Legion Defensive - Nanobot Injector | 45.89M → 59.68M | 40.0 | 19.1% | 0.9 | 47% | 7.83M | time |
 
 ## 10. Cornering watchlist (read-only, nothing is traded)
 _Items where buying out the cheapest few sell orders and relisting higher would pay on paper. We only watch them, to learn whether such prices hold or get undercut._
@@ -168,10 +168,10 @@ _Is the market data flowing? Orders = orders seen in the station · Hours today 
 
 | Hub | Orders | Hours today | Trades seen | Note |
 |---|---|---|---|---|
-| jita | 379,568 | 11.3 | 8,383 |  |
-| amarr | 134,771 | 11.3 | 1,806 |  |
-| dodixie | 74,093 | 11.3 | 811 |  |
-| rens | 34,757 | 11.3 | 283 |  |
-| hek | 43,419 | 11.3 | 600 |  |
+| jita | 379,460 | 11.5 | 2,828 |  |
+| amarr | 134,798 | 11.5 | 454 |  |
+| dodixie | 74,086 | 11.5 | 199 |  |
+| rens | 34,757 | 11.5 | 24 |  |
+| hek | 43,511 | 11.5 | 138 |  |
 
-_This run took 68 s (market data 27 s, stats and character 8 s, experiments 31 s, main portfolio 3 s, cornering scan 0 s, ESI back-off 0 s; 1,470 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._
+_This run took 77 s (market data 42 s, stats and character 9 s, experiments 24 s, main portfolio 1 s, cornering scan 0 s, ESI back-off 1 s; 1,467 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._

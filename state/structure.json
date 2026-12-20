@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0797,
- "buy_orders": 5659,
- "buy_orders_reaching_jita": 5583,
+ "ask_ratio_median": 1.0649,
+ "buy_orders": 5667,
+ "buy_orders_reaching_jita": 5591,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5998,
- "sell_orders": 339,
- "share_ask_below_jita": 0.3032,
+ "orders": 6005,
+ "sell_orders": 338,
+ "share_ask_below_jita": 0.3069,
  "structure_id": 1042508032148,
- "t": 1797759982.0997517,
+ "t": 1797760873.9996803,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -43,6 +43,13 @@
    "name": "",
    "s_ask": 30000.0,
    "type_id": 3301
+  },
+  {
+   "best_ask": 71.9,
+   "gap": 0.812,
+   "name": "",
+   "s_ask": 13.52,
+   "type_id": 21594
   },
   {
    "best_ask": 17490000.0,
@@ -106,17 +113,25 @@
    "name": "",
    "s_ask": 2500000.0,
    "type_id": 45954
-  },
-  {
-   "best_ask": 36620000.0,
-   "gap": 0.5085,
-   "name": "",
-   "s_ask": 18000000.0,
-   "type_id": 48219
   }
  ],
- "top_bid_over_jita": [],
- "types": 3808,
- "types_also_in_jita": 3808,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 1502000000.0,
+   "gap": 0.1325,
+   "name": "Blood Raider Blueprint Crate",
+   "s_bid_reach": 1701000000.0,
+   "type_id": 98145
+  },
+  {
+   "best_bid": 116500000.0,
+   "gap": 0.0009,
+   "name": "Republic Fleet Ballistic Control System",
+   "s_bid_reach": 116600000.0,
+   "type_id": 15683
+  }
+ ],
+ "types": 3806,
+ "types_also_in_jita": 3806,
+ "types_bid_over_jita_reaching": 2
 }
