@@ -1,14 +1,21 @@
 {
- "ask_ratio_median": 1.078,
- "buy_orders": 5795,
- "buy_orders_reaching_jita": 5719,
+ "ask_ratio_median": 1.0745,
+ "buy_orders": 5820,
+ "buy_orders_reaching_jita": 5745,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6133,
- "sell_orders": 338,
- "share_ask_below_jita": 0.3105,
+ "orders": 6156,
+ "sell_orders": 336,
+ "share_ask_below_jita": 0.3116,
  "structure_id": 1042508032148,
- "t": 1797782501.8663526,
+ "t": 1797789690.2469978,
  "top_ask_below_jita": [
+  {
+   "best_ask": 14000.0,
+   "gap": 0.9144,
+   "name": "",
+   "s_ask": 1199.0,
+   "type_id": 90499
+  },
   {
    "best_ask": 1250000.0,
    "gap": 0.892,
@@ -31,18 +38,11 @@
    "type_id": 3301
   },
   {
-   "best_ask": 71.9,
-   "gap": 0.812,
+   "best_ask": 72.0,
+   "gap": 0.8122,
    "name": "",
    "s_ask": 13.52,
    "type_id": 21594
-  },
-  {
-   "best_ask": 7700000.0,
-   "gap": 0.6643,
-   "name": "Clone Soldier Recruiter Tag",
-   "s_ask": 2585000.0,
-   "type_id": 33139
   },
   {
    "best_ask": 17490000.0,
@@ -50,6 +50,13 @@
    "name": "",
    "s_ask": 6000000.0,
    "type_id": 44939
+  },
+  {
+   "best_ask": 7500000.0,
+   "gap": 0.6553,
+   "name": "Clone Soldier Recruiter Tag",
+   "s_ask": 2585000.0,
+   "type_id": 33139
   },
   {
    "best_ask": 84750000.0,
@@ -106,39 +113,25 @@
    "name": "",
    "s_ask": 18000000.0,
    "type_id": 48219
-  },
-  {
-   "best_ask": 2800000.0,
-   "gap": 0.5,
-   "name": "",
-   "s_ask": 1400000.0,
-   "type_id": 45877
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 446.6,
-   "gap": 0.0188,
-   "name": "Water",
-   "s_bid_reach": 455.0,
-   "type_id": 3645
+   "best_bid": 17500.0,
+   "gap": 0.0097,
+   "name": "Morphite",
+   "s_bid_reach": 17670.0,
+   "type_id": 11399
   },
   {
-   "best_bid": 37300000.0,
-   "gap": 0.0008,
-   "name": "Coreli A-Type 5MN Microwarpdrive",
-   "s_bid_reach": 37330000.0,
-   "type_id": 19325
-  },
-  {
-   "best_bid": 148200000.0,
-   "gap": 0.0007,
-   "name": "Inherent Implants 'Highwall' Mining MX-1005",
-   "s_bid_reach": 148300000.0,
-   "type_id": 22535
+   "best_bid": 92400000.0,
+   "gap": 0.0001,
+   "name": "Shadow Serpentis Tracking Computer",
+   "s_bid_reach": 92410000.0,
+   "type_id": 14238
   }
  ],
- "types": 3865,
- "types_also_in_jita": 3865,
- "types_bid_over_jita_reaching": 3
+ "types": 3867,
+ "types_also_in_jita": 3867,
+ "types_bid_over_jita_reaching": 2
 }
