@@ -1290,7 +1290,7 @@ type_id,name,volume,group_id
 19335,Core X-Type 500MN Microwarpdrive,10,46
 19337,Gistii C-Type 5MN Microwarpdrive,10,46
 19339,Gistum C-Type 50MN Microwarpdrive,10,46
-19341,,10,46
+19341,Gist C-Type 500MN Microwarpdrive,10,46
 19343,,10,46
 19345,Gistum B-Type 50MN Microwarpdrive,10,46
 19347,Gist B-Type 500MN Microwarpdrive,,
@@ -1899,7 +1899,7 @@ type_id,name,volume,group_id
 28661,Kronos,50000,900
 28665,Vargur,50000,900
 28668,Nanite Repair Paste,0.01,916
-28670,,1,303
+28670,Synth Blue Pill Booster,1,303
 28672,Synth Crash Booster,1,303
 28674,Synth Drop Booster,1,303
 28676,Synth Exile Booster,1,303
@@ -2083,7 +2083,7 @@ type_id,name,volume,group_id
 31486,,10,775
 31498,Medium Energy Metastasis Adjuster II,10,
 31532,Small Hybrid Burst Aerator II,5,776
-31534,,10,776
+31534,Medium Hybrid Burst Aerator II,10,776
 31544,,5,
 31564,Medium Hybrid Locus Coordinator I,,
 31568,Small Hybrid Locus Coordinator II,5,776
@@ -2527,7 +2527,7 @@ type_id,name,volume,group_id
 41498,Capital I-a Enduring Armor Repairer,1000,62
 41503,Capital Ancillary Armor Repairer,1000,1199
 41504,,1000,1156
-41507,,1000,40
+41507,Capital Shield Booster II,1000,40
 41525,Capital Flex Armor Hardener II,1000,1699
 41528,Capital Flex Shield Hardener II,1000,1700
 41533,Ligature Integrated Analyzer,5,538
@@ -3373,6 +3373,7 @@ type_id,name,volume,group_id
 91174,Perseverance,5000,420
 91233,Perseverance Blueprint Crate,1,1194
 91238,Paladin Aurora Universalis SKIN,,
+91247,,0.01,1950
 91251,Pioneer Consortium Issue Aurora Universalis SKIN,,
 91260,Odysseus Aurora Universalis SKIN,,
 91283,Hulk Refined Resourcer SKIN,,
@@ -3680,13 +3681,14 @@ type_id,name,volume,group_id
 98845,Imperial Navy Stasis Webifier,5,65
 98869,Sansha Ship Blueprint Crate,1,1194
 99213,,0.01,1950
-99214,Coercer Navy Issue Frost Thorn SKIN,,
+99214,Coercer Navy Issue Frost Thorn SKIN,0.01,1950
 99215,,0.01,1950
 99217,,0.01,1950
 99218,,0.01,1950
 99219,,0.01,1950
 99220,,0.01,1950
 99227,Retriever Frostline HazOps SKIN,,
+99228,Covetor Frostline HazOps SKIN,,
 99262,True Chaos - Unlimited,,
 99264,Cryo-Convergence - Unlimited,,
 99267,,0.01,1950

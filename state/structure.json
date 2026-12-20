@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0659,
- "buy_orders": 5740,
- "buy_orders_reaching_jita": 5663,
+ "ask_ratio_median": 1.064,
+ "buy_orders": 5729,
+ "buy_orders_reaching_jita": 5652,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6076,
- "sell_orders": 336,
- "share_ask_below_jita": 0.3118,
+ "orders": 6067,
+ "sell_orders": 338,
+ "share_ask_below_jita": 0.3082,
  "structure_id": 1042508032148,
- "t": 1797719678.571829,
+ "t": 1797724860.1185448,
  "top_ask_below_jita": [
   {
    "best_ask": 34950.0,
@@ -43,6 +43,13 @@
    "name": "",
    "s_ask": 3623.0,
    "type_id": 606
+  },
+  {
+   "best_ask": 853.1,
+   "gap": 0.7445,
+   "name": "",
+   "s_ask": 218.0,
+   "type_id": 3446
   },
   {
    "best_ask": 100000.0,
@@ -87,8 +94,8 @@
    "type_id": 44923
   },
   {
-   "best_ask": 147000000.0,
-   "gap": 0.5238,
+   "best_ask": 146900000.0,
+   "gap": 0.5235,
    "name": "",
    "s_ask": 70000000.0,
    "type_id": 44909
@@ -106,46 +113,18 @@
    "name": "",
    "s_ask": 3389000.0,
    "type_id": 45887
-  },
-  {
-   "best_ask": 5106000.0,
-   "gap": 0.5104,
-   "name": "",
-   "s_ask": 2500000.0,
-   "type_id": 45954
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 2267000.0,
-   "gap": 0.0013,
-   "name": "",
-   "s_bid_reach": 2270000.0,
-   "type_id": 57740
-  },
-  {
-   "best_bid": 1013000.0,
-   "gap": 0.001,
-   "name": "",
-   "s_bid_reach": 1014000.0,
-   "type_id": 20579
-  },
-  {
-   "best_bid": 17390.0,
-   "gap": 0.0006,
-   "name": "",
-   "s_bid_reach": 17400.0,
-   "type_id": 19931
-  },
-  {
-   "best_bid": 7005000.0,
-   "gap": 0.0003,
-   "name": "Golem GalNet StreamCast Unit SKIN",
-   "s_bid_reach": 7007000.0,
-   "type_id": 57733
+   "best_bid": 59930000.0,
+   "gap": 0.0065,
+   "name": "Federation Navy Magnetic Field Stabilizer",
+   "s_bid_reach": 60320000.0,
+   "type_id": 15895
   }
  ],
- "types": 3830,
- "types_also_in_jita": 3830,
- "types_bid_over_jita_reaching": 4
+ "types": 3835,
+ "types_also_in_jita": 3835,
+ "types_bid_over_jita_reaching": 1
 }
