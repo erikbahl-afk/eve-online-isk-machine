@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sun 20 Dec 00:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Sun 20 Dec 00:11 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 35 · **Est. time:** 24 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -23,7 +23,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 1 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 | 141,600,000 | **102,038,970** | 102,038,970 | 99,000,000 |
-| 2 | ☐ Cryograph Resolver | 8,999,000 | **84,990,000** | 6,456,000 | 85,000,000 |
+| 2 | ☐ Cryograph Resolver | 8,999,000 | **10,850,000** | 6,456,000 | 10,860,000 |
 | 3 | ☐ Wightstorm Rapture Booster IV | 21,780,000 | **23,920,000** | 10,470,000 | 23,930,000 |
 
 #### List new stock
@@ -39,7 +39,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 5 | ☐ Compressed Eifyrium | 1,816 | **2,091** | 2,838 | 2,090 |
-| 6 | ☐ Cryograph Resolver | 6,702,000 | **6,854,000** | 8,501,000 | 6,853,000 |
+| 6 | ☐ Cryograph Resolver | 6,702,000 | **8,001,000** | 8,501,000 | 8,000,000 |
 | 7 | ☐ Unstable Heat Sink Mutaplasmid | 46,560,000 | **55,100,000** | 63,860,000 | 55,090,000 |
 
 #### New buy orders
@@ -78,7 +78,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 18 | ☐ Corpum C-Type Medium Energy Neutralizer | 80,470,000 | **90,210,000** | 105,900,000 | 90,200,000 |
+| 18 | ☐ Corpum C-Type Medium Energy Neutralizer | 80,470,000 | **90,220,000** | 106,000,000 | 90,210,000 |
 
 ### Block 3 · if there's time · about 3 min
 _Short on time? Skip to the jump (step 25): the next hub's Block 1 is worth more per minute than the rest of this hub._

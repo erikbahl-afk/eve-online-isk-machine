@@ -1139,7 +1139,7 @@ type_id,name,volume,group_id
 18891,Centus C-Type Explosive Armor Hardener,5,328
 18897,Corpus C-Type Thermal Armor Hardener,5,328
 18899,Centus C-Type Thermal Armor Hardener,5,328
-18901,Corpus B-Type EM Armor Hardener,,
+18901,Corpus B-Type EM Armor Hardener,5,328
 18905,Corpus B-Type Explosive Armor Hardener,5,328
 18909,Corpus B-Type Kinetic Armor Hardener,,
 18913,Corpus B-Type Thermal Armor Hardener,5,328
@@ -1302,6 +1302,7 @@ type_id,name,volume,group_id
 19363,Centum B-Type EM Energized Membrane,5,326
 19419,,0.1,493
 19421,,0.1,493
+19536,High-grade Talisman Gamma,,
 19538,High-grade Talisman Epsilon,1,300
 19540,High-grade Snake Alpha,1,300
 19547,Inherent Implants 'Noble' Repair Systems RS-605,1,738
@@ -2770,7 +2771,7 @@ type_id,name,volume,group_id
 47894,Raging Dark Filament,0.1,1979
 47895,Chaotic Dark Filament,0.1,1979
 47897,,0.1,1979
-47898,,0.1,1979
+47898,Raging Firestorm Filament,0.1,1979
 47899,Chaotic Firestorm Filament,0.1,1979
 47901,Fierce Gamma Filament,0.1,1979
 47902,Raging Gamma Filament,0.1,1979
