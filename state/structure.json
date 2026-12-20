@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0649,
- "buy_orders": 5667,
- "buy_orders_reaching_jita": 5591,
+ "buy_orders": 5750,
+ "buy_orders_reaching_jita": 5673,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6005,
+ "orders": 6088,
  "sell_orders": 338,
- "share_ask_below_jita": 0.3069,
+ "share_ask_below_jita": 0.3141,
  "structure_id": 1042508032148,
- "t": 1797760873.9996803,
+ "t": 1797768096.989213,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -17,15 +17,15 @@
    "type_id": 25719
   },
   {
-   "best_ask": 91.96,
+   "best_ask": 91.95,
    "gap": 0.8841,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
   },
   {
-   "best_ask": 148.9,
-   "gap": 0.8469,
+   "best_ask": 148.8,
+   "gap": 0.8468,
    "name": "",
    "s_ask": 22.79,
    "type_id": 21593
@@ -80,13 +80,6 @@
    "type_id": 47310
   },
   {
-   "best_ask": 14770000.0,
-   "gap": 0.5261,
-   "name": "",
-   "s_ask": 7000000.0,
-   "type_id": 44923
-  },
-  {
    "best_ask": 146900000.0,
    "gap": 0.5235,
    "name": "",
@@ -101,8 +94,8 @@
    "type_id": 47635
   },
   {
-   "best_ask": 6950000.0,
-   "gap": 0.5124,
+   "best_ask": 6948000.0,
+   "gap": 0.5122,
    "name": "",
    "s_ask": 3389000.0,
    "type_id": 45887
@@ -113,25 +106,32 @@
    "name": "",
    "s_ask": 2500000.0,
    "type_id": 45954
+  },
+  {
+   "best_ask": 36620000.0,
+   "gap": 0.5085,
+   "name": "",
+   "s_ask": 18000000.0,
+   "type_id": 48219
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 1502000000.0,
-   "gap": 0.1325,
-   "name": "Blood Raider Blueprint Crate",
-   "s_bid_reach": 1701000000.0,
-   "type_id": 98145
+   "best_bid": 501300.0,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 501400.0,
+   "type_id": 97199
   },
   {
-   "best_bid": 116500000.0,
-   "gap": 0.0009,
-   "name": "Republic Fleet Ballistic Control System",
-   "s_bid_reach": 116600000.0,
-   "type_id": 15683
+   "best_bid": 7090000.0,
+   "gap": 0.0001,
+   "name": "Proximity-5 'Extraction' Filament",
+   "s_bid_reach": 7091000.0,
+   "type_id": 56068
   }
  ],
- "types": 3806,
- "types_also_in_jita": 3806,
+ "types": 3840,
+ "types_also_in_jita": 3840,
  "types_bid_over_jita_reaching": 2
 }
