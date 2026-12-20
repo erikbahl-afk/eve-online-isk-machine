@@ -422,6 +422,7 @@ type_id,name,volume,group_id
 10226,Social Adaptation Chip - Improved,1,745
 10228,Zainou 'Gnome' Shield Management SM-703,1,749
 10244,Zainou 'Gypsy' Signature Analysis SA-703,1,
+10247,Mining Drone I Blueprint,,
 10631,Rocket Launcher II,5,507
 10694,,5,74
 10842,,50,40
@@ -3602,6 +3603,7 @@ type_id,name,volume,group_id
 98243,Wightstorm Rapture Booster IV,1,303
 98245,Wightstorm Cetana Booster II,1,303
 98246,,1,303
+98247,,1,303
 98250,Wightstorm Vitarka Booster III,1,303
 98251,Wightstorm Vitarka Booster IV,1,303
 98268,Akoman Sanguinary Savant SKIN,0.01,1950
