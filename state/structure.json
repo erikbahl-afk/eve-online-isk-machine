@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0797,
- "buy_orders": 5816,
- "buy_orders_reaching_jita": 5742,
+ "buy_orders": 5810,
+ "buy_orders_reaching_jita": 5736,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6150,
+ "orders": 6144,
  "sell_orders": 334,
- "share_ask_below_jita": 0.3055,
+ "share_ask_below_jita": 0.3018,
  "structure_id": 1042508032148,
- "t": 1797796891.8473153,
+ "t": 1797797195.3681846,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -29,13 +29,6 @@
    "name": "",
    "s_ask": 3356.0,
    "type_id": 84408
-  },
-  {
-   "best_ask": 169800.0,
-   "gap": 0.8233,
-   "name": "",
-   "s_ask": 30000.0,
-   "type_id": 3301
   },
   {
    "best_ask": 4999.0,
@@ -113,53 +106,25 @@
    "name": "",
    "s_ask": 2500000.0,
    "type_id": 45954
+  },
+  {
+   "best_ask": 36620000.0,
+   "gap": 0.5085,
+   "name": "",
+   "s_ask": 18000000.0,
+   "type_id": 48219
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 605200000.0,
-   "gap": 0.0013,
-   "name": "Corelum A-Type Multispectrum Energized Membrane",
-   "s_bid_reach": 606000000.0,
-   "type_id": 18819
-  },
-  {
-   "best_bid": 21690000.0,
-   "gap": 0.0009,
-   "name": "Cataclysmic Gamma Filament",
-   "s_bid_reach": 21710000.0,
-   "type_id": 56143
-  },
-  {
-   "best_bid": 4225000.0,
-   "gap": 0.0002,
-   "name": "Covert Ops Cloaking Device II",
-   "s_bid_reach": 4226000.0,
-   "type_id": 11578
-  },
-  {
-   "best_bid": 6036000.0,
-   "gap": 0.0002,
-   "name": "Raging Electrical Filament",
-   "s_bid_reach": 6037000.0,
-   "type_id": 47906
-  },
-  {
-   "best_bid": 8589.0,
-   "gap": 0.0001,
-   "name": "Thermoelectric Flux Log",
-   "s_bid_reach": 8590.0,
-   "type_id": 97544
-  },
-  {
-   "best_bid": 95690.0,
-   "gap": 0.0001,
+   "best_bid": 2607000.0,
+   "gap": 0.155,
    "name": "",
-   "s_bid_reach": 95700.0,
-   "type_id": 48121
+   "s_bid_reach": 3011000.0,
+   "type_id": 57736
   }
  ],
- "types": 3869,
- "types_also_in_jita": 3869,
- "types_bid_over_jita_reaching": 6
+ "types": 3865,
+ "types_also_in_jita": 3865,
+ "types_bid_over_jita_reaching": 1
 }
