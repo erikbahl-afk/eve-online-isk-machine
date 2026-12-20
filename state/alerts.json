@@ -75,19 +75,19 @@
   "key": "stale_stock:amarr:11540",
   "severity": "info",
   "since": 1797602437.4760602,
-  "text": "13 \u00d7 Quantum Microprocessor unsold in the amarr hangar for 8 days."
+  "text": "13 \u00d7 Quantum Microprocessor unsold in the amarr hangar for 9 days."
  },
  {
   "key": "stale_stock:amarr:33359",
   "severity": "info",
   "since": 1797602437.4760602,
-  "text": "2 \u00d7 Photonic Metamaterials unsold in the amarr hangar for 8 days."
+  "text": "2 \u00d7 Photonic Metamaterials unsold in the amarr hangar for 9 days."
  },
  {
   "key": "stale_stock:amarr:97564",
   "severity": "info",
   "since": 1797602437.4760602,
-  "text": "1 \u00d7 Compressed Raspite X-Grade unsold in the amarr hangar for 8 days."
+  "text": "1 \u00d7 Compressed Raspite X-Grade unsold in the amarr hangar for 9 days."
  },
  {
   "key": "stale_stock:jita:30024",
