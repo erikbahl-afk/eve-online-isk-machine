@@ -521,3 +521,4 @@ t,event,hub,type_id,qty,price,cash_delta,note
 1797804038,buy_fill,jita,2506,115,448.4,-51566.0,o46
 1797807038,buy_fill,jita,2506,406,448.4,-182050.4,o46
 1797807002,sell_fill,dodixie,16683,686,25780.0,17088208.55,o32
+1797809439,buy_fill,jita,2506,19,448.4,-8519.6,o46

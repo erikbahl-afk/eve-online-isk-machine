@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0865,
- "buy_orders": 5834,
- "buy_orders_reaching_jita": 5760,
+ "ask_ratio_median": 1.0801,
+ "buy_orders": 5817,
+ "buy_orders_reaching_jita": 5743,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6160,
- "sell_orders": 326,
- "share_ask_below_jita": 0.2926,
+ "orders": 6141,
+ "sell_orders": 324,
+ "share_ask_below_jita": 0.3011,
  "structure_id": 1042508032148,
- "t": 1797807171.9707868,
+ "t": 1797809695.3529685,
  "top_ask_below_jita": [
   {
    "best_ask": 9899.0,
@@ -24,11 +24,25 @@
    "type_id": 25719
   },
   {
+   "best_ask": 91.91,
+   "gap": 0.884,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
+  {
    "best_ask": 19990.0,
    "gap": 0.8321,
    "name": "",
    "s_ask": 3356.0,
    "type_id": 84408
+  },
+  {
+   "best_ask": 71.99,
+   "gap": 0.8122,
+   "name": "",
+   "s_ask": 13.52,
+   "type_id": 21594
   },
   {
    "best_ask": 4999.0,
@@ -99,53 +113,10 @@
    "name": "",
    "s_ask": 18000000.0,
    "type_id": 48219
-  },
-  {
-   "best_ask": 2800000.0,
-   "gap": 0.5,
-   "name": "",
-   "s_ask": 1400000.0,
-   "type_id": 45877
-  },
-  {
-   "best_ask": 4999000.0,
-   "gap": 0.4999,
-   "name": "",
-   "s_ask": 2500000.0,
-   "type_id": 45954
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 2559000.0,
-   "gap": 0.0023,
-   "name": "",
-   "s_bid_reach": 2565000.0,
-   "type_id": 93667
-  },
-  {
-   "best_bid": 4388000.0,
-   "gap": 0.0021,
-   "name": "Large Warhead Flare Catalyst I",
-   "s_bid_reach": 4397000.0,
-   "type_id": 26028
-  },
-  {
-   "best_bid": 59220000.0,
-   "gap": 0.0002,
-   "name": "Gist X-Type EM Shield Hardener",
-   "s_bid_reach": 59230000.0,
-   "type_id": 19281
-  },
-  {
-   "best_bid": 76160000.0,
-   "gap": 0.0001,
-   "name": "Pithum A-Type EM Shield Amplifier",
-   "s_bid_reach": 76170000.0,
-   "type_id": 19231
-  }
- ],
- "types": 3867,
- "types_also_in_jita": 3867,
- "types_bid_over_jita_reaching": 4
+ "top_bid_over_jita": [],
+ "types": 3861,
+ "types_also_in_jita": 3861,
+ "types_bid_over_jita_reaching": 0
 }

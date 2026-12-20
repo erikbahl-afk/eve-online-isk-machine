@@ -502,6 +502,7 @@ type_id,name,volume,group_id
 11563,,20,339
 11577,Improved Cloaking Device II,100,330
 11578,Covert Ops Cloaking Device II,100,330
+11640,,5,315
 11642,,5,328
 11644,Kinetic Armor Hardener II,5,328
 11646,Explosive Armor Hardener II,5,328
@@ -3459,7 +3460,7 @@ type_id,name,volume,group_id
 93691,,0.01,1950
 93745,Tempest Fleet Issue Capsuleer Day XXIII SKIN,0.01,
 93838,Caldari Navy Large Remote Shield Booster,25,41
-93839,,25,41
+93839,Republic Fleet Large Remote Shield Booster,25,41
 93840,Imperial Navy Large Remote Armor Repairer,25,325
 93841,Federation Navy Large Remote Armor Repairer,25,325
 93906,,5,546
