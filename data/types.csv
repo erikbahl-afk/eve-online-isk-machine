@@ -234,7 +234,7 @@ type_id,name,volume,group_id
 3134,Zainou 'Deadeye' Missile Projection MP-704,,
 3135,Zainou 'Deadeye' Missile Projection MP-706,1,746
 3137,Zainou 'Deadeye' Rapid Launch RL-1004,,
-3138,,10,74
+3138,Heavy Ion Blaster II,10,74
 3140,Zainou 'Deadeye' Rapid Launch RL-1006,1,746
 3141,Zainou 'Deadeye' Target Navigation Prediction TN-902,,
 3142,Zainou 'Deadeye' Target Navigation Prediction TN-904,,
@@ -1803,6 +1803,7 @@ type_id,name,volume,group_id
 27347,,0.05,89
 27351,Caldari Navy Inferno Torpedo,0.05,89
 27355,Dread Guristas Inferno Torpedo,0.05,89
+27359,,0.05,89
 27361,Caldari Navy Scourge Light Missile,0.015,384
 27363,,0.05,89
 27365,,0.015,384
@@ -2726,7 +2727,7 @@ type_id,name,volume,group_id
 47743,Unstable 500MN Microwarpdrive Mutaplasmid,1,1964
 47751,Unstable 10MN Afterburner Mutaplasmid,1,1964
 47752,Gravid 10MN Afterburner Mutaplasmid,1,
-47754,,1,1964
+47754,Decayed 100MN Afterburner Mutaplasmid,1,1964
 47755,Unstable 100MN Afterburner Mutaplasmid,1,1964
 47756,Gravid 100MN Afterburner Mutaplasmid,1,1964
 47761,,0.1,1979
