@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sun 20 Dec 11:36 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Sun 20 Dec 12:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 35 · **Est. time:** 24 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -23,9 +23,9 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 1 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 | 141,600,000 | **102,038,970** | 102,038,970 | 99,000,000 |
-| 2 | ☐ Cryograph Resolver | 8,999,000 | **7,899,000** | 6,456,000 | 7,900,000 |
+| 2 | ☐ Cryograph Resolver | 8,999,000 | **9,989,000** | 6,456,000 | 9,990,000 |
 | 3 | ☐ Gravid Vorton Tuning System Mutaplasmid | 88,970,000 | **84,990,000** | 60,970,000 | 85,000,000 |
-| 4 | ☐ Wightstorm Sunyata Booster IV | 28,680,000 | **24,520,000** | 13,785,000 | 24,530,000 |
+| 4 | ☐ Wightstorm Sunyata Booster IV | 28,680,000 | **24,510,000** | 13,785,000 | 24,520,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -39,15 +39,15 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 6 | ☐ Corpum C-Type Medium Energy Neutralizer | 80,470,000 | **90,720,000** | 102,600,000 | 90,710,000 |
-| 7 | ☐ Unstable Heat Sink Mutaplasmid | 46,560,000 | **55,700,000** | 64,800,000 | 55,690,000 |
+| 6 | ☐ Corpum C-Type Medium Energy Neutralizer | 80,470,000 | **90,730,000** | 102,400,000 | 90,720,000 |
+| 7 | ☐ Unstable Heat Sink Mutaplasmid | 46,560,000 | **55,700,000** | 65,130,000 | 55,690,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 8 | ☐ 'Bailey' 1600mm Steel Plates | 1 | **46,190,000** | 54,400,000 | 46,180,000 |
+| 8 | ☐ 'Bailey' 1600mm Steel Plates | 1 | **46,110,000** | 54,400,000 | 46,100,000 |
 | 9 | ☐ Dark Blood Medium Energy Neutralizer | 1 | **98,840,000** | 110,300,000 | 98,830,000 |
 | 10 | ☐ Vigilance Resonance Key | 13 | **18,440,000** | 21,520,000 | 18,430,000 |
 
@@ -59,10 +59,10 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Arch Angel EMP XL | 4,440 | **4,408** | 3,640 | 4,409 |
+| 11 | ☐ Arch Angel EMP XL | 4,440 | **4,407** | 3,640 | 4,408 |
 | 12 | ☐ Compressed Eifyrium | 3,982 | **2,699** | 1,887 | 2,700 |
 | 13 | ☐ Wightstorm Rapture Booster IV | 21,780,000 | **13,960,000** | 10,470,000 | 13,970,000 |
-| 14 | ☐ Wightstorm Vitarka Booster IV | 26,640,000 | **16,360,000** | 12,805,000 | 16,370,000 |
+| 14 | ☐ Wightstorm Vitarka Booster IV | 26,640,000 | **16,340,000** | 12,805,000 | 16,350,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -72,14 +72,14 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 | 15 | ☐ Dread Guristas Rocket Launcher | 6 | **38,580,000** | 37,141,300 | 38,590,000 |
 | 16 | ☐ Golem Exoplanets Hunter SKIN | 3 | **109,000,000** | 102,266,166 | 109,100,000 |
 | 17 | ☐ Men's 'Precision' Boots | 5 | **39,087,301** | 39,087,301 | 24,550,000 |
-| 18 | ☐ ORE Green Salvage Package | 3 | **4,499,000** | 3,122,000 | 4,500,000 |
+| 18 | ☐ ORE Green Salvage Package | 3 | **4,498,000** | 3,122,000 | 4,499,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 19 | ☐ Cryograph Resolver | 6,702,000 | **6,861,000** | 6,983,000 | 6,860,000 |
+| 19 | ☐ Cryograph Resolver | 6,702,000 | **6,864,000** | 8,440,000 | 6,863,000 |
 
 ### Block 3 · if there's time · about 3 min
 _Short on time? Skip to the jump (step 25): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -89,7 +89,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 20 | ☐ Wightstorm Vitarka Booster IV | 26,540,000 | **16,360,000** | 12,755,000 | 16,370,000 |
+| 20 | ☐ Wightstorm Vitarka Booster IV | 26,540,000 | **16,340,000** | 12,755,000 | 16,350,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -97,7 +97,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 21 | ☐ Compact Compounds | 11 | **215,500** | 215,500 | 200,000 |
-| 22 | ☐ Wightstorm Nirvana Booster IV | 3 | **17,440,000** | 9,340,000 | 17,450,000 |
+| 22 | ☐ Wightstorm Nirvana Booster IV | 3 | **17,390,000** | 9,340,000 | 17,400,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -120,7 +120,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 26 | ☐ 'Cartel' Power Diagnostic System I | 67,220,000 | **67,020,000** | 30,280,000 | 67,030,000 |
-| 27 | ☐ Exigent Medium Drone Firepower Mutaplasmid | 33,070,000 | **35,430,000** | 28,210,000 | 35,440,000 |
+| 27 | ☐ Exigent Medium Drone Firepower Mutaplasmid | 33,070,000 | **34,990,000** | 28,210,000 | 35,000,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -177,4 +177,4 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | 35 | ☐ Unstable Modulated Strip Miner Mutaplasmid | 56,510,000 | **56,820,000** | 64,950,000 | 56,810,000 |
 
 ---
-Wallet 727.59M · escrow 496.11M · stock 3.89B · in transit 0.00 · net worth 5.11B (liquidation 3.24B)
+Wallet 744.98M · escrow 496.11M · stock 3.87B · in transit 0.00 · net worth 5.11B (liquidation 3.24B)

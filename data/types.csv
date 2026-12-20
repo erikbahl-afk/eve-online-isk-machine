@@ -2612,7 +2612,7 @@ type_id,name,volume,group_id
 45591,Tengu Defensive - Amplification Node,40,954
 45592,Proteus Defensive - Covert Reconfiguration,40,954
 45593,,40,954
-45594,,40,954
+45594,Proteus Defensive - Nanobot Injector,40,954
 45595,Loki Defensive - Covert Reconfiguration,40,954
 45596,Loki Defensive - Augmented Durability,40,954
 45597,Loki Defensive - Adaptive Defense Node,40,954
@@ -3070,6 +3070,7 @@ type_id,name,volume,group_id
 60515,,0.01,
 60575,Quafe Zero Green Apple,1,303
 60757,,0.01,1950
+60759,Drekavac Copper Lightning SKIN,,
 60766,Aralez,20,100
 60925,Vedmak Aurora Universalis SKIN,,
 60951,,0.01,1950

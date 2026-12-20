@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0805,
- "buy_orders": 5813,
- "buy_orders_reaching_jita": 5738,
+ "ask_ratio_median": 1.0797,
+ "buy_orders": 5816,
+ "buy_orders_reaching_jita": 5742,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6148,
- "sell_orders": 335,
- "share_ask_below_jita": 0.3116,
+ "orders": 6150,
+ "sell_orders": 334,
+ "share_ask_below_jita": 0.3055,
  "structure_id": 1042508032148,
- "t": 1797795421.3133757,
+ "t": 1797796891.8473153,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -15,6 +15,13 @@
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
+  },
+  {
+   "best_ask": 91.93,
+   "gap": 0.884,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
   },
   {
    "best_ask": 19990.0,
@@ -36,13 +43,6 @@
    "name": "",
    "s_ask": 1199.0,
    "type_id": 90499
-  },
-  {
-   "best_ask": 853.0,
-   "gap": 0.7444,
-   "name": "",
-   "s_ask": 218.0,
-   "type_id": 3446
   },
   {
    "best_ask": 8000000.0,
@@ -117,35 +117,49 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 150000000.0,
-   "gap": 0.0307,
-   "name": "'Peace' Large Remote Armor Repairer",
-   "s_bid_reach": 154600000.0,
-   "type_id": 23416
+   "best_bid": 605200000.0,
+   "gap": 0.0013,
+   "name": "Corelum A-Type Multispectrum Energized Membrane",
+   "s_bid_reach": 606000000.0,
+   "type_id": 18819
   },
   {
-   "best_bid": 1962000.0,
-   "gap": 0.0005,
-   "name": "Polarized Rocket Launcher",
-   "s_bid_reach": 1963000.0,
-   "type_id": 34290
+   "best_bid": 21690000.0,
+   "gap": 0.0009,
+   "name": "Cataclysmic Gamma Filament",
+   "s_bid_reach": 21710000.0,
+   "type_id": 56143
   },
   {
-   "best_bid": 40800000.0,
+   "best_bid": 4225000.0,
    "gap": 0.0002,
-   "name": "Federation Navy Stasis Webifier",
-   "s_bid_reach": 40810000.0,
-   "type_id": 17559
+   "name": "Covert Ops Cloaking Device II",
+   "s_bid_reach": 4226000.0,
+   "type_id": 11578
   },
   {
-   "best_bid": 7257000.0,
+   "best_bid": 6036000.0,
+   "gap": 0.0002,
+   "name": "Raging Electrical Filament",
+   "s_bid_reach": 6037000.0,
+   "type_id": 47906
+  },
+  {
+   "best_bid": 8589.0,
    "gap": 0.0001,
-   "name": "Gravid Modulated Strip Miner Mutaplasmid",
-   "s_bid_reach": 7258000.0,
-   "type_id": 90468
+   "name": "Thermoelectric Flux Log",
+   "s_bid_reach": 8590.0,
+   "type_id": 97544
+  },
+  {
+   "best_bid": 95690.0,
+   "gap": 0.0001,
+   "name": "",
+   "s_bid_reach": 95700.0,
+   "type_id": 48121
   }
  ],
- "types": 3870,
- "types_also_in_jita": 3870,
- "types_bid_over_jita_reaching": 4
+ "types": 3869,
+ "types_also_in_jita": 3869,
+ "types_bid_over_jita_reaching": 6
 }
