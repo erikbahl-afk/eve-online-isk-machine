@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0555,
- "buy_orders": 5742,
- "buy_orders_reaching_jita": 5665,
+ "buy_orders": 5728,
+ "buy_orders_reaching_jita": 5651,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6086,
+ "orders": 6072,
  "sell_orders": 344,
  "share_ask_below_jita": 0.3216,
  "structure_id": 1042508032148,
- "t": 1797732065.6805215,
+ "t": 1797733509.3853326,
  "top_ask_below_jita": [
   {
    "best_ask": 1899.0,
@@ -38,8 +38,8 @@
    "type_id": 3301
   },
   {
-   "best_ask": 73.5,
-   "gap": 0.8161,
+   "best_ask": 73.49,
+   "gap": 0.816,
    "name": "",
    "s_ask": 13.52,
    "type_id": 21594
@@ -115,8 +115,44 @@
    "type_id": 47635
   }
  ],
- "top_bid_over_jita": [],
- "types": 3846,
- "types_also_in_jita": 3846,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 102500000.0,
+   "gap": 0.001,
+   "name": "",
+   "s_bid_reach": 102600000.0,
+   "type_id": 57124
+  },
+  {
+   "best_bid": 240200000.0,
+   "gap": 0.0004,
+   "name": "High-grade Rapture Delta",
+   "s_bid_reach": 240300000.0,
+   "type_id": 57126
+  },
+  {
+   "best_bid": 251500000.0,
+   "gap": 0.0004,
+   "name": "",
+   "s_bid_reach": 251600000.0,
+   "type_id": 57125
+  },
+  {
+   "best_bid": 27910000.0,
+   "gap": 0.0004,
+   "name": "Agency 'Overclocker' SB9 Dose IV",
+   "s_bid_reach": 27920000.0,
+   "type_id": 48114
+  },
+  {
+   "best_bid": 31950000.0,
+   "gap": 0.0003,
+   "name": "Agency 'Hardshell' TB9 Dose IV",
+   "s_bid_reach": 31960000.0,
+   "type_id": 48113
+  }
+ ],
+ "types": 3841,
+ "types_also_in_jita": 3841,
+ "types_bid_over_jita_reaching": 5
 }
