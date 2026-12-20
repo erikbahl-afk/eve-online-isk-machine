@@ -1378,7 +1378,7 @@ type_id,name,volume,group_id
 20500,,1,300
 20501,High-grade Amulet Beta,1,300
 20503,High-grade Amulet Delta,1,300
-20504,High-grade Halo Epsilon,,
+20504,High-grade Halo Epsilon,1,300
 20505,High-grade Amulet Epsilon,1,300
 20507,High-grade Amulet Gamma,1,
 20508,High-grade Halo Omega,1,
@@ -2278,7 +2278,7 @@ type_id,name,volume,group_id
 33946,Low-grade Harvest Omega,1,300
 33948,Low-grade Nomad Beta,1,300
 33949,Low-grade Nomad Delta,1,300
-33950,,1,300
+33950,Low-grade Nomad Epsilon,1,300
 33951,Low-grade Nomad Gamma,1,300
 33952,Low-grade Nomad Omega,1,300
 33954,Low-grade Amulet Beta,1,300
@@ -3105,7 +3105,7 @@ type_id,name,volume,group_id
 62524,Compressed Pyroxeres,0.003,459
 62525,Compressed Pyroxeres II-Grade,0.003,459
 62526,,0.003,
-62528,,0.0035,458
+62528,Compressed Plagioclase,0.0035,458
 62529,Compressed Plagioclase II-Grade,0.0035,458
 62530,Compressed Plagioclase III-Grade,0.0035,458
 62532,Compressed Omber,0.006,469
@@ -3183,6 +3183,7 @@ type_id,name,volume,group_id
 76954,Ishkur Zydrine Burn SKIN,,
 77114,Metamorphosis,2500,25
 77169,Typhoon Fleet Issue Capsuleer Elite XX SKIN,0.01,
+77173,Drake Gilded Predator SKIN,,
 78333,Mekubal,5000,420
 78366,Alligator,15000,419
 78367,Mamba,5000,420
