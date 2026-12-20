@@ -1099,7 +1099,7 @@ type_id,name,volume,group_id
 18764,Corpii A-Type Thermal Coating,5,98
 18766,Centii A-Type Thermal Coating,5,98
 18768,Coreli C-Type Multispectrum Coating,5,98
-18779,,5,98
+18779,Coreli B-Type Multispectrum Coating,5,98
 18789,Coreli A-Type Multispectrum Coating,5,98
 18797,Coreli A-Type Thermal Coating,5,98
 18799,Corelum C-Type Multispectrum Energized Membrane,5,326
@@ -3450,6 +3450,7 @@ type_id,name,volume,group_id
 93691,,0.01,1950
 93745,Tempest Fleet Issue Capsuleer Day XXIII SKIN,0.01,
 93838,Caldari Navy Large Remote Shield Booster,25,41
+93839,,25,41
 93840,Imperial Navy Large Remote Armor Repairer,25,325
 93841,Federation Navy Large Remote Armor Repairer,25,325
 93906,,5,546
