@@ -33,6 +33,8 @@ top_floor = 0.4              # share of orders rivals never contest on quiet boo
                              # 12-15 split by book activity, 11-29..12-14, both weeks: quiet 0.38-0.42, busy 0.17-0.26)
 top_floor_busy = 0.2         # floor for busy books (mean rival updates/h >= top_floor_busy_rate); unset = one floor for all
 top_floor_busy_rate = 0.25
+top_floor_buy = 0.25         # bids: 2026-12-20 fit, quiet books 0.26 (12-06..15) / 0.20 (12-15..20); asks 0.44 / 0.39 keep 0.4
+top_floor_busy_buy = 0.15    # bids on busy books: 0.20 / 0.13 (asks 0.25 / 0.18 keep 0.2)
 hazard_scale = 1.0           # multiplier on rival update rates in time-on-top survival (fit 11-17: 1.4 with the floor)
 history_gate = true          # scale fills by how often official daily trades reached our price (phantom-fill guard)
 history_days = 14            # days looked back for official day volume (max_day_share)

@@ -48,7 +48,7 @@ def candidates(cfg, fees, stats, top, start_w, exclude=()):
     df = df.assign(ask_ref=ask_ref(df.best_ask, df.vwap_a))
     df = df.assign(ask_t=df.ask_ref.map(tick_down), bid_t=df.best_bid.map(tick_up))
     df["sa"] = surv_avg(_lam4(df, "a"), T, start_w, cfg["sim"])
-    df["sb"] = surv_avg(_lam4(df, "b"), T, start_w, cfg["sim"])
+    df["sb"] = surv_avg(_lam4(df, "b"), T, start_w, cfg["sim"], "b")
     df["q"] = alpha * np.minimum(df.A * df.sa, df.B * df.sb)  # units/day we can flip
     df["unit_margin"] = df.ask_t * (1 - fees.tax - fees.broker) - df.bid_t * (1 + fees.broker)
     df["margin"] = df.unit_margin / df.bid_t
@@ -512,7 +512,7 @@ class Planner:
             return 0.0
         lam = st.loc[ty, [f"lam_{side}{b}" for b in range(4)]].to_numpy(dtype=float)
         return self.c["alpha"] * float(st.loc[ty, col]) * float(surv_avg(lam, self.c["logon_gap_hours"],
-                                                                          self.start_w, self.c)[0])
+                                                                          self.start_w, self.c, side)[0])
 
     def aged(self, st):
         """Stock sitting unlisted in a hangar this long gets listed even if the step looks low-value."""

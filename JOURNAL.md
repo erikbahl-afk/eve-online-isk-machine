@@ -917,3 +917,17 @@
 - Age: sells >14 d: Cartel PDS 46 d (station trades at our ask), Archiver/Shrapnel 33 d, State Sec Token 21 d: step-down or dust. Bids with 0 fills >5 d: ore dust, cancel skipped as low value. Accepted.
 - Alerts (20): liq / Typhoon / Golem: legacy lot, sells from Sun's session. Other stale sells/stock: step-down or dust (Amarr components 13 Quantum Microprocessor etc. <1M). 10k SP: user. Thresholds kept.
 - No probe: slots 6/6. Next: Sun/Mon: did the legacy lot and Wightstorm list at market and sell? Liq should rise. Thu 12-24: imports_only / start_1b_defer decision.
+
+## 2026-12-20 · is the fill model realistic? (Sunday)
+- Calibration (inferred ÷ official volume): Jita median **0.809** (0.793 last Sun), 90th pct 0.91. Amarr **0.803** (0.760), max 2.9 (one item). Steady, so alpha 0.6 / gone_weight 0.8 stay.
+- Own fills 12-13..12-19, all portfolios (368 fill-days) vs inferred day volume: 3 over 100% (3.1% of ISK), all single units on a 0.8-unit inferred day (the gone_weight 0.8 × 1 unit). Plausible. 10 over 50% (9.5% ISK).
+- **First check of Tue's two-floor ToT model**, rows split by book activity (near-top updates/h over 12-06..12-19, busy ≥ 0.25). Fitted floor, pre (12-06..12-15) / post (12-15..12-20, 19.1k checks):
+  asks quiet 0.44 / 0.39 (model 0.4), asks busy 0.25 / 0.18 (model 0.2): fine. **Bids quiet 0.26 / 0.20 (model 0.4), bids busy 0.20 / 0.13 (model 0.2): too optimistic.**
+  Post-period bids on quiet books: observed on top 0.262 vs predicted 0.448. Bids at > 0.5 upd/h are on top only 0–10% of the time.
+  By 6 h UTC block it's flat (quiet 0.36–0.42, busy 0.14–0.20 observed), so the misfit comes from the side, not the time of day.
+- **Changed:** `[sim] top_floor_buy = 0.25`, `top_floor_busy_buy = 0.15` (new `side` argument through surv/surv_avg, used for the station bid survival `sb`, Strategy.rate and sim bid fills; test added, 53 pass).
+  This is a realism fix on 2 consistent windows, the same footing as 12-15, so no probe; it applies to all portfolios. Expect fewer station-flip picks that depend on bids (q = min(A·sa, B·sb)) and fewer paper bid fills.
+- Watch: share of new orders on busy books went **up**, not down: all portfolios 61% → 72% and main 52% → 80% (n = 10, small). Tue (bot books) should check whether picks still land on contested books.
+- start_1b_imports: 0 sessions since 12-17. It follows the shared logon schedule (first one tonight, Sun 22:41 PT, same as main). Not a bug, but its judging date moves to ~01-03.
+- Alerts (19): liquidation 64% / Typhoon 8.6%: the legacy lot and the Wightstorm exits run at main's session tonight (22:41 PT), the first since 12-16. Stale sells: step-down or dust. Amarr components and Jita ore: dust. 10k SP: user. No push lines hit. Thresholds kept.
+- Next: Mon: check that the legacy lot and Wightstorm listed and sold, and that liquidation rose. Next Sun: bid ToT vs the 0.25/0.15 floors.

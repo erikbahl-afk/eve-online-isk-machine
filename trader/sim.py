@@ -38,7 +38,7 @@ def hazard(lam4, t_from, t_to):
     return total
 
 
-def surv(h, sc=None, rate=None):
+def surv(h, sc=None, rate=None, side=None):
     """Chance we're still first in line after `h` expected rival updates.
 
     Plain model: exp(-h). With [sim] top_floor f / hazard_scale k: f + (1-f) exp(-k h), i.e. a share f of
@@ -46,16 +46,22 @@ def surv(h, sc=None, rate=None):
     With top_floor_busy set and `rate` (the book's mean rival updates/h) given, books at or above
     top_floor_busy_rate use that floor instead: busy books are contested far more often (12-15 fit, 2 weeks:
     quiet books ~0.40, books with >= 0.25 updates/h ~0.2 on both sides).
+    side "buy"/"b": top_floor_buy / top_floor_busy_buy replace the two floors when set. Bids hold the top
+    less often than asks (2026-12-20 fit, 12-06..12-15 / 12-15..12-20: quiet bids 0.26 / 0.20 vs asks 0.44 / 0.39,
+    busy bids 0.20 / 0.13 vs asks 0.25 / 0.18).
     """
     sc = sc or {}
     f, k = sc.get("top_floor", 0.0), sc.get("hazard_scale", 1.0)
     fb = sc.get("top_floor_busy")
+    if side in ("buy", "b"):
+        f = sc.get("top_floor_buy", f)
+        fb = sc.get("top_floor_busy_buy", fb)
     if fb is not None and rate is not None:
         f = np.where(np.asarray(rate, dtype=float) >= sc.get("top_floor_busy_rate", 0.25), fb, f)
     return f + (1 - f) * np.exp(-k * np.asarray(h, dtype=float))
 
 
-def surv_avg(lam4, hours, start_w, sc=None):
+def surv_avg(lam4, hours, start_w, sc=None, side=None):
     """Mean chance we're still top of book over `hours` after repricing at a session.
 
     lam4: (n, 4) rival update rates per UTC block; start_w: weights over the 24 UTC hours
@@ -68,7 +74,7 @@ def surv_avg(lam4, hours, start_w, sc=None):
     for s in np.nonzero(start_w)[0]:
         seq = H[:, (s + np.arange(T)) % 24]
         cum = np.cumsum(seq, axis=1) - seq / 2
-        res += start_w[s] * surv(cum, sc, rate).mean(axis=1)
+        res += start_w[s] * surv(cum, sc, rate, side).mean(axis=1)
     return res / max(start_w.sum(), 1e-12)
 
 
@@ -182,7 +188,7 @@ class Sim:
                 if elig <= 0:
                     continue
                 lam = lam4_of(stats, o["type_id"], lside)
-                sv = float(surv(hazard(lam, o["updated"], tmid), self.cfg["sim"], float(np.mean(lam))))
+                sv = float(surv(hazard(lam, o["updated"], tmid), self.cfg["sim"], float(np.mean(lam)), side))
                 reach = levels.reach(hub, o["type_id"], side, o["price"], t1) if levels is not None else 1.0
                 if reach <= 0:
                     continue

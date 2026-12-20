@@ -749,3 +749,16 @@ def test_move_then_fast_sells_at_market_with_loss_floor(tmp_path, monkeypatch):
         steps = [s for tier in (out if isinstance(out, tuple) else (out,)) for s in tier if isinstance(s, dict)]
         sell = [s for s in steps if s["kind"] == "new_sell" and s["type_id"] == 7]
         assert sell and abs(sell[0]["target"] - want) < 1e6, (ask, sell)
+
+
+def test_surv_buy_floor():
+    from trader.sim import surv, surv_avg
+    import numpy as np
+    sc = {"top_floor": 0.4, "top_floor_busy": 0.2, "top_floor_busy_rate": 0.25,
+          "top_floor_buy": 0.25, "top_floor_busy_buy": 0.15}
+    assert abs(float(surv(1e6, sc, 0.1, "sell")) - 0.4) < 1e-9
+    assert abs(float(surv(1e6, sc, 0.1, "buy")) - 0.25) < 1e-9
+    assert abs(float(surv(1e6, sc, 0.5, "b")) - 0.15) < 1e-9
+    assert abs(float(surv(1e6, {"top_floor": 0.4}, 0.1, "buy")) - 0.4) < 1e-9  # buy floors unset: unchanged
+    w = np.ones(24)
+    assert surv_avg([[0.2] * 4], 48, w, sc, "b")[0] < surv_avg([[0.2] * 4], 48, w, sc, "a")[0]
