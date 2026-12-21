@@ -36,6 +36,12 @@
   "text": "Sell order for Exigent Medium Drone Firepower Mutaplasmid in amarr still has 5 left after 9 days (repriced 4 d ago: step-down working)."
  },
  {
+  "key": "stale_sell:134",
+  "severity": "info",
+  "since": 1797811248.1230798,
+  "text": "Sell order for Wightstorm Vitarka Booster IV in jita still has 1 left after 7 days (repriced 4 d ago: step-down working)."
+ },
+ {
   "key": "stale_sell:17",
   "severity": "info",
   "since": 1794613405.4287903,
@@ -82,6 +88,12 @@
   "severity": "info",
   "since": 1797602437.4760602,
   "text": "1 \u00d7 Compressed Raspite X-Grade unsold in the amarr hangar for 9 days."
+ },
+ {
+  "key": "stale_stock:jita:2364",
+  "severity": "info",
+  "since": 1797811248.1230798,
+  "text": "1 \u00d7 Heat Sink II unsold in the jita hangar for 7 days."
  },
  {
   "key": "stale_stock:jita:30024",

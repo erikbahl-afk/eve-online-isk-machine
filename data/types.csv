@@ -1004,7 +1004,7 @@ type_id,name,volume,group_id
 17187,,4000,444
 17190,Angel Bronze Tag,,
 17200,,0.1,370
-17205,,0.1,370
+17205,Guristas Copper Tag,0.1,370
 17207,Guristas Brass Tag,0.1,370
 17210,Sansha Copper Tag,0.1,370
 17217,Serpentis Brass Tag,0.1,370
@@ -1308,6 +1308,7 @@ type_id,name,volume,group_id
 19363,Centum B-Type EM Energized Membrane,5,326
 19419,,0.1,493
 19421,,0.1,493
+19535,,1,300
 19536,High-grade Talisman Gamma,,
 19538,High-grade Talisman Epsilon,1,300
 19540,High-grade Snake Alpha,1,300
@@ -1880,7 +1881,7 @@ type_id,name,volume,group_id
 28298,'Integrated' Vespa,,
 28300,'Augmented' Vespa,10,100
 28304,'Augmented' Warrior,5,100
-28308,,25,100
+28308,'Augmented' Wasp,25,100
 28324,,0.025,
 28326,,0.0125,83
 28332,,0.025,83
@@ -3272,6 +3273,7 @@ type_id,name,volume,group_id
 85178,Tetrimonic Warclone Blanks,0.1,314
 85179,Overseer Sabik Vial,,
 85230,Mercenary Den,50,4810
+85307,,0.1,4726
 85316,Atavum,0.1,4821
 85390,Armor Mutaplasmid Residue,0.01,1996
 85391,Astronautic Mutaplasmid Residue,0.01,1996
@@ -3390,6 +3392,7 @@ type_id,name,volume,group_id
 91233,Perseverance Blueprint Crate,1,1194
 91238,Paladin Aurora Universalis SKIN,,
 91247,,0.01,1950
+91248,,0.01,1950
 91251,Pioneer Consortium Issue Aurora Universalis SKIN,,
 91260,Odysseus Aurora Universalis SKIN,,
 91283,Hulk Refined Resourcer SKIN,,
