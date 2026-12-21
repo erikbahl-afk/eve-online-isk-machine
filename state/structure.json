@@ -1,21 +1,14 @@
 {
- "ask_ratio_median": 1.0907,
- "buy_orders": 5808,
- "buy_orders_reaching_jita": 5737,
+ "ask_ratio_median": 1.0876,
+ "buy_orders": 5821,
+ "buy_orders_reaching_jita": 5749,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6132,
- "sell_orders": 324,
- "share_ask_below_jita": 0.2985,
+ "orders": 6143,
+ "sell_orders": 322,
+ "share_ask_below_jita": 0.2959,
  "structure_id": 1042508032148,
- "t": 1797854498.35075,
+ "t": 1797861717.1720433,
  "top_ask_below_jita": [
-  {
-   "best_ask": 14000.0,
-   "gap": 0.9144,
-   "name": "",
-   "s_ask": 1199.0,
-   "type_id": 90499
-  },
   {
    "best_ask": 9898.0,
    "gap": 0.899,
@@ -94,8 +87,8 @@
    "type_id": 47635
   },
   {
-   "best_ask": 6947000.0,
-   "gap": 0.5122,
+   "best_ask": 6945000.0,
+   "gap": 0.512,
    "name": "",
    "s_ask": 3389000.0,
    "type_id": 45887
@@ -113,25 +106,53 @@
    "name": "",
    "s_ask": 1400000.0,
    "type_id": 45877
+  },
+  {
+   "best_ask": 4999000.0,
+   "gap": 0.4999,
+   "name": "",
+   "s_ask": 2500000.0,
+   "type_id": 45954
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 110600000.0,
-   "gap": 0.0036,
-   "name": "Brutix Navy Issue",
-   "s_bid_reach": 111000000.0,
-   "type_id": 33151
+   "best_bid": 12730000.0,
+   "gap": 0.0016,
+   "name": "Caldari Navy Kinetic Shield Hardener",
+   "s_bid_reach": 12750000.0,
+   "type_id": 17495
   },
   {
-   "best_bid": 361600000.0,
-   "gap": 0.0006,
-   "name": "Sansha Ship Blueprint Crate",
-   "s_bid_reach": 361800000.0,
-   "type_id": 98869
+   "best_bid": 1337000000.0,
+   "gap": 0.0007,
+   "name": "Imperial Navy Bastion Module",
+   "s_bid_reach": 1338000000.0,
+   "type_id": 93999
+  },
+  {
+   "best_bid": 3619000000.0,
+   "gap": 0.0003,
+   "name": "Azbel",
+   "s_bid_reach": 3620000000.0,
+   "type_id": 35826
+  },
+  {
+   "best_bid": 41680000.0,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 41690000.0,
+   "type_id": 18664
+  },
+  {
+   "best_bid": 82000.0,
+   "gap": 0.0001,
+   "name": "",
+   "s_bid_reach": 82010.0,
+   "type_id": 9834
   }
  ],
- "types": 3838,
- "types_also_in_jita": 3838,
- "types_bid_over_jita_reaching": 2
+ "types": 3842,
+ "types_also_in_jita": 3842,
+ "types_bid_over_jita_reaching": 5
 }

@@ -554,7 +554,7 @@ type_id,name,volume,group_id
 12108,Deep Core Mining Laser I,5,54
 12199,Mobile Medium Warp Disruptor I,,
 12200,Mobile Large Warp Disruptor I,585,361
-12203,Large Artillery Specialization,,
+12203,Large Artillery Specialization,0.01,255
 12209,Large Autocannon Specialization,,
 12212,Large Blaster Specialization,,
 12214,Medium Pulse Laser Specialization,,
@@ -3136,7 +3136,7 @@ type_id,name,volume,group_id
 62539,Compressed Kernite IV-Grade,0.012,457
 62540,,0.02,456
 62544,Compressed Hemorphite,0.03,455
-62548,Compressed Hedbergite,,
+62548,Compressed Hedbergite,0.03,454
 62552,,0.05,467
 62553,Compressed Gneiss II-Grade,0.05,467
 62554,Compressed Gneiss III-Grade,0.05,467
