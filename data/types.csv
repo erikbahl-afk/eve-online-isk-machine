@@ -2499,6 +2499,7 @@ type_id,name,volume,group_id
 41212,Republic Fleet Small Cap Battery,5,61
 41214,Thukker Small Cap Battery,5,61
 41215,Republic Fleet Medium Cap Battery,10,61
+41216,Domination Medium Cap Battery,10,61
 41217,Thukker Medium Cap Battery,10,61
 41218,Republic Fleet Large Cap Battery,15,61
 41219,Domination Large Cap Battery,15,61
@@ -3596,6 +3597,7 @@ type_id,name,volume,group_id
 97669,Decayed Small Remote Armor Repairer Mutaplasmid,1,1964
 97670,Unstable Small Remote Armor Repairer Mutaplasmid,,
 97671,,1,
+97747,,1,303
 97748,Potent Conquest Glamourex Booster,1,303
 97880,Navy Salvager,5,1122
 97897,Bloody Sunset Background,0.1,5082

@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0938,
- "buy_orders": 5794,
- "buy_orders_reaching_jita": 5722,
+ "ask_ratio_median": 1.0944,
+ "buy_orders": 5786,
+ "buy_orders_reaching_jita": 5714,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6115,
- "sell_orders": 321,
- "share_ask_below_jita": 0.2884,
+ "orders": 6104,
+ "sell_orders": 318,
+ "share_ask_below_jita": 0.2803,
  "structure_id": 1042508032148,
- "t": 1797876108.8045907,
+ "t": 1797883300.2666142,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -38,32 +38,11 @@
    "type_id": 21594
   },
   {
-   "best_ask": 853.1,
-   "gap": 0.7445,
-   "name": "",
-   "s_ask": 218.0,
-   "type_id": 3446
-  },
-  {
    "best_ask": 8000000.0,
    "gap": 0.6887,
    "name": "",
    "s_ask": 2490000.0,
    "type_id": 46708
-  },
-  {
-   "best_ask": 17490000.0,
-   "gap": 0.6569,
-   "name": "",
-   "s_ask": 6000000.0,
-   "type_id": 44939
-  },
-  {
-   "best_ask": 84750000.0,
-   "gap": 0.646,
-   "name": "",
-   "s_ask": 30000000.0,
-   "type_id": 44899
   },
   {
    "best_ask": 13690000.0,
@@ -113,25 +92,39 @@
    "name": "",
    "s_ask": 1400000.0,
    "type_id": 45877
+  },
+  {
+   "best_ask": 19990000.0,
+   "gap": 0.4997,
+   "name": "",
+   "s_ask": 10000000.0,
+   "type_id": 44906
+  },
+  {
+   "best_ask": 4990000.0,
+   "gap": 0.499,
+   "name": "",
+   "s_ask": 2500000.0,
+   "type_id": 45954
+  },
+  {
+   "best_ask": 1193000.0,
+   "gap": 0.4971,
+   "name": "",
+   "s_ask": 600000.0,
+   "type_id": 45814
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 42000000.0,
-   "gap": 0.0262,
-   "name": "",
-   "s_bid_reach": 43100000.0,
-   "type_id": 99468
-  },
-  {
-   "best_bid": 810000.0,
-   "gap": 0.0062,
-   "name": "",
-   "s_bid_reach": 815000.0,
-   "type_id": 17258
+   "best_bid": 30620000.0,
+   "gap": 0.0003,
+   "name": "Tengu Propulsion - Fuel Catalyst",
+   "s_bid_reach": 30630000.0,
+   "type_id": 45615
   }
  ],
- "types": 3835,
- "types_also_in_jita": 3835,
- "types_bid_over_jita_reaching": 2
+ "types": 3829,
+ "types_also_in_jita": 3829,
+ "types_bid_over_jita_reaching": 1
 }

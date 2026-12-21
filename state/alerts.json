@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 64% of net worth (3.23B of 5.05B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 64% of net worth (3.25B of 5.05B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
@@ -39,7 +39,7 @@
   "key": "stale_sell:118",
   "severity": "info",
   "since": 1797609640.4311218,
-  "text": "Sell order for Dual Heavy Pulse Laser II in amarr still has 12 left after 10 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Dual Heavy Pulse Laser II in amarr still has 12 left after 10 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:119",
@@ -51,13 +51,13 @@
   "key": "stale_sell:17",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 46 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 46 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:46",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Limited Expanded 'Archiver' Cargo in amarr still has 1 left after 34 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Limited Expanded 'Archiver' Cargo in amarr still has 1 left after 34 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:49",
