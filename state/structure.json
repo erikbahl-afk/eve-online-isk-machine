@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0944,
- "buy_orders": 5786,
- "buy_orders_reaching_jita": 5714,
+ "ask_ratio_median": 1.0933,
+ "buy_orders": 5788,
+ "buy_orders_reaching_jita": 5716,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6104,
- "sell_orders": 318,
- "share_ask_below_jita": 0.2803,
+ "orders": 6105,
+ "sell_orders": 317,
+ "share_ask_below_jita": 0.2841,
  "structure_id": 1042508032148,
- "t": 1797883300.2666142,
+ "t": 1797884890.8937147,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -108,8 +108,8 @@
    "type_id": 45954
   },
   {
-   "best_ask": 1193000.0,
-   "gap": 0.4971,
+   "best_ask": 1192000.0,
+   "gap": 0.4966,
    "name": "",
    "s_ask": 600000.0,
    "type_id": 45814
@@ -117,14 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 30620000.0,
+   "best_bid": 36280000.0,
    "gap": 0.0003,
-   "name": "Tengu Propulsion - Fuel Catalyst",
-   "s_bid_reach": 30630000.0,
-   "type_id": 45615
+   "name": "Federation Navy Stasis Webifier",
+   "s_bid_reach": 36290000.0,
+   "type_id": 17559
   }
  ],
- "types": 3829,
- "types_also_in_jita": 3829,
+ "types": 3832,
+ "types_also_in_jita": 3832,
  "types_bid_over_jita_reaching": 1
 }
