@@ -373,7 +373,7 @@ type_id,name,volume,group_id
 8263,,5,
 8433,Medium Azeotropic Restrained Shield Extender,10,38
 8517,Medium F-S9 Regolith Compact Shield Extender,10,38
-8521,,5,38
+8521,Small F-S9 Regolith Compact Shield Extender,5,38
 8529,,20,38
 8635,Large Murky Compact Remote Shield Booster,25,41
 8639,,25,41
@@ -437,7 +437,7 @@ type_id,name,volume,group_id
 11184,Crusader,2500,831
 11186,Malediction,2500,831
 11188,Anathema,2500,830
-11190,,2500,893
+11190,Sentinel,2500,893
 11192,Buzzard,2500,830
 11194,Kitsune,2500,893
 11196,Claw,2500,831
@@ -907,7 +907,7 @@ type_id,name,volume,group_id
 15905,Caldari Navy Shield Boost Amplifier,5,338
 15907,Republic Fleet Shield Boost Amplifier,5,338
 15909,Caldari Navy EM Shield Amplifier,5,295
-15925,,5,72
+15925,Caldari Navy Small Graviton Smartbomb,5,72
 15931,Caldari Navy Large Graviton Smartbomb,50,72
 15935,Republic Fleet Small Proton Smartbomb,5,72
 15937,Republic Fleet Medium Proton Smartbomb,,
@@ -1309,7 +1309,7 @@ type_id,name,volume,group_id
 19363,Centum B-Type EM Energized Membrane,5,326
 19419,,0.1,493
 19421,,0.1,493
-19535,,1,300
+19535,High-grade Talisman Beta,1,300
 19536,High-grade Talisman Gamma,,
 19538,High-grade Talisman Epsilon,1,300
 19540,High-grade Snake Alpha,1,300
@@ -1337,6 +1337,7 @@ type_id,name,volume,group_id
 19719,Transport Ships,,
 19739,Cruise Missile Launcher II,20,506
 19744,,20000,28
+20008,Arch Angel EMP M,,
 20059,Amarr Control Tower Medium,4000,365
 20060,Amarr Control Tower Small,2000,365
 20062,Caldari Control Tower Small,2000,365
@@ -2622,7 +2623,7 @@ type_id,name,volume,group_id
 45597,Loki Defensive - Adaptive Defense Node,40,954
 45598,Legion Offensive - Liquid Crystal Magnifiers,40,956
 45599,Legion Offensive - Assault Optimization,40,956
-45600,,40,956
+45600,Legion Offensive - Support Processor,40,956
 45601,Tengu Offensive - Accelerated Ejection Bay,40,956
 45602,Tengu Offensive - Magnetic Infusion Basin,40,956
 45604,Proteus Offensive - Hybrid Encoding Platform,40,956
@@ -2756,7 +2757,7 @@ type_id,name,volume,group_id
 47805,,1,1964
 47806,Unstable Large Shield Extender Mutaplasmid,1,1964
 47807,Gravid Large Shield Extender Mutaplasmid,1,1964
-47814,,1,1964
+47814,Unstable Medium Armor Plate Mutaplasmid,1,1964
 47818,Unstable Large Armor Plate Mutaplasmid,1,1964
 47822,Unstable Small Energy Neutralizer Mutaplasmid,1,1964
 47823,,1,1964
@@ -2881,7 +2882,7 @@ type_id,name,volume,group_id
 53290,Capital Trinary State Processor,,
 53291,Dreadnought Systems Diagram,0.1,526
 53299,Zirnitra Blueprint Data Vault,0.1,526
-53301,Tetryon Exotic Plasma XL,,
+53301,Tetryon Exotic Plasma XL,0.01,1987
 53302,Meson Exotic Plasma XL,0.01,1987
 53374,,0.01,
 53436,,0.01,1950
@@ -3274,7 +3275,7 @@ type_id,name,volume,group_id
 85178,Tetrimonic Warclone Blanks,0.1,314
 85179,Overseer Sabik Vial,,
 85230,Mercenary Den,50,4810
-85307,,0.1,4726
+85307,Blooded Steel Metallic - Limited,0.1,4726
 85316,Atavum,0.1,4821
 85390,Armor Mutaplasmid Residue,0.01,1996
 85391,Astronautic Mutaplasmid Residue,0.01,1996
@@ -3537,6 +3538,7 @@ type_id,name,volume,group_id
 96574,Tetrimon Resistance Booster IV,1,303
 96583,Chemal Tech Turret Booster III,1,303
 96586,Chemal Tech Mining Booster III,1,
+96719,Medium Dread Guristas Synchronizer,,
 96789,Mutated Blood Sample,0.01,1194
 96805,Hexfold Terror - Unlimited,,
 96812,Triglavian Collective - Unlimited,,

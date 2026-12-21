@@ -3,13 +3,25 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 64% of net worth (3.27B of 5.12B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 64% of net worth (3.23B of 5.08B): much of the stock couldn't be sold quickly without a big loss."
+ },
+ {
+  "key": "position:45856",
+  "severity": "medium",
+  "since": 1797840030.7363584,
+  "text": "Golem Exoplanets Hunter SKIN is 8.1% of net worth (409.06M)."
+ },
+ {
+  "key": "position:54534",
+  "severity": "medium",
+  "since": 1797840030.7363584,
+  "text": "Black Market 'Valdimar' Drone Navigation DN-701 is 8.0% of net worth (408.16M)."
  },
  {
   "key": "position:77169",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Typhoon Fleet Issue Capsuleer Elite XX SKIN is 8.6% of net worth (440.10M)."
+  "text": "Typhoon Fleet Issue Capsuleer Elite XX SKIN is 8.7% of net worth (440.10M)."
  },
  {
   "key": "char_unallocated",
@@ -27,7 +39,7 @@
   "key": "stale_sell:118",
   "severity": "info",
   "since": 1797609640.4311218,
-  "text": "Sell order for Dual Heavy Pulse Laser II in amarr still has 12 left after 10 days (repriced 4 d ago: step-down working)."
+  "text": "Sell order for Dual Heavy Pulse Laser II in amarr still has 12 left after 10 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:119",
@@ -39,19 +51,19 @@
   "key": "stale_sell:134",
   "severity": "info",
   "since": 1797811248.1230798,
-  "text": "Sell order for Wightstorm Vitarka Booster IV in jita still has 1 left after 7 days (repriced 4 d ago: step-down working)."
+  "text": "Sell order for Wightstorm Vitarka Booster IV in jita still has 1 left after 7 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:17",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 45 days (repriced 4 d ago: step-down working)."
+  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 45 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:46",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Limited Expanded 'Archiver' Cargo in amarr still has 1 left after 34 days (repriced 4 d ago: step-down working)."
+  "text": "Sell order for Limited Expanded 'Archiver' Cargo in amarr still has 1 left after 34 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:49",
