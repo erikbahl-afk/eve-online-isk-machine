@@ -3,9 +3,24 @@
  "created": 1797552028.0119808,
  "import_hub": "dodixie",
  "in_transit": [],
- "inventory": {},
+ "inventory": {
+  "jita": {
+   "47814": {
+    "cost": 5307000.0,
+    "qty": 1,
+    "since": 1797847241.0,
+    "tag": "station"
+   },
+   "84173": {
+    "cost": 8204000.0,
+    "qty": 2,
+    "since": 1797847241.0,
+    "tag": "station"
+   }
+  }
+ },
  "last_jump": null,
- "last_t": 1797840030.7363584,
+ "last_t": 1797847244.4098716,
  "location": "jita",
  "next_oid": 24,
  "orders": [
@@ -15,7 +30,7 @@
    "oid": 1,
    "price": 5307000.0,
    "qty": 6,
-   "remain": 6,
+   "remain": 5,
    "side": "buy",
    "tag": "station",
    "type_id": 47814,
@@ -99,7 +114,7 @@
    "oid": 8,
    "price": 8204000.0,
    "qty": 7,
-   "remain": 7,
+   "remain": 5,
    "side": "buy",
    "tag": "station",
    "type_id": 84173,
@@ -288,7 +303,7 @@
  ],
  "per_strategy": {
   "station": {
-   "buys": 0.0,
+   "buys": 21715000.0,
    "fees": 14418552.492,
    "realized": -14418552.492,
    "sales": 0.0
@@ -432,8 +447,8 @@
    "sold_units": 0
   },
   "jita:47814": {
-   "bought_isk": 0.0,
-   "bought_units": 0,
+   "bought_isk": 5307000.0,
+   "bought_units": 1,
    "fees": 477630.0,
    "realized": -477630.0,
    "sold_net": 0.0,
@@ -448,8 +463,8 @@
    "sold_units": 0
   },
   "jita:84173": {
-   "bought_isk": 0.0,
-   "bought_units": 0,
+   "bought_isk": 16408000.0,
+   "bought_units": 2,
    "fees": 861420.0,
    "realized": -861420.0,
    "sold_net": 0.0,
@@ -482,7 +497,7 @@
  },
  "pnl": {
   "broker": 14418552.492,
-  "buys": 0.0,
+  "buys": 21715000.0,
   "courier": 0.0,
   "realized": -14418552.492,
   "relist": 0.0,
