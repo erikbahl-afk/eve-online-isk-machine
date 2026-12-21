@@ -1999,6 +1999,7 @@ type_id,name,volume,group_id
 30308,,0.65,974
 30309,,1.5,974
 30310,Carbon-86 Epoxy Resin,0.4,974
+30311,,0.2,974
 30370,Fullerite-C50,1,711
 30371,Fullerite-C60,1,711
 30372,Fullerite-C70,1,711
@@ -3023,7 +3024,7 @@ type_id,name,volume,group_id
 57465,,8,4096
 57466,,10,
 57470,U-C Trigger Neurolink Conduit,16,334
-57472,,16,334
+57472,S-R Trigger Neurolink Conduit,16,334
 57473,G-O Trigger Neurolink Conduit,16,334
 57474,Radar-FTL Interlink Communicator,100,913
 57475,,100,913

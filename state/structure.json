@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0942,
- "buy_orders": 5818,
- "buy_orders_reaching_jita": 5746,
+ "ask_ratio_median": 1.0938,
+ "buy_orders": 5794,
+ "buy_orders_reaching_jita": 5722,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6140,
- "sell_orders": 322,
+ "orders": 6115,
+ "sell_orders": 321,
  "share_ask_below_jita": 0.2884,
  "structure_id": 1042508032148,
- "t": 1797868892.9387276,
+ "t": 1797876108.8045907,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -24,18 +24,25 @@
    "type_id": 25719
   },
   {
-   "best_ask": 69.99,
+   "best_ask": 19980.0,
+   "gap": 0.832,
+   "name": "",
+   "s_ask": 3356.0,
+   "type_id": 84408
+  },
+  {
+   "best_ask": 69.98,
    "gap": 0.8068,
    "name": "",
    "s_ask": 13.52,
    "type_id": 21594
   },
   {
-   "best_ask": 15000.0,
-   "gap": 0.7763,
+   "best_ask": 853.1,
+   "gap": 0.7445,
    "name": "",
-   "s_ask": 3356.0,
-   "type_id": 84408
+   "s_ask": 218.0,
+   "type_id": 3446
   },
   {
    "best_ask": 8000000.0,
@@ -106,60 +113,25 @@
    "name": "",
    "s_ask": 1400000.0,
    "type_id": 45877
-  },
-  {
-   "best_ask": 4999000.0,
-   "gap": 0.4999,
-   "name": "",
-   "s_ask": 2500000.0,
-   "type_id": 45954
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 72010000.0,
-   "gap": 0.0053,
+   "best_bid": 42000000.0,
+   "gap": 0.0262,
    "name": "",
-   "s_bid_reach": 72390000.0,
-   "type_id": 18662
+   "s_bid_reach": 43100000.0,
+   "type_id": 99468
   },
   {
-   "best_bid": 46310000.0,
-   "gap": 0.0019,
-   "name": "Drake",
-   "s_bid_reach": 46400000.0,
-   "type_id": 24698
-  },
-  {
-   "best_bid": 12940000.0,
-   "gap": 0.0015,
-   "name": "Chaotic Dark Filament",
-   "s_bid_reach": 12960000.0,
-   "type_id": 47895
-  },
-  {
-   "best_bid": 12250000.0,
-   "gap": 0.0008,
-   "name": "Unstable Ice Harvester Mutaplasmid",
-   "s_bid_reach": 12260000.0,
-   "type_id": 90523
-  },
-  {
-   "best_bid": 17690000.0,
-   "gap": 0.0006,
-   "name": "Republic Fleet Medium Cap Battery",
-   "s_bid_reach": 17700000.0,
-   "type_id": 41215
-  },
-  {
-   "best_bid": 30650000.0,
-   "gap": 0.0003,
-   "name": "Federation Navy 1600mm Steel Plates",
-   "s_bid_reach": 30660000.0,
-   "type_id": 31902
+   "best_bid": 810000.0,
+   "gap": 0.0062,
+   "name": "",
+   "s_bid_reach": 815000.0,
+   "type_id": 17258
   }
  ],
- "types": 3843,
- "types_also_in_jita": 3843,
- "types_bid_over_jita_reaching": 6
+ "types": 3835,
+ "types_also_in_jita": 3835,
+ "types_bid_over_jita_reaching": 2
 }
