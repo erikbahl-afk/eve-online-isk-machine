@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0797,
- "buy_orders": 5795,
- "buy_orders_reaching_jita": 5721,
+ "buy_orders": 5778,
+ "buy_orders_reaching_jita": 5704,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6124,
+ "orders": 6107,
  "sell_orders": 329,
  "share_ask_below_jita": 0.2974,
  "structure_id": 1042508032148,
- "t": 1797818491.4892952,
+ "t": 1797821002.9403734,
  "top_ask_below_jita": [
   {
    "best_ask": 14000.0,
@@ -117,14 +117,21 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 7019000.0,
-   "gap": 0.0001,
-   "name": "Dark Blood Explosive Armor Hardener",
-   "s_bid_reach": 7020000.0,
-   "type_id": 13976
+   "best_bid": 1806000.0,
+   "gap": 0.0006,
+   "name": "Entropic Radiation Sink II",
+   "s_bid_reach": 1807000.0,
+   "type_id": 47911
+  },
+  {
+   "best_bid": 40280.0,
+   "gap": 0.0005,
+   "name": "",
+   "s_bid_reach": 40300.0,
+   "type_id": 31574
   }
  ],
- "types": 3851,
- "types_also_in_jita": 3851,
- "types_bid_over_jita_reaching": 1
+ "types": 3841,
+ "types_also_in_jita": 3841,
+ "types_bid_over_jita_reaching": 2
 }
