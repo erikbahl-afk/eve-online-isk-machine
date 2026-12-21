@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0797,
- "buy_orders": 5778,
- "buy_orders_reaching_jita": 5704,
+ "ask_ratio_median": 1.0821,
+ "buy_orders": 5770,
+ "buy_orders_reaching_jita": 5697,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6107,
+ "orders": 6099,
  "sell_orders": 329,
- "share_ask_below_jita": 0.2974,
+ "share_ask_below_jita": 0.3011,
  "structure_id": 1042508032148,
- "t": 1797821002.9403734,
+ "t": 1797825690.5782316,
  "top_ask_below_jita": [
   {
    "best_ask": 14000.0,
@@ -29,6 +29,13 @@
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
+  },
+  {
+   "best_ask": 91.9,
+   "gap": 0.884,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
   },
   {
    "best_ask": 19990.0,
@@ -106,32 +113,10 @@
    "name": "",
    "s_ask": 18000000.0,
    "type_id": 48219
-  },
-  {
-   "best_ask": 2800000.0,
-   "gap": 0.5,
-   "name": "",
-   "s_ask": 1400000.0,
-   "type_id": 45877
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 1806000.0,
-   "gap": 0.0006,
-   "name": "Entropic Radiation Sink II",
-   "s_bid_reach": 1807000.0,
-   "type_id": 47911
-  },
-  {
-   "best_bid": 40280.0,
-   "gap": 0.0005,
-   "name": "",
-   "s_bid_reach": 40300.0,
-   "type_id": 31574
-  }
- ],
+ "top_bid_over_jita": [],
  "types": 3841,
  "types_also_in_jita": 3841,
- "types_bid_over_jita_reaching": 2
+ "types_bid_over_jita_reaching": 0
 }

@@ -101,7 +101,7 @@ type_id,name,volume,group_id
 2048,,5,60
 2050,Gistum C-Type Multispectrum Shield Hardener,5,77
 2073,Microorganisms,,
-2078,,500,1022
+2078,Zephyr,500,1022
 2082,,1,1730
 2117,,5,80
 2175,Infiltrator II,10,100
@@ -3317,6 +3317,7 @@ type_id,name,volume,group_id
 85931,Chimera Arkombine Arisen SKIN,0.01,1950
 85932,,0.01,1950
 86114,Nyx Aurora Universalis SKIN,,
+86122,,0.01,1950
 86260,Breacher Pod Launcher Operation,0.01,256
 86261,Breacher Pod Clone Efficacity,0.01,256
 86262,Breacher Pod Clone Longevity,0.01,256
