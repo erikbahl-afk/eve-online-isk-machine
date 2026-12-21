@@ -3,25 +3,31 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 64% of net worth (3.25B of 5.05B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 65% of net worth (3.27B of 5.00B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
   "severity": "medium",
   "since": 1797840030.7363584,
-  "text": "Golem Exoplanets Hunter SKIN is 8.1% of net worth (409.06M)."
+  "text": "Golem Exoplanets Hunter SKIN is 8.2% of net worth (409.06M)."
  },
  {
   "key": "position:54534",
   "severity": "medium",
   "since": 1797840030.7363584,
-  "text": "Black Market 'Valdimar' Drone Navigation DN-701 is 8.1% of net worth (408.16M)."
+  "text": "Black Market 'Valdimar' Drone Navigation DN-701 is 8.2% of net worth (408.16M)."
  },
  {
   "key": "position:77169",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Typhoon Fleet Issue Capsuleer Elite XX SKIN is 8.7% of net worth (440.10M)."
+  "text": "Typhoon Fleet Issue Capsuleer Elite XX SKIN is 8.8% of net worth (440.10M)."
+ },
+ {
+  "key": "stale_sell:52",
+  "severity": "medium",
+  "since": 1795536033.3301058,
+  "text": "Sell order for Shrapnel Bomb in amarr still has 20 left after 34 days."
  },
  {
   "key": "char_unallocated",
@@ -70,12 +76,6 @@
   "severity": "info",
   "since": 1795536033.3301058,
   "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 128 left after 34 days (small: under the dust line)."
- },
- {
-  "key": "stale_sell:52",
-  "severity": "info",
-  "since": 1795536033.3301058,
-  "text": "Sell order for Shrapnel Bomb in amarr still has 20 left after 34 days (small: under the dust line)."
  },
  {
   "key": "stale_stock:amarr:11540",

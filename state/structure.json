@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0933,
- "buy_orders": 5788,
- "buy_orders_reaching_jita": 5716,
+ "ask_ratio_median": 1.094,
+ "buy_orders": 5790,
+ "buy_orders_reaching_jita": 5718,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6105,
- "sell_orders": 317,
+ "orders": 6108,
+ "sell_orders": 318,
  "share_ask_below_jita": 0.2841,
  "structure_id": 1042508032148,
- "t": 1797884890.8937147,
+ "t": 1797890494.579607,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -73,8 +73,8 @@
    "type_id": 47635
   },
   {
-   "best_ask": 6945000.0,
-   "gap": 0.512,
+   "best_ask": 6940000.0,
+   "gap": 0.5117,
    "name": "",
    "s_ask": 3389000.0,
    "type_id": 45887
@@ -117,14 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 36280000.0,
-   "gap": 0.0003,
-   "name": "Federation Navy Stasis Webifier",
-   "s_bid_reach": 36290000.0,
-   "type_id": 17559
+   "best_bid": 2709000.0,
+   "gap": 0.0004,
+   "name": "X-Large Ancillary Shield Booster",
+   "s_bid_reach": 2710000.0,
+   "type_id": 32780
   }
  ],
- "types": 3832,
- "types_also_in_jita": 3832,
+ "types": 3829,
+ "types_also_in_jita": 3829,
  "types_bid_over_jita_reaching": 1
 }
