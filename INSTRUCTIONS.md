@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sun 20 Dec 21:41 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Sun 20 Dec 22:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 37 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -26,7 +26,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 2 | ☐ Cryograph Resolver | 8,999,000 | **10,780,000** | 6,456,000 | 10,790,000 |
 | 3 | ☐ Gravid Vorton Tuning System Mutaplasmid | 88,970,000 | **84,990,000** | 60,970,000 | 85,000,000 |
 | 4 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I | 374,700,000 | **599,600,000** | 374,700,000 | 599,700,000 |
-| 5 | ☐ Wightstorm Sunyata Booster IV | 28,680,000 | **18,980,000** | 13,785,000 | 18,990,000 |
+| 5 | ☐ Wightstorm Sunyata Booster IV | 28,680,000 | **17,980,000** | 13,785,000 | 17,990,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -48,8 +48,8 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 9 | ☐ Monitor | 1 | **279,200,000** | 324,600,000 | 279,100,000 |
-| 10 | ☐ Mystic XL | 239 | **19,320** | 23,110 | 19,310 |
+| 9 | ☐ Caldari Navy Antimatter Charge L | 687 | **6,736** | 7,726 | 6,735 |
+| 10 | ☐ Monitor | 1 | **279,200,000** | 324,600,000 | 279,100,000 |
 | 11 | ☐ Vigilance Resonance Key | 10 | **18,480,000** | 21,720,000 | 18,470,000 |
 
 ### Block 2 · should do · about 5 min
@@ -104,7 +104,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 23 | ☐ Compact Compounds | 11 | **215,500** | 215,500 | 199,400 |
+| 23 | ☐ Compact Compounds | 11 | **215,500** | 215,500 | 199,500 |
 | 24 | ☐ Wightstorm Nirvana Booster IV | 3 | **15,990,000** | 9,340,000 | 16,000,000 |
 
 #### Fix outbid buy orders
