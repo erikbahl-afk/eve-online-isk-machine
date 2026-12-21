@@ -3,8 +3,8 @@
 
 # Session checklist
 
-**Updated:** Mon 21 Dec 07:22 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
-**Steps:** 37 · **Est. time:** 25 min. Work top to bottom; stop any time.  
+**Updated:** Mon 21 Dec 08:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Steps:** 34 · **Est. time:** 22 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
 **Prices:** "Type this" was correct when written. If the market moved since then, apply the rule instead (4 significant digits: 1 tick below 12,340,000 is 12,330,000). "Lowest/highest" means other people's orders; yours are highlighted.
@@ -61,7 +61,7 @@ _Clone Bay → Jump Clone → Jita IV - Moon 4 - Caldari Navy Assembly Plant. Ne
 
 ## At Jita IV - Moon 4 - Caldari Navy Assembly Plant
 
-### Block 1 · must do · about 8 min
+### Block 1 · must do · about 6 min
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
@@ -78,41 +78,45 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 15 | ☐ Monitor | 279,400,000 | **280,200,000** | 327,900,000 | 280,100,000 |
-| 16 | ☐ Vigilance Resonance Key | 18,520,000 | **18,640,000** | 21,900,000 | 18,630,000 |
+| 15 | ☐ Monitor | 279,400,000 | **280,300,000** | 327,900,000 | 280,200,000 |
+| 16 | ☐ Vigilance Resonance Key | 18,520,000 | **18,680,000** | 21,280,000 | 18,670,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 17 | ☐ 'Augmented' Wasp | 1 | **18,020,000** | 19,420,000 | 18,010,000 |
-| 18 | ☐ Amarr Control Tower Small | 1 | **94,030,000** | 104,300,000 | 94,020,000 |
-| 19 | ☐ Mystic XL | 29 | **19,360** | 23,100 | 19,350 |
-| 20 | ☐ Republic Fleet EMP L | 4 | **1,111** | 1,145 | 1,110 |
-| 21 | ☐ Unstable Heat Sink Mutaplasmid | 4 | **56,460,000** | 68,690,000 | 56,450,000 |
+| 17 | ☐ 'Augmented' Wasp | 2 | **18,020,000** | 19,420,000 | 18,010,000 |
+| 18 | ☐ Mid-grade Rapture Alpha | 1 | **91,740,000** | 107,400,000 | 91,730,000 |
+| 19 | ☐ Republic Fleet EMP L | 4 | **1,111** | 1,145 | 1,110 |
+| 20 | ☐ Unstable Heat Sink Mutaplasmid | 4 | **56,780,000** | 68,760,000 | 56,770,000 |
 
-### Block 2 · should do · about 6 min
+### Block 2 · should do · about 5 min
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 22 | ☐ Dread Guristas Rocket Launcher | 38,540,000 | **38,530,000** | 37,141,300 | 38,540,000 |
-| 23 | ☐ Men's 'Precision' Boots | 39,087,301 | **39,087,301** | 39,087,301 | 27,380,000 |
-| 24 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **16,430,000** | 13,785,000 | 16,440,000 |
+| 21 | ☐ Dread Guristas Rocket Launcher | 38,540,000 | **38,530,000** | 37,141,300 | 38,540,000 |
+| 22 | ☐ Men's 'Precision' Boots | 39,087,301 | **39,087,301** | 39,087,301 | 27,380,000 |
+| 23 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **16,400,000** | 13,785,000 | 16,410,000 |
+
+#### Fix outbid buy orders
+_My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
+
+| # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
+|---|---|---|---|---|---|
+| 24 | ☐ Cryograph Resolver | 6,871,000 | **7,012,000** | 8,310,000 | 7,011,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 25 | ☐ Blooded Steel Metallic - Limited | 1 | **780,900** | 1,714,000 | 780,800 |
-| 26 | ☐ Compressed Moissanite X-Grade | 3 | **137.10** | 145.70 | 137.00 |
-| 27 | ☐ Compressed Pyroxeres II-Grade | 4 | **25.74** | 26.93 | 25.73 |
-| 28 | ☐ Reinforced Carbon Fiber Reaction Formula | 1 | **16,010,000** | 21,210,000 | 16,000,000 |
-| 29 | ☐ Standup Light Missile | 1 | **9,707** | 11,040 | 9,706 |
+| 25 | ☐ Compressed Mercoxit | 18 | **19,040** | 20,100 | 19,030 |
+| 26 | ☐ Compressed Pyroxeres II-Grade | 6 | **25.74** | 26.93 | 25.73 |
+| 27 | ☐ Standup Light Missile | 1 | **9,708** | 11,040 | 9,707 |
 
 ### Block 3 · if there's time · about 3 min
 
@@ -121,20 +125,19 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 30 | ☐ Compressed Eifyrium | 3,799 | **3,799** | 1,887 | 3,800 |
-| 31 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **14,020,000** | 9,340,000 | 14,030,000 |
-| 32 | ☐ Wightstorm Rapture Booster IV | 12,690,000 | **12,280,000** | 10,470,000 | 12,290,000 |
-| 33 | ☐ Wightstorm Vitarka Booster IV | 13,020,000 | **14,410,000** | 12,805,000 | 14,420,000 |
+| 28 | ☐ Compressed Eifyrium | 3,799 | **2,490** | 1,887 | 2,491 |
+| 29 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **13,990,000** | 9,340,000 | 14,000,000 |
+| 30 | ☐ Wightstorm Rapture Booster IV | 12,690,000 | **12,380,000** | 10,470,000 | 12,390,000 |
+| 31 | ☐ Wightstorm Vitarka Booster IV | 13,020,000 | **14,370,000** | 12,805,000 | 14,380,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 34 | ☐ Caldari Navy Antimatter Charge L | 6,737 | **6,753** | 7,690 | 6,752 |
-| 35 | ☐ Compressed Eifyrium | 1,816 | **1,816** | 2,717 | 1,815 |
-| 36 | ☐ Cryograph Resolver | 6,871,000 | **7,013,000** | 8,385,000 | 7,012,000 |
-| 37 | ☐ Heat Sink II | 714,100 | **713,400** | 713,400 | 728,000 |
+| 32 | ☐ Caldari Navy Antimatter Charge L | 6,737 | **6,757** | 7,691 | 6,756 |
+| 33 | ☐ Compressed Eifyrium | 1,816 | **1,816** | 2,201 | 1,815 |
+| 34 | ☐ Heat Sink II | 714,100 | **713,400** | 713,400 | 728,000 |
 
 ---
 Wallet 461.99M · escrow 783.25M · stock 3.82B · in transit 0.00 · net worth 5.07B (liquidation 3.23B)

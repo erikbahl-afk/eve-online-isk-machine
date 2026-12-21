@@ -45,13 +45,13 @@
   "key": "stale_sell:119",
   "severity": "info",
   "since": 1797609640.4311218,
-  "text": "Sell order for Exigent Medium Drone Firepower Mutaplasmid in amarr still has 5 left after 10 days (repriced 4 d ago: step-down working)."
+  "text": "Sell order for Exigent Medium Drone Firepower Mutaplasmid in amarr still has 5 left after 10 days (repriced 5 d ago: step-down working)."
  },
  {
   "key": "stale_sell:17",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 45 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 46 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:46",
