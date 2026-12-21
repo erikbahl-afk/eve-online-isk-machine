@@ -1,14 +1,21 @@
 {
- "ask_ratio_median": 1.0801,
- "buy_orders": 5822,
- "buy_orders_reaching_jita": 5748,
+ "ask_ratio_median": 1.0797,
+ "buy_orders": 5795,
+ "buy_orders_reaching_jita": 5721,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6151,
+ "orders": 6124,
  "sell_orders": 329,
- "share_ask_below_jita": 0.3048,
+ "share_ask_below_jita": 0.2974,
  "structure_id": 1042508032148,
- "t": 1797811292.0297,
+ "t": 1797818491.4892952,
  "top_ask_below_jita": [
+  {
+   "best_ask": 14000.0,
+   "gap": 0.9144,
+   "name": "",
+   "s_ask": 1199.0,
+   "type_id": 90499
+  },
   {
    "best_ask": 9899.0,
    "gap": 0.899,
@@ -24,13 +31,6 @@
    "type_id": 25719
   },
   {
-   "best_ask": 91.9,
-   "gap": 0.884,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
-  },
-  {
    "best_ask": 19990.0,
    "gap": 0.8321,
    "name": "",
@@ -38,18 +38,11 @@
    "type_id": 84408
   },
   {
-   "best_ask": 71.99,
+   "best_ask": 71.98,
    "gap": 0.8122,
    "name": "",
    "s_ask": 13.52,
    "type_id": 21594
-  },
-  {
-   "best_ask": 4999.0,
-   "gap": 0.7602,
-   "name": "",
-   "s_ask": 1199.0,
-   "type_id": 90499
   },
   {
    "best_ask": 8000000.0,
@@ -113,18 +106,25 @@
    "name": "",
    "s_ask": 18000000.0,
    "type_id": 48219
+  },
+  {
+   "best_ask": 2800000.0,
+   "gap": 0.5,
+   "name": "",
+   "s_ask": 1400000.0,
+   "type_id": 45877
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 59050000.0,
-   "gap": 0.0003,
-   "name": "Federation Navy Magnetic Field Stabilizer",
-   "s_bid_reach": 59070000.0,
-   "type_id": 15895
+   "best_bid": 7019000.0,
+   "gap": 0.0001,
+   "name": "Dark Blood Explosive Armor Hardener",
+   "s_bid_reach": 7020000.0,
+   "type_id": 13976
   }
  ],
- "types": 3861,
- "types_also_in_jita": 3861,
+ "types": 3851,
+ "types_also_in_jita": 3851,
  "types_bid_over_jita_reaching": 1
 }

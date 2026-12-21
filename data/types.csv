@@ -682,7 +682,7 @@ type_id,name,volume,group_id
 13919,Domination Rapid Light Missile Launcher,10,511
 13920,Dread Guristas Rapid Light Missile Launcher,10,511
 13922,Dread Guristas Heavy Missile Launcher,10,510
-13923,Domination Torpedo Launcher,20,
+13923,Domination Torpedo Launcher,20,508
 13924,Dread Guristas Torpedo Launcher,20,508
 13925,Domination Light Missile Launcher,5,509
 13926,Dread Guristas Light Missile Launcher,5,509
@@ -956,6 +956,7 @@ type_id,name,volume,group_id
 16527,,5,507
 16535,Copasetic Compact Shield Boost Amplifier,5,338
 16537,Vigor Compact Micro Auxiliary Power Core,5,339
+16597,Advanced Broker Relations,,
 16631,Small Artillery Battery,500,426
 16633,Hydrocarbons,0.05,427
 16634,Atmospheric Gases,0.05,427
