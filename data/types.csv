@@ -544,7 +544,7 @@ type_id,name,volume,group_id
 12044,Enyo,2500,324
 12052,50MN Microwarpdrive I,,
 12054,,50,
-12058,,5,46
+12058,10MN Afterburner II,5,46
 12066,100MN Afterburner I,50,46
 12068,100MN Afterburner II,5,46
 12076,50MN Microwarpdrive II,10,46
@@ -1886,7 +1886,7 @@ type_id,name,volume,group_id
 28308,'Augmented' Wasp,25,100
 28324,,0.025,
 28326,,0.0125,83
-28332,,0.025,83
+28332,Republic Fleet Depleted Uranium L,0.025,83
 28334,Republic Fleet Depleted Uranium M,0.0125,83
 28336,Republic Fleet Depleted Uranium S,,
 28361,Drone Synaptic Relay Wiring,0.01,886
@@ -1954,7 +1954,7 @@ type_id,name,volume,group_id
 28802,Mid-grade Harvest Alpha,1,300
 28803,Mid-grade Harvest Beta,,
 28804,Mid-grade Harvest Delta,1,300
-28806,,1,300
+28806,Mid-grade Harvest Gamma,1,300
 28808,Mid-grade Virtue Alpha,1,300
 28809,Mid-grade Virtue Beta,1,300
 28810,Mid-grade Virtue Delta,1,300
@@ -2433,7 +2433,7 @@ type_id,name,volume,group_id
 37626,Corpum B-Type Medium Energy Neutralizer,5,71
 37627,Corpum A-Type Medium Energy Neutralizer,5,71
 37628,Corpus C-Type Heavy Energy Neutralizer,5,71
-37629,,5,71
+37629,Corpus B-Type Heavy Energy Neutralizer,5,71
 37631,Corpus X-Type Heavy Energy Neutralizer,5,71
 37805,Republic Fleet Shield Recharger,5,39
 37810,,0.1,1088

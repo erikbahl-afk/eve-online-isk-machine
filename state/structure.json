@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0966,
- "buy_orders": 5842,
- "buy_orders_reaching_jita": 5771,
+ "ask_ratio_median": 1.0942,
+ "buy_orders": 5825,
+ "buy_orders_reaching_jita": 5754,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6165,
+ "orders": 6148,
  "sell_orders": 323,
- "share_ask_below_jita": 0.2884,
+ "share_ask_below_jita": 0.2996,
  "structure_id": 1042508032148,
- "t": 1797847286.7870378,
+ "t": 1797851741.2484648,
  "top_ask_below_jita": [
   {
    "best_ask": 14000.0,
@@ -80,13 +80,6 @@
    "type_id": 45785
   },
   {
-   "best_ask": 63.06,
-   "gap": 0.5526,
-   "name": "",
-   "s_ask": 28.21,
-   "type_id": 23158
-  },
-  {
    "best_ask": 19770000.0,
    "gap": 0.5448,
    "name": "",
@@ -113,10 +106,102 @@
    "name": "",
    "s_ask": 3389000.0,
    "type_id": 45887
+  },
+  {
+   "best_ask": 36620000.0,
+   "gap": 0.5085,
+   "name": "",
+   "s_ask": 18000000.0,
+   "type_id": 48219
   }
  ],
- "top_bid_over_jita": [],
- "types": 3855,
- "types_also_in_jita": 3855,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 116400.0,
+   "gap": 0.0017,
+   "name": "Conflagration M",
+   "s_bid_reach": 116600.0,
+   "type_id": 12814
+  },
+  {
+   "best_bid": 112700000.0,
+   "gap": 0.0009,
+   "name": "Gistum B-Type Medium Shield Booster",
+   "s_bid_reach": 112800000.0,
+   "type_id": 19183
+  },
+  {
+   "best_bid": 26980000.0,
+   "gap": 0.0007,
+   "name": "Imperial Electronics Booster III",
+   "s_bid_reach": 27000000.0,
+   "type_id": 98410
+  },
+  {
+   "best_bid": 14260.0,
+   "gap": 0.0007,
+   "name": "Domination Fusion M",
+   "s_bid_reach": 14270.0,
+   "type_id": 20779
+  },
+  {
+   "best_bid": 153000.0,
+   "gap": 0.0007,
+   "name": "Domination EMP M",
+   "s_bid_reach": 153100.0,
+   "type_id": 20783
+  },
+  {
+   "best_bid": 174000000.0,
+   "gap": 0.0006,
+   "name": "Cynabal",
+   "s_bid_reach": 174100000.0,
+   "type_id": 17720
+  },
+  {
+   "best_bid": 195300000.0,
+   "gap": 0.0005,
+   "name": "Gecko",
+   "s_bid_reach": 195400000.0,
+   "type_id": 33681
+  },
+  {
+   "best_bid": 220100000.0,
+   "gap": 0.0005,
+   "name": "High-grade Ascendancy Gamma",
+   "s_bid_reach": 220200000.0,
+   "type_id": 33528
+  },
+  {
+   "best_bid": 24330.0,
+   "gap": 0.0004,
+   "name": "",
+   "s_bid_reach": 24340.0,
+   "type_id": 20781
+  },
+  {
+   "best_bid": 78.11,
+   "gap": 0.0001,
+   "name": "Aberrant Raspite",
+   "s_bid_reach": 78.12,
+   "type_id": 97512
+  },
+  {
+   "best_bid": 80.23,
+   "gap": 0.0001,
+   "name": "Aberrant Moissanite",
+   "s_bid_reach": 80.24,
+   "type_id": 97514
+  },
+  {
+   "best_bid": 99280000.0,
+   "gap": 0.0001,
+   "name": "Hybrid Drone Specialization",
+   "s_bid_reach": 99290000.0,
+   "type_id": 97263
+  }
+ ],
+ "types": 3850,
+ "types_also_in_jita": 3850,
+ "types_bid_over_jita_reaching": 12
 }
