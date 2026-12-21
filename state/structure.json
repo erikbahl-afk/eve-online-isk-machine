@@ -1,16 +1,16 @@
 {
- "ask_ratio_median": 1.0876,
- "buy_orders": 5821,
- "buy_orders_reaching_jita": 5749,
+ "ask_ratio_median": 1.0854,
+ "buy_orders": 5823,
+ "buy_orders_reaching_jita": 5751,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6143,
- "sell_orders": 322,
- "share_ask_below_jita": 0.2959,
+ "orders": 6144,
+ "sell_orders": 321,
+ "share_ask_below_jita": 0.2996,
  "structure_id": 1042508032148,
- "t": 1797861717.1720433,
+ "t": 1797866576.3274858,
  "top_ask_below_jita": [
   {
-   "best_ask": 9898.0,
+   "best_ask": 9897.0,
    "gap": 0.899,
    "name": "",
    "s_ask": 999.9,
@@ -117,42 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 12730000.0,
-   "gap": 0.0016,
-   "name": "Caldari Navy Kinetic Shield Hardener",
-   "s_bid_reach": 12750000.0,
-   "type_id": 17495
-  },
-  {
-   "best_bid": 1337000000.0,
-   "gap": 0.0007,
-   "name": "Imperial Navy Bastion Module",
-   "s_bid_reach": 1338000000.0,
-   "type_id": 93999
-  },
-  {
-   "best_bid": 3619000000.0,
-   "gap": 0.0003,
-   "name": "Azbel",
-   "s_bid_reach": 3620000000.0,
-   "type_id": 35826
-  },
-  {
-   "best_bid": 41680000.0,
-   "gap": 0.0002,
-   "name": "",
-   "s_bid_reach": 41690000.0,
-   "type_id": 18664
-  },
-  {
-   "best_bid": 82000.0,
-   "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 82010.0,
-   "type_id": 9834
+   "best_bid": 2570000.0,
+   "gap": 0.0004,
+   "name": "Caldari Navy Warden",
+   "s_bid_reach": 2571000.0,
+   "type_id": 31878
   }
  ],
- "types": 3842,
- "types_also_in_jita": 3842,
- "types_bid_over_jita_reaching": 5
+ "types": 3847,
+ "types_also_in_jita": 3847,
+ "types_bid_over_jita_reaching": 1
 }
