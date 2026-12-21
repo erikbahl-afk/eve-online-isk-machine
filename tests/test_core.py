@@ -762,3 +762,21 @@ def test_surv_buy_floor():
     assert abs(float(surv(1e6, {"top_floor": 0.4}, 0.1, "buy")) - 0.4) < 1e-9  # buy floors unset: unchanged
     w = np.ones(24)
     assert surv_avg([[0.2] * 4], 48, w, sc, "b")[0] < surv_avg([[0.2] * 4], 48, w, sc, "a")[0]
+
+
+def test_apply_reach_drops_price_spikes():
+    from trader.market import PriceLevels
+    from trader.strategy import apply_reach
+    import datetime as _dt
+    days = [(_dt.date(1970, 1, 1) + _dt.timedelta(days=i)).isoformat() for i in range(60)]
+    flat = pd.DataFrame({"date": days, "average": [100.0] * 60, "lowest": [90.0] * 60, "highest": [150.0] * 60,
+                         "volume": [5] * 60})
+    spike = flat.copy()
+    spike.loc[53:, "average"] = 250.0                # last 7 days at 2.5x
+    lv = PriceLevels(None, {}, days=14, fetch=lambda hub, ty: flat if ty == 1 else spike)
+    now = 60 * 86400
+    assert abs(lv.spike_ratio("jita", 1, now) - 1.0) < 1e-9 and lv.spike_ratio("jita", 2, now) > 1.6
+    assert lv.spike_ratio("jita", 2, now, min_days=90) is None     # too little history: left to the age filter
+    df = pd.DataFrame({"ask_t": [140.0, 140.0], "q": [1.0, 1.0], "profit_day": [5.0, 9.0]}, index=[1, 2])
+    assert list(apply_reach(df, lv, "jita", now, 0.25).index) == [2, 1]
+    assert list(apply_reach(df, lv, "jita", now, 0.25, max_spike=1.6).index) == [1]

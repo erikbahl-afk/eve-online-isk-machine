@@ -273,10 +273,10 @@ class PriceLevels:
     def _esi_fetch(self, hub, type_id):
         r = self.esi.request("GET", f"/markets/{self.regions[hub]}/history/", params={"type_id": int(type_id)})
         if r.status_code == 404:  # "Type not found": no trade history at all, so nothing ever traded at our price
-            return pd.DataFrame(columns=["date", "lowest", "highest", "volume"])
+            return pd.DataFrame(columns=["date", "average", "lowest", "highest", "volume"])
         if r.status_code != 200:
             return None
-        return pd.DataFrame(r.json(), columns=["date", "lowest", "highest", "volume"])
+        return pd.DataFrame(r.json(), columns=["date", "average", "lowest", "highest", "volume"])
 
     def history(self, hub, type_id, now, days=None):
         key = (hub, int(type_id))
@@ -302,6 +302,26 @@ class PriceLevels:
             return 0.0
         first = dt.date.fromisoformat(str(h.date.min()))
         return float((dt.datetime.fromtimestamp(now, dt.timezone.utc).date() - first).days)
+
+    def spike_ratio(self, hub, type_id, now, short=7, long=90, min_days=30):
+        """Volume-weighted official average price over the last `short` days ÷ the last `long` days (None if unknown,
+        or with fewer than `min_days` trading days: young items are the age filter's job). 2026-12-21 audit: the Monday
+        audits avoided 1.7-2.7x spikes by hand three weeks running (DHPL II, Small Energy Neutralizer II, Centum membrane,
+        Cartesian, Unstable Heat Sink Mutaplasmid, Outrider); margins measured on a spike sell into a reverting price."""
+        self.history(hub, type_id, now)
+        h = self.cache.get((hub, int(type_id)))
+        if h is None or "average" not in h.columns:
+            return None
+        day = dt.datetime.fromtimestamp(now, dt.timezone.utc).date()
+        def vwap(n):
+            x = h[(h.date >= (day - dt.timedelta(days=n)).isoformat()) & (h.volume > 0)]
+            v = float(x.volume.sum())
+            return (float((x.average * x.volume).sum()) / v if v else None), len(x)
+        s, _ = vwap(short)
+        l, n = vwap(long)
+        if not s or not l or n < min_days:
+            return None
+        return s / l
 
     def prefetch(self, hub, type_ids, workers=8):
         """Fetch several histories in parallel (the ESI client is thread-safe)."""

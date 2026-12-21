@@ -168,7 +168,7 @@ def seed_candidates(cfg, fees, src_top, dst_stats, dst_top, vols, route, start_w
 
 
 def apply_reach(df, levels, hub, now, min_reach, top_n=40, buy_col=None, sell_col="ask_t", max_check=None,
-                min_age_days=0):
+                min_age_days=0, max_spike=0.0):
     """Scale the top picks by how often official trades reached our prices (same check the sim applies to fills).
 
     reach = share of recent trading days whose official high reached our ask (and, for station bids, whose
@@ -177,6 +177,7 @@ def apply_reach(df, levels, hub, now, min_reach, top_n=40, buy_col=None, sell_co
     rows (default 3 x top_n) have been checked, so a list whose top is mostly unreachable doesn't end up led
     by unchecked rows. The unchecked rest keep their place after the checked survivors.
     min_age_days > 0 also drops checked picks with fewer days of official history than that (prices still settling).
+    max_spike > 0 also drops checked picks whose 7-day official average is over that multiple of the 90-day one.
     """
     if levels is None or df is None or len(df) == 0:
         return df
@@ -195,6 +196,10 @@ def apply_reach(df, levels, hub, now, min_reach, top_n=40, buy_col=None, sell_co
             if min_age_days and hasattr(levels, "age_days"):
                 age = levels.age_days(hub, ty, now)
                 if age is not None and age < min_age_days:
+                    x = 0.0
+            if max_spike and hasattr(levels, "spike_ratio"):
+                sp = levels.spike_ratio(hub, ty, now)
+                if sp is not None and sp > max_spike:
                     x = 0.0
             r.append(x)
         head["reach"] = r

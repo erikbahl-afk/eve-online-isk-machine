@@ -45,3 +45,4 @@ date,topic,tool_calls,notes
 2026-12-18,weekly review,25,"memo; moved legacy lot relisted at break-even above Jita market (never sells) -> move then=fast + min_frac exit floor (0.75) + test; week main -0.61%, control_fresh +6.63%"
 2026-12-19,risk,16,"legacy lot still unlisted (no session since 12-16; next Sun 22:41 PT); Wightstorm IV boosters 516M (10% NW) halved in 5 d -> exit fast min_frac 0.5; liq 62% flat; no push"
 2026-12-20,fills,24,two-floor ToT checked; bid floors 0.25/0.15 added
+2026-12-21,audit the picks,19,"spike guard pick_max_spike 1.6 + test; avoids Heat Sink Muta, Outrider, Domination Cap Battery; legacy lot listed; Typhoon no Jita trade since 11-21 -> push"

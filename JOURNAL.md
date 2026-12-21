@@ -931,3 +931,16 @@
 - start_1b_imports: 0 sessions since 12-17. It follows the shared logon schedule (first one tonight, Sun 22:41 PT, same as main). Not a bug, but its judging date moves to ~01-03.
 - Alerts (19): liquidation 64% / Typhoon 8.6%: the legacy lot and the Wightstorm exits run at main's session tonight (22:41 PT), the first since 12-16. Stale sells: step-down or dust. Amarr components and Jita ore: dust. 10k SP: user. No push lines hit. Thresholds kept.
 - Next: Mon: check that the legacy lot and Wightstorm listed and sold, and that liquidation rose. Next Sun: bid ToT vs the 0.25/0.15 floors.
+
+## 2026-12-21 · audit the picks (Monday)
+- Audited the 24 summary picks (12 Jita station + 12 Amarr import) and 21 holdings over 0.4% of NW against 90 d official history (trading days, orders/d, 7 d and 30 d avg ÷ 90 d avg).
+- **Spikes again (3rd Monday running):** Unstable Heat Sink Mutaplasmid (Jita station, 7 d 1.72×: 48.7M → 78.2M since 12-13, and in tonight's plan) and Outrider (Amarr import 47%: Amarr 49M → 97–123M since 12-11; Jita spiked the same way and is back to 60M).
+  **Built `pick_max_spike = 1.6`** (PriceLevels.spike_ratio: 7 d VWAP ÷ 90 d VWAP, needs ≥ 30 trading days; apply_reach drops the pick; test, 54 pass). It's on in main and every variant, because it automates
+  the manual spike avoids of 12-07/12-14 (DHPL II 30 d 1.56× → 7 d 1.08×: that spike did revert). Avoid 49729 to 12-28 and Outrider to 01-04. **Domination Medium Cap Battery** (99.9%) avoided to 01-04: ~1 trade every 3 days, split 30–54M and 70–90M, so the 87M sell price is the top of the range.
+- The other 21 picks have 31–90 d of history, 1–75 orders/d and 0.81–1.35×. Watch: Navy Salvager (Amarr, 33 d old, 46M → ~20M, flat for 7 d), Navy Cap Booster 400 1.35×, Crystalline Carbonide 1.33× (held, 260M, 5.2%: selling at 12k, last trade 12k, OK).
+- Expired avoids removed: Sver's Salvager (567M → ~305M, flat for 6 d, now 47 d old) and DHPL II (reverted).
+- **Legacy lot listed at Sun's 22:40 PT session:** Typhoon 391.9M, Golem 107.9M, 13933 at market. Valdimar (102.0M) and Boots (39.1M) wait at the 0.75 floor. Wightstorm: Vitarka and Rapture sold out (−69M / −39M), Sunyata 9 at 18.79M and Nirvana 3 at 15.99M still listed, with sells filling. Liq 65% (from 62–64%).
+- **Typhoon SKIN looks like a trap:** official Jita history has only 41 trading days in 90 and **no trade since 11-21** (90 d avg 215M, last 142M). Our 391.9M ask (floor 330M) is above anything it has traded at. Boots 7 d 0.43× (23.9M vs 39.1M floor). Pushed: the floor needs the user's call (memo question).
+- Alerts (22): liq 65% / Typhoon 8.8% / Golem 8.2% / Valdimar 8.2% are the legacy lot, now listed (Golem/Valdimar 8.2% only because NW fell). Shrapnel Bomb: at break-even, real demand. Other stale sells: step-down or dust. Amarr components / Jita ore: dust. 10k SP: user. Thresholds kept.
+- Patterns: import realized +128M vs station −144M (legacy station lot). Predicted vs actual margin not checked (budget).
+- Next: Tue: bot-book share of new orders. Thu 12-24: imports_only / start_1b_defer kill-or-keep. Next Mon: how many picks the spike guard dropped (look for a probe at 2.0 if it cuts good items).

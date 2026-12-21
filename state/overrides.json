@@ -6,16 +6,6 @@
    "until": "2026-12-28"
   },
   {
-   "type_id": 98168,
-   "reason": "12-07 audit: Sver's Modified Salvager, new item (14 d of history), 7 d avg 0.72x its own avg and falling; 513M a unit = 10% of NW. Price still settling: wait for 30+ d of history",
-   "until": "2026-12-21"
-  },
-  {
-   "type_id": 4147,
-   "reason": "12-07 audit: Dual Heavy Pulse Laser II Amarr import at 123% margin is a 1.72x spike (7 d avg vs 90 d avg); ~4.9 trades/day. Likely reverts before a courier lands",
-   "until": "2026-12-21"
-  },
-  {
    "type_id": 96517,
    "reason": "12-08 competition: State Security Token Jita sell is a bot book (>=1 real undercut/h on 5+ of 7 days, 2nd week running); our ask on top 2/51 checks since 12-04, trade price -44% in a week. Don't rebuy; held unit keeps stepping down",
    "until": "2026-12-31"
@@ -34,6 +24,21 @@
    "type_id": 18847,
    "reason": "12-14 audit: Centum C-Type Thermal Energized Membrane Jita station pick (66.5%) is a spike: 7 d avg 1.85x the 90 d avg (14.8M -> last 38.6M)",
    "until": "2026-12-28"
+  },
+  {
+   "type_id": 49729,
+   "reason": "12-21 audit: Unstable Heat Sink Mutaplasmid Jita station pick (buy 57.2M -> sell 79.2M) sits on a spike: 7 d avg 1.72x the 90 d avg (40.2M; 48.7M on 12-13 -> 78.2M on 12-20). A flip bought here sells into a reverting price",
+   "until": "2026-12-28"
+  },
+  {
+   "type_id": 89649,
+   "reason": "12-21 audit: Outrider Amarr import (Jita 56.5M -> Amarr 93.3M, 47%) rests on a spike: Amarr 49M until 12-11, 97-123M since; Jita spiked the same way and is already back to 60M (12-20). Amarr likely follows before a courier lands",
+   "until": "2027-01-04"
+  },
+  {
+   "type_id": 41216,
+   "reason": "12-21 audit: Domination Medium Cap Battery Amarr import at 99.9% is not a believable margin: 1-3 units on ~1 day in 3, trades split 30-54M and 70-90M (last 45M), the 87.1M sell price is the top of that range",
+   "until": "2027-01-04"
   }
  ],
  "exit": [

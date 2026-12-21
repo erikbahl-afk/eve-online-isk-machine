@@ -337,10 +337,10 @@ def run_portfolio(cfg, sdir, sh):
                                            sh["start_w"], skip) for h in rough_imports}
     st_cfg = cfg["strategy"]
     lv, mr, tn = sh.get("levels"), st_cfg.get("pick_min_reach", 0.0), st_cfg.get("pick_reach_top", 40)
-    ma = st_cfg.get("pick_min_history_days", 0)
+    ma, mx = st_cfg.get("pick_min_history_days", 0), st_cfg.get("pick_max_spike", 0.0)
     if lv is not None and mr > 0:
-        station = {h: apply_reach(df, lv, h, now, mr, tn, buy_col="bid_t", min_age_days=ma) for h, df in station.items()}
-        imports_by_hub = {h: apply_reach(df, lv, h, now, mr, tn, sell_col="sell", min_age_days=ma)
+        station = {h: apply_reach(df, lv, h, now, mr, tn, buy_col="bid_t", min_age_days=ma, max_spike=mx) for h, df in station.items()}
+        imports_by_hub = {h: apply_reach(df, lv, h, now, mr, tn, sell_col="sell", min_age_days=ma, max_spike=mx)
                           for h, df in imports_by_hub.items()}
     if sdir == STATE:  # history for the "which import hub?" question (summary history gets squashed)
         append_csv(STATE / "hubs.csv", ["t", "hub", "station_items", "station_profit_day", "import_items",
