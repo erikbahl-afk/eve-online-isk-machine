@@ -801,7 +801,7 @@ type_id,name,volume,group_id
 14242,Dark Blood Warp Disruptor,5,52
 14244,Domination Warp Disruptor,5,52
 14246,Dread Guristas Warp Disruptor,5,52
-14248,,5,52
+14248,True Sansha Warp Disruptor,5,52
 14250,Shadow Serpentis Warp Disruptor,5,52
 14252,Dark Blood Warp Scrambler,5,52
 14254,Domination Warp Scrambler,5,52
@@ -820,6 +820,7 @@ type_id,name,volume,group_id
 14299,,1,745
 15317,Genetically Enhanced Livestock,0.75,1034
 15457,,1,
+15461,,1,303
 15462,,1,303
 15463,Standard Mindflood Booster,1,303
 15464,Improved Mindflood Booster,1,303
@@ -954,6 +955,7 @@ type_id,name,volume,group_id
 16391,Compact Multispectrum Energized Membrane,5,326
 16457,Crosslink Compact Ballistic Control System,5,367
 16467,,5,71
+16475,,5,71
 16527,,5,507
 16535,Copasetic Compact Shield Boost Amplifier,5,338
 16537,Vigor Compact Micro Auxiliary Power Core,5,339
@@ -1118,6 +1120,7 @@ type_id,name,volume,group_id
 18819,Corelum A-Type Multispectrum Energized Membrane,5,326
 18821,,5,326
 18823,,5,326
+18825,Corelum A-Type EM Energized Membrane,,
 18827,Corelum A-Type Thermal Energized Membrane,5,
 18829,Corpum C-Type Multispectrum Energized Membrane,5,326
 18831,Centum C-Type Multispectrum Energized Membrane,5,326
@@ -2221,7 +2224,7 @@ type_id,name,volume,group_id
 33360,Terahertz Metamaterials,1,429
 33361,Plasmonic Metamaterials,1,429
 33362,Nonlinear Metamaterials,1,429
-33393,Genolution Core Augmentation CA-3,1,
+33393,Genolution Core Augmentation CA-3,1,1730
 33394,,1,1730
 33400,,200,515
 33403,,1,744

@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.094,
- "buy_orders": 5785,
- "buy_orders_reaching_jita": 5713,
+ "ask_ratio_median": 1.0944,
+ "buy_orders": 5773,
+ "buy_orders_reaching_jita": 5700,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6103,
+ "orders": 6091,
  "sell_orders": 318,
- "share_ask_below_jita": 0.2841,
+ "share_ask_below_jita": 0.2727,
  "structure_id": 1042508032148,
- "t": 1797894138.5582876,
+ "t": 1797897694.3428755,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -52,25 +52,11 @@
    "type_id": 46708
   },
   {
-   "best_ask": 13690000.0,
-   "gap": 0.5617,
-   "name": "",
-   "s_ask": 6000000.0,
-   "type_id": 45785
-  },
-  {
    "best_ask": 19770000.0,
    "gap": 0.5448,
    "name": "",
    "s_ask": 9000000.0,
    "type_id": 47310
-  },
-  {
-   "best_ask": 60.0,
-   "gap": 0.5298,
-   "name": "",
-   "s_ask": 28.21,
-   "type_id": 23158
   },
   {
    "best_ask": 146900000.0,
@@ -113,25 +99,32 @@
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 44906
+  },
+  {
+   "best_ask": 11990000.0,
+   "gap": 0.4996,
+   "name": "",
+   "s_ask": 6000000.0,
+   "type_id": 45785
+  },
+  {
+   "best_ask": 4990000.0,
+   "gap": 0.499,
+   "name": "",
+   "s_ask": 2500000.0,
+   "type_id": 45954
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 148300000.0,
-   "gap": 0.0034,
-   "name": "Scimitar",
-   "s_bid_reach": 148800000.0,
-   "type_id": 11978
-  },
-  {
-   "best_bid": 19510000.0,
-   "gap": 0.0005,
-   "name": "Caldari Navy Large Shield Extender",
-   "s_bid_reach": 19520000.0,
-   "type_id": 31930
+   "best_bid": 723800000.0,
+   "gap": 0.0001,
+   "name": "Gist X-Type X-Large Shield Booster",
+   "s_bid_reach": 723900000.0,
+   "type_id": 19198
   }
  ],
- "types": 3828,
- "types_also_in_jita": 3828,
- "types_bid_over_jita_reaching": 2
+ "types": 3822,
+ "types_also_in_jita": 3822,
+ "types_bid_over_jita_reaching": 1
 }
