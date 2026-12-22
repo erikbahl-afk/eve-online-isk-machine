@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0981,
- "buy_orders": 5840,
- "buy_orders_reaching_jita": 5766,
+ "ask_ratio_median": 1.0876,
+ "buy_orders": 5850,
+ "buy_orders_reaching_jita": 5778,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6159,
- "sell_orders": 319,
- "share_ask_below_jita": 0.2901,
+ "orders": 6181,
+ "sell_orders": 331,
+ "share_ask_below_jita": 0.2873,
  "structure_id": 1042508032148,
- "t": 1797948069.547738,
+ "t": 1797954819.7094097,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -22,13 +22,6 @@
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
-  },
-  {
-   "best_ask": 91.0,
-   "gap": 0.8829,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
   },
   {
    "best_ask": 19980.0,
@@ -113,25 +106,32 @@
    "name": "",
    "s_ask": 35000000.0,
    "type_id": 48220
+  },
+  {
+   "best_ask": 375000000.0,
+   "gap": 0.4933,
+   "name": "",
+   "s_ask": 190000000.0,
+   "type_id": 34650
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 21620000.0,
-   "gap": 0.0005,
-   "name": "Cataclysmic Gamma Filament",
-   "s_bid_reach": 21630000.0,
-   "type_id": 56143
+   "best_bid": 95240000.0,
+   "gap": 0.0001,
+   "name": "Gistum C-Type 50MN Microwarpdrive",
+   "s_bid_reach": 95250000.0,
+   "type_id": 19339
   },
   {
-   "best_bid": 83190000.0,
+   "best_bid": 985.5,
    "gap": 0.0001,
-   "name": "Pithum C-Type Medium Shield Booster",
-   "s_bid_reach": 83200000.0,
-   "type_id": 19187
+   "name": "Caldari Navy Inferno Heavy Missile",
+   "s_bid_reach": 985.6,
+   "type_id": 27447
   }
  ],
- "types": 3818,
- "types_also_in_jita": 3818,
+ "types": 3819,
+ "types_also_in_jita": 3819,
  "types_bid_over_jita_reaching": 2
 }
