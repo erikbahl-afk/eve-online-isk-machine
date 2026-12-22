@@ -1310,6 +1310,7 @@ type_id,name,volume,group_id
 19351,Gistum A-Type 50MN Microwarpdrive,10,46
 19353,,10,46
 19359,Gist X-Type 500MN Microwarpdrive,10,46
+19361,Corpum B-Type EM Energized Membrane,,
 19363,Centum B-Type EM Energized Membrane,5,326
 19419,,0.1,493
 19421,,0.1,493
@@ -1510,6 +1511,7 @@ type_id,name,volume,group_id
 22126,Mid-grade Snake Beta,1,300
 22127,Mid-grade Snake Delta,1,300
 22128,Mid-grade Snake Epsilon,1,300
+22130,,1,300
 22137,Mid-grade Talisman Omega,1,300
 22229,Ice Harvester II,5,464
 22242,,0.01,268
@@ -2952,6 +2954,7 @@ type_id,name,volume,group_id
 54781,,0.0025,4061
 54782,,0.025,
 54783,ElectroPunch Ultra L,0.025,4061
+54784,,0.0025,4061
 54785,StrikeSnipe Ultra M,0.0125,4061
 54786,ElectroPunch Ultra M,0.0125,4061
 54794,EDENCOM Battleship,,
@@ -3295,6 +3298,7 @@ type_id,name,volume,group_id
 85400,X-Large Mutaplasmid Residue,0.01,1996
 85401,Engineering Mutaplasmid Residue,0.01,1996
 85447,Glorified Gravid Medium Armor Plate Mutaplasmid,,
+85478,Glorified Unstable 100MN Afterburner Mutaplasmid,1,1964
 85514,Glorified Gravid Large Cap Battery Mutaplasmid,1,1964
 85515,Glorified Decayed Large Cap Battery Mutaplasmid,,
 85521,,1,1964
