@@ -1,5 +1,5 @@
 # Summary · Tue 22 Dec 08:00 PST
-> ⚠ Skipped run 2026-12-22 18:00 UTC: ESI (CCP's API) is not answering; this run was skipped and the previous checklist kept.
+> ⚠ Skipped run 2026-12-22 18:18 UTC: ESI (CCP's API) is not answering; this run was skipped and the previous checklist kept.
 
 Updated every ~2 hours. **Your real character** is the first section; everything after it is the **practice trader** (pretend ISK, real market data). Each section starts with a line on how to read it.
 
