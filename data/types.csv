@@ -1086,7 +1086,7 @@ type_id,name,volume,group_id
 18068,,5,483
 18580,Tycoon,,
 18635,Discovery Survey Probe I,10,
-18637,,5,
+18637,Gaze Survey Probe I,5,492
 18658,,5,
 18660,Gistum C-Type 10MN Afterburner,5,46
 18666,Gistum B-Type 10MN Afterburner,5,46
@@ -2620,6 +2620,8 @@ type_id,name,volume,group_id
 45482,Capsule YC119 Capsuleer Day SKIN,,
 45534,Monitor,10000,1972
 45537,Standup Composite Reactor I,4000,1322
+45538,,4000,1322
+45550,,4000,1415
 45586,Legion Defensive - Covert Reconfiguration,40,954
 45587,Legion Defensive - Augmented Plating,40,954
 45588,Legion Defensive - Nanobot Injector,40,954
@@ -3041,6 +3043,7 @@ type_id,name,volume,group_id
 57476,Magnetometric-FTL Interlink Communicator,100,913
 57478,Auto-Integrity Preservation Seal,16,334
 57479,Core Temperature Regulator,180,334
+57482,,1,334
 57486,Life Support Backup Unit,45,334
 57487,Capital Core Temperature Regulator,28000,873
 57488,Neurolink Protection Cell,5500,873
