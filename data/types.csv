@@ -665,6 +665,7 @@ type_id,name,volume,group_id
 13807,Dark Blood Heavy Pulse Laser,,
 13809,Dark Blood Small Focused Beam Laser,5,53
 13815,Dark Blood Mega Pulse Laser,20,53
+13817,Dark Blood Tachyon Beam Laser,,
 13824,,10,
 13825,True Sansha Focused Medium Pulse Laser,,
 13827,True Sansha Heavy Beam Laser,10,53
@@ -775,7 +776,7 @@ type_id,name,volume,group_id
 14158,True Sansha Medium Energy Nosferatu,5,68
 14160,,5,71
 14164,Dark Blood Medium Energy Neutralizer,5,71
-14166,,5,71
+14166,True Sansha Medium Energy Neutralizer,5,71
 14168,Dark Blood Heavy Energy Neutralizer,5,71
 14170,True Sansha Heavy Energy Neutralizer,5,71
 14172,Dark Blood Heavy Capacitor Booster,20,76
@@ -1335,6 +1336,7 @@ type_id,name,volume,group_id
 19687,Eifyr and Co. 'Gunslinger' Surgical Strike SS-905,1,742
 19688,,1,742
 19689,,1,742
+19693,,1,742
 19694,Inherent Implants 'Lancer' Large Energy Turret LE-1005,1,742
 19695,,1,742
 19696,,1,742
