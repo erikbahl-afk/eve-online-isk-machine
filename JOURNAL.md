@@ -944,3 +944,17 @@
 - Alerts (22): liq 65% / Typhoon 8.8% / Golem 8.2% / Valdimar 8.2% are the legacy lot, now listed (Golem/Valdimar 8.2% only because NW fell). Shrapnel Bomb: at break-even, real demand. Other stale sells: step-down or dust. Amarr components / Jita ore: dust. 10k SP: user. Thresholds kept.
 - Patterns: import realized +128M vs station −144M (legacy station lot). Predicted vs actual margin not checked (budget).
 - Next: Tue: bot-book share of new orders. Thu 12-24: imports_only / start_1b_defer kill-or-keep. Next Mon: how many picks the spike guard dropped (look for a probe at 2.0 if it cuts good items).
+
+## 2026-12-22 · competition and timing (Tuesday)
+- Rival timing, 7 days 12-15..12-21: near-top updates/h per item by UTC block ask 0.145 / 0.168 / 0.236 / 0.212, bid 0.089 / 0.117 / 0.150 / 0.147. Same shape as the last 3 weeks: 00-06 UTC quietest, ~1.6x under 12-18.
+  By weekday it's flat (ask 0.17–0.20, Wed lowest, Sat/Sun top). Bots (≥1 undercut/h on ≥5 of 7 days): Jita 89 ask + 103 bid books, Amarr 8, Dodixie 4 (12-15: 105+124 / 3 / 2). No trend.
+- **Share of new orders on bot books, after the 12-15 and 12-20 floor fixes** (12-20 bid floors first ran at Sun's 12-21 06:40 UTC session): main 2/15, and both are forced (Nirvana exit ask, Caldari Navy Antimatter L bid 3.6M).
+  All portfolios together: 10/109 = 9% (12-15..12-20: main 10/24, incl. Wightstorm exits). The ≤ 1 in 10 target is met, so no ToT-filter probe (and slots are 6/6 anyway).
+- Our open orders, ToT predicted vs observed since 12-15: mostly in line. Exceptions: (1) **Loki Defensive - Adaptive Defense Node** (Amarr, 5 × 51.07M ask, cost 49.1M, 255M): never on top (0/27). Amarr beats/h 0.16 → 0.64,
+  and Amarr price 110M → 45M from 12-19 as rivals imported (1-tick undercuts 7–18×/day). Jita is 37.5M on 40–70 trades/day, which caps it. Rising competition = exit: **exit fast, min_frac 0.85** (~−21M at 44.87M).
+  (2) **'Cartel' PDS I** (Amarr, 7 × 67.02M, cost 30.2M, 47 d): on top 8% of checks with "0 beats" because the item isn't in the daily scan. Live book: a 1-unit undercut ladder (66.96–66.99M, 4 orders reissued today) vs ~1 trade/week.
+  **Avoid to 02-28** (no re-buys). The stock stays on step-down. The bid is 24.5M (0.81 cost), so no exit. Note: the bot detector is blind to items outside the daily scan (Cartel, Typhoon, Golem).
+- Legacy lot: a new rival undercut Typhoon at 391.6M (12-22 00:52). Three asks sit at ~392M, the bid is 11M, and the last trade was 11-21. Valdimar's floor is 102M vs a 99M ask, and the last trade (12-21) was 67M into a bid. Both wait on the user's floor call (pushed Mon).
+- Alerts (26): liq 66% / Typhoon 8.8% / Golem 8.2% / Valdimar 8.2%: the legacy lot, listed (over 8% only because NW fell). **Standup M-Set 7 d (new, medium)**: ours is the cheapest ask (374.7M vs next 599.7M), on top 73% of checks, 26 trades/14 d at ~376M: fine.
+  Other stale sells: step-down or dust. Amarr components and Jita ore stock: dust. 10k SP: user. No push lines hit. Thresholds kept.
+- Next: Thu 12-24: imports_only / start_1b_defer kill-or-keep. Sat: did Loki clear? Is liq up? Later: add held items to the daily scan so rival detection covers them.
