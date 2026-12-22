@@ -432,6 +432,7 @@ type_id,name,volume,group_id
 10842,,50,40
 10858,Large Shield Booster II,25,40
 11172,Helios,2500,830
+11174,,2500,893
 11176,Crow,2500,831
 11178,Raptor,2500,831
 11182,Cheetah,2500,830
@@ -2129,7 +2130,7 @@ type_id,name,volume,group_id
 31720,Capital EM Shield Reinforcer I,,
 31722,Small EM Shield Reinforcer II,5,774
 31724,Medium EM Shield Reinforcer II,10,774
-31726,,40,774
+31726,Capital EM Shield Reinforcer II,40,774
 31748,,10,
 31760,Medium Thermal Shield Reinforcer II,10,774
 31770,,5,
@@ -3043,7 +3044,7 @@ type_id,name,volume,group_id
 57476,Magnetometric-FTL Interlink Communicator,100,913
 57478,Auto-Integrity Preservation Seal,16,334
 57479,Core Temperature Regulator,180,334
-57482,,1,334
+57482,Genetic Safeguard Filter,1,334
 57486,Life Support Backup Unit,45,334
 57487,Capital Core Temperature Regulator,28000,873
 57488,Neurolink Protection Cell,5500,873

@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0987,
- "buy_orders": 5796,
- "buy_orders_reaching_jita": 5722,
+ "ask_ratio_median": 1.0981,
+ "buy_orders": 5840,
+ "buy_orders_reaching_jita": 5766,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6114,
- "sell_orders": 318,
- "share_ask_below_jita": 0.2863,
+ "orders": 6159,
+ "sell_orders": 319,
+ "share_ask_below_jita": 0.2901,
  "structure_id": 1042508032148,
- "t": 1797940865.6303053,
+ "t": 1797948069.547738,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -24,8 +24,8 @@
    "type_id": 25719
   },
   {
-   "best_ask": 91.83,
-   "gap": 0.8839,
+   "best_ask": 91.0,
+   "gap": 0.8829,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
@@ -52,25 +52,11 @@
    "type_id": 46708
   },
   {
-   "best_ask": 39.0,
-   "gap": 0.6533,
-   "name": "",
-   "s_ask": 13.52,
-   "type_id": 21594
-  },
-  {
    "best_ask": 19770000.0,
    "gap": 0.5448,
    "name": "",
    "s_ask": 9000000.0,
    "type_id": 47310
-  },
-  {
-   "best_ask": 60.0,
-   "gap": 0.5298,
-   "name": "",
-   "s_ask": 28.21,
-   "type_id": 23158
   },
   {
    "best_ask": 16790000.0,
@@ -113,10 +99,39 @@
    "name": "",
    "s_ask": 6000000.0,
    "type_id": 45785
+  },
+  {
+   "best_ask": 1191000.0,
+   "gap": 0.4962,
+   "name": "",
+   "s_ask": 600000.0,
+   "type_id": 45814
+  },
+  {
+   "best_ask": 69390000.0,
+   "gap": 0.4956,
+   "name": "",
+   "s_ask": 35000000.0,
+   "type_id": 48220
   }
  ],
- "top_bid_over_jita": [],
- "types": 3805,
- "types_also_in_jita": 3805,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 21620000.0,
+   "gap": 0.0005,
+   "name": "Cataclysmic Gamma Filament",
+   "s_bid_reach": 21630000.0,
+   "type_id": 56143
+  },
+  {
+   "best_bid": 83190000.0,
+   "gap": 0.0001,
+   "name": "Pithum C-Type Medium Shield Booster",
+   "s_bid_reach": 83200000.0,
+   "type_id": 19187
+  }
+ ],
+ "types": 3818,
+ "types_also_in_jita": 3818,
+ "types_bid_over_jita_reaching": 2
 }
