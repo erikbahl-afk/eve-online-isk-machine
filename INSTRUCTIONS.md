@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Tue 22 Dec 13:28 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Tue 22 Dec 14:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 37 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -30,7 +30,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 3 | ☐ Caracal Navy Issue | 40,650,000 | **40,710,000** | 56,020,000 | 40,700,000 |
+| 3 | ☐ Caracal Navy Issue | 40,650,000 | **40,710,000** | 56,010,000 | 40,700,000 |
 | 4 | ☐ True Sansha Large EMP Smartbomb | 110,400,000 | **111,600,000** | 163,400,000 | 111,500,000 |
 
 ### Block 2 · should do · about 1 min
@@ -61,7 +61,7 @@ _Clone Bay → Jump Clone → Jita IV - Moon 4 - Caldari Navy Assembly Plant. Ne
 
 ## At Jita IV - Moon 4 - Caldari Navy Assembly Plant
 
-### Block 1 · must do · about 8 min
+### Block 1 · must do · about 7 min
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
@@ -70,33 +70,26 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 11 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I | 374,700,000 | **599,600,000** | 374,700,000 | 599,700,000 |
 | 12 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 391,900,000 | **391,500,000** | 330,074,574 | 391,600,000 |
-| 13 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **22,980,000** | 9,340,000 | 22,990,000 |
-
-#### List new stock
-_Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
-
-| # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
-|---|---|---|---|---|---|
-| 14 | ☐ Cryograph Resolver | 4 | **9,994,000** | 7,147,000 | 9,995,000 |
+| 13 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **23,530,000** | 9,340,000 | 23,540,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 15 | ☐ Monitor | 279,400,000 | **284,300,000** | 339,800,000 | 284,200,000 |
-| 16 | ☐ Vigilance Resonance Key | 18,520,000 | **19,110,000** | 21,090,000 | 19,100,000 |
+| 14 | ☐ Monitor | 279,400,000 | **284,300,000** | 339,800,000 | 284,200,000 |
+| 15 | ☐ Vigilance Resonance Key | 18,520,000 | **19,120,000** | 21,080,000 | 19,110,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 17 | ☐ Agency Support Drop | 2 | **3,789,000** | 4,232,000 | 3,788,000 |
-| 18 | ☐ Core C-Type Large Armor Repairer | 1 | **174,500,000** | 190,400,000 | 174,400,000 |
-| 19 | ☐ Low-grade Rapture Beta | 2 | **52,070,000** | 68,700,000 | 52,060,000 |
-| 20 | ☐ Standup Point Defense Battery I | 1 | **86,750,000** | 129,700,000 | 86,740,000 |
-| 21 | ☐ Unstable Heavy Energy Neutralizer Mutaplasmid | 3 | **27,710,000** | 31,710,000 | 27,700,000 |
+| 16 | ☐ Agency Support Drop | 2 | **3,789,000** | 4,231,000 | 3,788,000 |
+| 17 | ☐ Caldari Navy Mjolnir Heavy Missile | 3 | **1,091** | 1,156 | 1,090 |
+| 18 | ☐ Low-grade Rapture Beta | 2 | **52,070,000** | 68,700,000 | 52,060,000 |
+| 19 | ☐ Standup Point Defense Battery I | 1 | **86,750,000** | 129,700,000 | 86,740,000 |
+| 20 | ☐ Unstable Heavy Energy Neutralizer Mutaplasmid | 3 | **27,720,000** | 31,730,000 | 27,710,000 |
 
 ### Block 2 · should do · about 6 min
 
@@ -105,19 +98,26 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 22 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 | 102,038,970 | **102,038,970** | 102,038,970 | 80,000,000 |
-| 23 | ☐ Dread Guristas Rocket Launcher | 38,540,000 | **37,950,000** | 37,141,300 | 37,960,000 |
-| 24 | ☐ Golem Exoplanets Hunter SKIN | 107,900,000 | **105,700,000** | 102,266,166 | 105,800,000 |
-| 25 | ☐ Gravid Vorton Tuning System Mutaplasmid | 84,990,000 | **84,490,000** | 60,970,000 | 84,500,000 |
+| 21 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 | 102,038,970 | **102,038,970** | 102,038,970 | 80,000,000 |
+| 22 | ☐ Dread Guristas Rocket Launcher | 38,540,000 | **37,950,000** | 37,141,300 | 37,960,000 |
+| 23 | ☐ Golem Exoplanets Hunter SKIN | 107,900,000 | **105,700,000** | 102,266,166 | 105,800,000 |
+| 24 | ☐ Gravid Vorton Tuning System Mutaplasmid | 84,990,000 | **84,490,000** | 60,970,000 | 84,500,000 |
+
+#### List new stock
+_Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
+
+| # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
+|---|---|---|---|---|---|
+| 25 | ☐ Cryograph Resolver | 4 | **9,992,000** | 7,147,000 | 9,993,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 26 | ☐ Compressed Malachite Cytoserocin | 25 | **105,600** | 117,500 | 105,500 |
-| 27 | ☐ Compressed Pyroxeres | 246 | **25.01** | 26.26 | 25.00 |
-| 28 | ☐ Tetryon Exotic Plasma XL | 3 | **6,458** | 8,806 | 6,457 |
+| 26 | ☐ Compressed Malachite Cytoserocin | 24 | **105,600** | 117,500 | 105,500 |
+| 27 | ☐ Core C-Type Large Armor Repairer | 1 | **174,500,000** | 190,400,000 | 174,400,000 |
+| 28 | ☐ Tetryon Exotic Plasma XL | 15 | **6,458** | 8,806 | 6,457 |
 | 29 | ☐ True Sanshas Xray L | 8 | **6,001,000** | 9,539,000 | 6,000,000 |
 
 ### Block 3 · if there's time · about 3 min
@@ -137,7 +137,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 34 | ☐ Caldari Navy Antimatter Charge L | 6,737 | **6,884** | 7,509 | 6,883 |
+| 34 | ☐ Caldari Navy Antimatter Charge L | 6,737 | **6,886** | 7,506 | 6,885 |
 | 35 | ☐ Compressed Eifyrium | 1,816 | **1,815** | 2,187 | 1,814 |
 | 36 | ☐ Cryograph Resolver | 6,871,000 | **7,811,000** | 8,271,000 | 7,810,000 |
 | 37 | ☐ Heat Sink II | 714,100 | **714,200** | 714,200 | 729,900 |
