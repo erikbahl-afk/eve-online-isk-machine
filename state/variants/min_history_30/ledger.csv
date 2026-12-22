@@ -129,3 +129,4 @@ t,event,hub,type_id,qty,price,cash_delta,note
 1797904805,sell_fill,dodixie,57478,19,64950.0,1192400.8125,o29
 1797907806,sell_fill,dodixie,39,464,1159.0,519626.06,o28
 1797912007,sell_fill,dodixie,39,85,1159.0,95190.11875,o28
+1797919208,sell_fill,dodixie,39,21,1159.0,23517.55875,o28

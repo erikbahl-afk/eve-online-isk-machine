@@ -1004,6 +1004,7 @@ type_id,name,volume,group_id
 17178,Stasis Webification Battery,,
 17180,Sensor Dampening Battery,,
 17182,Warp Scrambling Battery,,
+17184,,4000,444
 17186,,4000,444
 17187,,4000,444
 17190,Angel Bronze Tag,,
@@ -1913,6 +1914,7 @@ type_id,name,volume,group_id
 28578,Ice Harvester Upgrade II,5,546
 28606,Orca,500000,941
 28609,Heavy Interdiction Cruisers,,
+28646,,25,658
 28652,Covert Jump Portal Generator I,125,4127
 28656,Black Ops,,
 28659,Paladin,50000,900
@@ -3722,6 +3724,7 @@ type_id,name,volume,group_id
 98840,True Cryonic Component,0.001,1194
 98845,Imperial Navy Stasis Webifier,5,65
 98869,Sansha Ship Blueprint Crate,1,1194
+98870,Yoiul Kattar Mask Crate,1,1194
 99213,,0.01,1950
 99214,Coercer Navy Issue Frost Thorn SKIN,0.01,1950
 99215,,0.01,1950

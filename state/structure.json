@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.098,
- "buy_orders": 5760,
- "buy_orders_reaching_jita": 5687,
+ "ask_ratio_median": 1.0982,
+ "buy_orders": 5782,
+ "buy_orders_reaching_jita": 5709,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6077,
- "sell_orders": 317,
- "share_ask_below_jita": 0.2689,
+ "orders": 6100,
+ "sell_orders": 318,
+ "share_ask_below_jita": 0.27,
  "structure_id": 1042508032148,
- "t": 1797912101.9276261,
+ "t": 1797919298.4479303,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -38,6 +38,13 @@
    "type_id": 84408
   },
   {
+   "best_ask": 169800.0,
+   "gap": 0.8233,
+   "name": "",
+   "s_ask": 30000.0,
+   "type_id": 3301
+  },
+  {
    "best_ask": 8000000.0,
    "gap": 0.6887,
    "name": "",
@@ -45,25 +52,11 @@
    "type_id": 46708
   },
   {
-   "best_ask": 40.0,
-   "gap": 0.662,
-   "name": "",
-   "s_ask": 13.52,
-   "type_id": 21594
-  },
-  {
    "best_ask": 19770000.0,
    "gap": 0.5448,
    "name": "",
    "s_ask": 9000000.0,
    "type_id": 47310
-  },
-  {
-   "best_ask": 146900000.0,
-   "gap": 0.5235,
-   "name": "",
-   "s_ask": 70000000.0,
-   "type_id": 44909
   },
   {
    "best_ask": 16680000.0,
@@ -108,6 +101,13 @@
    "type_id": 45785
   },
   {
+   "best_ask": 59.67,
+   "gap": 0.4967,
+   "name": "",
+   "s_ask": 30.03,
+   "type_id": 23164
+  },
+  {
    "best_ask": 1192000.0,
    "gap": 0.4966,
    "name": "",
@@ -115,23 +115,8 @@
    "type_id": 45814
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 14.28,
-   "gap": 0.0007,
-   "name": "Pyerite",
-   "s_bid_reach": 14.29,
-   "type_id": 35
-  },
-  {
-   "best_bid": 7620000.0,
-   "gap": 0.0001,
-   "name": "Agency 'Pyrolancea' DB5 Dose II",
-   "s_bid_reach": 7621000.0,
-   "type_id": 45999
-  }
- ],
- "types": 3812,
- "types_also_in_jita": 3812,
- "types_bid_over_jita_reaching": 2
+ "top_bid_over_jita": [],
+ "types": 3814,
+ "types_also_in_jita": 3814,
+ "types_bid_over_jita_reaching": 0
 }
