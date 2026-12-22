@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0981,
- "buy_orders": 5804,
- "buy_orders_reaching_jita": 5731,
+ "ask_ratio_median": 1.0987,
+ "buy_orders": 5796,
+ "buy_orders_reaching_jita": 5722,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6122,
+ "orders": 6114,
  "sell_orders": 318,
  "share_ask_below_jita": 0.2863,
  "structure_id": 1042508032148,
- "t": 1797936688.88207,
+ "t": 1797940865.6303053,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -115,16 +115,8 @@
    "type_id": 45785
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 46390.0,
-   "gap": 0.0004,
-   "name": "Crystalline Isogen-10",
-   "s_bid_reach": 46410.0,
-   "type_id": 47975
-  }
- ],
- "types": 3803,
- "types_also_in_jita": 3803,
- "types_bid_over_jita_reaching": 1
+ "top_bid_over_jita": [],
+ "types": 3805,
+ "types_also_in_jita": 3805,
+ "types_bid_over_jita_reaching": 0
 }
