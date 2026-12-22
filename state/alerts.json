@@ -24,6 +24,12 @@
   "text": "Typhoon Fleet Issue Capsuleer Elite XX SKIN is 8.8% of net worth (440.10M)."
  },
  {
+  "key": "stale_sell:146",
+  "severity": "medium",
+  "since": 1797955235.5182738,
+  "text": "Sell order for Standup M-Set Basic Small Ship Manufacturing Material Efficiency I in jita still has 1 left after 7 days."
+ },
+ {
   "key": "char_unallocated",
   "severity": "info",
   "since": 1796241637.073004,
@@ -45,13 +51,31 @@
   "key": "stale_sell:119",
   "severity": "info",
   "since": 1797609640.4311218,
-  "text": "Sell order for Exigent Medium Drone Firepower Mutaplasmid in amarr still has 4 left after 11 days (repriced 5 d ago: step-down working)."
+  "text": "Sell order for Exigent Medium Drone Firepower Mutaplasmid in amarr still has 4 left after 11 days (repriced 6 d ago: step-down working)."
+ },
+ {
+  "key": "stale_sell:139",
+  "severity": "info",
+  "since": 1797955235.5182738,
+  "text": "Sell order for Gravid Vorton Tuning System Mutaplasmid in jita still has 3 left after 7 days (repriced 1 d ago: step-down working)."
+ },
+ {
+  "key": "stale_sell:140",
+  "severity": "info",
+  "since": 1797955235.5182738,
+  "text": "Sell order for Wightstorm Sunyata Booster IV in jita still has 9 left after 7 days (repriced 1 d ago: step-down working)."
+ },
+ {
+  "key": "stale_sell:144",
+  "severity": "info",
+  "since": 1797955235.5182738,
+  "text": "Sell order for Black Market 'Valdimar' Drone Navigation DN-701 in jita still has 3 left after 7 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:17",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 46 days (repriced 1 d ago: step-down working)."
+  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 47 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:46",
@@ -63,7 +87,7 @@
   "key": "stale_sell:49",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Caldari Drone Specialization in amarr still has 1 left after 35 days (repriced 7 d ago: step-down working)."
+  "text": "Sell order for Caldari Drone Specialization in amarr still has 1 left after 35 days (small: under the dust line)."
  },
  {
   "key": "stale_sell:50",

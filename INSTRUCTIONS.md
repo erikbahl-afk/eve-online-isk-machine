@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Tue 22 Dec 07:53 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Tue 22 Dec 08:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 36 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -30,7 +30,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 3 | ☐ Caracal Navy Issue | 40,650,000 | **40,710,000** | 56,040,000 | 40,700,000 |
+| 3 | ☐ Caracal Navy Issue | 40,650,000 | **40,710,000** | 56,030,000 | 40,700,000 |
 | 4 | ☐ True Sansha Large EMP Smartbomb | 110,400,000 | **111,300,000** | 164,800,000 | 111,200,000 |
 
 ### Block 2 · should do · about 1 min
@@ -53,7 +53,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 8 | ☐ Dual Heavy Pulse Laser II | 4,298,000 | **3,995,000** | 3,933,000 | 3,996,000 |
+| 8 | ☐ Dual Heavy Pulse Laser II | 4,298,000 | **3,998,000** | 3,933,000 | 3,999,000 |
 | 9 | ☐ Limited Expanded 'Archiver' Cargo | 47,610,000 | **47,440,000** | 25,080,000 | 47,450,000 |
 
 ## 10. ☐ Jump clone to Jita IV - Moon 4 - Caldari Navy Assembly Plant
@@ -78,14 +78,14 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 14 | ☐ Monitor | 279,400,000 | **284,200,000** | 339,800,000 | 284,100,000 |
-| 15 | ☐ Vigilance Resonance Key | 18,520,000 | **19,090,000** | 21,200,000 | 19,080,000 |
+| 15 | ☐ Vigilance Resonance Key | 18,520,000 | **19,080,000** | 21,200,000 | 19,070,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 16 | ☐ State Strategic Intel | 12 | **68,130** | 77,790 | 68,120 |
+| 16 | ☐ Caldari Navy Mjolnir Heavy Missile | 4 | **1,086** | 1,146 | 1,085 |
 
 #### Buy for import
 _Market → search item → Buy. Only take sell orders in this station, never above the max._
@@ -105,7 +105,7 @@ Tornado Fleet Issue	2
 #### Ship to the other hub
 
 
-19. ☐ **1 courier contract via PushX** → Amarr VIII (Oris) - Emperor Family Academy. Items: everything bought above plus any import stock already in the hangar (Tornado Fleet Issue, Navy Cap Booster 400); total about 379.44M, 40,092 m³. Split it so each contract's collateral is at most 1.5B. Get the reward from the PushX quote page (about 69.00M each), then Contracts → Create Contract → Courier, assign to PushX's corporation, expiration 7 days, 7 days to complete.
+19. ☐ **1 courier contract via PushX** → Amarr VIII (Oris) - Emperor Family Academy. Items: everything bought above plus any import stock already in the hangar (Tornado Fleet Issue, Navy Cap Booster 400); total about 379.59M, 40,092 m³. Split it so each contract's collateral is at most 1.5B. Get the reward from the PushX quote page (about 69.00M each), then Contracts → Create Contract → Courier, assign to PushX's corporation, expiration 7 days, 7 days to complete.
 
 ### Block 2 · should do · about 6 min
 
@@ -131,9 +131,9 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 25 | ☐ Caldari Navy Mjolnir Heavy Missile | 2 | **1,086** | 1,146 | 1,085 |
+| 25 | ☐ Compressed Malachite Cytoserocin | 6 | **105,600** | 117,500 | 105,500 |
 | 26 | ☐ Low-grade Rapture Beta | 1 | **52,080,000** | 68,700,000 | 52,070,000 |
-| 27 | ☐ Tetryon Exotic Plasma XL | 8 | **6,455** | 8,808 | 6,454 |
+| 27 | ☐ Tetryon Exotic Plasma XL | 14 | **6,455** | 8,808 | 6,454 |
 | 28 | ☐ True Sanshas Xray L | 2 | **6,001,000** | 9,539,000 | 6,000,000 |
 
 ### Block 3 · if there's time · about 3 min
@@ -153,10 +153,10 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 33 | ☐ Caldari Navy Antimatter Charge L | 6,737 | **6,852** | 7,644 | 6,851 |
+| 33 | ☐ Caldari Navy Antimatter Charge L | 6,737 | **6,853** | 7,644 | 6,852 |
 | 34 | ☐ Compressed Eifyrium | 1,816 | **1,815** | 2,188 | 1,814 |
 | 35 | ☐ Cryograph Resolver | 6,871,000 | **7,801,000** | 7,956,000 | 7,800,000 |
-| 36 | ☐ Heat Sink II | 714,100 | **713,500** | 713,500 | 729,400 |
+| 36 | ☐ Heat Sink II | 714,100 | **713,400** | 713,400 | 729,500 |
 
 ---
 Wallet 614.08M · escrow 755.60M · stock 3.62B · in transit 0.00 · net worth 4.99B (liquidation 3.30B)
