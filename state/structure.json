@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0907,
- "buy_orders": 5819,
- "buy_orders_reaching_jita": 5744,
+ "buy_orders": 5829,
+ "buy_orders_reaching_jita": 5754,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6146,
- "sell_orders": 327,
- "share_ask_below_jita": 0.2852,
+ "orders": 6172,
+ "sell_orders": 343,
+ "share_ask_below_jita": 0.2831,
  "structure_id": 1042508032148,
- "t": 1797969652.8048177,
+ "t": 1797974937.549454,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -59,13 +59,6 @@
    "type_id": 47310
   },
   {
-   "best_ask": 16790000.0,
-   "gap": 0.5235,
-   "name": "",
-   "s_ask": 8000000.0,
-   "type_id": 47635
-  },
-  {
    "best_ask": 6940000.0,
    "gap": 0.5117,
    "name": "",
@@ -108,65 +101,22 @@
    "type_id": 23164
   },
   {
-   "best_ask": 1191000.0,
-   "gap": 0.4962,
+   "best_ask": 69390000.0,
+   "gap": 0.4956,
+   "name": "",
+   "s_ask": 35000000.0,
+   "type_id": 48220
+  },
+  {
+   "best_ask": 1188000.0,
+   "gap": 0.4949,
    "name": "",
    "s_ask": 600000.0,
    "type_id": 45814
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 10170000.0,
-   "gap": 0.001,
-   "name": "Chaotic Firestorm Filament",
-   "s_bid_reach": 10180000.0,
-   "type_id": 47899
-  },
-  {
-   "best_bid": 179400000.0,
-   "gap": 0.0006,
-   "name": "Unstable 100MN Afterburner Mutaplasmid",
-   "s_bid_reach": 179500000.0,
-   "type_id": 47755
-  },
-  {
-   "best_bid": 21300000.0,
-   "gap": 0.0005,
-   "name": "Chaotic Exotic Filament",
-   "s_bid_reach": 21310000.0,
-   "type_id": 47891
-  },
-  {
-   "best_bid": 2498000.0,
-   "gap": 0.0004,
-   "name": "Synth Frentix Booster",
-   "s_bid_reach": 2499000.0,
-   "type_id": 28678
-  },
-  {
-   "best_bid": 33160000.0,
-   "gap": 0.0003,
-   "name": "Loki Propulsion - Wake Limiter",
-   "s_bid_reach": 33170000.0,
-   "type_id": 45621
-  },
-  {
-   "best_bid": 37190000.0,
-   "gap": 0.0003,
-   "name": "Loki Defensive - Covert Reconfiguration",
-   "s_bid_reach": 37200000.0,
-   "type_id": 45595
-  },
-  {
-   "best_bid": 4574000.0,
-   "gap": 0.0002,
-   "name": "Mega Pulse Laser II",
-   "s_bid_reach": 4575000.0,
-   "type_id": 3057
-  }
- ],
- "types": 3806,
- "types_also_in_jita": 3806,
- "types_bid_over_jita_reaching": 7
+ "top_bid_over_jita": [],
+ "types": 3809,
+ "types_also_in_jita": 3809,
+ "types_bid_over_jita_reaching": 0
 }
