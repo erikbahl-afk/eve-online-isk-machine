@@ -1,5 +1,11 @@
 [
  {
+  "key": "esi_down",
+  "severity": "high",
+  "since": 1797962440.7174206,
+  "text": "ESI (CCP's API) is not answering; this run was skipped and the previous checklist kept."
+ },
+ {
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
