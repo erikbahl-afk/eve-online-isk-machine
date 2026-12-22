@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0982,
- "buy_orders": 5793,
- "buy_orders_reaching_jita": 5720,
+ "ask_ratio_median": 1.0979,
+ "buy_orders": 5797,
+ "buy_orders_reaching_jita": 5724,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6111,
+ "orders": 6115,
  "sell_orders": 318,
- "share_ask_below_jita": 0.2776,
+ "share_ask_below_jita": 0.2852,
  "structure_id": 1042508032148,
- "t": 1797921884.138829,
+ "t": 1797926503.405562,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -50,6 +50,13 @@
    "name": "",
    "s_ask": 2490000.0,
    "type_id": 46708
+  },
+  {
+   "best_ask": 39.0,
+   "gap": 0.6533,
+   "name": "",
+   "s_ask": 13.52,
+   "type_id": 21594
   },
   {
    "best_ask": 19770000.0,
@@ -106,32 +113,10 @@
    "name": "",
    "s_ask": 30.03,
    "type_id": 23164
-  },
-  {
-   "best_ask": 1192000.0,
-   "gap": 0.4966,
-   "name": "",
-   "s_ask": 600000.0,
-   "type_id": 45814
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 76020.0,
-   "gap": 0.0011,
-   "name": "",
-   "s_bid_reach": 76100.0,
-   "type_id": 81068
-  },
-  {
-   "best_bid": 460300000.0,
-   "gap": 0.0002,
-   "name": "Skill Extractor",
-   "s_bid_reach": 460400000.0,
-   "type_id": 40519
-  }
- ],
- "types": 3819,
- "types_also_in_jita": 3819,
- "types_bid_over_jita_reaching": 2
+ "top_bid_over_jita": [],
+ "types": 3820,
+ "types_also_in_jita": 3820,
+ "types_bid_over_jita_reaching": 0
 }

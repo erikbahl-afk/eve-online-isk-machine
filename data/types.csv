@@ -363,7 +363,7 @@ type_id,name,volume,group_id
 5973,5MN Y-T8 Compact Microwarpdrive,10,46
 6719,,5,
 6809,Focused Modulated Pulse Energy Beam I,10,53
-7087,,20,53
+7087,Mega Modulated Pulse Energy Beam I,20,53
 7127,Mega Modulated Energy Beam I,20,53
 7171,Tachyon Modulated Energy Beam I,20,53
 7447,425mm Prototype Gauss Gun,20,74
@@ -3535,7 +3535,7 @@ type_id,name,volume,group_id
 96320,Coercer Sanguinary Savant SKIN,0.01,1950
 96321,Salvation Sanguinary Savant SKIN,,
 96326,Captured Bioadaptive Cache,1,1194
-96333,,0.01,1950
+96333,Raven Cold Wind's Call SKIN,0.01,1950
 96515,Imperial Light Token,0.001,1194
 96516,Federal Equilibrium Token,0.001,1194
 96517,State Security Token,0.001,1194
