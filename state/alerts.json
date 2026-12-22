@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 65% of net worth (3.23B of 4.98B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 65% of net worth (3.26B of 4.98B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
@@ -27,7 +27,7 @@
   "key": "stale_sell:52",
   "severity": "medium",
   "since": 1795536033.3301058,
-  "text": "Sell order for Shrapnel Bomb in amarr still has 20 left after 34 days."
+  "text": "Sell order for Shrapnel Bomb in amarr still has 20 left after 35 days."
  },
  {
   "key": "char_unallocated",
@@ -39,19 +39,19 @@
   "key": "stale_sell:101",
   "severity": "info",
   "since": 1797012036.4043248,
-  "text": "Sell order for State Security Token in jita still has 1 left after 17 days (small: under the dust line)."
+  "text": "Sell order for State Security Token in jita still has 1 left after 18 days (small: under the dust line)."
  },
  {
   "key": "stale_sell:118",
   "severity": "info",
   "since": 1797609640.4311218,
-  "text": "Sell order for Dual Heavy Pulse Laser II in amarr still has 12 left after 10 days (repriced 1 d ago: step-down working)."
+  "text": "Sell order for Dual Heavy Pulse Laser II in amarr still has 12 left after 11 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:119",
   "severity": "info",
   "since": 1797609640.4311218,
-  "text": "Sell order for Exigent Medium Drone Firepower Mutaplasmid in amarr still has 5 left after 10 days (repriced 5 d ago: step-down working)."
+  "text": "Sell order for Exigent Medium Drone Firepower Mutaplasmid in amarr still has 5 left after 11 days (repriced 5 d ago: step-down working)."
  },
  {
   "key": "stale_sell:17",
@@ -63,19 +63,19 @@
   "key": "stale_sell:46",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Limited Expanded 'Archiver' Cargo in amarr still has 1 left after 34 days (repriced 1 d ago: step-down working)."
+  "text": "Sell order for Limited Expanded 'Archiver' Cargo in amarr still has 1 left after 35 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:49",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Caldari Drone Specialization in amarr still has 2 left after 34 days (repriced 6 d ago: step-down working)."
+  "text": "Sell order for Caldari Drone Specialization in amarr still has 2 left after 35 days (repriced 7 d ago: step-down working)."
  },
  {
   "key": "stale_sell:50",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 128 left after 34 days (small: under the dust line)."
+  "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 128 left after 35 days (small: under the dust line)."
  },
  {
   "key": "stale_stock:amarr:11540",
@@ -111,7 +111,7 @@
   "key": "stale_stock:jita:62455",
   "severity": "info",
   "since": 1797436836.4289584,
-  "text": "629 \u00d7 Compressed Brimful Bitumens unsold in the jita hangar for 12 days."
+  "text": "629 \u00d7 Compressed Brimful Bitumens unsold in the jita hangar for 13 days."
  },
  {
   "key": "stale_stock:jita:62519",
@@ -123,7 +123,7 @@
   "key": "stale_stock:jita:62587",
   "severity": "info",
   "since": 1796054433.6770391,
-  "text": "41 \u00d7 Compressed Mercoxit II-Grade unsold in the jita hangar for 28 days."
+  "text": "41 \u00d7 Compressed Mercoxit II-Grade unsold in the jita hangar for 29 days."
  },
  {
   "key": "stale_stock:jita:75278",

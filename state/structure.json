@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0971,
- "buy_orders": 5761,
- "buy_orders_reaching_jita": 5688,
+ "ask_ratio_median": 1.098,
+ "buy_orders": 5760,
+ "buy_orders_reaching_jita": 5687,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6078,
+ "orders": 6077,
  "sell_orders": 317,
  "share_ask_below_jita": 0.2689,
  "structure_id": 1042508032148,
- "t": 1797907998.0551507,
+ "t": 1797912101.9276261,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -24,8 +24,8 @@
    "type_id": 25719
   },
   {
-   "best_ask": 91.85,
-   "gap": 0.8839,
+   "best_ask": 80.0,
+   "gap": 0.8668,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
@@ -38,18 +38,18 @@
    "type_id": 84408
   },
   {
-   "best_ask": 69.98,
-   "gap": 0.8068,
-   "name": "",
-   "s_ask": 13.52,
-   "type_id": 21594
-  },
-  {
    "best_ask": 8000000.0,
    "gap": 0.6887,
    "name": "",
    "s_ask": 2490000.0,
    "type_id": 46708
+  },
+  {
+   "best_ask": 40.0,
+   "gap": 0.662,
+   "name": "",
+   "s_ask": 13.52,
+   "type_id": 21594
   },
   {
    "best_ask": 19770000.0,
@@ -117,14 +117,21 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 109000000.0,
-   "gap": 0.0009,
-   "name": "Ferox Navy Issue",
-   "s_bid_reach": 109100000.0,
-   "type_id": 72812
+   "best_bid": 14.28,
+   "gap": 0.0007,
+   "name": "Pyerite",
+   "s_bid_reach": 14.29,
+   "type_id": 35
+  },
+  {
+   "best_bid": 7620000.0,
+   "gap": 0.0001,
+   "name": "Agency 'Pyrolancea' DB5 Dose II",
+   "s_bid_reach": 7621000.0,
+   "type_id": 45999
   }
  ],
- "types": 3813,
- "types_also_in_jita": 3813,
- "types_bid_over_jita_reaching": 1
+ "types": 3812,
+ "types_also_in_jita": 3812,
+ "types_bid_over_jita_reaching": 2
 }

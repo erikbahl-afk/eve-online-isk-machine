@@ -304,7 +304,7 @@ type_id,name,volume,group_id
 3725,Livestock,0.75,1034
 3756,Gnosis,15000,419
 3775,Viral Agent,0.75,1034
-3779,,0.19,1042
+3779,Biomass,0.19,1042
 3828,,0.75,1034
 3831,Medium Shield Extender II,10,38
 3841,Large Shield Extender II,20,38
@@ -612,7 +612,7 @@ type_id,name,volume,group_id
 12816,Conflagration L,1,375
 12818,Scorch M,1,375
 12820,Scorch L,1,375
-12822,,1,374
+12822,Aurora M,1,374
 12824,,1,374
 12826,,1,374
 12828,Gleam L,1,374
@@ -2278,7 +2278,7 @@ type_id,name,volume,group_id
 33852,Sentient Drone Navigation Computer,25,644
 33890,Small Transverse Bulkhead I,5,773
 33892,Small Transverse Bulkhead II,5,773
-33894,Medium Transverse Bulkhead I,10,
+33894,Medium Transverse Bulkhead I,10,773
 33896,Medium Transverse Bulkhead II,10,773
 33898,Large Transverse Bulkhead I,20,773
 33900,Large Transverse Bulkhead II,20,773

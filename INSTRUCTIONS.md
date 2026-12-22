@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Mon 21 Dec 18:53 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Mon 21 Dec 20:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 36 · **Est. time:** 23 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -23,7 +23,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 1 | ☐ 'Cartel' Power Diagnostic System I | 67,020,000 | **66,990,000** | 30,280,000 | 67,000,000 |
-| 2 | ☐ Crystalline Carbonide Armor Plate | 11,930 | **11,730** | 8,844 | 11,740 |
+| 2 | ☐ Crystalline Carbonide Armor Plate | 11,930 | **11,580** | 8,844 | 11,590 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -53,7 +53,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 8 | ☐ Dual Heavy Pulse Laser II | 4,298,000 | **4,137,000** | 3,933,000 | 4,138,000 |
+| 8 | ☐ Dual Heavy Pulse Laser II | 4,298,000 | **4,136,000** | 3,933,000 | 4,137,000 |
 | 9 | ☐ Limited Expanded 'Archiver' Cargo | 47,610,000 | **47,530,000** | 25,080,000 | 47,540,000 |
 
 ## 10. ☐ Jump clone to Jita IV - Moon 4 - Caldari Navy Assembly Plant
@@ -83,12 +83,12 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 14 | ☐ 'Aura' Warp Core Stabilizer I | 2 | **90,930,000** | 104,300,000 | 90,920,000 |
-| 15 | ☐ Blood Silver Tag | 1 | **1,523,000** | 2,828,000 | 1,522,000 |
-| 16 | ☐ Council Diplomatic Shuttle | 1 | **3,305,000** | 3,767,000 | 3,304,000 |
-| 17 | ☐ Glorified Unstable Entropic Radiation Sink Mutaplasmid | 1 | **243,700,000** | 317,600,000 | 243,600,000 |
-| 18 | ☐ State Strategic Intel | 7 | **67,990** | 79,560 | 67,980 |
-| 19 | ☐ True Sanshas Xray L | 4 | **6,001,000** | 9,575,000 | 6,000,000 |
+| 14 | ☐ Blood Silver Tag | 1 | **1,523,000** | 2,828,000 | 1,522,000 |
+| 15 | ☐ Glorified Unstable Entropic Radiation Sink Mutaplasmid | 1 | **243,700,000** | 317,600,000 | 243,600,000 |
+| 16 | ☐ Medium Bay Loading Accelerator II | 5 | **15,020,000** | 17,470,000 | 15,010,000 |
+| 17 | ☐ State Strategic Intel | 3 | **67,990** | 79,560 | 67,980 |
+| 18 | ☐ Tetryon Exotic Plasma XL | 12,448 | **6,451** | 8,810 | 6,450 |
+| 19 | ☐ True Sanshas Xray L | 9 | **6,001,000** | 9,575,000 | 6,000,000 |
 
 ### Block 2 · should do · about 5 min
 
@@ -108,7 +108,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 25 | ☐ Cryograph Resolver | 4 | **8,793,000** | 7,147,000 | 8,794,000 |
+| 25 | ☐ Cryograph Resolver | 4 | **8,792,000** | 7,147,000 | 8,793,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
@@ -122,7 +122,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 27 | ☐ Compressed Pyroxeres | 27 | **24.99** | 26.21 | 24.98 |
+| 27 | ☐ Compressed Pyroxeres | 1,224 | **24.99** | 26.21 | 24.98 |
 | 28 | ☐ Heavy Metals | 6 | **2.48** | 3.96 | 2.47 |
 
 ### Block 3 · if there's time · about 3 min
@@ -134,7 +134,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 29 | ☐ Bomb Launcher II | 2,861,000 | **2,861,000** | 2,341,000 | 2,862,000 |
 | 30 | ☐ Compressed Eifyrium | 3,799 | **2,399** | 1,887 | 2,400 |
-| 31 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **13,780,000** | 9,340,000 | 13,790,000 |
+| 31 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **14,980,000** | 9,340,000 | 14,990,000 |
 | 32 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **16,990,000** | 13,785,000 | 17,000,000 |
 
 #### Fix outbid buy orders
@@ -142,10 +142,10 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 33 | ☐ Caldari Navy Antimatter Charge L | 6,737 | **6,805** | 7,660 | 6,804 |
+| 33 | ☐ Caldari Navy Antimatter Charge L | 6,737 | **6,808** | 7,660 | 6,807 |
 | 34 | ☐ Compressed Eifyrium | 1,816 | **1,816** | 2,121 | 1,815 |
-| 35 | ☐ Cryograph Resolver | 6,871,000 | **7,204,000** | 7,774,000 | 7,203,000 |
-| 36 | ☐ Heat Sink II | 714,100 | **714,000** | 714,000 | 729,100 |
+| 35 | ☐ Cryograph Resolver | 6,871,000 | **7,202,000** | 7,773,000 | 7,201,000 |
+| 36 | ☐ Heat Sink II | 714,100 | **714,100** | 714,100 | 729,100 |
 
 ---
-Wallet 561.36M · escrow 755.76M · stock 3.67B · in transit 0.00 · net worth 4.98B (liquidation 3.23B)
+Wallet 561.36M · escrow 755.76M · stock 3.67B · in transit 0.00 · net worth 4.98B (liquidation 3.26B)
