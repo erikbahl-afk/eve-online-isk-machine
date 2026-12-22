@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0961,
- "buy_orders": 5753,
- "buy_orders_reaching_jita": 5680,
+ "ask_ratio_median": 1.0971,
+ "buy_orders": 5761,
+ "buy_orders_reaching_jita": 5688,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6071,
- "sell_orders": 318,
+ "orders": 6078,
+ "sell_orders": 317,
  "share_ask_below_jita": 0.2689,
  "structure_id": 1042508032148,
- "t": 1797904897.7955563,
+ "t": 1797907998.0551507,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -108,15 +108,23 @@
    "type_id": 45785
   },
   {
-   "best_ask": 4990000.0,
-   "gap": 0.499,
+   "best_ask": 1192000.0,
+   "gap": 0.4966,
    "name": "",
-   "s_ask": 2500000.0,
-   "type_id": 45954
+   "s_ask": 600000.0,
+   "type_id": 45814
   }
  ],
- "top_bid_over_jita": [],
- "types": 3816,
- "types_also_in_jita": 3816,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 109000000.0,
+   "gap": 0.0009,
+   "name": "Ferox Navy Issue",
+   "s_bid_reach": 109100000.0,
+   "type_id": 72812
+  }
+ ],
+ "types": 3813,
+ "types_also_in_jita": 3813,
+ "types_bid_over_jita_reaching": 1
 }
