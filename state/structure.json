@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0975,
- "buy_orders": 5850,
- "buy_orders_reaching_jita": 5778,
+ "ask_ratio_median": 1.0907,
+ "buy_orders": 5819,
+ "buy_orders_reaching_jita": 5744,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6181,
- "sell_orders": 331,
- "share_ask_below_jita": 0.2836,
+ "orders": 6146,
+ "sell_orders": 327,
+ "share_ask_below_jita": 0.2852,
  "structure_id": 1042508032148,
- "t": 1797955275.0883968,
+ "t": 1797969652.8048177,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -24,11 +24,18 @@
    "type_id": 25719
   },
   {
-   "best_ask": 19980.0,
-   "gap": 0.832,
+   "best_ask": 91.0,
+   "gap": 0.8829,
    "name": "",
-   "s_ask": 3356.0,
-   "type_id": 84408
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
+  {
+   "best_ask": 8996000.0,
+   "gap": 0.8455,
+   "name": "",
+   "s_ask": 1390000.0,
+   "type_id": 53053
   },
   {
    "best_ask": 169800.0,
@@ -38,11 +45,11 @@
    "type_id": 3301
   },
   {
-   "best_ask": 8000000.0,
-   "gap": 0.6887,
+   "best_ask": 17900.0,
+   "gap": 0.8125,
    "name": "",
-   "s_ask": 2490000.0,
-   "type_id": 46708
+   "s_ask": 3356.0,
+   "type_id": 84408
   },
   {
    "best_ask": 19770000.0,
@@ -94,8 +101,8 @@
    "type_id": 45785
   },
   {
-   "best_ask": 59.65,
-   "gap": 0.4966,
+   "best_ask": 59.64,
+   "gap": 0.4965,
    "name": "",
    "s_ask": 30.03,
    "type_id": 23164
@@ -106,53 +113,60 @@
    "name": "",
    "s_ask": 600000.0,
    "type_id": 45814
-  },
-  {
-   "best_ask": 69390000.0,
-   "gap": 0.4956,
-   "name": "",
-   "s_ask": 35000000.0,
-   "type_id": 48220
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 211100000.0,
-   "gap": 0.0014,
-   "name": "Pith X-Type Large Shield Booster",
-   "s_bid_reach": 211400000.0,
-   "type_id": 19207
+   "best_bid": 10170000.0,
+   "gap": 0.001,
+   "name": "Chaotic Firestorm Filament",
+   "s_bid_reach": 10180000.0,
+   "type_id": 47899
   },
   {
-   "best_bid": 12470000.0,
-   "gap": 0.0008,
-   "name": "Pithum C-Type EM Shield Amplifier",
-   "s_bid_reach": 12480000.0,
-   "type_id": 19215
+   "best_bid": 179400000.0,
+   "gap": 0.0006,
+   "name": "Unstable 100MN Afterburner Mutaplasmid",
+   "s_bid_reach": 179500000.0,
+   "type_id": 47755
   },
   {
-   "best_bid": 13110000.0,
-   "gap": 0.0008,
-   "name": "Chaotic Dark Filament",
-   "s_bid_reach": 13120000.0,
-   "type_id": 47895
+   "best_bid": 21300000.0,
+   "gap": 0.0005,
+   "name": "Chaotic Exotic Filament",
+   "s_bid_reach": 21310000.0,
+   "type_id": 47891
   },
   {
-   "best_bid": 8549000.0,
+   "best_bid": 2498000.0,
    "gap": 0.0004,
-   "name": "Raging Gamma Filament",
-   "s_bid_reach": 8552000.0,
-   "type_id": 47902
+   "name": "Synth Frentix Booster",
+   "s_bid_reach": 2499000.0,
+   "type_id": 28678
   },
   {
-   "best_bid": 46350.0,
+   "best_bid": 33160000.0,
+   "gap": 0.0003,
+   "name": "Loki Propulsion - Wake Limiter",
+   "s_bid_reach": 33170000.0,
+   "type_id": 45621
+  },
+  {
+   "best_bid": 37190000.0,
+   "gap": 0.0003,
+   "name": "Loki Defensive - Covert Reconfiguration",
+   "s_bid_reach": 37200000.0,
+   "type_id": 45595
+  },
+  {
+   "best_bid": 4574000.0,
    "gap": 0.0002,
-   "name": "Crystalline Isogen-10",
-   "s_bid_reach": 46360.0,
-   "type_id": 47975
+   "name": "Mega Pulse Laser II",
+   "s_bid_reach": 4575000.0,
+   "type_id": 3057
   }
  ],
- "types": 3821,
- "types_also_in_jita": 3821,
- "types_bid_over_jita_reaching": 5
+ "types": 3806,
+ "types_also_in_jita": 3806,
+ "types_bid_over_jita_reaching": 7
 }
