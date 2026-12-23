@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0796,
- "buy_orders": 5836,
- "buy_orders_reaching_jita": 5762,
+ "ask_ratio_median": 1.0779,
+ "buy_orders": 5828,
+ "buy_orders_reaching_jita": 5754,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6144,
- "sell_orders": 308,
- "share_ask_below_jita": 0.2829,
+ "orders": 6133,
+ "sell_orders": 305,
+ "share_ask_below_jita": 0.2869,
  "structure_id": 1042508032148,
- "t": 1798020068.1547034,
+ "t": 1798025418.236139,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -31,8 +31,8 @@
    "type_id": 23165
   },
   {
-   "best_ask": 19950.0,
-   "gap": 0.8318,
+   "best_ask": 19820.0,
+   "gap": 0.8307,
    "name": "",
    "s_ask": 3356.0,
    "type_id": 84408
@@ -115,58 +115,8 @@
    "type_id": 48220
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 115700000.0,
-   "gap": 0.0017,
-   "name": "",
-   "s_bid_reach": 115900000.0,
-   "type_id": 57124
-  },
-  {
-   "best_bid": 217.1,
-   "gap": 0.0005,
-   "name": "Isogen",
-   "s_bid_reach": 217.2,
-   "type_id": 37
-  },
-  {
-   "best_bid": 4980.0,
-   "gap": 0.0002,
-   "name": "Cadmium",
-   "s_bid_reach": 4981.0,
-   "type_id": 16643
-  },
-  {
-   "best_bid": 58.54,
-   "gap": 0.0002,
-   "name": "Mexallon",
-   "s_bid_reach": 58.55,
-   "type_id": 36
-  },
-  {
-   "best_bid": 7815.0,
-   "gap": 0.0001,
-   "name": "Platinum",
-   "s_bid_reach": 7816.0,
-   "type_id": 16644
-  },
-  {
-   "best_bid": 862600.0,
-   "gap": 0.0001,
-   "name": "Multispectral ECM II",
-   "s_bid_reach": 862700.0,
-   "type_id": 2567
-  },
-  {
-   "best_bid": 8745000.0,
-   "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 8746000.0,
-   "type_id": 85846
-  }
- ],
- "types": 3796,
- "types_also_in_jita": 3796,
- "types_bid_over_jita_reaching": 7
+ "top_bid_over_jita": [],
+ "types": 3793,
+ "types_also_in_jita": 3793,
+ "types_bid_over_jita_reaching": 0
 }
