@@ -3021,7 +3021,7 @@ type_id,name,volume,group_id
 57125,,1,300
 57126,High-grade Rapture Delta,1,300
 57127,High-grade Rapture Epsilon,1,300
-57128,,1,300
+57128,High-grade Rapture Omega,1,300
 57207,Mining Barge Operations,1,4091
 57319,Mobile Cynosural Beacon,400,4093
 57442,Counter-Subversion Sensor Array,2,526
@@ -3047,6 +3047,7 @@ type_id,name,volume,group_id
 57464,,8,4096
 57465,,8,4096
 57466,,10,
+57469,Goal-Orienting Neurolink Stabilizer,,
 57470,U-C Trigger Neurolink Conduit,16,334
 57472,S-R Trigger Neurolink Conduit,16,334
 57473,G-O Trigger Neurolink Conduit,16,334

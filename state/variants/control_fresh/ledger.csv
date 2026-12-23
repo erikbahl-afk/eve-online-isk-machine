@@ -635,3 +635,4 @@ t,event,hub,type_id,qty,price,cash_delta,note
 1797992203,buy_fill,jita,30021,1,3447.0,-3447.0,o3
 1797998203,buy_fill,jita,30021,499,3447.0,-1720053.0,o3
 1797998203,buy_fill,jita,2506,85,448.4,-38114.0,o46
+1798005404,buy_fill,jita,30021,37,3447.0,-127539.0,o3
