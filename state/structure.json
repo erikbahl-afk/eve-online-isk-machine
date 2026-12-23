@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0561,
- "buy_orders": 5799,
- "buy_orders_reaching_jita": 5725,
+ "buy_orders": 5801,
+ "buy_orders_reaching_jita": 5727,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6099,
+ "orders": 6101,
  "sell_orders": 300,
- "share_ask_below_jita": 0.3135,
+ "share_ask_below_jita": 0.3175,
  "structure_id": 1042508032148,
- "t": 1798063257.6880295,
+ "t": 1798064075.1212864,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -117,42 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 17820000.0,
-   "gap": 0.0006,
-   "name": "Republic Fleet Medium Cap Battery",
-   "s_bid_reach": 17830000.0,
-   "type_id": 41215
-  },
-  {
-   "best_bid": 1855000.0,
-   "gap": 0.0005,
-   "name": "Entropic Radiation Sink II",
-   "s_bid_reach": 1856000.0,
-   "type_id": 47911
-  },
-  {
-   "best_bid": 6395000000.0,
-   "gap": 0.0005,
-   "name": "",
-   "s_bid_reach": 6398000000.0,
-   "type_id": 35836
-  },
-  {
-   "best_bid": 49120000.0,
-   "gap": 0.0004,
-   "name": "Thukker Large Cap Battery",
-   "s_bid_reach": 49140000.0,
-   "type_id": 41220
-  },
-  {
-   "best_bid": 35310000.0,
+   "best_bid": 28760000.0,
    "gap": 0.0003,
-   "name": "Dread Guristas Warp Scrambler",
-   "s_bid_reach": 35320000.0,
-   "type_id": 14256
+   "name": "Mysterious GalNet Crate II",
+   "s_bid_reach": 28770000.0,
+   "type_id": 79186
+  },
+  {
+   "best_bid": 28860000.0,
+   "gap": 0.0003,
+   "name": "Mysterious GalNet Crate",
+   "s_bid_reach": 28870000.0,
+   "type_id": 78889
+  },
+  {
+   "best_bid": 97880000.0,
+   "gap": 0.0001,
+   "name": "Shadow Serpentis Inertial Stabilizers",
+   "s_bid_reach": 97890000.0,
+   "type_id": 34483
   }
  ],
- "types": 3795,
- "types_also_in_jita": 3795,
- "types_bid_over_jita_reaching": 5
+ "types": 3793,
+ "types_also_in_jita": 3793,
+ "types_bid_over_jita_reaching": 3
 }
