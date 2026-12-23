@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0796,
- "buy_orders": 5809,
- "buy_orders_reaching_jita": 5735,
+ "ask_ratio_median": 1.0778,
+ "buy_orders": 5797,
+ "buy_orders_reaching_jita": 5724,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6134,
- "sell_orders": 325,
- "share_ask_below_jita": 0.2846,
+ "orders": 6108,
+ "sell_orders": 311,
+ "share_ask_below_jita": 0.2925,
  "structure_id": 1042508032148,
- "t": 1797992491.1339073,
+ "t": 1797998450.393696,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -24,6 +24,13 @@
    "type_id": 25719
   },
   {
+   "best_ask": 91.0,
+   "gap": 0.8829,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
+  {
    "best_ask": 8996000.0,
    "gap": 0.8455,
    "name": "",
@@ -31,8 +38,8 @@
    "type_id": 53053
   },
   {
-   "best_ask": 19980.0,
-   "gap": 0.832,
+   "best_ask": 19970.0,
+   "gap": 0.8319,
    "name": "",
    "s_ask": 3356.0,
    "type_id": 84408
@@ -106,32 +113,32 @@
    "name": "",
    "s_ask": 500000.0,
    "type_id": 46819
-  },
-  {
-   "best_ask": 375000000.0,
-   "gap": 0.4933,
-   "name": "",
-   "s_ask": 190000000.0,
-   "type_id": 34650
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 2885000.0,
-   "gap": 0.0007,
-   "name": "",
-   "s_bid_reach": 2887000.0,
-   "type_id": 18837
+   "best_bid": 3.68,
+   "gap": 0.0027,
+   "name": "Tritanium",
+   "s_bid_reach": 3.69,
+   "type_id": 34
   },
   {
-   "best_bid": 4046000.0,
+   "best_bid": 46440.0,
    "gap": 0.0002,
-   "name": "State Security Token",
-   "s_bid_reach": 4047000.0,
-   "type_id": 96517
+   "name": "Crystalline Isogen-10",
+   "s_bid_reach": 46450.0,
+   "type_id": 47975
+  },
+  {
+   "best_bid": 683800000.0,
+   "gap": 0.0001,
+   "name": "Large Skill Injector",
+   "s_bid_reach": 683900000.0,
+   "type_id": 40520
   }
  ],
- "types": 3801,
- "types_also_in_jita": 3801,
- "types_bid_over_jita_reaching": 2
+ "types": 3781,
+ "types_also_in_jita": 3781,
+ "types_bid_over_jita_reaching": 3
 }

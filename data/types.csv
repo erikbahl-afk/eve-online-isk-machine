@@ -2928,7 +2928,7 @@ type_id,name,volume,group_id
 53856,Low-grade Nirvana Delta,1,300
 53857,,1,300
 53892,,1,300
-53893,High-grade Savior Delta,,
+53893,High-grade Savior Delta,1,300
 53894,High-grade Savior Epsilon,,
 53895,High-grade Savior Omega,1,300
 53898,Mid-grade Savior Gamma,,
@@ -3010,6 +3010,7 @@ type_id,name,volume,group_id
 57111,Low-grade Rapture Beta,1,300
 57112,Low-grade Rapture Gamma,,
 57113,Low-grade Rapture Delta,1,300
+57114,,1,300
 57117,Mid-grade Rapture Alpha,1,300
 57118,,1,
 57119,Mid-grade Rapture Gamma,1,300
