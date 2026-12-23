@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0876,
- "buy_orders": 5832,
- "buy_orders_reaching_jita": 5758,
+ "ask_ratio_median": 1.0708,
+ "buy_orders": 5811,
+ "buy_orders_reaching_jita": 5737,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6140,
- "sell_orders": 308,
- "share_ask_below_jita": 0.2789,
+ "orders": 6111,
+ "sell_orders": 300,
+ "share_ask_below_jita": 0.2908,
  "structure_id": 1042508032148,
- "t": 1798048848.8958814,
+ "t": 1798052408.6165297,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -31,8 +31,8 @@
    "type_id": 53053
   },
   {
-   "best_ask": 169000.0,
-   "gap": 0.8225,
+   "best_ask": 169700.0,
+   "gap": 0.8232,
    "name": "",
    "s_ask": 30000.0,
    "type_id": 3301
@@ -117,42 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 350.3,
-   "gap": 0.0003,
-   "name": "",
-   "s_bid_reach": 350.4,
-   "type_id": 74525
+   "best_bid": 32400000.0,
+   "gap": 0.0074,
+   "name": "Glorified Gravid Ballistic Control System Mutaplasmid",
+   "s_bid_reach": 32640000.0,
+   "type_id": 85653
   },
   {
-   "best_bid": 376.0,
-   "gap": 0.0003,
-   "name": "Compressed Ytirium",
-   "s_bid_reach": 376.1,
-   "type_id": 75279
-  },
-  {
-   "best_bid": 60250.0,
+   "best_bid": 99850.0,
    "gap": 0.0002,
-   "name": "Imperial Strategic Intel",
-   "s_bid_reach": 60260.0,
-   "type_id": 97551
+   "name": "Datacore - Nanite Engineering",
+   "s_bid_reach": 99870.0,
+   "type_id": 20416
   },
   {
-   "best_bid": 831900000.0,
+   "best_bid": 8594000.0,
    "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 832000000.0,
-   "type_id": 85473
-  },
-  {
-   "best_bid": 8501.0,
-   "gap": 0.0001,
-   "name": "Rogue Anoikis Telemetry",
-   "s_bid_reach": 8502.0,
-   "type_id": 97546
+   "name": "Raging Gamma Filament",
+   "s_bid_reach": 8595000.0,
+   "type_id": 47902
   }
  ],
- "types": 3813,
- "types_also_in_jita": 3813,
- "types_bid_over_jita_reaching": 5
+ "types": 3801,
+ "types_also_in_jita": 3801,
+ "types_bid_over_jita_reaching": 3
 }
