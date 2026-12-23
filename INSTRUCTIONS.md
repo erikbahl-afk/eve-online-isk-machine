@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Wed 23 Dec 03:29 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Wed 23 Dec 04:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 31 · **Est. time:** 20 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -23,7 +23,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 1 | ☐ 'Cartel' Power Diagnostic System I | 67,020,000 | **66,940,000** | 30,280,000 | 66,950,000 |
-| 2 | ☐ Crystalline Carbonide Armor Plate | 11,930 | **10,970** | 8,844 | 10,980 |
+| 2 | ☐ Crystalline Carbonide Armor Plate | 11,930 | **10,950** | 8,844 | 10,960 |
 | 3 | ☐ Exigent Medium Drone Firepower Mutaplasmid | 33,070,000 | **34,860,000** | 27,230,000 | 34,870,000 |
 
 #### Fix outbid buy orders
@@ -52,8 +52,8 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 7 | ☐ Dual Heavy Pulse Laser II | 4,298,000 | **3,991,000** | 3,933,000 | 3,992,000 |
-| 8 | ☐ Limited Expanded 'Archiver' Cargo | 47,610,000 | **47,300,000** | 25,080,000 | 47,310,000 |
+| 7 | ☐ Dual Heavy Pulse Laser II | 4,298,000 | **3,992,000** | 3,933,000 | 3,993,000 |
+| 8 | ☐ Limited Expanded 'Archiver' Cargo | 47,610,000 | **47,290,000** | 25,080,000 | 47,300,000 |
 
 ## 9. ☐ Jump clone to Jita IV - Moon 4 - Caldari Navy Assembly Plant
 _Clone Bay → Jump Clone → Jita IV - Moon 4 - Caldari Navy Assembly Plant. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
@@ -67,26 +67,26 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 10 | ☐ Golem Exoplanets Hunter SKIN | 107,900,000 | **105,600,000** | 102,266,166 | 105,700,000 |
-| 11 | ☐ Gravid Vorton Tuning System Mutaplasmid | 84,990,000 | **84,380,000** | 60,970,000 | 84,390,000 |
-| 12 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I | 374,700,000 | **599,600,000** | 374,700,000 | 599,700,000 |
-| 13 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 391,900,000 | **391,500,000** | 330,074,574 | 391,600,000 |
+| 10 | ☐ Gravid Vorton Tuning System Mutaplasmid | 84,990,000 | **84,380,000** | 60,970,000 | 84,390,000 |
+| 11 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I | 374,700,000 | **599,600,000** | 374,700,000 | 599,700,000 |
+| 12 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 391,900,000 | **391,500,000** | 330,074,574 | 391,600,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 14 | ☐ Monitor | 279,400,000 | **286,100,000** | 341,100,000 | 286,000,000 |
-| 15 | ☐ Vigilance Resonance Key | 18,520,000 | **19,110,000** | 20,720,000 | 19,100,000 |
+| 13 | ☐ Monitor | 279,400,000 | **286,100,000** | 341,100,000 | 286,000,000 |
+| 14 | ☐ Vigilance Resonance Key | 18,520,000 | **19,110,000** | 20,690,000 | 19,100,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 16 | ☐ Centum C-Type Multispectrum Energized Membrane | 1 | **161,300,000** | 202,000,000 | 161,200,000 |
-| 17 | ☐ Compressed Kylixium II-Grade | 492,140 | **278.20** | 317.70 | 278.10 |
+| 15 | ☐ Centum C-Type Multispectrum Energized Membrane | 1 | **161,300,000** | 202,000,000 | 161,200,000 |
+| 16 | ☐ Compressed Kylixium II-Grade | 492,140 | **278.20** | 317.70 | 278.10 |
+| 17 | ☐ Compressed Pyroxeres II-Grade | 1 | **26.15** | 30.44 | 26.14 |
 | 18 | ☐ Corelum B-Type Multispectrum Energized Membrane | 1 | **217,600,000** | 300,800,000 | 217,500,000 |
 
 ### Block 2 · should do · about 4 min
@@ -98,23 +98,23 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 19 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 | 102,038,970 | **102,038,970** | 102,038,970 | 99,000,000 |
 | 20 | ☐ Dread Guristas Rocket Launcher | 38,540,000 | **37,870,000** | 37,141,300 | 37,880,000 |
-| 21 | ☐ Men's 'Precision' Boots | 39,087,301 | **39,087,301** | 39,087,301 | 27,380,000 |
-| 22 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **16,470,000** | 13,785,000 | 16,480,000 |
+| 21 | ☐ Golem Exoplanets Hunter SKIN | 107,900,000 | **105,600,000** | 102,266,166 | 105,700,000 |
+| 22 | ☐ Men's 'Precision' Boots | 39,087,301 | **39,087,301** | 39,087,301 | 27,380,000 |
+| 23 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **16,430,000** | 13,785,000 | 16,440,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 23 | ☐ Cryograph Resolver | 4 | **9,399,000** | 7,147,000 | 9,400,000 |
+| 24 | ☐ Cryograph Resolver | 4 | **9,399,000** | 7,147,000 | 9,400,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 24 | ☐ Compressed Pyroxeres II-Grade | 1 | **26.15** | 30.44 | 26.14 |
-| 25 | ☐ Heavy Metals | 6 | **2.49** | 3.73 | 2.48 |
+| 25 | ☐ Heavy Metals | 6 | **2.50** | 3.73 | 2.49 |
 
 ### Block 3 · if there's time · about 2 min
 
@@ -125,7 +125,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 26 | ☐ Bomb Launcher II | 2,861,000 | **2,861,000** | 2,341,000 | 2,862,000 |
 | 27 | ☐ Compressed Eifyrium | 3,799 | **2,474** | 1,887 | 2,475 |
-| 28 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **18,950,000** | 9,340,000 | 18,960,000 |
+| 28 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **17,970,000** | 9,340,000 | 17,980,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
