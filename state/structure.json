@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0704,
- "buy_orders": 5794,
- "buy_orders_reaching_jita": 5720,
+ "ask_ratio_median": 1.0561,
+ "buy_orders": 5799,
+ "buy_orders_reaching_jita": 5725,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6092,
- "sell_orders": 298,
- "share_ask_below_jita": 0.292,
+ "orders": 6099,
+ "sell_orders": 300,
+ "share_ask_below_jita": 0.3135,
  "structure_id": 1042508032148,
- "t": 1798056083.7021875,
+ "t": 1798063257.6880295,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -17,8 +17,8 @@
    "type_id": 25719
   },
   {
-   "best_ask": 19820.0,
-   "gap": 0.8307,
+   "best_ask": 19810.0,
+   "gap": 0.8306,
    "name": "",
    "s_ask": 3356.0,
    "type_id": 84408
@@ -36,6 +36,13 @@
    "name": "",
    "s_ask": 30000.0,
    "type_id": 3301
+  },
+  {
+   "best_ask": 69.95,
+   "gap": 0.8067,
+   "name": "",
+   "s_ask": 13.52,
+   "type_id": 21594
   },
   {
    "best_ask": 13500000.0,
@@ -106,123 +113,46 @@
    "name": "",
    "s_ask": 190000000.0,
    "type_id": 34650
-  },
-  {
-   "best_ask": 4900000.0,
-   "gap": 0.4898,
-   "name": "",
-   "s_ask": 2500000.0,
-   "type_id": 45954
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 210400000.0,
+   "best_bid": 17820000.0,
+   "gap": 0.0006,
+   "name": "Republic Fleet Medium Cap Battery",
+   "s_bid_reach": 17830000.0,
+   "type_id": 41215
+  },
+  {
+   "best_bid": 1855000.0,
    "gap": 0.0005,
-   "name": "Radical Drone Damage Amplifier Mutaplasmid",
-   "s_bid_reach": 210500000.0,
-   "type_id": 60476
+   "name": "Entropic Radiation Sink II",
+   "s_bid_reach": 1856000.0,
+   "type_id": 47911
   },
   {
-   "best_bid": 227800000.0,
+   "best_bid": 6395000000.0,
+   "gap": 0.0005,
+   "name": "",
+   "s_bid_reach": 6398000000.0,
+   "type_id": 35836
+  },
+  {
+   "best_bid": 49120000.0,
    "gap": 0.0004,
-   "name": "",
-   "s_bid_reach": 227900000.0,
-   "type_id": 33404
+   "name": "Thukker Large Cap Battery",
+   "s_bid_reach": 49140000.0,
+   "type_id": 41220
   },
   {
-   "best_bid": 25090000.0,
-   "gap": 0.0004,
-   "name": "Mantis II",
-   "s_bid_reach": 25100000.0,
-   "type_id": 40567
-  },
-  {
-   "best_bid": 41080000.0,
-   "gap": 0.0002,
-   "name": "Coreli A-Type 1MN Afterburner",
-   "s_bid_reach": 41090000.0,
-   "type_id": 18692
-  },
-  {
-   "best_bid": 41970.0,
-   "gap": 0.0002,
-   "name": "Heuristic Selfassemblers",
-   "s_bid_reach": 41980.0,
-   "type_id": 30022
-  },
-  {
-   "best_bid": 45090000.0,
-   "gap": 0.0002,
-   "name": "Coreli A-Type Small Remote Armor Repairer",
-   "s_bid_reach": 45100000.0,
-   "type_id": 18985
-  },
-  {
-   "best_bid": 468700000.0,
-   "gap": 0.0002,
-   "name": "",
-   "s_bid_reach": 468800000.0,
-   "type_id": 52254
-  },
-  {
-   "best_bid": 5194.0,
-   "gap": 0.0002,
-   "name": "Fullerite-C72",
-   "s_bid_reach": 5195.0,
-   "type_id": 30373
-  },
-  {
-   "best_bid": 57110000.0,
-   "gap": 0.0002,
-   "name": "Large Trimark Armor Pump II",
-   "s_bid_reach": 57120000.0,
-   "type_id": 26302
-  },
-  {
-   "best_bid": 576200000.0,
-   "gap": 0.0002,
-   "name": "",
-   "s_bid_reach": 576300000.0,
-   "type_id": 63140
-  },
-  {
-   "best_bid": 6130.0,
-   "gap": 0.0002,
-   "name": "",
-   "s_bid_reach": 6131.0,
-   "type_id": 29618
-  },
-  {
-   "best_bid": 7334.0,
-   "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 7335.0,
-   "type_id": 30268
-  },
-  {
-   "best_bid": 75380000.0,
-   "gap": 0.0001,
-   "name": "Unstable Large Armor Plate Mutaplasmid",
-   "s_bid_reach": 75390000.0,
-   "type_id": 47818
-  },
-  {
-   "best_bid": 75880000.0,
-   "gap": 0.0001,
-   "name": "Imperial Navy Stasis Webifier",
-   "s_bid_reach": 75890000.0,
-   "type_id": 98845
-  },
-  {
-   "best_bid": 8471.0,
-   "gap": 0.0001,
-   "name": "Fullerite-C70",
-   "s_bid_reach": 8472.0,
-   "type_id": 30372
+   "best_bid": 35310000.0,
+   "gap": 0.0003,
+   "name": "Dread Guristas Warp Scrambler",
+   "s_bid_reach": 35320000.0,
+   "type_id": 14256
   }
  ],
  "types": 3795,
  "types_also_in_jita": 3795,
- "types_bid_over_jita_reaching": 16
+ "types_bid_over_jita_reaching": 5
 }

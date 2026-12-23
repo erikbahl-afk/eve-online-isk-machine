@@ -99,7 +99,7 @@
   "key": "stale_sell:52",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Shrapnel Bomb in amarr still has 14 left after 36 days (small: under the dust line)."
+  "text": "Sell order for Shrapnel Bomb in amarr still has 11 left after 36 days (small: under the dust line)."
  },
  {
   "key": "stale_stock:amarr:11540",
