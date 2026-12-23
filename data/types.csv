@@ -1520,7 +1520,7 @@ type_id,name,volume,group_id
 22126,Mid-grade Snake Beta,1,300
 22127,Mid-grade Snake Delta,1,300
 22128,Mid-grade Snake Epsilon,1,300
-22130,,1,300
+22130,Mid-grade Snake Omega,1,300
 22137,Mid-grade Talisman Omega,1,300
 22229,Ice Harvester II,5,464
 22242,,0.01,268
@@ -1740,7 +1740,7 @@ type_id,name,volume,group_id
 26084,Large Core Defense Field Purger I,20,774
 26088,Large Core Defense Field Extender I,20,774
 26288,Large Explosive Armor Reinforcer II,20,773
-26290,,20,
+26290,Large Kinetic Armor Reinforcer II,20,773
 26292,,20,
 26294,Large Auxiliary Nano Pump II,20,
 26296,Large Nanobot Accelerator II,20,773

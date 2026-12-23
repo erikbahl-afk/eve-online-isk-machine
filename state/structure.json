@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0787,
- "buy_orders": 5834,
- "buy_orders_reaching_jita": 5761,
+ "ask_ratio_median": 1.0836,
+ "buy_orders": 5828,
+ "buy_orders_reaching_jita": 5753,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6142,
+ "orders": 6136,
  "sell_orders": 308,
- "share_ask_below_jita": 0.288,
+ "share_ask_below_jita": 0.276,
  "structure_id": 1042508032148,
- "t": 1798005653.9606502,
+ "t": 1798012389.3743243,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -22,13 +22,6 @@
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
-  },
-  {
-   "best_ask": 90.99,
-   "gap": 0.8828,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
   },
   {
    "best_ask": 19970.0,
@@ -113,39 +106,17 @@
    "name": "",
    "s_ask": 500000.0,
    "type_id": 46819
-  }
- ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 423500000.0,
-   "gap": 0.0701,
-   "name": "Sansha Ship Blueprint Crate",
-   "s_bid_reach": 453200000.0,
-   "type_id": 98869
   },
   {
-   "best_bid": 284700000.0,
-   "gap": 0.0004,
-   "name": "Monitor",
-   "s_bid_reach": 284800000.0,
-   "type_id": 45534
-  },
-  {
-   "best_bid": 48780000.0,
-   "gap": 0.0002,
-   "name": "Thukker Large Cap Battery",
-   "s_bid_reach": 48790000.0,
-   "type_id": 41220
-  },
-  {
-   "best_bid": 532100.0,
-   "gap": 0.0002,
+   "best_ask": 375000000.0,
+   "gap": 0.4933,
    "name": "",
-   "s_bid_reach": 532200.0,
-   "type_id": 902
+   "s_ask": 190000000.0,
+   "type_id": 34650
   }
  ],
+ "top_bid_over_jita": [],
  "types": 3790,
  "types_also_in_jita": 3790,
- "types_bid_over_jita_reaching": 4
+ "types_bid_over_jita_reaching": 0
 }
