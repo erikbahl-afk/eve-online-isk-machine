@@ -79,6 +79,12 @@ def test_day_and_stats():
     d.rows["jita"] = d.rows["jita"].drop(columns=["ask_beat", "bid_beat"])
     f2 = d.frame()
     assert list(f2.columns) == market.DAILY_COLS and f2.ask_beat.iloc[0] == 0
+    # held types are stored even below the daily value floor, so rival activity on them is visible (12-23)
+    assert len(d.frame(min_isk=1e12)) == 0
+    d.keep = {7}
+    assert list(d.frame(min_isk=1e12).type_id) == [7]
+    from trader.run import held_types
+    assert held_types({"inventory": {"jita": {"5": {}}}, "orders": [{"type_id": 9}]}) == {5, 9}
 
 
 def test_fill_and_session():

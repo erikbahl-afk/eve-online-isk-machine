@@ -205,12 +205,16 @@ def main():
             traceback.print_exc()
             health[f"variant:{v['name']}"] = {"note": f"experiment failed: {type(e).__name__}: {e}"[:120]}
             continue
+        day.keep |= held_types(r["pf"])
         variants[v["name"]] = {"nw": r["val"]["nw_book"], "realized": r["pf"]["pnl"]["realized"], "note": v["note"],
                                "start": r["pf"]["start_isk"], "kind": v.get("kind", "regular"),
                                "liquid": r["val"]["nw_liquid"]}
     lap("experiments")
     r = run_portfolio(cfg, STATE, shared)
     pf, val, plan = r["pf"], r["val"], r["plan"]
+    day.keep |= held_types(pf)
+    with open(CACHE / "day.pkl", "wb") as f:  # again, with the held types to keep at the next flush
+        pickle.dump(day, f)
     lap("main portfolio")
     corner = corners.scan_all(cfg, Fees(cfg), books, stats, tops, val["nw_book"], today)
     lookup(esi, types, corner.type_id.head(15) if len(corner) else [], [])
@@ -276,6 +280,12 @@ def merge(base, over):
     for k, v in over.items():
         out[k] = merge(base.get(k, {}), v) if isinstance(v, dict) else v
     return out
+
+
+def held_types(pf):
+    """type_ids a portfolio holds or has orders on (kept in the daily files so rival activity is visible, 12-23)."""
+    ids = {int(t) for inv in pf.get("inventory", {}).values() for t in inv}
+    return ids | {int(o["type_id"]) for o in pf.get("orders", [])}
 
 
 def run_portfolio(cfg, sdir, sh):

@@ -152,6 +152,7 @@ class Day:
         self.rows = {}
         self.hours = {}
         self.hb = {}  # hub -> hours observed per UTC block
+        self.keep = set()  # type_ids held or on order by any portfolio: stored even when they trade little
 
     def add(self, hub, agg, t0, t1):
         old = self.rows.get(hub)
@@ -176,7 +177,8 @@ class Day:
             d["hours"] = self.hours.get(hub, 0.0)
             for b, h in enumerate(self.hb.get(hub, [0.0] * NB)):
                 d[f"hours{b}"] = h
-            parts.append(d[(d.ask_isk + d.bid_isk) >= min_isk])
+            keep = getattr(self, "keep", set())  # Days cached before 12-23 have no keep set
+            parts.append(d[((d.ask_isk + d.bid_isk) >= min_isk) | d.type_id.isin(keep)])
         if not parts:
             return pd.DataFrame(columns=DAILY_COLS)
         return pd.concat(parts, ignore_index=True)[DAILY_COLS]

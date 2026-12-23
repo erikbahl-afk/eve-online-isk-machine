@@ -958,3 +958,17 @@
 - Alerts (26): liq 66% / Typhoon 8.8% / Golem 8.2% / Valdimar 8.2%: the legacy lot, listed (over 8% only because NW fell). **Standup M-Set 7 d (new, medium)**: ours is the cheapest ask (374.7M vs next 599.7M), on top 73% of checks, 26 trades/14 d at ~376M: fine.
   Other stale sells: step-down or dust. Amarr components and Jita ore stock: dust. 10k SP: user. No push lines hit. Thresholds kept.
 - Next: Thu 12-24: imports_only / start_1b_defer kill-or-keep. Sat: did Loki clear? Is liq up? Later: add held items to the daily scan so rival detection covers them.
+
+## 2026-12-23 · open questions (none due) → time efficiency + held-item scan (Wednesday)
+- Open questions: none to do before go-live (Q4 parked; Q5/6/9 only once live). Added Tue's gap as a small question and closed it today: held items that trade little were missing from rival detection.
+- **Cause:** `Day.flush` dropped every row under `daily_min_isk` (1M/day traded), so held items with thin books (Cartel PDS, Typhoon, Golem) never reached `data/daily/` and showed "0 beats".
+  **Fixed:** `Day.keep` gets the types every portfolio holds or has orders on (`run.held_types`, after each portfolio runs). Those rows are stored whatever their volume. Test added, 54 pass. Rival counts on held items are accurate from tomorrow's file on.
+- Time, main sessions: the last 7 were all full (frac 1.0, 1055–1490 s). Today's plan: 31 steps, 1205 s of 1500, 33 skipped under 1.0 M/min. Rates: Amarr/Jita reprices 2–131 M/min, new buys 5–34 M/min, and a tail
+  (steps 27–30, 100 s) at 0.7–1.5 M/min worth 1.7M. Main isn't short of time, so min_step_value_frac 0.0002 stays.
+- Variants: time-capped at 1455–1490 s are control_fresh, fill_floor, no_imports, stale_step_20, start_1b. Upkeep under 5 M/min uses 270–620 s per plan (no_imports 620 s for 26M).
+  start_1b_defer runs at 1270 s with 325 s still under 5 M/min, because deferring only reorders the steps and there's slack. Judge it Thu against start_1b (realized, new bids per session).
+  secs_* can't be checked until we have real session logs.
+- Next main session: **Fri 12-25 18:25 PT** (the last one was Sun 12-20). Loki exit (Tue), Golem/Valdimar/13933/Boots and the Wightstorm leftovers move only then. Typhoon (1 @ 391.9M) still waits on the user's floor call.
+- Alerts (26), same as Tue: liq 66% / Typhoon 8.8% / Golem 8.2% / Valdimar 8.2%: the legacy lot, listed, no session since. Standup M-Set: cheapest ask, fine. Other stale sells: step-down or dust.
+  Amarr components / Jita ore: dust. 10k SP: user. No push lines hit (liq ≥ 50%, no position > 15%). Thresholds kept.
+- Next: Thu 12-24: imports_only / start_1b_defer kill-or-keep. Tue: re-run bot detection with held items in the files (Cartel, Typhoon).
