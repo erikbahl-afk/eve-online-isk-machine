@@ -369,6 +369,7 @@ type_id,name,volume,group_id
 7447,425mm Prototype Gauss Gun,20,74
 7451,,20,74
 7579,Modal Light Neutron Particle Accelerator I,5,74
+7783,,20,74
 8027,Prototype 'Arbalest' Rapid Light Missile Launcher,10,511
 8105,'Arbalest' Heavy Missile Launcher,10,510
 8263,,5,
@@ -711,7 +712,7 @@ type_id,name,volume,group_id
 13957,Dark Blood Large Armor Repairer,50,62
 13959,True Sansha Medium Armor Repairer,10,62
 13960,Dark Blood Medium Armor Repairer,10,62
-13963,True Sansha Small Armor Repairer,,
+13963,True Sansha Small Armor Repairer,5,62
 13964,Dark Blood Small Armor Repairer,5,62
 13965,Dread Guristas EM Shield Hardener,5,77
 13969,Dread Guristas Multispectrum Shield Hardener,5,77
@@ -772,6 +773,7 @@ type_id,name,volume,group_id
 14146,True Sansha Capacitor Power Relay,5,767
 14148,Dark Blood Small Energy Nosferatu,5,68
 14152,,5,68
+14154,,5,68
 14156,Dark Blood Medium Energy Nosferatu,5,68
 14158,True Sansha Medium Energy Nosferatu,5,68
 14160,,5,71
@@ -1067,6 +1069,7 @@ type_id,name,volume,group_id
 17841,,2500,25
 17843,Vexor Navy Issue,10000,26
 17859,,0.3,476
+17861,Inferno XL Torpedo,,
 17871,Inherent Implants 'Noble' Remote Armor Repair Systems RA-703,1,738
 17887,Oxygen Isotopes,0.03,423
 17888,Nitrogen Isotopes,0.03,423
@@ -1118,6 +1121,7 @@ type_id,name,volume,group_id
 18799,Corelum C-Type Multispectrum Energized Membrane,5,326
 18807,Corelum C-Type Thermal Energized Membrane,5,326
 18809,Corelum B-Type Multispectrum Energized Membrane,5,326
+18811,Corelum B-Type Kinetic Energized Membrane,,
 18813,Corelum B-Type Explosive Energized Membrane,5,326
 18817,Corelum B-Type Thermal Energized Membrane,5,326
 18819,Corelum A-Type Multispectrum Energized Membrane,5,326
@@ -1611,6 +1615,7 @@ type_id,name,volume,group_id
 23707,,5,639
 23719,Light Shield Maintenance Bot I,,
 23785,'Bailey' 1600mm Steel Plates,20,329
+23789,,10,329
 23797,,10,62
 23803,'Censer' Medium Cap Battery,10,61
 23805,'Thurifer' Large Cap Battery,15,61
@@ -1917,7 +1922,7 @@ type_id,name,volume,group_id
 28578,Ice Harvester Upgrade II,5,546
 28606,Orca,500000,941
 28609,Heavy Interdiction Cruisers,,
-28646,,25,658
+28646,Covert Cynosural Field Generator I,25,658
 28652,Covert Jump Portal Generator I,125,4127
 28656,Black Ops,,
 28659,Paladin,50000,900
@@ -2091,7 +2096,7 @@ type_id,name,volume,group_id
 31342,Medium Targeting Systems Stabilizer II,10,786
 31358,Small Ancillary Current Router I,5,781
 31360,Medium Ancillary Current Router I,10,781
-31362,Capital Ancillary Current Router I,,
+31362,Capital Ancillary Current Router I,40,781
 31364,Small Ancillary Current Router II,5,781
 31366,Medium Ancillary Current Router II,10,781
 31370,Small Capacitor Control Circuit I,5,
@@ -2159,6 +2164,7 @@ type_id,name,volume,group_id
 31884,Federation Navy Ogre,25,100
 31888,Republic Fleet Warrior,5,100
 31890,Republic Fleet Valkyrie,10,100
+31892,,25,100
 31894,,25,100
 31900,Imperial Navy 1600mm Steel Plates,20,329
 31902,Federation Navy 1600mm Steel Plates,20,329
@@ -2604,6 +2610,7 @@ type_id,name,volume,group_id
 43556,Skirmish Command Burst II,60,1770
 43662,Gallente Phenomena Generator,,
 43681,'Excavator' Ice Harvesting Drone,1100,101
+43682,,0.1,1818
 43688,Astral Mining Inc. Strong Box,,
 43694,'Augmented' Mining Drone,5,101
 43699,Ice Harvesting Drone I,,
@@ -3264,7 +3271,7 @@ type_id,name,volume,group_id
 82301,Compressed Kylixium II-Grade,0.012,4755
 82302,Compressed Kylixium III-Grade,,
 82303,Compressed Kylixium IV-Grade,0.012,4755
-82304,,0.04,4756
+82304,Compressed Nocxite,0.04,4756
 82312,Compressed Hezorime,0.05,4758
 82314,Compressed Hezorime III-Grade,0.05,4758
 82432,Admiral Noir's - Spiced Rum,0.1,1194
