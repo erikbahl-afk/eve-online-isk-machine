@@ -3263,6 +3263,7 @@ type_id,name,volume,group_id
 81144,Superionic Ice,1.5,4729
 81349,Fermionic Sequencer,,
 81350,Kerr Sequencer,0.001,4725
+81603,,0.1,1194
 81826,Metenox Moon Drill,6000,4744
 81920,Integrated Moon Drill Armature,3000,4086
 81948,Consortium Small Tractor Beam,50,650
@@ -3742,7 +3743,7 @@ type_id,name,volume,group_id
 98718,,50,62
 98721,,5,212
 98722,Cryonic 100MN Afterburner,5,46
-98817,,25,5272
+98817,True Sansha Reactive Shield Hardener,25,5272
 98831,Kattar’s Modified Tracking Disruptor,5,291
 98839,Cryonic Component,0.001,1194
 98840,True Cryonic Component,0.001,1194
