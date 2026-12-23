@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0782,
- "buy_orders": 5871,
- "buy_orders_reaching_jita": 5797,
+ "ask_ratio_median": 1.0708,
+ "buy_orders": 5853,
+ "buy_orders_reaching_jita": 5779,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6179,
+ "orders": 6161,
  "sell_orders": 308,
  "share_ask_below_jita": 0.2908,
  "structure_id": 1042508032148,
- "t": 1798041659.8749676,
+ "t": 1798044833.531832,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -117,28 +117,63 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 13330000.0,
-   "gap": 0.0008,
-   "name": "",
-   "s_bid_reach": 13340000.0,
-   "type_id": 11174
+   "best_bid": 10390000.0,
+   "gap": 0.001,
+   "name": "Chaotic Firestorm Filament",
+   "s_bid_reach": 10400000.0,
+   "type_id": 47899
   },
   {
-   "best_bid": 27330.0,
-   "gap": 0.0004,
-   "name": "",
-   "s_bid_reach": 27340.0,
-   "type_id": 23709
+   "best_bid": 110000000.0,
+   "gap": 0.0009,
+   "name": "Caldari Navy Heavy Assault Missile Launcher",
+   "s_bid_reach": 110100000.0,
+   "type_id": 28377
   },
   {
-   "best_bid": 8591000.0,
+   "best_bid": 420500000.0,
+   "gap": 0.0002,
+   "name": "Sansha Ship Blueprint Crate",
+   "s_bid_reach": 420600000.0,
+   "type_id": 98869
+  },
+  {
+   "best_bid": 59860000.0,
+   "gap": 0.0002,
+   "name": "Unstable Heat Sink Mutaplasmid",
+   "s_bid_reach": 59870000.0,
+   "type_id": 49729
+  },
+  {
+   "best_bid": 6097000.0,
+   "gap": 0.0002,
+   "name": "True Sansha EM Armor Hardener",
+   "s_bid_reach": 6098000.0,
+   "type_id": 13970
+  },
+  {
+   "best_bid": 6537000.0,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 6538000.0,
+   "type_id": 4248
+  },
+  {
+   "best_bid": 7009000.0,
    "gap": 0.0001,
-   "name": "Raging Gamma Filament",
-   "s_bid_reach": 8592000.0,
-   "type_id": 47902
+   "name": "Dark Blood Explosive Armor Hardener",
+   "s_bid_reach": 7010000.0,
+   "type_id": 13976
+  },
+  {
+   "best_bid": 8322000.0,
+   "gap": 0.0001,
+   "name": "Dark Blood EM Armor Hardener",
+   "s_bid_reach": 8323000.0,
+   "type_id": 13972
   }
  ],
- "types": 3824,
- "types_also_in_jita": 3824,
- "types_bid_over_jita_reaching": 3
+ "types": 3819,
+ "types_also_in_jita": 3819,
+ "types_bid_over_jita_reaching": 8
 }
