@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0836,
- "buy_orders": 5828,
- "buy_orders_reaching_jita": 5753,
+ "ask_ratio_median": 1.0907,
+ "buy_orders": 5825,
+ "buy_orders_reaching_jita": 5750,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6136,
+ "orders": 6133,
  "sell_orders": 308,
- "share_ask_below_jita": 0.276,
+ "share_ask_below_jita": 0.268,
  "structure_id": 1042508032148,
- "t": 1798012389.3743243,
+ "t": 1798012855.7971783,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -115,8 +115,30 @@
    "type_id": 34650
   }
  ],
- "top_bid_over_jita": [],
+ "top_bid_over_jita": [
+  {
+   "best_bid": 953000.0,
+   "gap": 0.0004,
+   "name": "",
+   "s_bid_reach": 953400.0,
+   "type_id": 33968
+  },
+  {
+   "best_bid": 5239000.0,
+   "gap": 0.0004,
+   "name": "Large Projectile Metastasis Adjuster II",
+   "s_bid_reach": 5241000.0,
+   "type_id": 26434
+  },
+  {
+   "best_bid": 6700000.0,
+   "gap": 0.0001,
+   "name": "",
+   "s_bid_reach": 6701000.0,
+   "type_id": 56854
+  }
+ ],
  "types": 3790,
  "types_also_in_jita": 3790,
- "types_bid_over_jita_reaching": 0
+ "types_bid_over_jita_reaching": 3
 }

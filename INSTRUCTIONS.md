@@ -3,8 +3,8 @@
 
 # Session checklist
 
-**Updated:** Tue 22 Dec 23:52 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
-**Steps:** 33 · **Est. time:** 22 min. Work top to bottom; stop any time.  
+**Updated:** Wed 23 Dec 00:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Steps:** 32 · **Est. time:** 21 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
 **Prices:** "Type this" was correct when written. If the market moved since then, apply the rule instead (4 significant digits: 1 tick below 12,340,000 is 12,330,000). "Lowest/highest" means other people's orders; yours are highlighted.
@@ -83,13 +83,13 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 14 | ☐ Compressed Kylixium II-Grade | 646,322 | **278.20** | 317.70 | 278.10 |
+| 14 | ☐ Compressed Kylixium II-Grade | 646,381 | **278.20** | 317.70 | 278.10 |
 | 15 | ☐ High-grade Savior Delta | 1 | **255,400,000** | 283,100,000 | 255,300,000 |
 | 16 | ☐ Low-grade Rapture Beta | 1 | **52,070,000** | 68,430,000 | 52,060,000 |
 | 17 | ☐ Satori-Horigu Combat Scanner Probe | 1 | **22,810,000** | 24,670,000 | 22,800,000 |
-| 18 | ☐ Unstable Medium Armor Plate Mutaplasmid | 1 | **5,421,000** | 11,310,000 | 5,420,000 |
+| 18 | ☐ Unstable Medium Armor Plate Mutaplasmid | 1 | **5,422,000** | 11,310,000 | 5,421,000 |
 
-### Block 2 · should do · about 5 min
+### Block 2 · should do · about 4 min
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
@@ -99,30 +99,28 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 19 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 | 102,038,970 | **102,038,970** | 102,038,970 | 99,000,000 |
 | 20 | ☐ Dread Guristas Rocket Launcher | 38,540,000 | **37,880,000** | 37,141,300 | 37,890,000 |
 | 21 | ☐ Golem Exoplanets Hunter SKIN | 107,900,000 | **105,700,000** | 102,266,166 | 105,800,000 |
-| 22 | ☐ Men's 'Precision' Boots | 39,087,301 | **39,087,301** | 39,087,301 | 27,380,000 |
-| 23 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **16,990,000** | 13,785,000 | 17,000,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 24 | ☐ Cryograph Resolver | 4 | **9,776,000** | 7,147,000 | 9,777,000 |
+| 22 | ☐ Cryograph Resolver | 4 | **9,776,000** | 7,147,000 | 9,777,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
 
 | # | Item | Your price |
 |---|---|---|
-| 25 | ☐ Vigilance Resonance Key | 18,520,000 |
+| 23 | ☐ Vigilance Resonance Key | 18,520,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 26 | ☐ Compressed Pyroxeres II-Grade | 79 | **26.09** | 30.44 | 26.08 |
-| 27 | ☐ Tetryon Exotic Plasma XL | 47 | **6,458** | 8,806 | 6,457 |
+| 24 | ☐ Compressed Pyroxeres II-Grade | 155 | **26.09** | 30.44 | 26.08 |
+| 25 | ☐ Tetryon Exotic Plasma XL | 44 | **6,458** | 8,806 | 6,457 |
 
 ### Block 3 · if there's time · about 3 min
 
@@ -131,9 +129,11 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 28 | ☐ Bomb Launcher II | 2,861,000 | **2,861,000** | 2,341,000 | 2,862,000 |
-| 29 | ☐ Compressed Eifyrium | 3,799 | **2,474** | 1,887 | 2,475 |
-| 30 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **18,990,000** | 9,340,000 | 19,000,000 |
+| 26 | ☐ Bomb Launcher II | 2,861,000 | **2,861,000** | 2,341,000 | 2,862,000 |
+| 27 | ☐ Compressed Eifyrium | 3,799 | **2,474** | 1,887 | 2,475 |
+| 28 | ☐ Men's 'Precision' Boots | 39,087,301 | **39,087,301** | 39,087,301 | 27,380,000 |
+| 29 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **17,990,000** | 9,340,000 | 18,000,000 |
+| 30 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **16,990,000** | 13,785,000 | 17,000,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -142,13 +142,6 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 |---|---|---|---|---|---|
 | 31 | ☐ Compressed Eifyrium | 1,816 | **1,815** | 2,187 | 1,814 |
 | 32 | ☐ Cryograph Resolver | 6,871,000 | **7,801,000** | 8,246,000 | 7,800,000 |
-
-#### New buy orders
-_Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
-
-| # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
-|---|---|---|---|---|---|
-| 33 | ☐ type 2267 | 10 | **2.26** | 2.65 | 2.25 |
 
 ---
 Wallet 623.28M · escrow 755.13M · stock 3.61B · in transit 0.00 · net worth 4.99B (liquidation 3.29B)
