@@ -1365,7 +1365,7 @@ type_id,name,volume,group_id
 20158,High-grade Crystal Gamma,1,300
 20159,High-grade Crystal Delta,1,300
 20160,High-grade Crystal Epsilon,1,300
-20161,High-grade Crystal Omega,,
+20161,High-grade Crystal Omega,1,300
 20171,Datacore - Hydromagnetic Physics,0.1,333
 20172,Datacore - Minmatar Starship Engineering,0.1,333
 20183,Providence,1300000,513
@@ -1540,6 +1540,7 @@ type_id,name,volume,group_id
 22466,Astarte,15000,540
 22468,Claymore,15000,540
 22470,Nighthawk,15000,540
+22474,,15000,540
 22534,Inherent Implants 'Highwall' Mining MX-1003,1,1229
 22535,Inherent Implants 'Highwall' Mining MX-1005,1,1229
 22544,Hulk,3750,543
@@ -2769,7 +2770,7 @@ type_id,name,volume,group_id
 47755,Unstable 100MN Afterburner Mutaplasmid,1,1964
 47756,Gravid 100MN Afterburner Mutaplasmid,1,1964
 47761,,0.1,1979
-47771,,1,
+47771,,1,1964
 47772,,1,1964
 47775,,1,1964
 47776,,1,1964
@@ -3380,6 +3381,7 @@ type_id,name,volume,group_id
 88721,Xarasier Small Ancillary Armor Repairer,5,1199
 89156,Vigilance Resonance Key,0.1,474
 89219,Stability Telemetry,,
+89240,,5000,420
 89485,,0.01,
 89508,Svipul Hrada-Oki Offender SKIN,,
 89607,Odysseus,50000,4902

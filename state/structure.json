@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0806,
+ "ask_ratio_median": 1.0782,
  "buy_orders": 5871,
  "buy_orders_reaching_jita": 5797,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6178,
- "sell_orders": 307,
- "share_ask_below_jita": 0.284,
+ "orders": 6179,
+ "sell_orders": 308,
+ "share_ask_below_jita": 0.2908,
  "structure_id": 1042508032148,
- "t": 1798034460.0858111,
+ "t": 1798041659.8749676,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -31,8 +31,8 @@
    "type_id": 53053
   },
   {
-   "best_ask": 169800.0,
-   "gap": 0.8233,
+   "best_ask": 169700.0,
+   "gap": 0.8232,
    "name": "",
    "s_ask": 30000.0,
    "type_id": 3301
@@ -117,28 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 1213000000.0,
-   "gap": 0.0016,
-   "name": "Pithum A-Type Multispectrum Shield Hardener",
-   "s_bid_reach": 1215000000.0,
-   "type_id": 4347
+   "best_bid": 13330000.0,
+   "gap": 0.0008,
+   "name": "",
+   "s_bid_reach": 13340000.0,
+   "type_id": 11174
   },
   {
-   "best_bid": 226200000.0,
+   "best_bid": 27330.0,
    "gap": 0.0004,
-   "name": "Loki",
-   "s_bid_reach": 226300000.0,
-   "type_id": 29990
+   "name": "",
+   "s_bid_reach": 27340.0,
+   "type_id": 23709
   },
   {
-   "best_bid": 2790000.0,
-   "gap": 0.0004,
-   "name": "Synth Crash Booster",
-   "s_bid_reach": 2791000.0,
-   "type_id": 28672
+   "best_bid": 8591000.0,
+   "gap": 0.0001,
+   "name": "Raging Gamma Filament",
+   "s_bid_reach": 8592000.0,
+   "type_id": 47902
   }
  ],
- "types": 3822,
- "types_also_in_jita": 3822,
+ "types": 3824,
+ "types_also_in_jita": 3824,
  "types_bid_over_jita_reaching": 3
 }

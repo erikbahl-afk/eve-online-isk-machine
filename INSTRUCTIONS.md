@@ -3,13 +3,13 @@
 
 # Session checklist
 
-**Updated:** Wed 23 Dec 06:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
-**Steps:** 31 · **Est. time:** 20 min. Work top to bottom; stop any time.  
+**Updated:** Wed 23 Dec 08:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Steps:** 33 · **Est. time:** 22 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
 **Prices:** "Type this" was correct when written. If the market moved since then, apply the rule instead (4 significant digits: 1 tick below 12,340,000 is 12,330,000). "Lowest/highest" means other people's orders; yours are highlighted.
 
-_Left out 35 small steps worth less than 997.26k per minute of your time (0.02% of net worth per minute)._
+_Left out 34 small steps worth less than 997.26k per minute of your time (0.02% of net worth per minute)._
 
 Each hub's steps come in **priority blocks**: finish Block 1 before anything else, and stop wherever your time runs out. Within a block, steps follow the in-game windows for speed.
 
@@ -22,9 +22,9 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 1 | ☐ 'Cartel' Power Diagnostic System I | 67,020,000 | **66,940,000** | 30,280,000 | 66,950,000 |
-| 2 | ☐ Crystalline Carbonide Armor Plate | 11,930 | **10,940** | 8,844 | 10,950 |
-| 3 | ☐ Exigent Medium Drone Firepower Mutaplasmid | 33,070,000 | **34,860,000** | 27,230,000 | 34,870,000 |
+| 1 | ☐ 'Cartel' Power Diagnostic System I | 67,020,000 | **66,930,000** | 30,280,000 | 66,940,000 |
+| 2 | ☐ Crystalline Carbonide Armor Plate | 11,930 | **10,890** | 8,844 | 10,900 |
+| 3 | ☐ Exigent Medium Drone Firepower Mutaplasmid | 33,070,000 | **34,850,000** | 27,230,000 | 34,860,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -67,7 +67,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 10 | ☐ Gravid Vorton Tuning System Mutaplasmid | 84,990,000 | **84,380,000** | 60,970,000 | 84,390,000 |
+| 10 | ☐ Gravid Vorton Tuning System Mutaplasmid | 84,990,000 | **84,270,000** | 60,970,000 | 84,280,000 |
 | 11 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I | 374,700,000 | **599,600,000** | 374,700,000 | 599,700,000 |
 | 12 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 391,900,000 | **391,400,000** | 330,074,574 | 391,500,000 |
 
@@ -76,20 +76,20 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 13 | ☐ Monitor | 279,400,000 | **286,200,000** | 341,100,000 | 286,100,000 |
-| 14 | ☐ Vigilance Resonance Key | 18,520,000 | **19,110,000** | 21,190,000 | 19,100,000 |
+| 13 | ☐ Monitor | 279,400,000 | **286,300,000** | 341,100,000 | 286,200,000 |
+| 14 | ☐ Vigilance Resonance Key | 18,520,000 | **19,130,000** | 20,310,000 | 19,120,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 15 | ☐ Centum C-Type Multispectrum Energized Membrane | 1 | **161,400,000** | 202,000,000 | 161,300,000 |
-| 16 | ☐ Corelum B-Type Multispectrum Energized Membrane | 1 | **218,200,000** | 300,800,000 | 218,100,000 |
-| 17 | ☐ Low-grade Nirvana Omega | 1 | **120,000,000** | 160,500,000 | 119,900,000 |
-| 18 | ☐ Tetryon Exotic Plasma XL | 2,510 | **6,458** | 8,795 | 6,457 |
+| 15 | ☐ Centum C-Type Multispectrum Energized Membrane | 1 | **161,900,000** | 202,000,000 | 161,800,000 |
+| 16 | ☐ Corelum B-Type Multispectrum Energized Membrane | 1 | **220,000,000** | 300,800,000 | 219,900,000 |
+| 17 | ☐ Kerr Sequencer | 1,723 | **425.50** | 617.80 | 425.40 |
+| 18 | ☐ Low-grade Rapture Beta | 2 | **52,070,000** | 69,260,000 | 52,060,000 |
 
-### Block 2 · should do · about 4 min
+### Block 2 · should do · about 5 min
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
@@ -98,7 +98,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 19 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 | 102,038,970 | **102,038,970** | 102,038,970 | 99,000,000 |
 | 20 | ☐ Dread Guristas Rocket Launcher | 38,540,000 | **37,990,000** | 37,141,300 | 38,000,000 |
-| 21 | ☐ Golem Exoplanets Hunter SKIN | 107,900,000 | **105,500,000** | 102,266,166 | 105,600,000 |
+| 21 | ☐ Golem Exoplanets Hunter SKIN | 107,900,000 | **105,300,000** | 102,266,166 | 105,400,000 |
 | 22 | ☐ Men's 'Precision' Boots | 39,087,301 | **39,087,301** | 39,087,301 | 27,380,000 |
 
 #### List new stock
@@ -106,35 +106,37 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 23 | ☐ Cryograph Resolver | 5 | **8,998,000** | 7,147,000 | 8,999,000 |
+| 23 | ☐ Cryograph Resolver | 5 | **8,799,000** | 7,147,000 | 8,800,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 24 | ☐ Compressed Pyroxeres II-Grade | 145 | **26.17** | 30.31 | 26.16 |
-| 25 | ☐ Heavy Metals | 6 | **2.50** | 3.73 | 2.49 |
+| 24 | ☐ 'Yurt' Mobile Depot | 1 | **29,040,000** | 32,640,000 | 29,030,000 |
+| 25 | ☐ Compressed Pyroxeres II-Grade | 9 | **26.21** | 30.43 | 26.20 |
+| 26 | ☐ Heavy Metals | 7 | **2.52** | 3.73 | 2.51 |
 
-### Block 3 · if there's time · about 2 min
+### Block 3 · if there's time · about 3 min
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 26 | ☐ Bomb Launcher II | 2,861,000 | **2,861,000** | 2,341,000 | 2,862,000 |
-| 27 | ☐ Compressed Eifyrium | 3,799 | **2,474** | 1,887 | 2,475 |
-| 28 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **16,790,000** | 9,340,000 | 16,800,000 |
-| 29 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **16,270,000** | 13,785,000 | 16,280,000 |
+| 27 | ☐ Bomb Launcher II | 2,861,000 | **2,861,000** | 2,341,000 | 2,862,000 |
+| 28 | ☐ Compressed Eifyrium | 3,799 | **2,474** | 1,887 | 2,475 |
+| 29 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **15,980,000** | 9,340,000 | 15,990,000 |
+| 30 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **16,220,000** | 13,785,000 | 16,230,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 30 | ☐ Compressed Eifyrium | 1,816 | **1,815** | 2,187 | 1,814 |
-| 31 | ☐ Heat Sink II | 714,100 | **714,200** | 714,200 | 730,100 |
+| 31 | ☐ Compressed Eifyrium | 1,816 | **1,815** | 2,187 | 1,814 |
+| 32 | ☐ Cryograph Resolver | 6,871,000 | **7,501,000** | 7,779,000 | 7,500,000 |
+| 33 | ☐ Heat Sink II | 714,100 | **714,200** | 714,200 | 730,100 |
 
 ---
 Wallet 623.28M · escrow 747.61M · stock 3.62B · in transit 0.00 · net worth 4.99B (liquidation 3.29B)
