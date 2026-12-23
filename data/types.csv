@@ -635,7 +635,7 @@ type_id,name,volume,group_id
 13228,Zainou 'Snapshot' Auto-Targeting Explosion Radius FR-1003,,
 13229,Zainou 'Snapshot' Heavy Missiles HM-703,1,746
 13231,,1,746
-13233,Zainou 'Gypsy' Long Range Targeting LT-803,,
+13233,Zainou 'Gypsy' Long Range Targeting LT-803,1,1228
 13237,Eifyr and Co. 'Rogue' Navigation NN-603,1,747
 13240,Eifyr and Co. 'Rogue' Evasive Maneuvering EM-703,1,747
 13242,Eifyr and Co. 'Rogue' Warp Drive Speed WS-610,1,747
@@ -1069,7 +1069,7 @@ type_id,name,volume,group_id
 17841,,2500,25
 17843,Vexor Navy Issue,10000,26
 17859,,0.3,476
-17861,Inferno XL Torpedo,,
+17861,Inferno XL Torpedo,0.3,476
 17871,Inherent Implants 'Noble' Remote Armor Repair Systems RA-703,1,738
 17887,Oxygen Isotopes,0.03,423
 17888,Nitrogen Isotopes,0.03,423
@@ -1685,7 +1685,7 @@ type_id,name,volume,group_id
 25540,'Crop' Gas Cloud Scoop,,
 25544,Gas Cloud Harvesting,0.01,1218
 25548,,1,1231
-25563,,5,
+25563,,5,514
 25588,,0.01,754
 25590,Contaminated Nanite Compound,0.01,754
 25591,Contaminated Lorentz Fluid,0.01,754
@@ -3010,7 +3010,7 @@ type_id,name,volume,group_id
 57111,Low-grade Rapture Beta,1,300
 57112,Low-grade Rapture Gamma,,
 57113,Low-grade Rapture Delta,1,300
-57114,,1,300
+57114,Low-grade Rapture Epsilon,1,300
 57117,Mid-grade Rapture Alpha,1,300
 57118,,1,
 57119,Mid-grade Rapture Gamma,1,300
@@ -3372,9 +3372,11 @@ type_id,name,volume,group_id
 88125,Mid-grade Wedge Alpha,,
 88133,Historic Capsuleer Day SKIN Crate,0,1194
 88147,Triplot Scan Acquisition Array,5,1238
+88709,,25,1150
 88710,Xarasier Large Micro Jump Drive,10,1189
 88711,,10,1189
 88716,Xarasier Medium Ancillary Shield Booster,,
+88720,,10,1199
 88721,Xarasier Small Ancillary Armor Repairer,5,1199
 89156,Vigilance Resonance Key,0.1,474
 89219,Stability Telemetry,,
