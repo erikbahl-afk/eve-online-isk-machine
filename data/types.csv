@@ -959,7 +959,7 @@ type_id,name,volume,group_id
 16391,Compact Multispectrum Energized Membrane,5,326
 16457,Crosslink Compact Ballistic Control System,5,367
 16467,,5,71
-16475,,5,71
+16475,Heavy Gremlin Compact Energy Neutralizer,5,71
 16527,,5,507
 16535,Copasetic Compact Shield Boost Amplifier,5,338
 16537,Vigor Compact Micro Auxiliary Power Core,5,339
@@ -1347,6 +1347,7 @@ type_id,name,volume,group_id
 19697,Zainou 'Deadeye' Trajectory Analysis TA-705,1,742
 19698,Zainou 'Deadeye' Large Hybrid Turret LH-1005,1,
 19699,Zainou 'Deadeye' Medium Hybrid Turret MH-805,1,742
+19700,,1,742
 19719,Transport Ships,,
 19739,Cruise Missile Launcher II,20,506
 19744,,20000,28

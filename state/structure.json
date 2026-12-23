@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0959,
- "buy_orders": 5838,
- "buy_orders_reaching_jita": 5763,
+ "ask_ratio_median": 1.0876,
+ "buy_orders": 5807,
+ "buy_orders_reaching_jita": 5733,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6166,
- "sell_orders": 328,
- "share_ask_below_jita": 0.2873,
+ "orders": 6132,
+ "sell_orders": 325,
+ "share_ask_below_jita": 0.2772,
  "structure_id": 1042508032148,
- "t": 1797984057.3682697,
+ "t": 1797991251.6950746,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -115,16 +115,8 @@
    "type_id": 34650
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 650.9,
-   "gap": 0.0002,
-   "name": "Republic Fleet Depleted Uranium L",
-   "s_bid_reach": 651.0,
-   "type_id": 28332
-  }
- ],
- "types": 3811,
- "types_also_in_jita": 3811,
- "types_bid_over_jita_reaching": 1
+ "top_bid_over_jita": [],
+ "types": 3801,
+ "types_also_in_jita": 3801,
+ "types_bid_over_jita_reaching": 0
 }
