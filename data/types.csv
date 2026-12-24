@@ -171,7 +171,7 @@ type_id,name,volume,group_id
 2547,,5,295
 2553,EM Shield Amplifier II,5,295
 2559,,5,201
-2563,,5,
+2563,,5,201
 2567,Multispectral ECM II,5,201
 2571,Gravimetric ECM II,5,201
 2575,,5,201
@@ -494,7 +494,7 @@ type_id,name,volume,group_id
 11548,Nuclear Reactor Unit,1,
 11549,Antimatter Reactor Unit,1,334
 11550,,1,334
-11551,,1,334
+11551,Electrolytic Capacitor Unit,1,334
 11552,Scalar Capacitor Unit,1,334
 11553,Oscillator Capacitor Unit,1,334
 11554,Tesseract Capacitor Unit,1,334
@@ -2329,6 +2329,7 @@ type_id,name,volume,group_id
 33961,Low-grade Snake Delta,1,300
 33962,,1,300
 33964,,1,300
+33970,Low-grade Talisman Omega,,
 33971,Low-grade Virtue Alpha,1,300
 33972,Low-grade Virtue Beta,1,300
 33973,Low-grade Virtue Delta,1,300
@@ -3508,6 +3509,7 @@ type_id,name,volume,group_id
 93655,Armageddon Navy Issue Penumbral Shadows SKIN,,
 93663,Drake Navy Issue Penumbral Shadows SKIN,0.01,1950
 93691,,0.01,1950
+93698,Typhoon Fleet Issue Penumbral Shadows SKIN,,
 93745,Tempest Fleet Issue Capsuleer Day XXIII SKIN,0.01,
 93838,Caldari Navy Large Remote Shield Booster,25,41
 93839,Republic Fleet Large Remote Shield Booster,25,41
