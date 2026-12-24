@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0739,
- "buy_orders": 5658,
- "buy_orders_reaching_jita": 5577,
+ "ask_ratio_median": 1.0724,
+ "buy_orders": 5625,
+ "buy_orders_reaching_jita": 5543,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5991,
- "sell_orders": 333,
- "share_ask_below_jita": 0.3127,
+ "orders": 5953,
+ "sell_orders": 328,
+ "share_ask_below_jita": 0.2891,
  "structure_id": 1042508032148,
- "t": 1798142463.2707639,
+ "t": 1798149658.7384686,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -38,15 +38,8 @@
    "type_id": 3301
   },
   {
-   "best_ask": 13500000.0,
-   "gap": 0.5556,
-   "name": "",
-   "s_ask": 6000000.0,
-   "type_id": 45785
-  },
-  {
-   "best_ask": 19770000.0,
-   "gap": 0.5448,
+   "best_ask": 19760000.0,
+   "gap": 0.5445,
    "name": "",
    "s_ask": 9000000.0,
    "type_id": 47310
@@ -108,37 +101,30 @@
    "type_id": 44913
   },
   {
-   "best_ask": 28280000.0,
-   "gap": 0.4696,
+   "best_ask": 28270000.0,
+   "gap": 0.4694,
    "name": "",
    "s_ask": 15000000.0,
    "type_id": 48226
+  },
+  {
+   "best_ask": 14990000.0,
+   "gap": 0.4663,
+   "name": "",
+   "s_ask": 8000000.0,
+   "type_id": 47635
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 16000000.0,
-   "gap": 0.0088,
+   "best_bid": 451.4,
+   "gap": 0.0022,
    "name": "",
-   "s_bid_reach": 16140000.0,
-   "type_id": 21017
-  },
-  {
-   "best_bid": 90000.0,
-   "gap": 0.0011,
-   "name": "Data Chips",
-   "s_bid_reach": 90100.0,
-   "type_id": 17392
-  },
-  {
-   "best_bid": 954.4,
-   "gap": 0.0001,
-   "name": "Zydrine",
-   "s_bid_reach": 954.5,
-   "type_id": 39
+   "s_bid_reach": 452.4,
+   "type_id": 3687
   }
  ],
- "types": 3753,
- "types_also_in_jita": 3753,
- "types_bid_over_jita_reaching": 3
+ "types": 3747,
+ "types_also_in_jita": 3747,
+ "types_bid_over_jita_reaching": 1
 }
