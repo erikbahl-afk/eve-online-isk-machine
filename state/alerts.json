@@ -69,7 +69,7 @@
   "key": "stale_sell:155",
   "severity": "info",
   "since": 1798084834.037517,
-  "text": "Sell order for Compressed Eifyrium in jita still has 1,099 left after 7 days (repriced 3 d ago: step-down working)."
+  "text": "Sell order for Compressed Eifyrium in jita still has 1,099 left after 8 days (repriced 3 d ago: step-down working)."
  },
  {
   "key": "stale_sell:17",

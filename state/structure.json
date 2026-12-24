@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0576,
- "buy_orders": 5683,
- "buy_orders_reaching_jita": 5601,
+ "buy_orders": 5694,
+ "buy_orders_reaching_jita": 5612,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6010,
+ "orders": 6021,
  "sell_orders": 327,
- "share_ask_below_jita": 0.298,
+ "share_ask_below_jita": 0.3176,
  "structure_id": 1042508032148,
- "t": 1798120867.7982724,
+ "t": 1798128057.1116667,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -31,11 +31,11 @@
    "type_id": 53053
   },
   {
-   "best_ask": 69.94,
-   "gap": 0.8067,
+   "best_ask": 169700.0,
+   "gap": 0.8232,
    "name": "",
-   "s_ask": 13.52,
-   "type_id": 21594
+   "s_ask": 30000.0,
+   "type_id": 3301
   },
   {
    "best_ask": 13500000.0,
@@ -117,35 +117,35 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 14.85,
-   "gap": 0.0013,
-   "name": "Pyerite",
-   "s_bid_reach": 14.87,
-   "type_id": 35
+   "best_bid": 21760000.0,
+   "gap": 0.0055,
+   "name": "Exigent Medium Drone Firepower Mutaplasmid",
+   "s_bid_reach": 21880000.0,
+   "type_id": 60473
   },
   {
-   "best_bid": 3078.0,
-   "gap": 0.0003,
+   "best_bid": 137200.0,
+   "gap": 0.0007,
    "name": "",
-   "s_bid_reach": 3079.0,
-   "type_id": 20777
+   "s_bid_reach": 137300.0,
+   "type_id": 60471
   },
   {
-   "best_bid": 32530000.0,
-   "gap": 0.0003,
-   "name": "Clone Soldier Negotiator Tag",
-   "s_bid_reach": 32540000.0,
-   "type_id": 33141
+   "best_bid": 4701000.0,
+   "gap": 0.0002,
+   "name": "Mega Pulse Laser II",
+   "s_bid_reach": 4702000.0,
+   "type_id": 3057
   },
   {
-   "best_bid": 80820000.0,
-   "gap": 0.0001,
-   "name": "Low-grade Hydra Delta",
-   "s_bid_reach": 80830000.0,
-   "type_id": 54407
+   "best_bid": 55010000.0,
+   "gap": 0.0002,
+   "name": "Unstable Ballistic Control System Mutaplasmid",
+   "s_bid_reach": 55020000.0,
+   "type_id": 49741
   }
  ],
- "types": 3763,
- "types_also_in_jita": 3763,
+ "types": 3768,
+ "types_also_in_jita": 3768,
  "types_bid_over_jita_reaching": 4
 }

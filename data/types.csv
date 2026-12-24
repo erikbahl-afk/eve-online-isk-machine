@@ -631,7 +631,7 @@ type_id,name,volume,group_id
 13221,Zainou 'Deadeye' Medium Hybrid Turret MH-803,1,742
 13222,Eifyr and Co. 'Gunslinger' Medium Projectile Turret MP-803,,
 13223,Inherent Implants 'Lancer' Small Energy Turret SE-603,1,742
-13226,,1,746
+13226,Zainou 'Snapshot' Cruise Missiles CM-603,1,746
 13228,Zainou 'Snapshot' Auto-Targeting Explosion Radius FR-1003,,
 13229,Zainou 'Snapshot' Heavy Missiles HM-703,1,746
 13231,,1,746
@@ -1536,7 +1536,7 @@ type_id,name,volume,group_id
 22448,Absolution,15000,540
 22452,,5000,541
 22456,Sabre,5000,541
-22460,,5000,541
+22460,Eris,5000,541
 22464,Flycatcher,5000,541
 22466,Astarte,15000,540
 22468,Claymore,15000,540
@@ -1822,6 +1822,7 @@ type_id,name,volume,group_id
 27247,Zainou 'Snapshot' Auto-Targeting Explosion Radius FR-1005,,
 27250,Zainou 'Snapshot' Heavy Missiles HM-705,,
 27252,Zainou 'Snapshot' Light Missiles LM-905,,
+27256,Zainou 'Snapshot' Torpedoes TD-605,1,746
 27258,Zainou 'Snapshot' Cruise Missiles CM-605,1,746
 27260,Poteque 'Prospector' Environmental Analysis EY-1005,1,1230
 27309,,0.01,
@@ -2957,6 +2958,7 @@ type_id,name,volume,group_id
 54401,Mid-grade Hydra Delta,1,300
 54402,Mid-grade Hydra Epsilon,1,300
 54403,Mid-grade Hydra Omega,1,300
+54404,Low-grade Hydra Alpha,,
 54407,Low-grade Hydra Delta,,
 54534,Black Market 'Valdimar' Drone Navigation DN-701,1,
 54543,Black Market 'Valdimar' Drone Durability DD-1001,,

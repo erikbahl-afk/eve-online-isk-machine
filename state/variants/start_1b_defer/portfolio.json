@@ -1,5 +1,5 @@
 {
- "cash": 161332140.21670014,
+ "cash": 174052000.15420014,
  "created": 1796947236.157461,
  "import_hub": "amarr",
  "in_transit": [],
@@ -7,7 +7,7 @@
   "jita": {
    "1236": {
     "cost": 403500.0,
-    "qty": 1,
+    "qty": 2,
     "since": 1798120795.0,
     "tag": "station"
    },
@@ -80,7 +80,7 @@
   }
  },
  "last_jump": 1797840030.7363584,
- "last_t": 1798120838.04769,
+ "last_t": 1798128032.415983,
  "location": "jita",
  "next_oid": 75,
  "orders": [
@@ -90,7 +90,7 @@
    "oid": 1,
    "price": 403500.0,
    "qty": 50,
-   "remain": 12,
+   "remain": 11,
    "side": "buy",
    "tag": "station",
    "type_id": 1236,
@@ -248,7 +248,7 @@
    "oid": 46,
    "price": 29450.0,
    "qty": 529,
-   "remain": 347,
+   "remain": 93,
    "side": "sell",
    "since": 1797371863.0,
    "tag": "station",
@@ -346,7 +346,7 @@
    "oid": 60,
    "price": 29450.0,
    "qty": 1020,
-   "remain": 1020,
+   "remain": 827,
    "side": "sell",
    "since": 1797533879.0,
    "tag": "station",
@@ -505,10 +505,10 @@
  ],
  "per_strategy": {
   "station": {
-   "buys": 254339216.06,
+   "buys": 254742716.06,
    "fees": 36006067.777049996,
-   "realized": 27229298.8267,
-   "sales": 243342791.0
+   "realized": 33604298.7642,
+   "sales": 256506941.0
   }
  },
  "per_type": {
@@ -545,8 +545,8 @@
    "sold_units": 0
   },
   "jita:1236": {
-   "bought_isk": 15581900.0,
-   "bought_units": 38,
+   "bought_isk": 15985400.0,
+   "bought_units": 39,
    "fees": 723667.5,
    "realized": -132991.0,
    "sold_net": 4275076.5,
@@ -652,9 +652,9 @@
    "bought_isk": 26913810.0,
    "bought_units": 1896,
    "fees": 1798547.76,
-   "realized": 6833048.765,
-   "sold_net": 16137476.525,
-   "sold_units": 529
+   "realized": 13208048.7025,
+   "sold_net": 28857336.4625,
+   "sold_units": 976
   },
   "jita:21937": {
    "bought_isk": 1264234.2,
@@ -907,12 +907,12 @@
  },
  "pnl": {
   "broker": 28016238.502049997,
-  "buys": 254339216.06,
+  "buys": 254742716.06,
   "courier": 0.0,
-  "realized": 27229298.8267,
+  "realized": 33604298.7642,
   "relist": 7989829.274999997,
-  "sales": 243342791.0,
-  "tax": 8212819.196250001
+  "sales": 256506941.0,
+  "tax": 8657109.258750001
  },
  "start_isk": 1000000000,
  "version": 2,
