@@ -825,7 +825,7 @@ type_id,name,volume,group_id
 15317,Genetically Enhanced Livestock,0.75,1034
 15457,,1,
 15461,,1,303
-15462,,1,303
+15462,Strong Frentix Booster,1,303
 15463,Standard Mindflood Booster,1,303
 15464,Improved Mindflood Booster,1,303
 15465,Strong Mindflood Booster,1,303
@@ -3390,7 +3390,7 @@ type_id,name,volume,group_id
 88710,Xarasier Large Micro Jump Drive,10,1189
 88711,,10,1189
 88716,Xarasier Medium Ancillary Shield Booster,,
-88720,,10,1199
+88720,Xarasier Medium Ancillary Armor Repairer,10,1199
 88721,Xarasier Small Ancillary Armor Repairer,5,1199
 89156,Vigilance Resonance Key,0.1,474
 89219,Stability Telemetry,,
@@ -3513,7 +3513,7 @@ type_id,name,volume,group_id
 93655,Armageddon Navy Issue Penumbral Shadows SKIN,,
 93663,Drake Navy Issue Penumbral Shadows SKIN,0.01,1950
 93691,,0.01,1950
-93698,Typhoon Fleet Issue Penumbral Shadows SKIN,,
+93698,Typhoon Fleet Issue Penumbral Shadows SKIN,0.01,1950
 93745,Tempest Fleet Issue Capsuleer Day XXIII SKIN,0.01,
 93838,Caldari Navy Large Remote Shield Booster,25,41
 93839,Republic Fleet Large Remote Shield Booster,25,41

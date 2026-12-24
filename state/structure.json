@@ -1,20 +1,34 @@
 {
- "ask_ratio_median": 1.0708,
- "buy_orders": 5606,
- "buy_orders_reaching_jita": 5524,
+ "ask_ratio_median": 1.0652,
+ "buy_orders": 5605,
+ "buy_orders_reaching_jita": 5523,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5932,
- "sell_orders": 326,
- "share_ask_below_jita": 0.2784,
+ "orders": 5939,
+ "sell_orders": 334,
+ "share_ask_below_jita": 0.3042,
  "structure_id": 1042508032148,
- "t": 1798152969.7387328,
+ "t": 1798156112.857907,
  "top_ask_below_jita": [
+  {
+   "best_ask": 669.0,
+   "gap": 0.9798,
+   "name": "",
+   "s_ask": 13.52,
+   "type_id": 21594
+  },
   {
    "best_ask": 1250000.0,
    "gap": 0.892,
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
+  },
+  {
+   "best_ask": 90.93,
+   "gap": 0.8828,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
   },
   {
    "best_ask": 19800.0,
@@ -36,13 +50,6 @@
    "name": "",
    "s_ask": 30000.0,
    "type_id": 3301
-  },
-  {
-   "best_ask": 73.5,
-   "gap": 0.8161,
-   "name": "",
-   "s_ask": 13.52,
-   "type_id": 21594
   },
   {
    "best_ask": 19760000.0,
@@ -80,7 +87,7 @@
    "type_id": 48220
   },
   {
-   "best_ask": 989700.0,
+   "best_ask": 989800.0,
    "gap": 0.4948,
    "name": "",
    "s_ask": 500000.0,
@@ -101,22 +108,23 @@
    "type_id": 45954
   },
   {
-   "best_ask": 28270000.0,
-   "gap": 0.4694,
+   "best_ask": 55.0,
+   "gap": 0.4871,
    "name": "",
-   "s_ask": 15000000.0,
-   "type_id": 48226
-  },
-  {
-   "best_ask": 14990000.0,
-   "gap": 0.4663,
-   "name": "",
-   "s_ask": 8000000.0,
-   "type_id": 47635
+   "s_ask": 28.21,
+   "type_id": 23158
   }
  ],
- "top_bid_over_jita": [],
- "types": 3737,
- "types_also_in_jita": 3737,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 7258000.0,
+   "gap": 0.0003,
+   "name": "Proximity-5 'Extraction' Filament",
+   "s_bid_reach": 7260000.0,
+   "type_id": 56068
+  }
+ ],
+ "types": 3739,
+ "types_also_in_jita": 3739,
+ "types_bid_over_jita_reaching": 1
 }
