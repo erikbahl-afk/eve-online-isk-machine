@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.05,
- "buy_orders": 5729,
- "buy_orders_reaching_jita": 5655,
+ "ask_ratio_median": 1.0576,
+ "buy_orders": 5737,
+ "buy_orders_reaching_jita": 5663,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6058,
- "sell_orders": 329,
- "share_ask_below_jita": 0.3282,
+ "orders": 6064,
+ "sell_orders": 327,
+ "share_ask_below_jita": 0.3074,
  "structure_id": 1042508032148,
- "t": 1798102377.6619093,
+ "t": 1798106458.7250056,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -15,13 +15,6 @@
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
-  },
-  {
-   "best_ask": 90.96,
-   "gap": 0.8828,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
   },
   {
    "best_ask": 19800.0,
@@ -36,13 +29,6 @@
    "name": "",
    "s_ask": 1390000.0,
    "type_id": 53053
-  },
-  {
-   "best_ask": 69.94,
-   "gap": 0.8067,
-   "name": "",
-   "s_ask": 13.52,
-   "type_id": 21594
   },
   {
    "best_ask": 13500000.0,
@@ -113,25 +99,24 @@
    "name": "",
    "s_ask": 20000000.0,
    "type_id": 44913
-  }
- ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 76070000.0,
-   "gap": 0.0001,
-   "name": "Imperial Navy Stasis Webifier",
-   "s_bid_reach": 76080000.0,
-   "type_id": 98845
   },
   {
-   "best_bid": 762000000.0,
-   "gap": 0.0001,
-   "name": "Centum A-Type Multispectrum Energized Membrane",
-   "s_bid_reach": 762100000.0,
-   "type_id": 18883
+   "best_ask": 28280000.0,
+   "gap": 0.4696,
+   "name": "",
+   "s_ask": 15000000.0,
+   "type_id": 48226
+  },
+  {
+   "best_ask": 14990000.0,
+   "gap": 0.4663,
+   "name": "",
+   "s_ask": 8000000.0,
+   "type_id": 47635
   }
  ],
- "types": 3779,
- "types_also_in_jita": 3779,
- "types_bid_over_jita_reaching": 2
+ "top_bid_over_jita": [],
+ "types": 3780,
+ "types_also_in_jita": 3780,
+ "types_bid_over_jita_reaching": 0
 }
