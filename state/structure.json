@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0576,
- "buy_orders": 5694,
- "buy_orders_reaching_jita": 5612,
+ "ask_ratio_median": 1.0677,
+ "buy_orders": 5688,
+ "buy_orders_reaching_jita": 5606,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6021,
- "sell_orders": 327,
- "share_ask_below_jita": 0.3176,
+ "orders": 6016,
+ "sell_orders": 328,
+ "share_ask_below_jita": 0.3203,
  "structure_id": 1042508032148,
- "t": 1798128057.1116667,
+ "t": 1798132619.5595992,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -117,35 +117,42 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 21760000.0,
-   "gap": 0.0055,
-   "name": "Exigent Medium Drone Firepower Mutaplasmid",
-   "s_bid_reach": 21880000.0,
-   "type_id": 60473
+   "best_bid": 2027000.0,
+   "gap": 0.0015,
+   "name": "Takmahl Fractal Sheet",
+   "s_bid_reach": 2030000.0,
+   "type_id": 23174
   },
   {
-   "best_bid": 137200.0,
-   "gap": 0.0007,
-   "name": "",
-   "s_bid_reach": 137300.0,
-   "type_id": 60471
+   "best_bid": 1237000.0,
+   "gap": 0.0008,
+   "name": "Synth Mindflood Booster",
+   "s_bid_reach": 1238000.0,
+   "type_id": 28680
   },
   {
-   "best_bid": 4701000.0,
-   "gap": 0.0002,
-   "name": "Mega Pulse Laser II",
-   "s_bid_reach": 4702000.0,
-   "type_id": 3057
+   "best_bid": 124100000.0,
+   "gap": 0.0008,
+   "name": "Syndicate Gas Cloud Scoop",
+   "s_bid_reach": 124200000.0,
+   "type_id": 28788
   },
   {
-   "best_bid": 55010000.0,
-   "gap": 0.0002,
-   "name": "Unstable Ballistic Control System Mutaplasmid",
-   "s_bid_reach": 55020000.0,
-   "type_id": 49741
+   "best_bid": 205600000.0,
+   "gap": 0.0005,
+   "name": "Pith X-Type Large Shield Booster",
+   "s_bid_reach": 205700000.0,
+   "type_id": 19207
+  },
+  {
+   "best_bid": 222200000.0,
+   "gap": 0.0005,
+   "name": "Pith X-Type X-Large Shield Booster",
+   "s_bid_reach": 222300000.0,
+   "type_id": 19208
   }
  ],
- "types": 3768,
- "types_also_in_jita": 3768,
- "types_bid_over_jita_reaching": 4
+ "types": 3774,
+ "types_also_in_jita": 3774,
+ "types_bid_over_jita_reaching": 5
 }
