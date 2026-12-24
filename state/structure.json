@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.072,
- "buy_orders": 5776,
- "buy_orders_reaching_jita": 5702,
+ "ask_ratio_median": 1.0574,
+ "buy_orders": 5778,
+ "buy_orders_reaching_jita": 5705,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6101,
- "sell_orders": 325,
- "share_ask_below_jita": 0.3135,
+ "orders": 6099,
+ "sell_orders": 321,
+ "share_ask_below_jita": 0.3147,
  "structure_id": 1042508032148,
- "t": 1798077674.3801475,
+ "t": 1798083863.6422427,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -15,13 +15,6 @@
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
-  },
-  {
-   "best_ask": 90.97,
-   "gap": 0.8828,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
   },
   {
    "best_ask": 19800.0,
@@ -57,13 +50,6 @@
    "name": "",
    "s_ask": 9000000.0,
    "type_id": 47310
-  },
-  {
-   "best_ask": 6940000.0,
-   "gap": 0.5117,
-   "name": "",
-   "s_ask": 3389000.0,
-   "type_id": 45887
   },
   {
    "best_ask": 36620000.0,
@@ -113,88 +99,32 @@
    "name": "",
    "s_ask": 2500000.0,
    "type_id": 45954
+  },
+  {
+   "best_ask": 38900000.0,
+   "gap": 0.4859,
+   "name": "",
+   "s_ask": 20000000.0,
+   "type_id": 44913
+  },
+  {
+   "best_ask": 28280000.0,
+   "gap": 0.4696,
+   "name": "",
+   "s_ask": 15000000.0,
+   "type_id": 48226
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 110000000.0,
-   "gap": 0.0055,
-   "name": "Zainou 'Deadeye' Rapid Launch RL-1005",
-   "s_bid_reach": 110600000.0,
-   "type_id": 24638
-  },
-  {
-   "best_bid": 1290.0,
-   "gap": 0.0008,
-   "name": "",
-   "s_bid_reach": 1291.0,
-   "type_id": 23053
-  },
-  {
-   "best_bid": 287000.0,
-   "gap": 0.0007,
-   "name": "",
-   "s_bid_reach": 287200.0,
-   "type_id": 16189
-  },
-  {
-   "best_bid": 16570.0,
-   "gap": 0.0006,
-   "name": "",
-   "s_bid_reach": 16580.0,
-   "type_id": 15653
-  },
-  {
-   "best_bid": 1793000.0,
-   "gap": 0.0006,
-   "name": "Guristas Copper Tag",
-   "s_bid_reach": 1794000.0,
-   "type_id": 17205
-  },
-  {
-   "best_bid": 21050000.0,
-   "gap": 0.0005,
-   "name": "",
-   "s_bid_reach": 21060000.0,
-   "type_id": 22107
-  },
-  {
-   "best_bid": 24620000.0,
-   "gap": 0.0004,
-   "name": "Poteque 'Prospector' Archaeology AC-905",
-   "s_bid_reach": 24630000.0,
-   "type_id": 27196
-  },
-  {
-   "best_bid": 3440000.0,
-   "gap": 0.0003,
-   "name": "Nertic EC-600-I",
-   "s_bid_reach": 3441000.0,
-   "type_id": 92040
-  },
-  {
-   "best_bid": 3895000.0,
-   "gap": 0.0003,
-   "name": "Council Diplomatic Shuttle",
-   "s_bid_reach": 3896000.0,
-   "type_id": 34496
-  },
-  {
-   "best_bid": 948200.0,
+   "best_bid": 600.0,
    "gap": 0.0002,
    "name": "",
-   "s_bid_reach": 948400.0,
-   "type_id": 15670
-  },
-  {
-   "best_bid": 575.6,
-   "gap": 0.0002,
-   "name": "Republic Fleet Fusion M",
-   "s_bid_reach": 575.7,
-   "type_id": 21904
+   "s_bid_reach": 600.1,
+   "type_id": 98411
   }
  ],
- "types": 3789,
- "types_also_in_jita": 3789,
- "types_bid_over_jita_reaching": 11
+ "types": 3787,
+ "types_also_in_jita": 3787,
+ "types_bid_over_jita_reaching": 1
 }
