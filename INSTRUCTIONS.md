@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Wed 23 Dec 19:43 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Wed 23 Dec 20:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 30 · **Est. time:** 20 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -86,7 +86,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 |---|---|---|---|---|---|
 | 15 | ☐ Centum C-Type Multispectrum Energized Membrane | 2 | **163,700,000** | 222,100,000 | 163,600,000 |
 | 16 | ☐ Corelum B-Type Multispectrum Energized Membrane | 1 | **222,700,000** | 300,500,000 | 222,600,000 |
-| 17 | ☐ Medium Explosive Armor Reinforcer II | 20 | **5,320,000** | 6,738,000 | 5,319,000 |
+| 17 | ☐ Medium Explosive Armor Reinforcer II | 20 | **5,320,000** | 6,737,000 | 5,319,000 |
 | 18 | ☐ Silicates | 6 | **273.00** | 292.90 | 272.90 |
 
 ### Block 2 · should do · about 4 min
@@ -106,7 +106,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 23 | ☐ Cryograph Resolver | 6 | **8,964,000** | 7,147,000 | 8,965,000 |
+| 23 | ☐ Cryograph Resolver | 6 | **8,963,000** | 7,147,000 | 8,964,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
@@ -125,7 +125,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 26 | ☐ Compressed Eifyrium | 3,799 | **4,188** | 1,887 | 4,189 |
 | 27 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **11,890,000** | 9,340,000 | 11,900,000 |
-| 28 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **16,130,000** | 13,785,000 | 16,140,000 |
+| 28 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **16,120,000** | 13,785,000 | 16,130,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._

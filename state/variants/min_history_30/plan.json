@@ -1,6 +1,6 @@
 {
  "est_secs": 1475,
- "generated": 1798083817.6954932,
+ "generated": 1798084834.037517,
  "hub": "dodixie",
  "location": "dodixie",
  "min_isk_per_min": 991080,
@@ -8,7 +8,7 @@
  "skipped_low_value": 7,
  "steps": [
   {
-   "benefit": 10301527.410743369,
+   "benefit": 10311461.478870006,
    "block": 1,
    "floor": 53860.0,
    "group": 1,
@@ -24,7 +24,7 @@
    "value": 260449500.0
   },
   {
-   "benefit": 12827622.304421417,
+   "benefit": 12847855.95824563,
    "block": 1,
    "floor": 5113000.0,
    "group": 1,
@@ -40,7 +40,7 @@
    "value": 398592000.0
   },
   {
-   "benefit": 11196565.344904998,
+   "benefit": 11193022.61782665,
    "block": 1,
    "floor": 48590000.0,
    "group": 1,
@@ -56,7 +56,7 @@
    "value": 423920000.0
   },
   {
-   "benefit": 27812349.03586024,
+   "benefit": 27786368.922011074,
    "block": 1,
    "floor": 257300000.0,
    "group": 1,
@@ -72,7 +72,7 @@
    "value": 281900000.0
   },
   {
-   "benefit": 30206546.22413785,
+   "benefit": 30216702.620091993,
    "block": 1,
    "floor": 982.8,
    "group": 1,
@@ -88,7 +88,7 @@
    "value": 312440902.0
   },
   {
-   "benefit": 7627569.334891123,
+   "benefit": 7627042.328803912,
    "block": 2,
    "floor": 15540000.0,
    "group": 1,
@@ -104,7 +104,7 @@
    "value": 360870000.0
   },
   {
-   "benefit": 6706186.152524061,
+   "benefit": 6704902.935677411,
    "block": 2,
    "floor": 281000000.0,
    "group": 1,
@@ -136,7 +136,7 @@
    "value": 304900000.0
   },
   {
-   "benefit": 8276000.021673178,
+   "benefit": 8276000.021682076,
    "block": 2,
    "floor": 179400000.0,
    "group": 1,
@@ -152,7 +152,7 @@
    "value": 415200000.0
   },
   {
-   "benefit": 5188800.003606427,
+   "benefit": 5188800.003607769,
    "block": 3,
    "floor": 74390000.0,
    "group": 1,
@@ -168,7 +168,7 @@
    "value": 262920000.0
   },
   {
-   "benefit": 2300556.8306169417,
+   "benefit": 2300371.2750741146,
    "block": 3,
    "floor": 2740000.0,
    "group": 1,
@@ -194,25 +194,25 @@
    "value": 0.0
   },
   {
-   "benefit": 23062622.668510877,
+   "benefit": 23250696.827814497,
    "block": 1,
    "bundle": "jita->dodixie",
    "dest": "dodixie",
-   "est_cost": 89705685.0,
+   "est_cost": 89983731.0,
    "group": 7,
    "hub": "jita",
    "kind": "instant_buy",
-   "max_price": 2062.0,
+   "max_price": 2067.0,
    "n": 13,
-   "qty": 66795,
+   "qty": 66999,
    "ref": 1343.0,
    "secs": 40,
    "tag": "import",
    "type_id": 27435,
-   "value": 11531311.334255438
+   "value": 11625348.413907249
   },
   {
-   "benefit": 18559214.919123754,
+   "benefit": 18537985.93745978,
    "block": 1,
    "bundle": "jita->dodixie",
    "dest": "dodixie",
@@ -227,10 +227,10 @@
    "secs": 40,
    "tag": "import",
    "type_id": 17634,
-   "value": 9279607.459561877
+   "value": 9268992.96872989
   },
   {
-   "benefit": 22847776.377001934,
+   "benefit": 22820441.6116751,
    "block": 1,
    "bundle": "jita->dodixie",
    "dest": "dodixie",
@@ -245,46 +245,46 @@
    "secs": 40,
    "tag": "import",
    "type_id": 47875,
-   "value": 11423888.188500967
+   "value": 11410220.80583755
   },
   {
-   "benefit": 12573709.75350372,
+   "benefit": 12573022.592265435,
    "block": 1,
    "bundle": "jita->dodixie",
    "dest": "dodixie",
-   "est_cost": 29727.0,
+   "est_cost": 23114.0,
    "group": 7,
    "hub": "jita",
    "kind": "instant_buy",
    "max_price": 4061.0,
    "n": 16,
-   "qty": 9,
-   "ref": 3303.0,
+   "qty": 7,
+   "ref": 3302.0,
    "secs": 40,
    "tag": "import",
    "type_id": 16681,
-   "value": 6286854.87675186
+   "value": 6286511.296132717
   },
   {
-   "benefit": 17459263.06087876,
+   "benefit": 17438144.42442323,
    "block": 1,
    "bundle": "jita->dodixie",
    "dest": "dodixie",
-   "est_cost": 25154640.0,
+   "est_cost": 24884160.0,
    "group": 7,
    "hub": "jita",
    "kind": "instant_buy",
    "max_price": 34870.0,
    "n": 17,
-   "qty": 744,
+   "qty": 736,
    "ref": 33810.0,
    "secs": 40,
    "tag": "import",
    "type_id": 11541,
-   "value": 8729631.53043938
+   "value": 8719072.212211614
   },
   {
-   "benefit": 68980021.27878256,
+   "benefit": 68890322.91208096,
    "block": 1,
    "bundle": "jita->dodixie",
    "dest": "dodixie",
@@ -299,10 +299,10 @@
    "secs": 40,
    "tag": "import",
    "type_id": 19187,
-   "value": 34490010.63939128
+   "value": 34445161.45604048
   },
   {
-   "benefit": 47324171.38381373,
+   "benefit": 47266250.49214246,
    "block": 1,
    "bundle": "jita->dodixie",
    "dest": "dodixie",
@@ -317,10 +317,10 @@
    "secs": 40,
    "tag": "import",
    "type_id": 83471,
-   "value": 23662085.691906866
+   "value": 23633125.24607123
   },
   {
-   "benefit": 52532098.93835115,
+   "benefit": 52456617.98173636,
    "block": 1,
    "bundle": "jita->dodixie",
    "dest": "dodixie",
@@ -335,25 +335,25 @@
    "secs": 40,
    "tag": "import",
    "type_id": 22444,
-   "value": 26266049.469175573
+   "value": 26228308.99086818
   },
   {
-   "benefit": 11852221.800561713,
+   "benefit": 11857274.968789577,
    "block": 1,
    "bundle": "jita->dodixie",
    "dest": "dodixie",
-   "est_cost": 1932.8,
+   "est_cost": 966.4,
    "group": 7,
    "hub": "jita",
    "kind": "instant_buy",
    "max_price": 980.2,
    "n": 21,
-   "qty": 2,
+   "qty": 1,
    "ref": 966.4,
    "secs": 40,
    "tag": "import",
    "type_id": 39,
-   "value": 5926110.9002808565
+   "value": 5928637.484394789
   },
   {
    "benefit": 0.0,
@@ -361,8 +361,8 @@
    "bundle": "jita->dodixie",
    "contracts": 1,
    "est_fee": 24000000,
-   "est_m3": 37920.13999999999,
-   "est_value": 1454901984.8,
+   "est_m3": 37917.75000000001,
+   "est_value": 1454901971.4,
    "group": 8,
    "hub": "jita",
    "kind": "courier",
@@ -384,7 +384,7 @@
    "value": 0.0
   },
   {
-   "benefit": 6869590.118158233,
+   "benefit": 6861081.492169516,
    "block": 2,
    "cap": 2957.0,
    "group": 4,
@@ -416,9 +416,9 @@
    "value": 55560000.0
   },
   {
-   "benefit": 17439515.700166997,
+   "benefit": 18041638.326417945,
    "block": 2,
-   "cap": 6738000.0,
+   "cap": 6737000.0,
    "group": 6,
    "hub": "jita",
    "kind": "new_buy",
@@ -429,10 +429,10 @@
    "tag": "station",
    "target": 5320000.0,
    "type_id": 31017,
-   "value": 8719757.850083498
+   "value": 9020819.163208973
   },
   {
-   "benefit": 14971720.544392103,
+   "benefit": 14950225.503272668,
    "block": 2,
    "cap": 7072.0,
    "group": 6,
@@ -445,10 +445,10 @@
    "tag": "station",
    "target": 4002.0,
    "type_id": 53302,
-   "value": 7485860.272196052
+   "value": 7475112.751636334
   },
   {
-   "benefit": 16182717.015041854,
+   "benefit": 16222977.129921773,
    "block": 2,
    "cap": 292.9,
    "group": 6,
@@ -461,7 +461,7 @@
    "tag": "station",
    "target": 273.0,
    "type_id": 16636,
-   "value": 8091358.507520927
+   "value": 8111488.564960887
   },
   {
    "benefit": 1087375.0,
@@ -544,7 +544,7 @@
    "value": 32010000.0
   },
   {
-   "benefit": 1987925.4967825955,
+   "benefit": 1985768.0239942388,
    "block": 3,
    "cap": 42900000.0,
    "group": 4,
