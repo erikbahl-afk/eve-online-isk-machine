@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0633,
- "buy_orders": 5730,
- "buy_orders_reaching_jita": 5656,
+ "ask_ratio_median": 1.051,
+ "buy_orders": 5715,
+ "buy_orders_reaching_jita": 5641,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6057,
- "sell_orders": 327,
- "share_ask_below_jita": 0.2996,
+ "orders": 6043,
+ "sell_orders": 328,
+ "share_ask_below_jita": 0.3113,
  "structure_id": 1042508032148,
- "t": 1798109868.4323773,
+ "t": 1798113668.5530522,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -29,6 +29,13 @@
    "name": "",
    "s_ask": 1390000.0,
    "type_id": 53053
+  },
+  {
+   "best_ask": 69.94,
+   "gap": 0.8067,
+   "name": "",
+   "s_ask": 13.52,
+   "type_id": 21594
   },
   {
    "best_ask": 13500000.0,
@@ -106,39 +113,53 @@
    "name": "",
    "s_ask": 15000000.0,
    "type_id": 48226
-  },
-  {
-   "best_ask": 14990000.0,
-   "gap": 0.4663,
-   "name": "",
-   "s_ask": 8000000.0,
-   "type_id": 47635
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 23410000.0,
-   "gap": 0.0009,
+   "best_bid": 15930000.0,
+   "gap": 0.0013,
    "name": "",
-   "s_bid_reach": 23430000.0,
-   "type_id": 30753
+   "s_bid_reach": 15950000.0,
+   "type_id": 23793
   },
   {
-   "best_bid": 223700.0,
-   "gap": 0.0004,
-   "name": "Neurovisual Input Matrix",
-   "s_bid_reach": 223800.0,
-   "type_id": 30251
+   "best_bid": 11200000.0,
+   "gap": 0.0009,
+   "name": "Republic Fleet 280mm Howitzer Artillery",
+   "s_bid_reach": 11210000.0,
+   "type_id": 16053
   },
   {
-   "best_bid": 3774000.0,
+   "best_bid": 13210000.0,
+   "gap": 0.0008,
+   "name": "",
+   "s_bid_reach": 13220000.0,
+   "type_id": 1893
+  },
+  {
+   "best_bid": 20560000.0,
+   "gap": 0.0005,
+   "name": "",
+   "s_bid_reach": 20570000.0,
+   "type_id": 14162
+  },
+  {
+   "best_bid": 29780000.0,
    "gap": 0.0003,
-   "name": "Torpedo Launcher II",
-   "s_bid_reach": 3775000.0,
-   "type_id": 2420
+   "name": "Agency 'Pyrolancea' DB7 Dose III",
+   "s_bid_reach": 29790000.0,
+   "type_id": 46000
+  },
+  {
+   "best_bid": 9952000.0,
+   "gap": 0.0001,
+   "name": "",
+   "s_bid_reach": 9953000.0,
+   "type_id": 85685
   }
  ],
- "types": 3777,
- "types_also_in_jita": 3777,
- "types_bid_over_jita_reaching": 3
+ "types": 3774,
+ "types_also_in_jita": 3774,
+ "types_bid_over_jita_reaching": 6
 }
