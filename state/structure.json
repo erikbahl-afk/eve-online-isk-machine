@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0701,
- "buy_orders": 5820,
- "buy_orders_reaching_jita": 5746,
+ "buy_orders": 5804,
+ "buy_orders_reaching_jita": 5730,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6119,
+ "orders": 6103,
  "sell_orders": 299,
- "share_ask_below_jita": 0.3108,
+ "share_ask_below_jita": 0.3147,
  "structure_id": 1042508032148,
- "t": 1798070462.6426826,
+ "t": 1798071759.6715274,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -17,8 +17,15 @@
    "type_id": 25719
   },
   {
-   "best_ask": 19810.0,
-   "gap": 0.8306,
+   "best_ask": 90.97,
+   "gap": 0.8828,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
+  {
+   "best_ask": 19800.0,
+   "gap": 0.8305,
    "name": "",
    "s_ask": 3356.0,
    "type_id": 84408
@@ -106,25 +113,18 @@
    "name": "",
    "s_ask": 2500000.0,
    "type_id": 45954
-  },
-  {
-   "best_ask": 38900000.0,
-   "gap": 0.4859,
-   "name": "",
-   "s_ask": 20000000.0,
-   "type_id": 44913
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 7318000.0,
+   "best_bid": 77450000.0,
    "gap": 0.0001,
-   "name": "Vigor Compact Micro Auxiliary Power Core",
-   "s_bid_reach": 7319000.0,
-   "type_id": 16537
+   "name": "Dark Blood Stasis Webifier",
+   "s_bid_reach": 77460000.0,
+   "type_id": 14262
   }
  ],
- "types": 3802,
- "types_also_in_jita": 3802,
+ "types": 3797,
+ "types_also_in_jita": 3797,
  "types_bid_over_jita_reaching": 1
 }

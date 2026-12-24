@@ -2148,6 +2148,7 @@ type_id,name,volume,group_id
 31792,,40,
 31794,Small Core Defense Field Extender II,5,774
 31796,Medium Core Defense Field Extender II,10,774
+31800,Small Core Defense Field Purger I,,
 31802,Medium Core Defense Field Purger I,10,
 31810,Small Core Defense Field Purger II,5,
 31812,Medium Core Defense Field Purger II,10,774
@@ -3021,7 +3022,7 @@ type_id,name,volume,group_id
 57121,Mid-grade Rapture Epsilon,1,300
 57123,,1,300
 57124,,1,300
-57125,,1,300
+57125,High-grade Rapture Gamma,1,300
 57126,High-grade Rapture Delta,1,300
 57127,High-grade Rapture Epsilon,1,300
 57128,High-grade Rapture Omega,1,300

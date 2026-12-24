@@ -1,4 +1,4 @@
-# Summary · Wed 23 Dec 16:00 PST
+# Summary · Wed 23 Dec 16:22 PST
 
 Updated every ~2 hours. **Your real character** is the first section; everything after it is the **practice trader** (pretend ISK, real market data). Each section starts with a line on how to read it.
 
@@ -50,7 +50,7 @@ _The paper trader started with 5.00B on 28 Oct. Net worth counts stock at what w
 - **Where the ISK is:** cash 642.39M · locked in buy orders 740.67M · stock 3.60B · on a courier 0.00
 - **Profit so far (realized):** -17.02M. That's completed sales minus every fee paid. Fees: broker 311.55M, relist 124.21M, sales tax 151.43M, courier 483.00M
 - **Location:** amarr · import hub amarr · shipments on the way 0
-- **What's limiting profit** (near 100% = the bottleneck): order slots 45/113 · ISK in use 87% · your time last plan 24 of 25 min
+- **What's limiting profit** (near 100% = the bottleneck): order slots 45/113 · ISK in use 87% · your time last plan 22 of 25 min
 
 ## 3. Results by strategy
 _station = buy and sell in the same hub · import = buy in Jita, ship, sell elsewhere · spec = bets ahead of patches. Realized stays at 0 until items actually sell._
@@ -111,73 +111,73 @@ _Market size = ISK spent per day buying from sell orders in that station. Items 
 
 | Hub | Market size/day | Station items | Station profit/day | Import items | Import profit/day |
 |---|---|---|---|---|---|
-| jita | 5.72T | 736 | 291.10M | - | - |
-| amarr | 575.99B | 134 | 121.89M | 75 | 288.63M |
-| dodixie | 169.28B | 16 | 29.92M | 78 | 250.70M |
-| rens | 36.66B | 2 | 3.67M | 12 | 61.47M |
-| hek | 67.37B | 8 | 13.39M | 35 | 163.22M |
+| jita | 5.73T | 721 | 289.77M | - | - |
+| amarr | 576.41B | 133 | 119.04M | 85 | 301.49M |
+| dodixie | 169.63B | 16 | 29.67M | 82 | 251.30M |
+| rens | 36.67B | 2 | 3.66M | 15 | 81.11M |
+| hek | 67.47B | 9 | 14.95M | 40 | 178.37M |
 
 ## 8. Best items to trade inside Jita
 _Buy at the highest buy price + 1 tick, sell at the lowest sell price − 1 tick. Margin is after all fees. On top = how much of the time between your logins our order would stay the best price before a rival undercuts it (sell side / buy side). Limited by = which resource it eats most: order slots, ISK, or your time._
 
 | Item | Buy → sell price | Margin | Sold per day | On top (sell/buy) | Profit/day | Limited by |
 |---|---|---|---|---|---|---|
-| Centum C-Type Multispectrum Energized Membrane | 163.80M → 248.80M | 43.0% | 0.4 | 22% / 17% | 28.55M | ISK |
-| Glorified Unstable Heat Sink Mutaplasmid | 406.60M → 530.10M | 22.5% | 0.2 | 53% / 35% | 18.81M | ISK |
-| Corelum B-Type Multispectrum Energized Membrane | 222.40M → 367.30M | 55.6% | 0.1 | 23% / 17% | 15.27M | time |
+| Centum C-Type Multispectrum Energized Membrane | 163.80M → 248.80M | 43.0% | 0.4 | 22% / 17% | 28.51M | ISK |
+| Glorified Unstable Heat Sink Mutaplasmid | 406.60M → 530.10M | 22.5% | 0.2 | 53% / 35% | 18.82M | ISK |
+| Corelum B-Type Multispectrum Energized Membrane | 222.40M → 367.30M | 55.6% | 0.1 | 23% / 17% | 15.24M | time |
 | Low-grade Crystal Omega | 180.60M → 229.70M | 19.5% | 0.2 | 53% / 61% | 8.58M | time |
 | Medium Explosive Armor Reinforcer II | 5.32M → 7.62M | 34.8% | 4.7 | 25% / 71% | 8.61M | time |
-| 45538 | 126.00M → 164.70M | 22.8% | 0.3 | 58% / 65% | 7.73M | time |
-| Zainou 'Deadeye' Missile Projection MP-703 | 11.43M → 16.96M | 39.6% | 1.6 | 57% / 82% | 7.07M | time |
-| Meson Exotic Plasma XL | 4.00k → 8.00k | 88.6% | 2171.6 | 47% / 72% | 7.65M | time |
-| High-grade Halo Epsilon | 144.70M → 196.10M | 27.4% | 0.2 | 49% / 23% | 8.92M | time |
-| 'Augmented' Wasp | 18.34M → 23.81M | 22.0% | 2.2 | 55% / 24% | 8.49M | time |
-| Corpum C-Type Multispectrum Energized Membrane | 151.10M → 190.00M | 18.1% | 0.5 | 23% / 17% | 13.83M | ISK |
-| Oxygen Fuel Block | 15.02k → 18.26k | 14.1% | 4471.3 | 25% / 21% | 8.98M | time |
+| 45538 | 126.00M → 164.70M | 22.8% | 0.3 | 58% / 65% | 7.71M | time |
+| Meson Exotic Plasma XL | 4.00k → 8.00k | 88.6% | 2167.5 | 47% / 72% | 7.64M | time |
+| Zainou 'Deadeye' Missile Projection MP-703 | 11.43M → 16.95M | 39.6% | 1.6 | 56% / 82% | 7.04M | time |
+| High-grade Halo Epsilon | 144.70M → 196.10M | 27.4% | 0.2 | 49% / 23% | 8.90M | time |
+| 'Augmented' Wasp | 18.34M → 23.81M | 22.0% | 2.2 | 55% / 24% | 8.44M | time |
+| Corpum C-Type Multispectrum Energized Membrane | 151.10M → 190.00M | 18.1% | 0.5 | 23% / 17% | 13.79M | ISK |
+| 57494 | 7.00M → 10.00M | 34.4% | 3.1 | 64% / 43% | 7.26M | time |
 
 ## 9. Best items to import Jita → Amarr
 _Buy from Jita sellers, ship by courier, sell just under the cheapest seller there. Margin is after shipping and fees. m³ = cargo volume per unit._
 
 | Item | Jita price → sell price | m³ | Margin | Sold per day | On top | Profit/day | Limited by |
 |---|---|---|---|---|---|---|---|
-| Capital Infectious Scoped Energy Neutralizer | 45.43M → 97.24M | 1,000.0 | 99.0% | 0.4 | 70% | 19.10M | time |
-| Imperial Navy 'Disciple' Heat Sink | 78.00M → 142.00M | 5.0 | 68.6% | 0.2 | 58% | 12.86M | time |
-| Imperial Navy Praetor | 2.57M → 3.48M | 25.0 | 24.2% | 21.3 | 24% | 13.07M | time |
-| Zainou 'Deadeye' Missile Projection MP-705 | 118.90M → 164.70M | 1.0 | 27.2% | 0.3 | 53% | 10.41M | time |
-| Exigent Medium Drone Firepower Mutaplasmid | 24.81M → 33.99M | 1.0 | 25.7% | 1.6 | 47% | 9.93M | time |
-| Datacore - Electronic Engineering | 94.15k → 127.80k | 0.1 | 24.5% | 439.6 | 46% | 10.06M | ISK |
-| Legion Mjolnir Auto-Targeting Heavy Missile | 1.82k → 3.96k | 0.0 | 102.0% | 4835.5 | 49% | 8.96M | time |
-| Small Low Friction Nozzle Joints II | 2.99M → 4.21M | 5.0 | 29.3% | 10.9 | 21% | 9.42M | time |
-| Photon Microprocessor | 33.73k → 41.99k | 1.0 | 13.8% | 1748.1 | 26% | 7.99M | ISK |
-| Mid-grade Virtue Omega | 740.10M → 913.80M | 1.0 | 12.9% | 0.2 | 48% | 18.90M | ISK |
-| Medium Vorton Projector II | 146.70M → 187.10M | 25.0 | 16.7% | 0.4 | 49% | 9.46M | ISK |
-| Alligator | 497.00M → 611.20M | 15,000.0 | 12.4% | 0.4 | 45% | 24.56M | ISK |
+| Capital Infectious Scoped Energy Neutralizer | 45.43M → 97.24M | 1,000.0 | 99.0% | 0.4 | 70% | 19.08M | time |
+| Imperial Navy 'Disciple' Heat Sink | 78.00M → 142.00M | 5.0 | 68.6% | 0.2 | 58% | 12.84M | time |
+| Imperial Navy Praetor | 2.57M → 3.48M | 25.0 | 24.2% | 21.2 | 24% | 13.05M | time |
+| Zainou 'Deadeye' Missile Projection MP-705 | 118.80M → 164.70M | 1.0 | 27.3% | 0.3 | 53% | 10.44M | time |
+| Exigent Medium Drone Firepower Mutaplasmid | 24.81M → 33.99M | 1.0 | 25.7% | 1.6 | 47% | 9.92M | time |
+| Datacore - Electronic Engineering | 94.15k → 127.80k | 0.1 | 24.5% | 439.4 | 46% | 10.05M | ISK |
+| Legion Mjolnir Auto-Targeting Heavy Missile | 1.82k → 3.96k | 0.0 | 102.0% | 4837.3 | 49% | 8.96M | time |
+| Small Low Friction Nozzle Joints II | 2.99M → 4.21M | 5.0 | 29.3% | 10.9 | 21% | 9.44M | time |
+| Photon Microprocessor | 33.73k → 41.99k | 1.0 | 13.8% | 1745.6 | 26% | 7.98M | ISK |
+| Mid-grade Virtue Omega | 740.10M → 913.80M | 1.0 | 12.9% | 0.2 | 48% | 18.86M | ISK |
+| Medium Vorton Projector II | 146.70M → 187.10M | 25.0 | 16.7% | 0.4 | 49% | 9.44M | ISK |
+| Alligator | 496.90M → 611.10M | 15,000.0 | 12.4% | 0.4 | 45% | 24.43M | ISK |
 
 ## 10. Cornering watchlist (read-only, nothing is traded)
 _Items where buying out the cheapest few sell orders and relisting higher would pay on paper. We only watch them, to learn whether such prices hold or get undercut._
 
 | Hub | Item | Cheapest now | Buy out | Cost | Relist at | Paper profit | Return | Days to sell | Rival updates/day |
 |---|---|---|---|---|---|---|---|---|---|
-| jita | Republic Fleet Large Remote Shield Booster | 39.00M | 1 orders / 6 units | 234.00M | 66.43M | 145.15M | 62% | 4.6 | 1.6 |
+| jita | Republic Fleet Large Remote Shield Booster | 39.00M | 1 orders / 6 units | 234.00M | 66.43M | 145.15M | 62% | 4.6 | 1.5 |
 | jita | Jump Drive Operation | 10.55M | 6 orders / 31 units | 344.05M | 16.44M | 140.75M | 41% | 6.4 | 2.5 |
-| jita | Legion Biosecurity Responders SKIN | 24.74M | 4 orders / 6 units | 149.19M | 49.97M | 136.01M | 91% | 8.6 | 2.3 |
+| jita | Legion Biosecurity Responders SKIN | 24.74M | 4 orders / 6 units | 149.19M | 49.97M | 136.01M | 91% | 8.7 | 2.3 |
 | jita | Zainou 'Deadeye' Target Navigation Prediction TN-902 | 8.00M | 3 orders / 46 units | 367.84M | 11.46M | 133.62M | 36% | 9.2 | 1.7 |
 | jita | Gistii C-Type 5MN Microwarpdrive | 51.01M | 5 orders / 7 units | 365.35M | 73.99M | 127.33M | 35% | 7.2 | 2.0 |
 | jita | Abyssal Ore Processing | 24.10M | 3 orders / 12 units | 290.30M | 36.23M | 123.27M | 42% | 3.1 | 2.0 |
 | jita | CONCORD Rogue Analysis Beacon | 59.95M | 1 orders / 6 units | 359.70M | 83.73M | 118.19M | 33% | 0.6 | 2.3 |
 | jita | Advanced Armor Layering | 15.96M | 3 orders / 19 units | 319.52M | 23.96M | 113.53M | 36% | 3.1 | 1.1 |
 | jita | Vorton Projector Operation | 23.30M | 2 orders / 15 units | 360.66M | 33.09M | 111.49M | 31% | 6.1 | 0.8 |
-| amarr | Republic Fleet Shield Recharger | 24.16M | 3 orders / 13 units | 325.30M | 34.29M | 98.74M | 30% | 6.0 | 0.7 |
+| jita | Small Core Defense Field Purger I | 224.50k | 10 orders / 1,189 units | 269.05M | 336.00k | 110.97M | 41% | 7.3 | 1.0 |
 
 ## 11. Data health
 _Is the market data flowing? Orders = orders seen in the station · Hours today = hours of data collected since 00:00 UTC · Trades seen = trades inferred since the last snapshot. Any note means something went wrong._
 
 | Hub | Orders | Hours today | Trades seen | Note |
 |---|---|---|---|---|
-| jita | 381,996 | 1.8 | 7,592 |  |
-| amarr | 134,362 | 1.8 | 2,236 |  |
-| dodixie | 75,569 | 1.8 | 1,195 |  |
-| rens | 35,207 | 1.8 | 422 |  |
-| hek | 43,477 | 1.8 | 648 |  |
+| jita | 381,919 | 2.1 | 2,862 |  |
+| amarr | 134,554 | 2.1 | 522 |  |
+| dodixie | 75,599 | 2.1 | 187 |  |
+| rens | 35,207 | 2.1 | 65 |  |
+| hek | 43,441 | 2.1 | 260 |  |
 
-_This run took 63 s (market data 25 s, stats and character 9 s, experiments 27 s, main portfolio 2 s, cornering scan 0 s, ESI back-off 0 s; 1,480 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._
+_This run took 50 s (market data 22 s, stats and character 5 s, experiments 22 s, main portfolio 1 s, cornering scan 0 s, ESI back-off 0 s; 1,478 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._
