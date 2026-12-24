@@ -12,6 +12,12 @@
     "since": 1797847241.0,
     "tag": "station"
    },
+   "62525": {
+    "cost": 25.68,
+    "qty": 1,
+    "since": 1798142397.0,
+    "tag": "station"
+   },
    "62534": {
     "cost": 133.5,
     "qty": 15,
@@ -33,7 +39,7 @@
   }
  },
  "last_jump": 1797840030.7363584,
- "last_t": 1798135235.2577403,
+ "last_t": 1798142432.8399413,
  "location": "dodixie",
  "next_oid": 35,
  "orders": [
@@ -143,7 +149,7 @@
    "oid": 22,
    "price": 25.68,
    "qty": 10,
-   "remain": 10,
+   "remain": 9,
    "side": "buy",
    "tag": "station",
    "type_id": 62525,
@@ -326,7 +332,7 @@
    "sales": 98198284.0
   },
   "station": {
-   "buys": 358620663.5,
+   "buys": 358620689.18,
    "fees": 37189389.4396,
    "realized": 6699235.560400002,
    "sales": 323300000.0
@@ -566,8 +572,8 @@
    "sold_units": 0
   },
   "jita:62525": {
-   "bought_isk": 0.0,
-   "bought_units": 0,
+   "bought_isk": 25.68,
+   "bought_units": 1,
    "fees": 100.0,
    "realized": -100.0,
    "sold_net": 0.0,
@@ -648,7 +654,7 @@
  },
  "pnl": {
   "broker": 87267222.16,
-  "buys": 3356886823.5,
+  "buys": 3356886849.18,
   "courier": 48000000.0,
   "realized": -39178765.10201879,
   "relist": 3718927.569599999,

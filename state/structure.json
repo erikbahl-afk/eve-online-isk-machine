@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0724,
- "buy_orders": 5692,
- "buy_orders_reaching_jita": 5610,
+ "ask_ratio_median": 1.0739,
+ "buy_orders": 5658,
+ "buy_orders_reaching_jita": 5577,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6020,
- "sell_orders": 328,
- "share_ask_below_jita": 0.3125,
+ "orders": 5991,
+ "sell_orders": 333,
+ "share_ask_below_jita": 0.3127,
  "structure_id": 1042508032148,
- "t": 1798135265.2044303,
+ "t": 1798142463.2707639,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -117,49 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 13000000.0,
-   "gap": 0.0062,
-   "name": "Inherent Implants 'Lancer' Medium Energy Turret ME-803",
-   "s_bid_reach": 13080000.0,
-   "type_id": 13220
+   "best_bid": 16000000.0,
+   "gap": 0.0088,
+   "name": "",
+   "s_bid_reach": 16140000.0,
+   "type_id": 21017
   },
   {
-   "best_bid": 101000000.0,
-   "gap": 0.001,
-   "name": "Zor's Custom Navigation Hyper-Link",
-   "s_bid_reach": 101100000.0,
-   "type_id": 24663
+   "best_bid": 90000.0,
+   "gap": 0.0011,
+   "name": "Data Chips",
+   "s_bid_reach": 90100.0,
+   "type_id": 17392
   },
   {
-   "best_bid": 127400000.0,
-   "gap": 0.0008,
-   "name": "Scimitar",
-   "s_bid_reach": 127500000.0,
-   "type_id": 11978
-  },
-  {
-   "best_bid": 218700000.0,
-   "gap": 0.0005,
-   "name": "Proteus",
-   "s_bid_reach": 218800000.0,
-   "type_id": 29988
-  },
-  {
-   "best_bid": 31320000.0,
-   "gap": 0.0003,
-   "name": "Agency 'Hardshell' TB9 Dose IV",
-   "s_bid_reach": 31330000.0,
-   "type_id": 48113
-  },
-  {
-   "best_bid": 7403000.0,
+   "best_bid": 954.4,
    "gap": 0.0001,
-   "name": "Agency 'Pyrolancea' DB5 Dose II",
-   "s_bid_reach": 7404000.0,
-   "type_id": 45999
+   "name": "Zydrine",
+   "s_bid_reach": 954.5,
+   "type_id": 39
   }
  ],
- "types": 3769,
- "types_also_in_jita": 3769,
- "types_bid_over_jita_reaching": 6
+ "types": 3753,
+ "types_also_in_jita": 3753,
+ "types_bid_over_jita_reaching": 3
 }
