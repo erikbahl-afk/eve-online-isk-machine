@@ -167,7 +167,7 @@ type_id,name,volume,group_id
 2478,Berserker II,25,100
 2488,Warrior II,5,100
 2506,Mjolnir Torpedo,0.05,89
-2539,,5,295
+2539,Thermal Shield Amplifier II,5,295
 2547,,5,295
 2553,EM Shield Amplifier II,5,295
 2559,,5,201
@@ -338,7 +338,7 @@ type_id,name,volume,group_id
 4306,Naga,15000,1201
 4308,Talos,15000,1201
 4310,Tornado,15000,1201
-4312,,5,1136
+4312,Oxygen Fuel Block,5,1136
 4313,Oxygen Fuel Block Blueprint,0.01,
 4315,,0.01,1137
 4345,Gistum B-Type Multispectrum Shield Hardener,5,77
@@ -643,7 +643,7 @@ type_id,name,volume,group_id
 13244,Eifyr and Co. 'Gunslinger' Surgical Strike SS-903,1,742
 13245,Zainou 'Deadeye' Trajectory Analysis TA-703,1,742
 13247,,1,746
-13248,Zainou 'Deadeye' Missile Projection MP-703,1,
+13248,Zainou 'Deadeye' Missile Projection MP-703,1,746
 13249,Zainou 'Deadeye' Rapid Launch RL-1003,1,746
 13250,Zainou 'Deadeye' Target Navigation Prediction TN-903,1,746
 13251,Inherent Implants 'Squire' Energy Pulse Weapons EP-703,1,741
@@ -2016,7 +2016,7 @@ type_id,name,volume,group_id
 30308,,0.65,974
 30309,,1.5,974
 30310,Carbon-86 Epoxy Resin,0.4,974
-30311,,0.2,974
+30311,C3-FTM Acid,0.2,974
 30370,Fullerite-C50,1,711
 30371,Fullerite-C60,1,711
 30372,Fullerite-C70,1,711
@@ -2304,7 +2304,7 @@ type_id,name,volume,group_id
 33925,Low-grade Crystal Delta,1,300
 33926,Low-grade Crystal Epsilon,1,300
 33927,Low-grade Crystal Gamma,1,300
-33928,,1,300
+33928,Low-grade Crystal Omega,1,300
 33941,Low-grade Harvest Alpha,1,300
 33942,Low-grade Harvest Beta,1,300
 33943,Low-grade Harvest Delta,1,300
@@ -2392,6 +2392,7 @@ type_id,name,volume,group_id
 35891,Standup Research Lab I,4000,1415
 35894,Standup Cloning Center I,4000,1321
 35899,Standup Reprocessing Facility I,4000,1322
+35921,,4000,1327
 35922,,4000,1562
 35923,Standup Guided Bomb Launcher I,8000,1328
 35924,,8000,1329
@@ -2770,7 +2771,7 @@ type_id,name,volume,group_id
 47755,Unstable 100MN Afterburner Mutaplasmid,1,1964
 47756,Gravid 100MN Afterburner Mutaplasmid,1,1964
 47761,,0.1,1979
-47771,,1,1964
+47771,Unstable Medium Armor Repairer Mutaplasmid,1,1964
 47772,,1,1964
 47775,,1,1964
 47776,,1,1964
@@ -3116,7 +3117,7 @@ type_id,name,volume,group_id
 62382,Compressed Lime Mykoserocin,1,4168
 62383,Compressed Malachite Mykoserocin,1,4168
 62384,Compressed Vermillion Mykoserocin,1,4168
-62385,Compressed Viridian Mykoserocin,,
+62385,Compressed Viridian Mykoserocin,1,4168
 62392,Compressed Malachite Cytoserocin,1,4168
 62394,Compressed Viridian Cytoserocin,1,4168
 62397,Compressed Fullerite-C60,0.1,4168
@@ -3318,6 +3319,7 @@ type_id,name,volume,group_id
 85395,Weapon Upgrade Mutaplasmid Residue,0.01,1996
 85396,,0.01,1996
 85397,,0.01,1996
+85399,,0.01,1996
 85400,X-Large Mutaplasmid Residue,0.01,1996
 85401,Engineering Mutaplasmid Residue,0.01,1996
 85447,Glorified Gravid Medium Armor Plate Mutaplasmid,,
@@ -3680,6 +3682,7 @@ type_id,name,volume,group_id
 98284,ORE White Salvage Package,1,1194
 98285,ORE Red Salvage Package,,
 98286,Peculiar Icebound Salvage,1,1194
+98287,,1,1194
 98289,,1,1194
 98292,ORE Fresh Cache,1,1194
 98296,Gradated Sunrise - Unlimited,,
