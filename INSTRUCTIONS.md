@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Thu 24 Dec 09:56 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Thu 24 Dec 10:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 34 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -83,11 +83,11 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 13 | ☐ Caldari Navy Commodore Insignia I | 61 | **413,500** | 505,300 | 413,400 |
-| 14 | ☐ Caldari Navy Mjolnir Heavy Missile | 266 | **1,016** | 1,129 | 1,015 |
-| 15 | ☐ Meson Exotic Plasma XL | 7,533 | **4,003** | 8,405 | 4,002 |
-| 16 | ☐ Standup Point Defense Battery I | 1 | **86,910,000** | 133,500,000 | 86,900,000 |
-| 17 | ☐ Unstable 50MN Microwarpdrive Mutaplasmid | 3 | **33,590,000** | 36,680,000 | 33,580,000 |
-| 18 | ☐ Zainou 'Snapshot' Torpedoes TD-605 | 2 | **93,410,000** | 106,100,000 | 93,400,000 |
+| 14 | ☐ Caldari Navy Mjolnir Heavy Missile | 250 | **1,017** | 1,129 | 1,016 |
+| 15 | ☐ Low-grade Rapture Beta | 2 | **47,770,000** | 69,650,000 | 47,760,000 |
+| 16 | ☐ Meson Exotic Plasma XL | 7,532 | **4,003** | 8,405 | 4,002 |
+| 17 | ☐ Standup Point Defense Battery I | 1 | **86,910,000** | 133,500,000 | 86,900,000 |
+| 18 | ☐ Unstable 50MN Microwarpdrive Mutaplasmid | 3 | **33,590,000** | 36,680,000 | 33,580,000 |
 
 ### Block 2 · should do · about 6 min
 
@@ -119,10 +119,10 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 24 | ☐ Aberrant Kangite | 1 | **74.23** | 88.40 | 74.22 |
-| 25 | ☐ Compressed Moissanite X-Grade | 3 | **132.90** | 142.10 | 132.80 |
-| 26 | ☐ Low-grade Rapture Beta | 2 | **47,770,000** | 69,650,000 | 47,760,000 |
-| 27 | ☐ Zainou 'Snapshot' Cruise Missiles CM-603 | 10 | **13,890,000** | 16,610,000 | 13,880,000 |
+| 24 | ☐ Aberrant Kangite | 1 | **74.31** | 88.40 | 74.30 |
+| 25 | ☐ Compressed Moissanite X-Grade | 3 | **132.90** | 142.00 | 132.80 |
+| 26 | ☐ Zainou 'Snapshot' Cruise Missiles CM-603 | 10 | **13,890,000** | 16,610,000 | 13,880,000 |
+| 27 | ☐ Zainou 'Snapshot' Torpedoes TD-605 | 2 | **93,420,000** | 106,100,000 | 93,410,000 |
 
 ### Block 3 · if there's time · about 4 min
 
@@ -155,7 +155,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 34 | ☐ Compressed Veldspar III-Grade | 1 | **11.02** | 11.19 | 11.01 |
+| 34 | ☐ Compressed Veldspar III-Grade | 2 | **11.02** | 11.19 | 11.01 |
 
 ---
-Wallet 774.63M · escrow 733.41M · stock 3.50B · in transit 0.00 · net worth 5.00B (liquidation 3.33B)
+Wallet 774.63M · escrow 733.41M · stock 3.50B · in transit 0.00 · net worth 5.00B (liquidation 3.34B)

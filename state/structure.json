@@ -1,5 +1,5 @@
 {
- "ask_ratio_median": 1.0768,
+ "ask_ratio_median": 1.0724,
  "buy_orders": 5692,
  "buy_orders_reaching_jita": 5610,
  "name": "Perimeter - Tranquility Trading Tower",
@@ -7,7 +7,7 @@
  "sell_orders": 328,
  "share_ask_below_jita": 0.3125,
  "structure_id": 1042508032148,
- "t": 1798135030.0466602,
+ "t": 1798135265.2044303,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -117,84 +117,49 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 146100000.0,
-   "gap": 0.0007,
-   "name": "Dread Guristas Large Graviton Smartbomb",
-   "s_bid_reach": 146200000.0,
-   "type_id": 14204
+   "best_bid": 13000000.0,
+   "gap": 0.0062,
+   "name": "Inherent Implants 'Lancer' Medium Energy Turret ME-803",
+   "s_bid_reach": 13080000.0,
+   "type_id": 13220
   },
   {
-   "best_bid": 161000000.0,
-   "gap": 0.0006,
-   "name": "Pithum B-Type Medium Shield Booster",
-   "s_bid_reach": 161100000.0,
-   "type_id": 19189
+   "best_bid": 101000000.0,
+   "gap": 0.001,
+   "name": "Zor's Custom Navigation Hyper-Link",
+   "s_bid_reach": 101100000.0,
+   "type_id": 24663
   },
   {
-   "best_bid": 229300000.0,
-   "gap": 0.0004,
-   "name": "",
-   "s_bid_reach": 229400000.0,
-   "type_id": 33404
+   "best_bid": 127400000.0,
+   "gap": 0.0008,
+   "name": "Scimitar",
+   "s_bid_reach": 127500000.0,
+   "type_id": 11978
   },
   {
-   "best_bid": 233000000.0,
-   "gap": 0.0004,
-   "name": "Centum A-Type Medium Armor Repairer",
-   "s_bid_reach": 233100000.0,
-   "type_id": 19027
+   "best_bid": 218700000.0,
+   "gap": 0.0005,
+   "name": "Proteus",
+   "s_bid_reach": 218800000.0,
+   "type_id": 29988
   },
   {
-   "best_bid": 24030000.0,
-   "gap": 0.0004,
-   "name": "Cataclysmic Gamma Filament",
-   "s_bid_reach": 24040000.0,
-   "type_id": 56143
+   "best_bid": 31320000.0,
+   "gap": 0.0003,
+   "name": "Agency 'Hardshell' TB9 Dose IV",
+   "s_bid_reach": 31330000.0,
+   "type_id": 48113
   },
   {
-   "best_bid": 2526000.0,
-   "gap": 0.0004,
-   "name": "Synth Frentix Booster",
-   "s_bid_reach": 2527000.0,
-   "type_id": 28678
-  },
-  {
-   "best_bid": 99100000.0,
-   "gap": 0.0002,
-   "name": "Domination Ballistic Control System",
-   "s_bid_reach": 99120000.0,
-   "type_id": 13935
-  },
-  {
-   "best_bid": 72200000.0,
+   "best_bid": 7403000.0,
    "gap": 0.0001,
-   "name": "Breacher Pod Clone Efficacity",
-   "s_bid_reach": 72210000.0,
-   "type_id": 86261
-  },
-  {
-   "best_bid": 769600000.0,
-   "gap": 0.0001,
-   "name": "Centum A-Type Multispectrum Energized Membrane",
-   "s_bid_reach": 769700000.0,
-   "type_id": 18883
-  },
-  {
-   "best_bid": 9070000000.0,
-   "gap": 0.0001,
-   "name": "Marshal",
-   "s_bid_reach": 9071000000.0,
-   "type_id": 44996
-  },
-  {
-   "best_bid": 95690000.0,
-   "gap": 0.0001,
-   "name": "Shadow Serpentis Tracking Computer",
-   "s_bid_reach": 95700000.0,
-   "type_id": 14238
+   "name": "Agency 'Pyrolancea' DB5 Dose II",
+   "s_bid_reach": 7404000.0,
+   "type_id": 45999
   }
  ],
  "types": 3769,
  "types_also_in_jita": 3769,
- "types_bid_over_jita_reaching": 11
+ "types_bid_over_jita_reaching": 6
 }

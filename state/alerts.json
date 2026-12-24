@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 67% of net worth (3.33B of 5.00B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 67% of net worth (3.34B of 5.00B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
@@ -123,7 +123,7 @@
   "key": "stale_stock:jita:30024",
   "severity": "info",
   "since": 1796688032.8351166,
-  "text": "1 \u00d7 Cartesian Temporal Coordinator unsold in the jita hangar for 25 days."
+  "text": "1 \u00d7 Cartesian Temporal Coordinator unsold in the jita hangar for 26 days."
  },
  {
   "key": "stale_stock:jita:62455",
@@ -135,7 +135,7 @@
   "key": "stale_stock:jita:62519",
   "severity": "info",
   "since": 1797314429.0253208,
-  "text": "5 \u00d7 Compressed Veldspar IV-Grade unsold in the jita hangar for 16 days."
+  "text": "5 \u00d7 Compressed Veldspar IV-Grade unsold in the jita hangar for 17 days."
  },
  {
   "key": "stale_stock:jita:62587",
@@ -147,6 +147,6 @@
   "key": "stale_stock:jita:75278",
   "severity": "info",
   "since": 1797314429.0253208,
-  "text": "1 \u00d7 Compressed Mordunium IV-Grade unsold in the jita hangar for 16 days."
+  "text": "1 \u00d7 Compressed Mordunium IV-Grade unsold in the jita hangar for 17 days."
  }
 ]
