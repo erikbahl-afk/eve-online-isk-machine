@@ -972,3 +972,17 @@
 - Alerts (26), same as Tue: liq 66% / Typhoon 8.8% / Golem 8.2% / Valdimar 8.2%: the legacy lot, listed, no session since. Standup M-Set: cheapest ask, fine. Other stale sells: step-down or dust.
   Amarr components / Jita ore: dust. 10k SP: user. No push lines hit (liq ≥ 50%, no position > 15%). Thresholds kept.
 - Next: Thu 12-24: imports_only / start_1b_defer kill-or-keep. Tue: re-run bot detection with held items in the files (Cartel, Typhoon).
+
+## 2026-12-24 · experiments (Thursday)
+- Scoreboard (book NW) since 12-04: control_fresh +3.89% (realized 195M, liq 88%, unsold 40%), **imports_only +4.64%** (232M, 82%, 80%), start_1b +10.46% (134M, 86%, 24%), main −2.96% (legacy lot).
+  Since 12-17: start_1b_defer +2.78% vs start_1b +2.66%, control_fresh −0.04%, imports_only +1.31%, min_history_30 −0.31%, start_1b_imports −1.44% (6 trades: entry fees, first session was 12-20).
+- Robust realized (minus best and worst item): imports_only **195M** vs control_fresh 166M (last week 117M vs 86M), fees/turnover 3.9% vs 4.6%. Its stock is converting: unsold 95% → 80% NW, realized 154M → 232M.
+- **imports_only (bold): extend to 12-31, with an adoption rule.** Now ahead on return, realized and robust realized, but behind on liq (82% vs 88%) and still 80% NW in stock. The 12-17 kill test ("not converting") failed: it is converting.
+  Adopt `station_enabled = false` in main on 12-31 if it's still ahead of control_fresh on return and robust realized with unsold < 60%.
+- **start_1b_defer: killed.** Its sessions never reach the 1500 s cap (915–1390 s; Wed: 1270 s), so deferral only reorders steps. 12-10..12-24 it made +3.89% vs start_1b +5.22%, and it's level since 12-17. The 12-17 kill rule ("still uncapped") applied.
+- **New flex probe spike_2** (fresh 5B, `pick_max_spike = 2.0` vs main's 1.6): Mon's guard went in without a probe. Does it cut good items? Success = realized ≥ control_fresh with no worse worst item and liq within 3 pt, judged ~01-07 → loosen to 2.0.
+  Slots 6/6: bold imports_only, flex spike_2, regular control_fresh / start_1b (baselines), start_1b_imports (~01-03), min_history_30 (~12-28).
+- Projection 1B: start_1b +13.41% in 7 wks ≈ 1.8%/wk → ~78 wks to 4B. The last 3 weeks ran 3.5%/wk (~40 wks) and the last week 2.7%/wk. So extra active weeks matter more than any single setting tested so far.
+- Alerts (25), unchanged since Wed, and no main session since 12-20 (next **Fri 12-25 18:25 PT**): liq 67% / Typhoon 8.8% / Golem 8.2% / Valdimar 8.2% are the listed legacy lot (Typhoon floor waits on the user).
+  Standup M-Set (medium): cheapest ask, real demand (Tue). Compressed Eifyrium and the other stale sells: step-down or dust. Amarr components / Jita ore: dust. 10k SP: user. No push lines hit. Thresholds kept.
+- Next: Sat: did Fri's session clear Loki / Golem / Valdimar and lift liq? 12-28: min_history_30 verdict. 12-31: imports_only adopt-or-kill.

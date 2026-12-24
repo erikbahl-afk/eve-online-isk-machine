@@ -184,18 +184,18 @@ start_isk = 1_000_000_000
 [[variants]]
 name = "imports_only"
 kind = "bold"
-note = "BOLD (clock restarts 12-04: 0 trades to 12-03, see journal): no Jita station bids at all, so cash stays free for full import contracts (main: station -52M, import +173M)"
+note = "BOLD (clock restarts 12-04): no Jita station bids at all, so cash stays free for full import contracts. 12-24: extended to 12-31; adopt if still ahead of control_fresh on return and robust realized with unsold < 60% NW"
 [variants.strategy]
 station_enabled = false
 
+# start_1b_defer killed 2026-12-24: sessions never hit the 1500 s cap (915-1390 s), so deferral only reordered steps;
+# 12-10..12-24 +3.89% vs start_1b +5.22%, level since 12-17 (+2.78% vs +2.66%). Revive only if 1B sessions get time-capped.
 [[variants]]
-name = "start_1b_defer"
+name = "spike_2"
 kind = "regular"
-note = "flex probe (12-10): 1B start + maint_defer_rate 5M/min: upkeep under 5 M/min waits until after new buys (start_1b spends 27-34% of capped sessions on it)"
-[variants.capital]
-start_isk = 1_000_000_000
+note = "flex probe (12-24): pick_max_spike 2.0 instead of 1.6 (fresh 5B): does the 12-21 spike guard cut good items? judged vs control_fresh ~01-07 on realized, liq, worst position"
 [variants.strategy]
-maint_defer_rate = 5_000_000
+pick_max_spike = 2.0
 
 # stale_step_20 adopted 2026-12-17: 12-04..12-17 vs control_fresh +4.38% vs +4.61%, realized ex best+worst 103M vs 86M, stock 41% vs 48% NW, liq 85% vs 84%
 

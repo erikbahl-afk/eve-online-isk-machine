@@ -48,3 +48,4 @@ date,topic,tool_calls,notes
 2026-12-21,audit the picks,19,"spike guard pick_max_spike 1.6 + test; avoids Heat Sink Muta, Outrider, Domination Cap Battery; legacy lot listed; Typhoon no Jita trade since 11-21 -> push"
 2026-12-22,competition,16,"bot-book share of new orders 9% after floor fixes (target met); Loki Def Amarr spike collapse + 1-tick rivals -> exit fast 0.85; Cartel PDS 1-unit undercut ladder -> avoid"
 2026-12-23,open questions + time,21,"no OQ due; held items now kept in daily files (rival detection blind spot) + test; main time not tight (1205/1500 s); next main session Fri 12-25"
+2026-12-24,experiments,11,"imports_only extended to 12-31 with adopt rule (robust realized 195M vs 166M, unsold 95->80%); start_1b_defer killed (never time-capped); new flex probe spike_2 (pick_max_spike 2.0)"
