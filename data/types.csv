@@ -677,7 +677,7 @@ type_id,name,volume,group_id
 13834,True Sansha Tachyon Beam Laser,20,53
 13865,Dread Guristas 125mm Railgun,,
 13868,Shadow Serpentis 200mm Railgun,,
-13872,Shadow Serpentis 250mm Railgun,,
+13872,Shadow Serpentis 250mm Railgun,10,74
 13878,,20,74
 13879,Dread Guristas 425mm Railgun,,
 13888,Shadow Serpentis Light Neutron Blaster,5,74
@@ -1503,7 +1503,7 @@ type_id,name,volume,group_id
 21935,Republic Fleet Titanium Sabot L,0.025,83
 21937,Republic Fleet Titanium Sabot M,0.0125,83
 22043,Tactical Weapon Reconfiguration,,
-22107,,1,300
+22107,Mid-grade Crystal Alpha,1,300
 22108,Mid-grade Crystal Beta,1,300
 22109,Mid-grade Crystal Delta,1,300
 22110,Mid-grade Crystal Epsilon,1,300
