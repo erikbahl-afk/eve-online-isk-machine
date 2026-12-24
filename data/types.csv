@@ -2012,7 +2012,7 @@ type_id,name,volume,group_id
 30304,PPD Fullerene Fibers,0.5,974
 30305,Fullerene Intercalated Graphite,0.8,974
 30306,Methanofullerene,0.75,974
-30307,,1,974
+30307,Lanthanum Metallofullerene,1,974
 30308,,0.65,974
 30309,,1.5,974
 30310,Carbon-86 Epoxy Resin,0.4,974
@@ -2588,7 +2588,7 @@ type_id,name,volume,group_id
 42210,,1,300
 42212,High-grade Asklepian Gamma,1,300
 42213,High-grade Asklepian Delta,1,300
-42214,,1,300
+42214,High-grade Asklepian Epsilon,1,300
 42215,High-grade Asklepian Omega,1,300
 42244,Porpoise,50000,941
 42685,Sunesis,5000,420

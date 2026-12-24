@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0701,
- "buy_orders": 5804,
- "buy_orders_reaching_jita": 5730,
+ "ask_ratio_median": 1.072,
+ "buy_orders": 5776,
+ "buy_orders_reaching_jita": 5702,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6103,
- "sell_orders": 299,
- "share_ask_below_jita": 0.3147,
+ "orders": 6101,
+ "sell_orders": 325,
+ "share_ask_below_jita": 0.3135,
  "structure_id": 1042508032148,
- "t": 1798071759.6715274,
+ "t": 1798077674.3801475,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -117,14 +117,84 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 77450000.0,
-   "gap": 0.0001,
-   "name": "Dark Blood Stasis Webifier",
-   "s_bid_reach": 77460000.0,
-   "type_id": 14262
+   "best_bid": 110000000.0,
+   "gap": 0.0055,
+   "name": "Zainou 'Deadeye' Rapid Launch RL-1005",
+   "s_bid_reach": 110600000.0,
+   "type_id": 24638
+  },
+  {
+   "best_bid": 1290.0,
+   "gap": 0.0008,
+   "name": "",
+   "s_bid_reach": 1291.0,
+   "type_id": 23053
+  },
+  {
+   "best_bid": 287000.0,
+   "gap": 0.0007,
+   "name": "",
+   "s_bid_reach": 287200.0,
+   "type_id": 16189
+  },
+  {
+   "best_bid": 16570.0,
+   "gap": 0.0006,
+   "name": "",
+   "s_bid_reach": 16580.0,
+   "type_id": 15653
+  },
+  {
+   "best_bid": 1793000.0,
+   "gap": 0.0006,
+   "name": "Guristas Copper Tag",
+   "s_bid_reach": 1794000.0,
+   "type_id": 17205
+  },
+  {
+   "best_bid": 21050000.0,
+   "gap": 0.0005,
+   "name": "",
+   "s_bid_reach": 21060000.0,
+   "type_id": 22107
+  },
+  {
+   "best_bid": 24620000.0,
+   "gap": 0.0004,
+   "name": "Poteque 'Prospector' Archaeology AC-905",
+   "s_bid_reach": 24630000.0,
+   "type_id": 27196
+  },
+  {
+   "best_bid": 3440000.0,
+   "gap": 0.0003,
+   "name": "Nertic EC-600-I",
+   "s_bid_reach": 3441000.0,
+   "type_id": 92040
+  },
+  {
+   "best_bid": 3895000.0,
+   "gap": 0.0003,
+   "name": "Council Diplomatic Shuttle",
+   "s_bid_reach": 3896000.0,
+   "type_id": 34496
+  },
+  {
+   "best_bid": 948200.0,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 948400.0,
+   "type_id": 15670
+  },
+  {
+   "best_bid": 575.6,
+   "gap": 0.0002,
+   "name": "Republic Fleet Fusion M",
+   "s_bid_reach": 575.7,
+   "type_id": 21904
   }
  ],
- "types": 3797,
- "types_also_in_jita": 3797,
- "types_bid_over_jita_reaching": 1
+ "types": 3789,
+ "types_also_in_jita": 3789,
+ "types_bid_over_jita_reaching": 11
 }
