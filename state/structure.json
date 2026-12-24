@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0576,
- "buy_orders": 5737,
- "buy_orders_reaching_jita": 5663,
+ "ask_ratio_median": 1.0633,
+ "buy_orders": 5730,
+ "buy_orders_reaching_jita": 5656,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6064,
+ "orders": 6057,
  "sell_orders": 327,
- "share_ask_below_jita": 0.3074,
+ "share_ask_below_jita": 0.2996,
  "structure_id": 1042508032148,
- "t": 1798106458.7250056,
+ "t": 1798109868.4323773,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -115,8 +115,30 @@
    "type_id": 47635
   }
  ],
- "top_bid_over_jita": [],
- "types": 3780,
- "types_also_in_jita": 3780,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 23410000.0,
+   "gap": 0.0009,
+   "name": "",
+   "s_bid_reach": 23430000.0,
+   "type_id": 30753
+  },
+  {
+   "best_bid": 223700.0,
+   "gap": 0.0004,
+   "name": "Neurovisual Input Matrix",
+   "s_bid_reach": 223800.0,
+   "type_id": 30251
+  },
+  {
+   "best_bid": 3774000.0,
+   "gap": 0.0003,
+   "name": "Torpedo Launcher II",
+   "s_bid_reach": 3775000.0,
+   "type_id": 2420
+  }
+ ],
+ "types": 3777,
+ "types_also_in_jita": 3777,
+ "types_bid_over_jita_reaching": 3
 }

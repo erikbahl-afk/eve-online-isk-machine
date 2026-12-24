@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 66% of net worth (3.33B of 5.00B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 67% of net worth (3.33B of 5.00B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
@@ -82,12 +82,6 @@
   "severity": "info",
   "since": 1795536033.3301058,
   "text": "Sell order for Limited Expanded 'Archiver' Cargo in amarr still has 1 left after 37 days (repriced 3 d ago: step-down working)."
- },
- {
-  "key": "stale_sell:49",
-  "severity": "info",
-  "since": 1795536033.3301058,
-  "text": "Sell order for Caldari Drone Specialization in amarr still has 1 left after 37 days (small: under the dust line)."
  },
  {
   "key": "stale_sell:50",
