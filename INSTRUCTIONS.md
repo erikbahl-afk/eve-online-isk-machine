@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Thu 24 Dec 04:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Thu 24 Dec 06:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 31 · **Est. time:** 22 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -23,14 +23,14 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 1 | ☐ 'Cartel' Power Diagnostic System I | 67,020,000 | **66,880,000** | 30,280,000 | 66,890,000 |
-| 2 | ☐ Crystalline Carbonide Armor Plate | 11,930 | **10,730** | 8,844 | 10,740 |
+| 2 | ☐ Crystalline Carbonide Armor Plate | 11,930 | **10,700** | 8,844 | 10,710 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 3 | ☐ Caracal Navy Issue | 40,650,000 | **40,740,000** | 55,610,000 | 40,730,000 |
+| 3 | ☐ Caracal Navy Issue | 40,650,000 | **40,740,000** | 55,550,000 | 40,730,000 |
 
 ### Block 2 · should do · about 1 min
 _Short on time? Skip to the jump (step 7): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -74,46 +74,46 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Monitor | 279,400,000 | **314,300,000** | 342,400,000 | 314,200,000 |
+| 11 | ☐ Monitor | 279,400,000 | **314,800,000** | 342,400,000 | 314,700,000 |
+| 12 | ☐ Vigilance Resonance Key | 18,520,000 | **21,010,000** | 21,200,000 | 21,000,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 12 | ☐ Aberrant Kangite | 5,456 | **85.01** | 103.20 | 85.00 |
-| 13 | ☐ Core C-Type 500MN Microwarpdrive | 2 | **96,800,000** | 109,800,000 | 96,790,000 |
-| 14 | ☐ Corelum B-Type Multispectrum Energized Membrane | 1 | **223,700,000** | 299,700,000 | 223,600,000 |
-| 15 | ☐ Standup Point Defense Battery I | 1 | **86,910,000** | 132,600,000 | 86,900,000 |
-| 16 | ☐ Thermosetting Polymer Reaction Formula | 3 | **7,005,000** | 9,363,000 | 7,004,000 |
+| 13 | ☐ Aberrant Kangite | 10,148 | **85.02** | 103.20 | 85.01 |
+| 14 | ☐ Core C-Type 500MN Microwarpdrive | 2 | **96,800,000** | 109,800,000 | 96,790,000 |
+| 15 | ☐ Corelum B-Type Multispectrum Energized Membrane | 1 | **224,300,000** | 296,200,000 | 224,200,000 |
+| 16 | ☐ Standup Point Defense Battery I | 1 | **86,910,000** | 132,600,000 | 86,900,000 |
+| 17 | ☐ Unstable Gas Cloud Scoop Mutaplasmid | 12 | **1,668,000** | 2,136,000 | 1,667,000 |
 
-### Block 2 · should do · about 6 min
+### Block 2 · should do · about 5 min
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 17 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 | 102,038,970 | **102,038,970** | 102,038,970 | 98,990,000 |
-| 18 | ☐ Dread Guristas Rocket Launcher | 38,540,000 | **37,990,000** | 37,141,300 | 38,000,000 |
-| 19 | ☐ Golem Exoplanets Hunter SKIN | 107,900,000 | **103,300,000** | 102,266,166 | 103,400,000 |
-| 20 | ☐ Men's 'Precision' Boots | 39,087,301 | **39,087,301** | 39,087,301 | 27,430,000 |
-| 21 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **14,440,000** | 13,785,000 | 14,450,000 |
+| 18 | ☐ Black Market 'Valdimar' Drone Navigation DN-701 | 102,038,970 | **102,038,970** | 102,038,970 | 98,990,000 |
+| 19 | ☐ Dread Guristas Rocket Launcher | 38,540,000 | **37,990,000** | 37,141,300 | 38,000,000 |
+| 20 | ☐ Golem Exoplanets Hunter SKIN | 107,900,000 | **103,300,000** | 102,266,166 | 103,400,000 |
+| 21 | ☐ Men's 'Precision' Boots | 39,087,301 | **39,087,301** | 39,087,301 | 27,430,000 |
+| 22 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **16,460,000** | 13,785,000 | 16,470,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 22 | ☐ Cryograph Resolver | 6 | **8,319,000** | 7,147,000 | 8,320,000 |
+| 23 | ☐ Cryograph Resolver | 6 | **7,999,000** | 7,147,000 | 8,000,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 23 | ☐ Compressed Eifyrium | 1,816 | **1,816** | 2,957 | 1,815 |
-| 24 | ☐ Vigilance Resonance Key | 18,520,000 | **20,680,000** | 20,680,000 | 21,000,000 |
+| 24 | ☐ Compressed Eifyrium | 1,816 | **1,815** | 2,957 | 1,814 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
@@ -121,7 +121,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 25 | ☐ type 13226 | 10 | **13,890,000** | 16,610,000 | 13,880,000 |
-| 26 | ☐ Compressed Veldspar III-Grade | 2 | **11.03** | 11.26 | 11.02 |
+| 26 | ☐ Compressed Scordite IV-Grade | 2 | **26.23** | 30.37 | 26.22 |
 
 ### Block 3 · if there's time · about 3 min
 
@@ -130,29 +130,29 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 27 | ☐ Compressed Eifyrium | 3,799 | **3,499** | 1,887 | 3,500 |
-| 28 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **11,870,000** | 9,340,000 | 11,880,000 |
+| 27 | ☐ Compressed Eifyrium | 3,799 | **3,497** | 1,887 | 3,498 |
+| 28 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **11,240,000** | 9,340,000 | 11,250,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 29 | ☐ Compressed Eifyrium | 1,695 | **3,499** | 1,889 | 3,500 |
+| 29 | ☐ Compressed Eifyrium | 2,484 | **3,497** | 1,889 | 3,498 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 30 | ☐ Heat Sink II | 714,100 | **715,200** | 715,200 | 730,300 |
+| 30 | ☐ Heat Sink II | 714,100 | **715,200** | 715,200 | 730,200 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 31 | ☐ Heavy Metals | 2 | **2.56** | 3.52 | 2.55 |
+| 31 | ☐ Heavy Metals | 2 | **2.55** | 3.51 | 2.54 |
 
 ---
-Wallet 774.63M · escrow 734.88M · stock 3.49B · in transit 0.00 · net worth 5.00B (liquidation 3.33B)
+Wallet 774.63M · escrow 733.45M · stock 3.50B · in transit 0.00 · net worth 5.00B (liquidation 3.33B)

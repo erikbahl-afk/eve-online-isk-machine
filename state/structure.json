@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.051,
- "buy_orders": 5715,
- "buy_orders_reaching_jita": 5641,
+ "ask_ratio_median": 1.0576,
+ "buy_orders": 5683,
+ "buy_orders_reaching_jita": 5601,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6043,
- "sell_orders": 328,
- "share_ask_below_jita": 0.3113,
+ "orders": 6010,
+ "sell_orders": 327,
+ "share_ask_below_jita": 0.298,
  "structure_id": 1042508032148,
- "t": 1798113668.5530522,
+ "t": 1798120867.7982724,
  "top_ask_below_jita": [
   {
    "best_ask": 1250000.0,
@@ -117,49 +117,35 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 15930000.0,
+   "best_bid": 14.85,
    "gap": 0.0013,
-   "name": "",
-   "s_bid_reach": 15950000.0,
-   "type_id": 23793
+   "name": "Pyerite",
+   "s_bid_reach": 14.87,
+   "type_id": 35
   },
   {
-   "best_bid": 11200000.0,
-   "gap": 0.0009,
-   "name": "Republic Fleet 280mm Howitzer Artillery",
-   "s_bid_reach": 11210000.0,
-   "type_id": 16053
-  },
-  {
-   "best_bid": 13210000.0,
-   "gap": 0.0008,
-   "name": "",
-   "s_bid_reach": 13220000.0,
-   "type_id": 1893
-  },
-  {
-   "best_bid": 20560000.0,
-   "gap": 0.0005,
-   "name": "",
-   "s_bid_reach": 20570000.0,
-   "type_id": 14162
-  },
-  {
-   "best_bid": 29780000.0,
+   "best_bid": 3078.0,
    "gap": 0.0003,
-   "name": "Agency 'Pyrolancea' DB7 Dose III",
-   "s_bid_reach": 29790000.0,
-   "type_id": 46000
+   "name": "",
+   "s_bid_reach": 3079.0,
+   "type_id": 20777
   },
   {
-   "best_bid": 9952000.0,
+   "best_bid": 32530000.0,
+   "gap": 0.0003,
+   "name": "Clone Soldier Negotiator Tag",
+   "s_bid_reach": 32540000.0,
+   "type_id": 33141
+  },
+  {
+   "best_bid": 80820000.0,
    "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 9953000.0,
-   "type_id": 85685
+   "name": "Low-grade Hydra Delta",
+   "s_bid_reach": 80830000.0,
+   "type_id": 54407
   }
  ],
- "types": 3774,
- "types_also_in_jita": 3774,
- "types_bid_over_jita_reaching": 6
+ "types": 3763,
+ "types_also_in_jita": 3763,
+ "types_bid_over_jita_reaching": 4
 }
