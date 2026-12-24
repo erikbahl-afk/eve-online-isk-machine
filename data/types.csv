@@ -949,6 +949,7 @@ type_id,name,volume,group_id
 16247,Zainou 'Gnome' Shield Emission Systems SE-805,1,749
 16248,Zainou 'Gnome' Shield Operation SP-905,1,749
 16249,,1,742
+16263,Glacial Mass,,
 16272,Heavy Water,0.4,423
 16273,Liquid Ozone,0.4,423
 16274,Helium Isotopes,0.03,423
@@ -1299,7 +1300,7 @@ type_id,name,volume,group_id
 19311,Pith A-Type Shield Boost Amplifier,5,338
 19313,,10,46
 19315,Corelum C-Type 50MN Microwarpdrive,10,46
-19317,,10,46
+19317,Core C-Type 500MN Microwarpdrive,10,46
 19319,Coreli B-Type 5MN Microwarpdrive,,
 19321,Corelum B-Type 50MN Microwarpdrive,10,46
 19323,Core B-Type 500MN Microwarpdrive,10,46
@@ -1677,6 +1678,7 @@ type_id,name,volume,group_id
 25252,Pure Standard Frentix Booster,1,712
 25266,Gas Cloud Scoop I,5,737
 25267,,0.01,
+25273,,10,711
 25274,,10,711
 25277,,10,711
 25278,,10,711
@@ -2630,6 +2632,7 @@ type_id,name,volume,group_id
 44109,,20,501
 44993,Pacifier,2500,830
 44995,,10000,833
+44996,Marshal,50000,898
 45009,Standup Moon Drill I,8000,1887
 45482,Capsule YC119 Capsuleer Day SKIN,,
 45534,Monitor,10000,1972
@@ -3067,7 +3070,7 @@ type_id,name,volume,group_id
 57490,,0.01,1888
 57492,,0.01,1888
 57493,Reinforced Carbon Fiber Reaction Formula,0.01,1888
-57494,,0.01,1888
+57494,Thermosetting Polymer Reaction Formula,0.01,1888
 57497,Axosomatic Neurolink Enhancer Reaction Formula,,
 57733,Golem GalNet StreamCast Unit SKIN,0.01,1950
 58876,,0.01,1950
@@ -3685,6 +3688,7 @@ type_id,name,volume,group_id
 98286,Peculiar Icebound Salvage,1,1194
 98287,,1,1194
 98289,,1,1194
+98290,,1,1194
 98292,ORE Fresh Cache,1,1194
 98296,Gradated Sunrise - Unlimited,,
 98306,Minmatar Republic Emblem - Unlimited,,
