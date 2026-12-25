@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Fri 25 Dec 00:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Fri 25 Dec 00:08 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 31 · **Est. time:** 22 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -88,9 +88,9 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 12 | ☐ Caldari Navy Commodore Insignia I | 106 | **413,400** | 501,900 | 413,300 |
-| 13 | ☐ Compressed Bistot IV-Grade | 22 | **3,031** | 4,265 | 3,030 |
+| 13 | ☐ Compressed Bistot IV-Grade | 46 | **3,031** | 4,265 | 3,030 |
 | 14 | ☐ Radar-FTL Interlink Communicator | 1 | **70,020,000** | 76,230,000 | 70,010,000 |
-| 15 | ☐ SCARAB Breacher Pod S | 2,406 | **72,120** | 82,550 | 72,110 |
+| 15 | ☐ SCARAB Breacher Pod S | 2,405 | **72,120** | 82,550 | 72,110 |
 | 16 | ☐ Zainou 'Snapshot' Cruise Missiles CM-603 | 10 | **13,910,000** | 16,610,000 | 13,900,000 |
 
 ### Block 2 · should do · about 5 min
@@ -125,7 +125,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 24 | ☐ Compressed Pyroxeres | 41 | **25.21** | 27.92 | 25.20 |
+| 24 | ☐ Compressed Pyroxeres | 16 | **25.22** | 27.92 | 25.21 |
 | 25 | ☐ Dragonfly I | 35 | **4,508,000** | 5,264,000 | 4,507,000 |
 
 ### Block 3 · if there's time · about 3 min
@@ -136,7 +136,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 26 | ☐ Compressed Eifyrium | 3,799 | **3,499** | 1,887 | 3,500 |
-| 27 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **10,940,000** | 9,340,000 | 10,950,000 |
+| 27 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **10,980,000** | 9,340,000 | 10,990,000 |
 | 28 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **15,980,000** | 13,785,000 | 15,990,000 |
 
 #### Fix outbid buy orders
@@ -152,7 +152,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 31 | ☐ Heavy Metals | 2 | **2.56** | 3.91 | 2.55 |
+| 31 | ☐ Heavy Metals | 5 | **2.56** | 3.91 | 2.55 |
 
 ---
 Wallet 774.63M · escrow 730.68M · stock 3.50B · in transit 0.00 · net worth 5.00B (liquidation 3.34B)
