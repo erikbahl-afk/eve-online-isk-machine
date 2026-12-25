@@ -1523,6 +1523,7 @@ type_id,name,volume,group_id
 22127,Mid-grade Snake Delta,1,300
 22128,Mid-grade Snake Epsilon,1,300
 22130,Mid-grade Snake Omega,1,300
+22134,Mid-grade Talisman Delta,,
 22137,Mid-grade Talisman Omega,1,300
 22229,Ice Harvester II,5,464
 22242,,0.01,268
@@ -1584,7 +1585,7 @@ type_id,name,volume,group_id
 23047,Caldari Navy Lead Charge L,,
 23053,,0.025,85
 23055,Templar I,1000,1652
-23057,,1000,1652
+23057,Dragonfly I,1000,1652
 23059,Firbolg I,1000,1652
 23061,Einherji I,1000,1652
 23071,Imperial Navy Multifrequency S,1,86
@@ -2142,6 +2143,7 @@ type_id,name,volume,group_id
 31674,Small Projectile Burst Aerator II,,
 31676,,10,
 31688,,10,777
+31700,Medium Projectile Locus Coordinator II,,
 31720,Capital EM Shield Reinforcer I,,
 31722,Small EM Shield Reinforcer II,5,774
 31724,Medium EM Shield Reinforcer II,10,774
