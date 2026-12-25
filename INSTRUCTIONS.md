@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Fri 25 Dec 14:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Fri 25 Dec 14:12 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 34 · **Est. time:** 24 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -89,10 +89,10 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 13 | ☐ Capital Remote Capacitor Transmitter II | 1 | **35,010,000** | 65,770,000 | 35,000,000 |
-| 14 | ☐ Compressed Hedbergite | 153,000 | **722.60** | 938.90 | 722.50 |
-| 15 | ☐ Dark Blood Thermal Armor Hardener | 11 | **13,410,000** | 15,160,000 | 13,400,000 |
+| 14 | ☐ Compressed Hedbergite | 152,916 | **722.60** | 938.90 | 722.50 |
+| 15 | ☐ Dark Blood Thermal Armor Hardener | 2 | **13,410,000** | 15,160,000 | 13,400,000 |
 | 16 | ☐ Powdered C-540 Graphite | 1 | **5,047** | 5,971 | 5,046 |
-| 17 | ☐ StrikeSnipe Ultra M | 85 | **9,096** | 13,600 | 9,095 |
+| 17 | ☐ StrikeSnipe Ultra M | 193 | **9,096** | 13,600 | 9,095 |
 | 18 | ☐ Zainou 'Snapshot' Cruise Missiles CM-603 | 10 | **13,910,000** | 16,610,000 | 13,900,000 |
 
 ### Block 2 · should do · about 6 min
@@ -105,31 +105,30 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 19 | ☐ Dread Guristas Rocket Launcher | 38,540,000 | **37,480,000** | 37,141,300 | 37,490,000 |
 | 20 | ☐ Golem Exoplanets Hunter SKIN | 107,900,000 | **102,400,000** | 102,266,166 | 102,500,000 |
 | 21 | ☐ Men's 'Precision' Boots | 39,087,301 | **39,087,301** | 39,087,301 | 37,000,000 |
-| 22 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **14,990,000** | 13,785,000 | 15,000,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 23 | ☐ Compressed Eifyrium | 4,133 | **3,494** | 1,889 | 3,495 |
-| 24 | ☐ Cryograph Resolver | 6 | **8,887,000** | 7,147,000 | 8,888,000 |
+| 22 | ☐ Cryograph Resolver | 6 | **8,878,000** | 7,147,000 | 8,879,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
 
 | # | Item | Your price |
 |---|---|---|
-| 25 | ☐ Vigilance Resonance Key | 18,520,000 |
+| 23 | ☐ Vigilance Resonance Key | 18,520,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 26 | ☐ type 81122 | 3 | **17,010,000** | 27,190,000 | 17,000,000 |
-| 27 | ☐ Compressed Pyroxeres | 112 | **25.25** | 28.07 | 25.24 |
-| 28 | ☐ Low-grade Crystal Omega | 1 | **180,600,000** | 203,200,000 | 180,500,000 |
+| 24 | ☐ type 81122 | 3 | **17,010,000** | 27,190,000 | 17,000,000 |
+| 25 | ☐ Compressed Pyroxeres | 46 | **25.25** | 27.17 | 25.24 |
+| 26 | ☐ Low-grade Crystal Omega | 1 | **180,600,000** | 203,200,000 | 180,500,000 |
+| 27 | ☐ True Sansha Tachyon Beam Laser | 7 | **17,110,000** | 20,520,000 | 17,100,000 |
 
 ### Block 3 · if there's time · about 4 min
 
@@ -138,24 +137,31 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 29 | ☐ Compressed Eifyrium | 3,799 | **3,494** | 1,822 | 3,495 |
-| 30 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **11,170,000** | 9,340,000 | 11,180,000 |
+| 28 | ☐ Compressed Eifyrium | 3,799 | **3,494** | 1,822 | 3,495 |
+| 29 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **11,170,000** | 9,340,000 | 11,180,000 |
+| 30 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **14,990,000** | 13,785,000 | 15,000,000 |
+
+#### List new stock
+_Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
+
+| # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
+|---|---|---|---|---|---|
+| 31 | ☐ Compressed Eifyrium | 4,133 | **3,494** | 1,889 | 3,495 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 31 | ☐ Compressed Eifyrium | 1,816 | **1,816** | 2,970 | 1,815 |
-| 32 | ☐ Heat Sink II | 714,100 | **714,100** | 714,100 | 730,200 |
+| 32 | ☐ Compressed Eifyrium | 1,816 | **1,816** | 2,970 | 1,815 |
+| 33 | ☐ Heat Sink II | 714,100 | **714,100** | 714,100 | 730,200 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 33 | ☐ Heavy Metals | 2 | **2.59** | 3.90 | 2.58 |
-| 34 | ☐ Microorganisms | 1 | **2.09** | 2.96 | 2.08 |
+| 34 | ☐ Heavy Metals | 1 | **2.59** | 3.90 | 2.58 |
 
 ---
 Wallet 774.63M · escrow 728.20M · stock 3.50B · in transit 0.00 · net worth 5.00B (liquidation 3.33B)

@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0881,
+ "ask_ratio_median": 1.0877,
  "buy_orders": 5732,
  "buy_orders_reaching_jita": 5650,
  "name": "Perimeter - Tranquility Trading Tower",
  "orders": 6060,
  "sell_orders": 328,
- "share_ask_below_jita": 0.2731,
+ "share_ask_below_jita": 0.2846,
  "structure_id": 1042508032148,
- "t": 1798236058.9073603,
+ "t": 1798236760.756434,
  "top_ask_below_jita": [
   {
    "best_ask": 7999000.0,
@@ -117,35 +117,49 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 2558000.0,
-   "gap": 0.0188,
-   "name": "X-Large Ancillary Shield Booster",
-   "s_bid_reach": 2606000.0,
-   "type_id": 32780
+   "best_bid": 15060000.0,
+   "gap": 0.0007,
+   "name": "Corpum C-Type Medium Energy Nosferatu",
+   "s_bid_reach": 15070000.0,
+   "type_id": 19107
   },
   {
-   "best_bid": 9269000.0,
-   "gap": 0.0014,
-   "name": "Medium Transverse Bulkhead II",
-   "s_bid_reach": 9282000.0,
-   "type_id": 33896
-  },
-  {
-   "best_bid": 207700000.0,
+   "best_bid": 19200000.0,
    "gap": 0.0005,
-   "name": "Dual Giga Pulse Laser II",
-   "s_bid_reach": 207800000.0,
-   "type_id": 37298
+   "name": "Domination Target Painter",
+   "s_bid_reach": 19210000.0,
+   "type_id": 32414
   },
   {
-   "best_bid": 750600.0,
-   "gap": 0.0003,
-   "name": "Sensor Booster II",
-   "s_bid_reach": 750800.0,
-   "type_id": 1952
+   "best_bid": 4113.0,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 4114.0,
+   "type_id": 29011
+  },
+  {
+   "best_bid": 46970000.0,
+   "gap": 0.0002,
+   "name": "Federation Navy 100MN Afterburner",
+   "s_bid_reach": 46980000.0,
+   "type_id": 15770
+  },
+  {
+   "best_bid": 50950000.0,
+   "gap": 0.0002,
+   "name": "Federation Navy Magnetic Field Stabilizer",
+   "s_bid_reach": 50960000.0,
+   "type_id": 15895
+  },
+  {
+   "best_bid": 65010000.0,
+   "gap": 0.0002,
+   "name": "Sentient Sensor Booster",
+   "s_bid_reach": 65020000.0,
+   "type_id": 41191
   }
  ],
  "types": 3752,
  "types_also_in_jita": 3752,
- "types_bid_over_jita_reaching": 4
+ "types_bid_over_jita_reaching": 6
 }
