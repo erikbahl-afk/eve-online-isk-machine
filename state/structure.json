@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0742,
- "buy_orders": 5596,
- "buy_orders_reaching_jita": 5514,
+ "ask_ratio_median": 1.0739,
+ "buy_orders": 5567,
+ "buy_orders_reaching_jita": 5487,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5931,
- "sell_orders": 335,
+ "orders": 5900,
+ "sell_orders": 333,
  "share_ask_below_jita": 0.2989,
  "structure_id": 1042508032148,
- "t": 1798164062.1467342,
+ "t": 1798171262.827238,
  "top_ask_below_jita": [
   {
    "best_ask": 669.0,
@@ -117,21 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 251100000.0,
-   "gap": 0.0016,
-   "name": "Coreli A-Type Multispectrum Coating",
-   "s_bid_reach": 251500000.0,
-   "type_id": 18789
-  },
-  {
-   "best_bid": 954900.0,
-   "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 955000.0,
-   "type_id": 91105
+   "best_bid": 1551000.0,
+   "gap": 0.0026,
+   "name": "Attainment Decryptor",
+   "s_bid_reach": 1555000.0,
+   "type_id": 34202
   }
  ],
- "types": 3739,
- "types_also_in_jita": 3739,
- "types_bid_over_jita_reaching": 2
+ "types": 3727,
+ "types_also_in_jita": 3727,
+ "types_bid_over_jita_reaching": 1
 }

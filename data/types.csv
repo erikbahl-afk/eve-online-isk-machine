@@ -1555,6 +1555,7 @@ type_id,name,volume,group_id
 22611,Elara Restrained Mining Laser Upgrade,5,546
 22613,'Carpo' Mining Laser Upgrade,5,546
 22619,Frigoris Restrained Ice Harvester Upgrade,5,546
+22761,Recon Ships,,
 22778,Warp Disrupt Probe,5,548
 22782,Interdiction Sphere Launcher I,,
 22875,'Aura' Warp Core Stabilizer I,5,315
@@ -2593,7 +2594,7 @@ type_id,name,volume,group_id
 42208,Mid-grade Asklepian Epsilon,1,300
 42209,Mid-grade Asklepian Omega,1,300
 42210,,1,300
-42211,,1,300
+42211,High-grade Asklepian Beta,1,300
 42212,High-grade Asklepian Gamma,1,300
 42213,High-grade Asklepian Delta,1,300
 42214,High-grade Asklepian Epsilon,1,300
