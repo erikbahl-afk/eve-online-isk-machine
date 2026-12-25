@@ -1496,6 +1496,7 @@ type_id,name,volume,group_id
 21898,Republic Fleet EMP S,0.0025,83
 21902,Republic Fleet Fusion L,0.025,83
 21904,Republic Fleet Fusion M,0.0125,83
+21910,Republic Fleet Nuclear L,,
 21918,Republic Fleet Phased Plasma L,0.025,83
 21922,Republic Fleet Phased Plasma M,0.0125,83
 21924,Republic Fleet Phased Plasma S,0.0025,83
@@ -2846,7 +2847,7 @@ type_id,name,volume,group_id
 47931,Mystic M,0.01,1989
 47932,,0.01,
 47934,Occult L,0.01,1989
-47935,,0.01,1989
+47935,Mystic L,0.01,1989
 47975,Crystalline Isogen-10,0.3,1996
 48112,Zero-Point Condensate,0.2,1996
 48113,Agency 'Hardshell' TB9 Dose IV,1,303
