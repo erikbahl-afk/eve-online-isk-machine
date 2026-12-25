@@ -1724,7 +1724,7 @@ type_id,name,volume,group_id
 25622,,0.01,754
 25623,,0.01,754
 25624,Intact Armor Plates,0.01,754
-25625,,0.01,754
+25625,Enhanced Ward Console,0.01,754
 25715,Heavy Assault Missile Launcher II,10,771
 25718,,0.01,
 25736,Large EM Armor Reinforcer I,,
@@ -1959,6 +1959,7 @@ type_id,name,volume,group_id
 28701,Viridian Mykoserocin,10,711
 28710,Golem,50000,900
 28739,,5,766
+28740,Thukker Micro Auxiliary Power Core,,
 28744,Thukker Large Shield Extender,20,38
 28746,Thukker Medium Shield Extender,10,38
 28750,ORE Miner,5,54
@@ -2439,7 +2440,7 @@ type_id,name,volume,group_id
 37296,Quad Mega Pulse Laser II,1000,53
 37298,Dual Giga Pulse Laser II,1000,53
 37300,Triple Neutron Blaster Cannon II,1000,74
-37302,Ion Siege Blaster II,1000,
+37302,Ion Siege Blaster II,1000,74
 37303,,1000,74
 37304,Quad 800mm Repeating Cannon II,1000,55
 37306,Hexa 2500mm Repeating Cannon II,1000,55
@@ -2498,7 +2499,7 @@ type_id,name,volume,group_id
 40559,Einherji II,1000,1652
 40560,Ametat II,2000,1653
 40561,Malleus II,1800,1653
-40563,,1800,1653
+40563,Cyclops II,1800,1653
 40567,Mantis II,1800,1653
 40568,,3000,1537
 40569,Scarab II,3000,1537
