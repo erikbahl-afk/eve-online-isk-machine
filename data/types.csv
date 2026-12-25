@@ -1800,7 +1800,7 @@ type_id,name,volume,group_id
 27126,Inherent Implants 'Squire' Power Grid Management EG-605,1,741
 27142,Zainou 'Gypsy' CPU Management EE-605,1,
 27143,Zainou 'Gypsy' CPU Management EE-601,1,741
-27147,,1,1231
+27147,Eifyr and Co. 'Alchemist' Biology BY-805,1,1231
 27148,Eifyr and Co. 'Alchemist' Biology BY-810,1,1231
 27167,Zainou 'Beancounter' Industry BX-802,1,743
 27169,Zainou 'Beancounter' Reprocessing RX-802,1,1229
@@ -2985,6 +2985,7 @@ type_id,name,volume,group_id
 54753,Large Vorton Projector II,50,4060
 54754,Large Consortium Vorton Projector,50,
 54773,GalvaSurge Condenser Pack M,0.0125,4062
+54775,,0.0125,4062
 54779,,0.025,4062
 54781,,0.0025,4061
 54782,,0.025,
@@ -3187,7 +3188,7 @@ type_id,name,volume,group_id
 62540,,0.02,456
 62544,Compressed Hemorphite,0.03,455
 62548,Compressed Hedbergite,0.03,454
-62552,,0.05,467
+62552,Compressed Gneiss,0.05,467
 62553,Compressed Gneiss II-Grade,0.05,467
 62554,Compressed Gneiss III-Grade,0.05,467
 62555,Compressed Gneiss IV-Grade,0.05,467

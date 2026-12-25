@@ -1,16 +1,16 @@
 {
- "ask_ratio_median": 1.0772,
- "buy_orders": 5549,
- "buy_orders_reaching_jita": 5468,
+ "ask_ratio_median": 1.0797,
+ "buy_orders": 5650,
+ "buy_orders_reaching_jita": 5569,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5877,
- "sell_orders": 328,
- "share_ask_below_jita": 0.2812,
+ "orders": 5983,
+ "sell_orders": 333,
+ "share_ask_below_jita": 0.2939,
  "structure_id": 1042508032148,
- "t": 1798200064.9814131,
+ "t": 1798206467.312421,
  "top_ask_below_jita": [
   {
-   "best_ask": 90.93,
+   "best_ask": 90.92,
    "gap": 0.8828,
    "name": "",
    "s_ask": 10.66,
@@ -80,8 +80,8 @@
    "type_id": 45954
   },
   {
-   "best_ask": 55.0,
-   "gap": 0.4871,
+   "best_ask": 54.9,
+   "gap": 0.4862,
    "name": "",
    "s_ask": 28.21,
    "type_id": 23158
@@ -115,8 +115,58 @@
    "type_id": 25719
   }
  ],
- "top_bid_over_jita": [],
- "types": 3708,
- "types_also_in_jita": 3708,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 1450000000.0,
+   "gap": 0.0007,
+   "name": "",
+   "s_bid_reach": 1451000000.0,
+   "type_id": 20187
+  },
+  {
+   "best_bid": 17010000.0,
+   "gap": 0.0006,
+   "name": "Chaotic Gamma Filament",
+   "s_bid_reach": 17020000.0,
+   "type_id": 47903
+  },
+  {
+   "best_bid": 1757000000.0,
+   "gap": 0.0006,
+   "name": "Odysseus",
+   "s_bid_reach": 1758000000.0,
+   "type_id": 89607
+  },
+  {
+   "best_bid": 47760000.0,
+   "gap": 0.0002,
+   "name": "Thukker Large Cap Battery",
+   "s_bid_reach": 47770000.0,
+   "type_id": 41220
+  },
+  {
+   "best_bid": 62670000.0,
+   "gap": 0.0002,
+   "name": "Unstable Heat Sink Mutaplasmid",
+   "s_bid_reach": 62680000.0,
+   "type_id": 49729
+  },
+  {
+   "best_bid": 65030000.0,
+   "gap": 0.0002,
+   "name": "Unstable Ballistic Control System Mutaplasmid",
+   "s_bid_reach": 65040000.0,
+   "type_id": 49741
+  },
+  {
+   "best_bid": 98340000.0,
+   "gap": 0.0001,
+   "name": "Shadow Serpentis Inertial Stabilizers",
+   "s_bid_reach": 98350000.0,
+   "type_id": 34483
+  }
+ ],
+ "types": 3736,
+ "types_also_in_jita": 3736,
+ "types_bid_over_jita_reaching": 7
 }
