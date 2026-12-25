@@ -1,16 +1,16 @@
 {
- "ask_ratio_median": 1.0816,
- "buy_orders": 5736,
- "buy_orders_reaching_jita": 5655,
+ "ask_ratio_median": 1.0839,
+ "buy_orders": 5755,
+ "buy_orders_reaching_jita": 5673,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6067,
- "sell_orders": 331,
- "share_ask_below_jita": 0.2808,
+ "orders": 6085,
+ "sell_orders": 330,
+ "share_ask_below_jita": 0.2703,
  "structure_id": 1042508032148,
- "t": 1798217577.3344545,
+ "t": 1798221655.8250327,
  "top_ask_below_jita": [
   {
-   "best_ask": 90.89,
+   "best_ask": 90.88,
    "gap": 0.8827,
    "name": "",
    "s_ask": 10.66,
@@ -117,35 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 109400000.0,
-   "gap": 0.0018,
-   "name": "Hurricane Fleet Issue",
-   "s_bid_reach": 109600000.0,
-   "type_id": 33157
-  },
-  {
-   "best_bid": 111600000.0,
-   "gap": 0.0018,
-   "name": "Cyclone Fleet Issue",
-   "s_bid_reach": 111800000.0,
-   "type_id": 72811
-  },
-  {
-   "best_bid": 112100000.0,
-   "gap": 0.0018,
-   "name": "Myrmidon Navy Issue",
-   "s_bid_reach": 112300000.0,
-   "type_id": 72869
-  },
-  {
-   "best_bid": 113700000.0,
-   "gap": 0.0018,
-   "name": "Brutix Navy Issue",
-   "s_bid_reach": 113900000.0,
-   "type_id": 33151
+   "best_bid": 142000000.0,
+   "gap": 0.0014,
+   "name": "Apocalypse",
+   "s_bid_reach": 142200000.0,
+   "type_id": 642
   }
  ],
- "types": 3761,
- "types_also_in_jita": 3761,
- "types_bid_over_jita_reaching": 4
+ "types": 3759,
+ "types_also_in_jita": 3759,
+ "types_bid_over_jita_reaching": 1
 }

@@ -3,8 +3,8 @@
 
 # Session checklist
 
-**Updated:** Fri 25 Dec 08:52 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
-**Steps:** 33 · **Est. time:** 23 min. Work top to bottom; stop any time.  
+**Updated:** Fri 25 Dec 10:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Steps:** 31 · **Est. time:** 21 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
 **Prices:** "Type this" was correct when written. If the market moved since then, apply the rule instead (4 significant digits: 1 tick below 12,340,000 is 12,330,000). "Lowest/highest" means other people's orders; yours are highlighted.
@@ -22,7 +22,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 1 | ☐ 'Cartel' Power Diagnostic System I | 67,020,000 | **66,840,000** | 30,280,000 | 66,850,000 |
+| 1 | ☐ 'Cartel' Power Diagnostic System I | 67,020,000 | **66,830,000** | 30,280,000 | 66,840,000 |
 | 2 | ☐ Crystalline Carbonide Armor Plate | 11,930 | **9,899** | 8,844 | 9,900 |
 | 3 | ☐ Loki Defensive - Adaptive Defense Node | 51,070,000 | **44,800,000** | 41,735,676 | 44,810,000 |
 
@@ -41,7 +41,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 5 | ☐ Caracal Navy Issue | 40,650,000 | **40,280,000** | 55,390,000 | 40,270,000 |
+| 5 | ☐ Caracal Navy Issue | 40,650,000 | **40,320,000** | 55,360,000 | 40,310,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
@@ -65,7 +65,7 @@ _Clone Bay → Jump Clone → Jita IV - Moon 4 - Caldari Navy Assembly Plant. Ne
 
 ## At Jita IV - Moon 4 - Caldari Navy Assembly Plant
 
-### Block 1 · must do · about 8 min
+### Block 1 · must do · about 6 min
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
@@ -73,27 +73,25 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 9 | ☐ Gravid Vorton Tuning System Mutaplasmid | 84,990,000 | **67,990,000** | 58,840,000 | 85,000,000 |
-| 10 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I | 374,700,000 | **361,600,000** | 361,600,000 | 649,700,000 |
-| 11 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 391,900,000 | **379,800,000** | 330,074,574 | 379,900,000 |
+| 10 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 391,900,000 | **379,800,000** | 330,074,574 | 379,900,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
 
 | # | Item | Your price |
 |---|---|---|
-| 12 | ☐ Monitor | 279,400,000 |
+| 11 | ☐ Monitor | 279,400,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 13 | ☐ Capital Remote Capacitor Transmitter II | 2 | **35,010,000** | 65,850,000 | 35,000,000 |
-| 14 | ☐ Compressed Bistot IV-Grade | 1 | **3,047** | 4,265 | 3,046 |
-| 15 | ☐ Compressed Hedbergite | 150,898 | **722.60** | 938.90 | 722.50 |
-| 16 | ☐ Mid-grade Rapture Epsilon | 1 | **241,100,000** | 266,000,000 | 241,000,000 |
-| 17 | ☐ StrikeSnipe Ultra M | 7,893 | **9,085** | 13,600 | 9,084 |
-| 18 | ☐ Zainou 'Snapshot' Cruise Missiles CM-603 | 10 | **13,910,000** | 16,610,000 | 13,900,000 |
+| 12 | ☐ Compressed Hedbergite | 156,973 | **722.50** | 938.90 | 722.40 |
+| 13 | ☐ Standup Ballistic Control System II | 4 | **75,440,000** | 82,640,000 | 75,430,000 |
+| 14 | ☐ StrikeSnipe Ultra M | 3 | **9,085** | 13,600 | 9,084 |
+| 15 | ☐ Unstable Gas Cloud Scoop Mutaplasmid | 23 | **1,713,000** | 2,265,000 | 1,712,000 |
+| 16 | ☐ Zainou 'Snapshot' Cruise Missiles CM-603 | 10 | **13,910,000** | 16,610,000 | 13,900,000 |
 
 ### Block 2 · should do · about 6 min
 
@@ -102,33 +100,33 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 19 | ☐ Dread Guristas Rocket Launcher | 38,540,000 | **37,480,000** | 37,141,300 | 37,490,000 |
-| 20 | ☐ Golem Exoplanets Hunter SKIN | 107,900,000 | **102,400,000** | 102,266,166 | 102,500,000 |
-| 21 | ☐ Men's 'Precision' Boots | 39,087,301 | **39,087,301** | 39,087,301 | 34,700,000 |
+| 17 | ☐ Dread Guristas Rocket Launcher | 38,540,000 | **37,480,000** | 37,141,300 | 37,490,000 |
+| 18 | ☐ Golem Exoplanets Hunter SKIN | 107,900,000 | **102,400,000** | 102,266,166 | 102,500,000 |
+| 19 | ☐ Men's 'Precision' Boots | 39,087,301 | **39,087,301** | 39,087,301 | 37,000,000 |
+| 20 | ☐ Standup M-Set Basic Small Ship Manufacturing Material Efficiency I | 374,700,000 | **361,600,000** | 361,600,000 | 649,700,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 22 | ☐ Compressed Eifyrium | 4,011 | **3,498** | 1,889 | 3,499 |
-| 23 | ☐ Cryograph Resolver | 6 | **8,741,000** | 7,147,000 | 8,742,000 |
+| 21 | ☐ Cryograph Resolver | 6 | **8,740,000** | 7,147,000 | 8,741,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
 
 | # | Item | Your price |
 |---|---|---|
-| 24 | ☐ Vigilance Resonance Key | 18,520,000 |
+| 22 | ☐ Vigilance Resonance Key | 18,520,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 25 | ☐ Caldari Navy Scourge Heavy Missile | 1 | **964.90** | 1,041 | 964.80 |
-| 26 | ☐ Compressed Ytirium | 2 | **381.20** | 396.10 | 381.10 |
-| 27 | ☐ SCARAB Breacher Pod S | 466 | **72,140** | 82,870 | 72,130 |
+| 23 | ☐ Capital Remote Capacitor Transmitter II | 2 | **35,010,000** | 65,850,000 | 35,000,000 |
+| 24 | ☐ Compressed Pyroxeres | 155 | **25.25** | 28.07 | 25.24 |
+| 25 | ☐ SCARAB Breacher Pod S | 12 | **72,140** | 82,880 | 72,130 |
 
 ### Block 3 · if there's time · about 3 min
 
@@ -137,24 +135,24 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 28 | ☐ Compressed Eifyrium | 3,799 | **3,498** | 1,887 | 3,499 |
-| 29 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **9,599,000** | 9,340,000 | 9,600,000 |
-| 30 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **15,940,000** | 13,785,000 | 15,950,000 |
+| 26 | ☐ Compressed Eifyrium | 3,799 | **3,496** | 1,822 | 3,497 |
+| 27 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **9,340,000** | 9,340,000 | 8,550,000 |
+| 28 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **15,990,000** | 13,785,000 | 16,000,000 |
+
+#### List new stock
+_Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
+
+| # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
+|---|---|---|---|---|---|
+| 29 | ☐ Compressed Eifyrium | 4,132 | **3,496** | 1,889 | 3,497 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 31 | ☐ Compressed Eifyrium | 1,816 | **1,815** | 2,970 | 1,814 |
-| 32 | ☐ Heat Sink II | 714,100 | **707,200** | 707,200 | 730,200 |
-
-#### New buy orders
-_Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
-
-| # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
-|---|---|---|---|---|---|
-| 33 | ☐ Compressed Scordite IV-Grade | 1 | **26.23** | 33.18 | 26.22 |
+| 30 | ☐ Compressed Eifyrium | 1,816 | **1,815** | 2,970 | 1,814 |
+| 31 | ☐ Heat Sink II | 714,100 | **713,900** | 713,900 | 730,200 |
 
 ---
-Wallet 774.63M · escrow 728.43M · stock 3.50B · in transit 0.00 · net worth 5.00B (liquidation 3.34B)
+Wallet 774.63M · escrow 728.21M · stock 3.50B · in transit 0.00 · net worth 5.00B (liquidation 3.34B)

@@ -1068,6 +1068,7 @@ type_id,name,volume,group_id
 17772,Small AutoCannon Battery,,
 17794,,0.1,314
 17812,,2500,25
+17838,Federation Navy Thermal Armor Hardener,,
 17841,,2500,25
 17843,Vexor Navy Issue,10000,26
 17859,,0.3,476
@@ -2046,7 +2047,7 @@ type_id,name,volume,group_id
 30586,Malfunctioning Power Cores,10,992
 30615,Malfunctioning Armor Nanobot,10,993
 30628,,10,991
-30632,,10,991
+30632,Malfunctioning Weapon Subroutines,10,991
 30752,Intact Hull Section,50,997
 30753,Malfunctioning Hull Section,50,997
 30832,Relic Analyzer II,5,538
