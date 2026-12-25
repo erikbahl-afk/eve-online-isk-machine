@@ -60,11 +60,12 @@ type_id,name,volume,group_id
 655,Epithal,20000,28
 686,,0.01,
 687,Caracal Blueprint,0.01,
+692,Stabber Blueprint,,
 969,Maller Blueprint,,
 970,Augoror Blueprint,,
 973,Arbitrator Blueprint,,
 974,Rupture Blueprint,,
-976,,0.01,
+976,Scythe Blueprint,0.01,
 990,Epithal Blueprint,0.01,108
 1183,,5,62
 1201,,25,100
@@ -563,7 +564,7 @@ type_id,name,volume,group_id
 12214,Medium Pulse Laser Specialization,,
 12215,Large Pulse Laser Specialization,0.01,255
 12221,Medium Remote Capacitor Transmitter II,10,
-12223,,1000,
+12223,Capital Remote Capacitor Transmitter II,1000,67
 12235,Amarr Control Tower,8000,365
 12237,,8000,363
 12259,Medium Energy Nosferatu II,5,68
@@ -2635,6 +2636,7 @@ type_id,name,volume,group_id
 43775,ORE Mining Director Mindlink,1,744
 43870,Standup M-Set Basic Capital Component Manufacturing Material Efficiency I,,
 43880,Standup M-Set Invention Accelerator I,,
+43883,Standup M-Set ME Research Accelerator I,,
 43896,Medium Command Processor I,,
 43898,,20,
 43920,Standup M-Set Equipment Manufacturing Material Efficiency I,10,1816
@@ -2727,6 +2729,7 @@ type_id,name,volume,group_id
 46381,Agency Support Drop,1,1818
 46488,,10,1935
 46490,,10,1936
+46536,Paladin Imperial Jubilee SKIN,,
 46633,Standup M-Set Asteroid Ore Grading Processor I,10,
 46637,Standup M-Set Moon Ore Grading Processor I,10,1943
 46847,Tengu Glacial Drift SKIN,0.01,1950
