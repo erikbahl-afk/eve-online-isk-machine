@@ -298,7 +298,7 @@ type_id,name,volume,group_id
 3683,Oxygen,0.19,1042
 3685,Hydrogen Batteries,1,280
 3689,Mechanical Parts,0.75,1034
-3691,,0.75,1034
+3691,Synthetic Oil,0.75,1034
 3693,,0.75,1034
 3695,Polytextiles,0.75,1034
 3697,Silicate Glass,0.75,1034
@@ -3287,6 +3287,7 @@ type_id,name,volume,group_id
 81050,Upwell Starship Engineering,0.01,270
 81083,Starsi Blast! Classic,1,303
 81084,,1,303
+81122,,1,4091
 81143,Magmatic Gas,0.01,4729
 81144,Superionic Ice,1.5,4729
 81349,Fermionic Sequencer,,
