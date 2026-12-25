@@ -986,3 +986,11 @@
 - Alerts (25), unchanged since Wed, and no main session since 12-20 (next **Fri 12-25 18:25 PT**): liq 67% / Typhoon 8.8% / Golem 8.2% / Valdimar 8.2% are the listed legacy lot (Typhoon floor waits on the user).
   Standup M-Set (medium): cheapest ask, real demand (Tue). Compressed Eifyrium and the other stale sells: step-down or dust. Amarr components / Jita ore: dust. 10k SP: user. No push lines hit. Thresholds kept.
 - Next: Sat: did Fri's session clear Loki / Golem / Valdimar and lift liq? 12-28: min_history_30 verdict. 12-31: imports_only adopt-or-kill.
+
+## 2026-12-25 · weekly review (Friday)
+- Week 12-18 → 12-25 (book NW): main 5.09B → 5.00B (−1.78%, realized −91M: Wightstorm exits −108M), liq 62% → 67%. imports_only +1.45% (+75M), start_1b +0.76%, control_fresh −0.98% (−51M: Jita station losers vs Dodixie import winners), min_history_30 −0.32%, start_1b_imports −1.44%.
+- Only 1 main session this week (Sun 12-20). Next: tonight 18:25 PT, Sun 12-27 ×2. Exits set Tue (Loki) run tonight.
+- Legacy lot, live ESI: Typhoon 6 Jita trades since Aug (81–449M), new rival ask 379.9M, bid 21M; floor 330M stays pending the user. Golem asks 102.5M ≥ floor 102.3M (can sell tonight). Valdimar trades 67–80M vs floor 102M: waits; memo asks the user.
+- Grades: all six day topics changed something. No reassignment. Usage week avg 17.8 calls (baseline 22).
+- No changes. Memo: reports/2026-12-25-memo.md. Alerts (25) unchanged since Thu: legacy lot (listed), Standup M-Set (fine), step-down/dust, 10k SP (user). No push line hit.
+- Next: Sat: did tonight's session clear Golem/13933/Loki/Wightstorm and lift liq? 12-28 min_history_30 verdict; 12-31 imports_only adopt-or-kill.
