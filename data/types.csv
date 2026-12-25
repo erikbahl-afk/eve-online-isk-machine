@@ -1298,7 +1298,7 @@ type_id,name,volume,group_id
 19301,Gist X-Type Shield Boost Amplifier,5,338
 19303,Pith B-Type Shield Boost Amplifier,5,338
 19311,Pith A-Type Shield Boost Amplifier,5,338
-19313,,10,46
+19313,Coreli C-Type 5MN Microwarpdrive,10,46
 19315,Corelum C-Type 50MN Microwarpdrive,10,46
 19317,Core C-Type 500MN Microwarpdrive,10,46
 19319,Coreli B-Type 5MN Microwarpdrive,,
@@ -1916,7 +1916,7 @@ type_id,name,volume,group_id
 28361,Drone Synaptic Relay Wiring,0.01,886
 28362,Drone Capillary Fluid,0.02,886
 28363,Drone Cerebral Fragment,0.03,886
-28364,,0.07,886
+28364,Drone Tactical Limb,0.07,886
 28375,,10,
 28377,Caldari Navy Heavy Assault Missile Launcher,10,771
 28379,Domination Heavy Assault Missile Launcher,10,771
@@ -3211,6 +3211,7 @@ type_id,name,volume,group_id
 62622,Medium Asteroid Ore Compressor I,500,4174
 62624,Medium Gas Compressor I,500,4174
 62625,Large Asteroid Ore Compressor I,1000,4174
+62626,,1000,4174
 62628,Large Ice Compressor I,1000,4174
 62630,Large Mercoxit Compressor I,1000,4174
 62631,Large Moon Ore Compressor I,1000,4174

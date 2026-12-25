@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Fri 25 Dec 00:08 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Fri 25 Dec 02:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 31 · **Est. time:** 22 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -87,10 +87,10 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 12 | ☐ Caldari Navy Commodore Insignia I | 106 | **413,400** | 501,900 | 413,300 |
-| 13 | ☐ Compressed Bistot IV-Grade | 46 | **3,031** | 4,265 | 3,030 |
-| 14 | ☐ Radar-FTL Interlink Communicator | 1 | **70,020,000** | 76,230,000 | 70,010,000 |
-| 15 | ☐ SCARAB Breacher Pod S | 2,405 | **72,120** | 82,550 | 72,110 |
+| 12 | ☐ Compressed Bistot IV-Grade | 507 | **3,032** | 4,265 | 3,031 |
+| 13 | ☐ Decayed Ballistic Control System Mutaplasmid | 19 | **2,909,000** | 3,570,000 | 2,908,000 |
+| 14 | ☐ Dread Guristas Rapid Light Missile Launcher | 1 | **62,400,000** | 68,160,000 | 62,390,000 |
+| 15 | ☐ SCARAB Breacher Pod S | 2,395 | **72,120** | 82,550 | 72,110 |
 | 16 | ☐ Zainou 'Snapshot' Cruise Missiles CM-603 | 10 | **13,910,000** | 16,610,000 | 13,900,000 |
 
 ### Block 2 · should do · about 5 min
@@ -110,8 +110,8 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 21 | ☐ Compressed Eifyrium | 4,011 | **3,499** | 1,889 | 3,500 |
-| 22 | ☐ Cryograph Resolver | 6 | **8,394,000** | 7,147,000 | 8,395,000 |
+| 21 | ☐ Compressed Eifyrium | 4,011 | **3,498** | 1,889 | 3,499 |
+| 22 | ☐ Cryograph Resolver | 6 | **7,998,000** | 7,147,000 | 7,999,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
@@ -125,8 +125,8 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 24 | ☐ Compressed Pyroxeres | 16 | **25.22** | 27.92 | 25.21 |
-| 25 | ☐ Dragonfly I | 35 | **4,508,000** | 5,264,000 | 4,507,000 |
+| 24 | ☐ Compressed Pyroxeres | 48 | **25.24** | 28.07 | 25.23 |
+| 25 | ☐ Dragonfly I | 34 | **4,508,000** | 5,264,000 | 4,507,000 |
 
 ### Block 3 · if there's time · about 3 min
 
@@ -135,9 +135,9 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 26 | ☐ Compressed Eifyrium | 3,799 | **3,499** | 1,887 | 3,500 |
-| 27 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **10,980,000** | 9,340,000 | 10,990,000 |
-| 28 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **15,980,000** | 13,785,000 | 15,990,000 |
+| 26 | ☐ Compressed Eifyrium | 3,799 | **3,498** | 1,887 | 3,499 |
+| 27 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **9,897,000** | 9,340,000 | 9,898,000 |
+| 28 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **14,990,000** | 13,785,000 | 15,000,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -152,7 +152,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 31 | ☐ Heavy Metals | 5 | **2.56** | 3.91 | 2.55 |
+| 31 | ☐ Heavy Metals | 2 | **2.56** | 3.91 | 2.55 |
 
 ---
 Wallet 774.63M · escrow 730.68M · stock 3.50B · in transit 0.00 · net worth 5.00B (liquidation 3.34B)
