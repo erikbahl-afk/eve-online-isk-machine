@@ -1868,6 +1868,7 @@ type_id,name,volume,group_id
 27435,Caldari Navy Mjolnir Heavy Missile,0.03,385
 27437,,0.03,385
 27441,Caldari Navy Scourge Heavy Missile,0.03,385
+27443,Dread Guristas Scourge Heavy Missile,,
 27447,Caldari Navy Inferno Heavy Missile,0.03,385
 27449,Dread Guristas Inferno Heavy Missile,,
 27453,Caldari Navy Nova Heavy Missile,0.03,385
@@ -1993,6 +1994,7 @@ type_id,name,volume,group_id
 28850,Ark,1300000,902
 28974,Vaccines,3,1040
 29015,Targeting Range Dampening Script,,
+29029,Jump Freighters,,
 29336,Scythe Fleet Issue,10000,26
 29337,Augoror Navy Issue,10000,26
 29340,Osprey Navy Issue,10000,26
