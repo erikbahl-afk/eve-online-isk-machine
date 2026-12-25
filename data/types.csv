@@ -1028,7 +1028,7 @@ type_id,name,volume,group_id
 17478,Retriever,3750,463
 17480,Procurer,3750,463
 17482,Strip Miner I,5,464
-17483,,0.01,490
+17483,Strip Miner I Blueprint,0.01,490
 17487,Republic Fleet Heavy Missile Launcher,10,510
 17488,Republic Fleet Rocket Launcher,5,507
 17491,Republic Fleet Light Missile Launcher,5,509
@@ -3667,7 +3667,7 @@ type_id,name,volume,group_id
 97897,Bloody Sunset Background,0.1,5082
 97898,,0.1,5082
 97899,Gila Penumbral Shadows SKIN,0.01,1950
-97901,Vigilant Penumbral Shadows SKIN,,
+97901,Vigilant Penumbral Shadows SKIN,0.01,1950
 97902,Vindicator Penumbral Shadows SKIN,0.01,1950
 97955,Imperial Navy Stasis Webifier,5,65
 97956,,5,52

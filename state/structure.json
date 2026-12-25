@@ -1,21 +1,14 @@
 {
- "ask_ratio_median": 1.0838,
- "buy_orders": 5740,
- "buy_orders_reaching_jita": 5658,
+ "ask_ratio_median": 1.0881,
+ "buy_orders": 5732,
+ "buy_orders_reaching_jita": 5650,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6071,
- "sell_orders": 331,
- "share_ask_below_jita": 0.2759,
+ "orders": 6060,
+ "sell_orders": 328,
+ "share_ask_below_jita": 0.2731,
  "structure_id": 1042508032148,
- "t": 1798228865.0398717,
+ "t": 1798236058.9073603,
  "top_ask_below_jita": [
-  {
-   "best_ask": 90.91,
-   "gap": 0.8827,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
-  },
   {
    "best_ask": 7999000.0,
    "gap": 0.8262,
@@ -38,8 +31,8 @@
    "type_id": 47310
   },
   {
-   "best_ask": 60.0,
-   "gap": 0.5298,
+   "best_ask": 59.98,
+   "gap": 0.5297,
    "name": "",
    "s_ask": 28.21,
    "type_id": 23158
@@ -87,13 +80,6 @@
    "type_id": 45954
   },
   {
-   "best_ask": 477.8,
-   "gap": 0.4768,
-   "name": "",
-   "s_ask": 250.0,
-   "type_id": 90480
-  },
-  {
    "best_ask": 28270000.0,
    "gap": 0.4694,
    "name": "",
@@ -113,18 +99,53 @@
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
+  },
+  {
+   "best_ask": 17900000.0,
+   "gap": 0.4413,
+   "name": "",
+   "s_ask": 10000000.0,
+   "type_id": 13235
+  },
+  {
+   "best_ask": 128500000.0,
+   "gap": 0.4163,
+   "name": "",
+   "s_ask": 75000000.0,
+   "type_id": 48232
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 66040000.0,
-   "gap": 0.0002,
-   "name": "Unstable Ballistic Control System Mutaplasmid",
-   "s_bid_reach": 66050000.0,
-   "type_id": 49741
+   "best_bid": 2558000.0,
+   "gap": 0.0188,
+   "name": "X-Large Ancillary Shield Booster",
+   "s_bid_reach": 2606000.0,
+   "type_id": 32780
+  },
+  {
+   "best_bid": 9269000.0,
+   "gap": 0.0014,
+   "name": "Medium Transverse Bulkhead II",
+   "s_bid_reach": 9282000.0,
+   "type_id": 33896
+  },
+  {
+   "best_bid": 207700000.0,
+   "gap": 0.0005,
+   "name": "Dual Giga Pulse Laser II",
+   "s_bid_reach": 207800000.0,
+   "type_id": 37298
+  },
+  {
+   "best_bid": 750600.0,
+   "gap": 0.0003,
+   "name": "Sensor Booster II",
+   "s_bid_reach": 750800.0,
+   "type_id": 1952
   }
  ],
- "types": 3759,
- "types_also_in_jita": 3759,
- "types_bid_over_jita_reaching": 1
+ "types": 3752,
+ "types_also_in_jita": 3752,
+ "types_bid_over_jita_reaching": 4
 }
