@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Fri 25 Dec 05:47 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Fri 25 Dec 06:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 32 · **Est. time:** 23 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -80,11 +80,11 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Compressed Bistot IV-Grade | 1 | **3,039** | 4,265 | 3,038 |
-| 12 | ☐ Compressed Hedbergite | 156,743 | **722.40** | 938.90 | 722.30 |
-| 13 | ☐ Federation Navy Hobgoblin | 15 | **911,100** | 1,048,000 | 911,000 |
-| 14 | ☐ SCARAB Breacher Pod S | 2,360 | **72,120** | 82,700 | 72,110 |
-| 15 | ☐ StrikeSnipe Ultra M | 82 | **9,083** | 13,570 | 9,082 |
+| 11 | ☐ Capital Remote Capacitor Transmitter II | 2 | **35,010,000** | 65,850,000 | 35,000,000 |
+| 12 | ☐ Compressed Hedbergite | 156,611 | **722.40** | 938.90 | 722.30 |
+| 13 | ☐ Federation Navy Hobgoblin | 16 | **911,200** | 1,048,000 | 911,100 |
+| 14 | ☐ SCARAB Breacher Pod S | 2,358 | **72,120** | 82,700 | 72,110 |
+| 15 | ☐ StrikeSnipe Ultra M | 8 | **9,083** | 13,570 | 9,082 |
 | 16 | ☐ Zainou 'Snapshot' Cruise Missiles CM-603 | 10 | **13,910,000** | 16,610,000 | 13,900,000 |
 
 ### Block 2 · should do · about 6 min
@@ -119,9 +119,9 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 24 | ☐ Capital Remote Capacitor Transmitter II | 2 | **35,010,000** | 65,850,000 | 35,000,000 |
-| 25 | ☐ Centum C-Type Medium Remote Armor Repairer | 6 | **26,270,000** | 30,180,000 | 26,260,000 |
-| 26 | ☐ Compressed Pyroxeres | 6 | **25.21** | 28.07 | 25.20 |
+| 24 | ☐ Centum C-Type Medium Remote Armor Repairer | 6 | **26,270,000** | 30,170,000 | 26,260,000 |
+| 25 | ☐ Compressed Pyroxeres | 88 | **25.21** | 28.07 | 25.20 |
+| 26 | ☐ Compressed Veldspar III-Grade | 1 | **11.08** | 11.17 | 11.07 |
 
 ### Block 3 · if there's time · about 3 min
 
@@ -132,7 +132,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 27 | ☐ Compressed Eifyrium | 3,799 | **3,498** | 1,887 | 3,499 |
 | 28 | ☐ Wightstorm Nirvana Booster IV | 15,990,000 | **9,609,000** | 9,340,000 | 9,610,000 |
-| 29 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **16,140,000** | 13,785,000 | 16,150,000 |
+| 29 | ☐ Wightstorm Sunyata Booster IV | 18,790,000 | **17,320,000** | 13,785,000 | 17,330,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -140,7 +140,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 30 | ☐ Compressed Eifyrium | 1,816 | **1,815** | 2,970 | 1,814 |
-| 31 | ☐ Heat Sink II | 714,100 | **714,000** | 714,000 | 730,200 |
+| 31 | ☐ Heat Sink II | 714,100 | **713,900** | 713,900 | 730,200 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._

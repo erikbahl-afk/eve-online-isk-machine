@@ -1,6 +1,6 @@
 {
  "est_secs": 1500,
- "generated": 1798206445.441615,
+ "generated": 1798207234.831488,
  "hub": "jita",
  "location": "jita",
  "min_isk_per_min": 1000000,
@@ -8,7 +8,7 @@
  "skipped_low_value": 0,
  "steps": [
   {
-   "benefit": 18065606.65685398,
+   "benefit": 18040897.116791073,
    "block": 1,
    "cap": 65850000.0,
    "group": 6,
@@ -21,12 +21,12 @@
    "tag": "station",
    "target": 35010000.0,
    "type_id": 12223,
-   "value": 9032803.32842699
+   "value": 9020448.558395537
   },
   {
-   "benefit": 17854717.68696016,
+   "benefit": 17761150.803204052,
    "block": 1,
-   "cap": 30180000.0,
+   "cap": 30170000.0,
    "group": 6,
    "hub": "jita",
    "kind": "new_buy",
@@ -37,26 +37,26 @@
    "tag": "station",
    "target": 26270000.0,
    "type_id": 19053,
-   "value": 8927358.84348008
+   "value": 8880575.401602026
   },
   {
-   "benefit": 21384315.54014857,
+   "benefit": 21366488.758336116,
    "block": 1,
    "cap": 938.9,
    "group": 6,
    "hub": "jita",
    "kind": "new_buy",
    "n": 3,
-   "qty": 156743,
+   "qty": 156611,
    "ref": 722.3,
    "secs": 60,
    "tag": "station",
    "target": 722.4,
    "type_id": 62548,
-   "value": 10692157.770074286
+   "value": 10683244.379168058
   },
   {
-   "benefit": 21107862.413141344,
+   "benefit": 21107927.280278962,
    "block": 1,
    "cap": 3572000.0,
    "group": 6,
@@ -69,10 +69,10 @@
    "tag": "station",
    "target": 2912000.0,
    "type_id": 49739,
-   "value": 10553931.206570672
+   "value": 10553963.640139481
   },
   {
-   "benefit": 21088212.40061679,
+   "benefit": 21062130.91578165,
    "block": 1,
    "cap": 68240000.0,
    "group": 6,
@@ -85,58 +85,58 @@
    "tag": "station",
    "target": 62450000.0,
    "type_id": 13920,
-   "value": 10544106.200308396
+   "value": 10531065.457890825
   },
   {
-   "benefit": 21405002.0809956,
+   "benefit": 21317151.009503033,
    "block": 1,
    "cap": 1048000.0,
    "group": 6,
    "hub": "jita",
    "kind": "new_buy",
    "n": 6,
-   "qty": 219,
-   "ref": 911000.0,
+   "qty": 218,
+   "ref": 911100.0,
    "secs": 60,
    "tag": "station",
-   "target": 911100.0,
+   "target": 911200.0,
    "type_id": 31880,
-   "value": 10702501.0404978
+   "value": 10658575.504751517
   },
   {
-   "benefit": 18234886.15416496,
+   "benefit": 18214633.66933207,
    "block": 1,
    "cap": 82700.0,
    "group": 6,
    "hub": "jita",
    "kind": "new_buy",
    "n": 7,
-   "qty": 2360,
+   "qty": 2358,
    "ref": 72110.0,
    "secs": 60,
    "tag": "station",
    "target": 72120.0,
    "type_id": 85088,
-   "value": 9117443.07708248
+   "value": 9107316.834666034
   },
   {
-   "benefit": 21247952.49550905,
+   "benefit": 21221338.413743526,
    "block": 1,
    "cap": 13570.0,
    "group": 6,
    "hub": "jita",
    "kind": "new_buy",
    "n": 8,
-   "qty": 8023,
+   "qty": 8013,
    "ref": 9082.0,
    "secs": 60,
    "tag": "station",
    "target": 9083.0,
    "type_id": 54785,
-   "value": 10623976.247754525
+   "value": 10610669.206871763
   },
   {
-   "benefit": 18112352.683026806,
+   "benefit": 18094023.464035142,
    "block": 1,
    "cap": 16610000.0,
    "group": 6,
@@ -149,64 +149,64 @@
    "tag": "station",
    "target": 13910000.0,
    "type_id": 13226,
-   "value": 9056176.341513403
+   "value": 9047011.732017571
   },
   {
-   "benefit": 15678669.436985573,
+   "benefit": 15452363.275804095,
    "block": 2,
    "bundle": "jita->amarr",
    "dest": "amarr",
-   "est_cost": 234254893.0,
+   "est_cost": 234600300.0,
    "group": 7,
    "hub": "jita",
    "kind": "instant_buy",
    "max_price": 1468.0,
    "n": 10,
-   "qty": 173600,
-   "ref": 1346.0,
+   "qty": 173778,
+   "ref": 1350.0,
    "secs": 40,
    "tag": "import",
    "type_id": 27435,
-   "value": 7839334.718492786
+   "value": 7726181.6379020475
   },
   {
-   "benefit": 13199006.966347527,
+   "benefit": 13164441.773273857,
    "block": 2,
    "bundle": "jita->amarr",
    "dest": "amarr",
-   "est_cost": 155880000.0,
+   "est_cost": 155890000.0,
    "group": 7,
    "hub": "jita",
    "kind": "instant_buy",
    "max_price": 25560000.0,
    "n": 11,
    "qty": 7,
-   "ref": 22260000.0,
+   "ref": 22270000.0,
    "secs": 40,
    "tag": "import",
    "type_id": 27238,
-   "value": 6599503.483173763
+   "value": 6582220.886636929
   },
   {
-   "benefit": 17113887.267483234,
+   "benefit": 17105094.190027114,
    "block": 2,
    "bundle": "jita->amarr",
    "dest": "amarr",
-   "est_cost": 58999000.0,
+   "est_cost": 58993000.0,
    "group": 7,
    "hub": "jita",
    "kind": "instant_buy",
    "max_price": 4977000.0,
    "n": 12,
    "qty": 20,
-   "ref": 2949000.0,
+   "ref": 2948000.0,
    "secs": 40,
    "tag": "import",
    "type_id": 98439,
-   "value": 8556943.633741617
+   "value": 8552547.095013557
   },
   {
-   "benefit": 46308555.501303926,
+   "benefit": 46272509.64571644,
    "block": 2,
    "bundle": "jita->amarr",
    "dest": "amarr",
@@ -221,10 +221,10 @@
    "secs": 40,
    "tag": "import",
    "type_id": 94060,
-   "value": 23154277.750651963
+   "value": 23136254.82285822
   },
   {
-   "benefit": 18096841.575914588,
+   "benefit": 18098659.620242573,
    "block": 2,
    "bundle": "jita->amarr",
    "dest": "amarr",
@@ -235,32 +235,50 @@
    "max_price": 39750000.0,
    "n": 14,
    "qty": 7,
-   "ref": 34990000.0,
+   "ref": 34980000.0,
    "secs": 40,
    "tag": "import",
    "type_id": 45611,
-   "value": 9048420.787957294
+   "value": 9049329.810121287
   },
   {
-   "benefit": 21888959.832912393,
+   "benefit": 21869882.566282347,
    "block": 2,
    "bundle": "jita->amarr",
    "dest": "amarr",
-   "est_cost": 150384000.0,
+   "est_cost": 150358000.0,
    "group": 7,
    "hub": "jita",
    "kind": "instant_buy",
    "max_price": 7581000.0,
    "n": 15,
    "qty": 26,
-   "ref": 5784000.0,
+   "ref": 5783000.0,
    "secs": 40,
    "tag": "import",
    "type_id": 8517,
-   "value": 10944479.916456196
+   "value": 10934941.283141173
   },
   {
-   "benefit": 17050380.048106316,
+   "benefit": 21823974.56652155,
+   "block": 2,
+   "bundle": "jita->amarr",
+   "dest": "amarr",
+   "est_cost": 397410000.0,
+   "group": 7,
+   "hub": "jita",
+   "kind": "instant_buy",
+   "max_price": 10320000.0,
+   "n": 16,
+   "qty": 39,
+   "ref": 10190000.0,
+   "secs": 40,
+   "tag": "import",
+   "type_id": 33896,
+   "value": 10911987.283260776
+  },
+  {
+   "benefit": 17031498.32881233,
    "block": 2,
    "bundle": "jita->amarr",
    "dest": "amarr",
@@ -269,16 +287,16 @@
    "hub": "jita",
    "kind": "instant_buy",
    "max_price": 158200000.0,
-   "n": 16,
+   "n": 17,
    "qty": 2,
    "ref": 146800000.0,
    "secs": 40,
    "tag": "import",
    "type_id": 54748,
-   "value": 8525190.024053158
+   "value": 8515749.164406165
   },
   {
-   "benefit": 20112632.03171174,
+   "benefit": 20088428.25997066,
    "block": 2,
    "bundle": "jita->amarr",
    "dest": "amarr",
@@ -287,52 +305,34 @@
    "hub": "jita",
    "kind": "instant_buy",
    "max_price": 19010000.0,
-   "n": 17,
+   "n": 18,
    "qty": 7,
    "ref": 11860000.0,
    "secs": 40,
    "tag": "import",
    "type_id": 31936,
-   "value": 10056316.01585587
+   "value": 10044214.12998533
   },
   {
-   "benefit": 12902314.783572905,
+   "benefit": 15984852.058576716,
    "block": 2,
    "bundle": "jita->amarr",
    "dest": "amarr",
-   "est_cost": 210800000.0,
-   "group": 7,
-   "hub": "jita",
-   "kind": "instant_buy",
-   "max_price": 216800000.0,
-   "n": 18,
-   "qty": 1,
-   "ref": 210800000.0,
-   "secs": 40,
-   "tag": "import",
-   "type_id": 11995,
-   "value": 6451157.391786452
-  },
-  {
-   "benefit": 16001614.557126993,
-   "block": 2,
-   "bundle": "jita->amarr",
-   "dest": "amarr",
-   "est_cost": 89719330.0,
+   "est_cost": 89625880.0,
    "group": 7,
    "hub": "jita",
    "kind": "instant_buy",
    "max_price": 43030.0,
    "n": 19,
-   "qty": 2881,
+   "qty": 2878,
    "ref": 31140.0,
    "secs": 40,
    "tag": "import",
    "type_id": 11558,
-   "value": 8000807.278563497
+   "value": 7992426.029288358
   },
   {
-   "benefit": 25626309.301611423,
+   "benefit": 25594252.85967809,
    "block": 2,
    "bundle": "jita->amarr",
    "dest": "amarr",
@@ -347,10 +347,10 @@
    "secs": 40,
    "tag": "import",
    "type_id": 45615,
-   "value": 12813154.650805712
+   "value": 12797126.429839045
   },
   {
-   "benefit": 14418221.161993796,
+   "benefit": 14422183.435933063,
    "block": 2,
    "bundle": "jita->amarr",
    "dest": "amarr",
@@ -365,7 +365,7 @@
    "secs": 40,
    "tag": "import",
    "type_id": 24637,
-   "value": 7209110.580996898
+   "value": 7211091.717966531
   },
   {
    "benefit": 0.0,
@@ -373,8 +373,8 @@
    "bundle": "jita->amarr",
    "contracts": 2,
    "est_fee": 138000000,
-   "est_m3": 19183.0,
-   "est_value": 2290547223.0,
+   "est_m3": 9575.34,
+   "est_value": 2477387180.0,
    "group": 8,
    "hub": "jita",
    "kind": "courier",
@@ -394,7 +394,7 @@
     24637,
     27238,
     27435,
-    11995
+    33896
    ],
    "value": 0.0
   }

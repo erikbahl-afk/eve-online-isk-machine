@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0797,
- "buy_orders": 5650,
- "buy_orders_reaching_jita": 5569,
+ "ask_ratio_median": 1.0822,
+ "buy_orders": 5660,
+ "buy_orders_reaching_jita": 5579,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5983,
+ "orders": 5993,
  "sell_orders": 333,
- "share_ask_below_jita": 0.2939,
+ "share_ask_below_jita": 0.2901,
  "structure_id": 1042508032148,
- "t": 1798206467.312421,
+ "t": 1798207254.0397878,
  "top_ask_below_jita": [
   {
    "best_ask": 90.92,
@@ -117,56 +117,70 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 1450000000.0,
-   "gap": 0.0007,
+   "best_bid": 158900000.0,
+   "gap": 0.0013,
+   "name": "'Magpie' Mobile Tractor Unit",
+   "s_bid_reach": 159100000.0,
+   "type_id": 33702
+  },
+  {
+   "best_bid": 106800000.0,
+   "gap": 0.0009,
+   "name": "Unstable Stasis Webifier Mutaplasmid",
+   "s_bid_reach": 106900000.0,
+   "type_id": 47700
+  },
+  {
+   "best_bid": 18600000.0,
+   "gap": 0.0005,
+   "name": "Unstable Small Cap Battery Mutaplasmid",
+   "s_bid_reach": 18610000.0,
+   "type_id": 48430
+  },
+  {
+   "best_bid": 18960000.0,
+   "gap": 0.0005,
+   "name": "Unstable Warp Disruptor Mutaplasmid",
+   "s_bid_reach": 18970000.0,
+   "type_id": 47734
+  },
+  {
+   "best_bid": 383600000.0,
+   "gap": 0.0005,
+   "name": "Sansha Ship Blueprint Crate",
+   "s_bid_reach": 383800000.0,
+   "type_id": 98869
+  },
+  {
+   "best_bid": 6753000.0,
+   "gap": 0.0003,
+   "name": "Cryograph Resolver",
+   "s_bid_reach": 6755000.0,
+   "type_id": 98273
+  },
+  {
+   "best_bid": 7045000.0,
+   "gap": 0.0003,
    "name": "",
-   "s_bid_reach": 1451000000.0,
-   "type_id": 20187
+   "s_bid_reach": 7047000.0,
+   "type_id": 47730
   },
   {
-   "best_bid": 17010000.0,
-   "gap": 0.0006,
-   "name": "Chaotic Gamma Filament",
-   "s_bid_reach": 17020000.0,
-   "type_id": 47903
-  },
-  {
-   "best_bid": 1757000000.0,
-   "gap": 0.0006,
-   "name": "Odysseus",
-   "s_bid_reach": 1758000000.0,
-   "type_id": 89607
-  },
-  {
-   "best_bid": 47760000.0,
+   "best_bid": 47820000.0,
    "gap": 0.0002,
-   "name": "Thukker Large Cap Battery",
-   "s_bid_reach": 47770000.0,
-   "type_id": 41220
+   "name": "'Full Duplex' Ballistic Control System",
+   "s_bid_reach": 47830000.0,
+   "type_id": 21484
   },
   {
-   "best_bid": 62670000.0,
+   "best_bid": 980800.0,
    "gap": 0.0002,
-   "name": "Unstable Heat Sink Mutaplasmid",
-   "s_bid_reach": 62680000.0,
-   "type_id": 49729
-  },
-  {
-   "best_bid": 65030000.0,
-   "gap": 0.0002,
-   "name": "Unstable Ballistic Control System Mutaplasmid",
-   "s_bid_reach": 65040000.0,
-   "type_id": 49741
-  },
-  {
-   "best_bid": 98340000.0,
-   "gap": 0.0001,
-   "name": "Shadow Serpentis Inertial Stabilizers",
-   "s_bid_reach": 98350000.0,
-   "type_id": 34483
+   "name": "",
+   "s_bid_reach": 981000.0,
+   "type_id": 48418
   }
  ],
- "types": 3736,
- "types_also_in_jita": 3736,
- "types_bid_over_jita_reaching": 7
+ "types": 3738,
+ "types_also_in_jita": 3738,
+ "types_bid_over_jita_reaching": 9
 }
