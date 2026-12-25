@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0652,
- "buy_orders": 5605,
- "buy_orders_reaching_jita": 5523,
+ "ask_ratio_median": 1.0789,
+ "buy_orders": 5604,
+ "buy_orders_reaching_jita": 5522,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5939,
+ "orders": 5938,
  "sell_orders": 334,
- "share_ask_below_jita": 0.3042,
+ "share_ask_below_jita": 0.2977,
  "structure_id": 1042508032148,
- "t": 1798156112.857907,
+ "t": 1798156857.4074512,
  "top_ask_below_jita": [
   {
    "best_ask": 669.0,
@@ -17,25 +17,11 @@
    "type_id": 21594
   },
   {
-   "best_ask": 1250000.0,
-   "gap": 0.892,
-   "name": "",
-   "s_ask": 135000.0,
-   "type_id": 25719
-  },
-  {
    "best_ask": 90.93,
    "gap": 0.8828,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
-  },
-  {
-   "best_ask": 19800.0,
-   "gap": 0.8305,
-   "name": "",
-   "s_ask": 3356.0,
-   "type_id": 84408
   },
   {
    "best_ask": 7999000.0,
@@ -113,18 +99,24 @@
    "name": "",
    "s_ask": 28.21,
    "type_id": 23158
-  }
- ],
- "top_bid_over_jita": [
+  },
   {
-   "best_bid": 7258000.0,
-   "gap": 0.0003,
-   "name": "Proximity-5 'Extraction' Filament",
-   "s_bid_reach": 7260000.0,
-   "type_id": 56068
+   "best_ask": 28270000.0,
+   "gap": 0.4694,
+   "name": "",
+   "s_ask": 15000000.0,
+   "type_id": 48226
+  },
+  {
+   "best_ask": 14990000.0,
+   "gap": 0.4663,
+   "name": "",
+   "s_ask": 8000000.0,
+   "type_id": 47635
   }
  ],
+ "top_bid_over_jita": [],
  "types": 3739,
  "types_also_in_jita": 3739,
- "types_bid_over_jita_reaching": 1
+ "types_bid_over_jita_reaching": 0
 }

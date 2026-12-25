@@ -663,7 +663,7 @@ type_id,name,volume,group_id
 13785,Domination 800mm Repeating Cannon,20,55
 13791,Dark Blood Dual Heavy Pulse Laser,20,
 13801,Dark Blood Focused Medium Pulse Laser,,
-13807,Dark Blood Heavy Pulse Laser,,
+13807,Dark Blood Heavy Pulse Laser,10,53
 13809,Dark Blood Small Focused Beam Laser,5,53
 13815,Dark Blood Mega Pulse Laser,20,53
 13817,Dark Blood Tachyon Beam Laser,,
@@ -1844,6 +1844,7 @@ type_id,name,volume,group_id
 27375,Dread Guristas Nova Light Missile,0.015,384
 27377,Caldari Navy Mjolnir Cruise Missile,0.05,386
 27381,Caldari Navy Nova Light Missile,0.015,384
+27385,,0.015,384
 27387,,0.015,384
 27389,,0.05,386
 27391,,0.05,386
@@ -2039,7 +2040,7 @@ type_id,name,volume,group_id
 30628,,10,991
 30632,,10,991
 30752,Intact Hull Section,50,997
-30753,,50,997
+30753,Malfunctioning Hull Section,50,997
 30832,Relic Analyzer II,5,538
 30834,Data Analyzer II,5,538
 30836,Salvager II,5,1122
@@ -2489,6 +2490,7 @@ type_id,name,volume,group_id
 40559,Einherji II,1000,1652
 40560,Ametat II,2000,1653
 40561,Malleus II,1800,1653
+40563,,1800,1653
 40567,Mantis II,1800,1653
 40568,,3000,1537
 40569,Scarab II,3000,1537
@@ -3083,6 +3085,7 @@ type_id,name,volume,group_id
 58945,Large Industrial Core I,3500,515
 58950,Large Industrial Core II,3500,515
 58966,,5,
+58971,Enduring Interdiction Nullifier,,
 58972,,5,
 59630,Covert Mobile Cynosural Beacon,210,4093
 59633,Strong Veilguard Booster,1,303
@@ -3690,9 +3693,9 @@ type_id,name,volume,group_id
 98279,Cryostorm Reconciler,0.1,4972
 98283,ORE Green Salvage Package,1,1194
 98284,ORE White Salvage Package,1,1194
-98285,ORE Red Salvage Package,,
+98285,ORE Red Salvage Package,1,1194
 98286,Peculiar Icebound Salvage,1,1194
-98287,,1,1194
+98287,Rare Icebound Salvage,1,1194
 98289,,1,1194
 98290,,1,1194
 98292,ORE Fresh Cache,1,1194
