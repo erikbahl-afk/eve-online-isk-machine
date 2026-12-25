@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0841,
- "buy_orders": 5738,
- "buy_orders_reaching_jita": 5656,
+ "ask_ratio_median": 1.0838,
+ "buy_orders": 5740,
+ "buy_orders_reaching_jita": 5658,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6069,
+ "orders": 6071,
  "sell_orders": 331,
  "share_ask_below_jita": 0.2759,
  "structure_id": 1042508032148,
- "t": 1798228276.2753296,
+ "t": 1798228865.0398717,
  "top_ask_below_jita": [
   {
    "best_ask": 90.91,
@@ -31,18 +31,18 @@
    "type_id": 3301
   },
   {
-   "best_ask": 63.06,
-   "gap": 0.5526,
-   "name": "",
-   "s_ask": 28.21,
-   "type_id": 23158
-  },
-  {
    "best_ask": 19760000.0,
    "gap": 0.5445,
    "name": "",
    "s_ask": 9000000.0,
    "type_id": 47310
+  },
+  {
+   "best_ask": 60.0,
+   "gap": 0.5298,
+   "name": "",
+   "s_ask": 28.21,
+   "type_id": 23158
   },
   {
    "best_ask": 36620000.0,
@@ -108,8 +108,8 @@
    "type_id": 47635
   },
   {
-   "best_ask": 250000.0,
-   "gap": 0.46,
+   "best_ask": 249900.0,
+   "gap": 0.4598,
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
@@ -117,21 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 30170000.0,
-   "gap": 0.0991,
-   "name": "Caldari Navy Power Diagnostic System",
-   "s_bid_reach": 33160000.0,
-   "type_id": 31952
-  },
-  {
-   "best_bid": 1305000000.0,
-   "gap": 0.0008,
-   "name": "Providence",
-   "s_bid_reach": 1306000000.0,
-   "type_id": 20183
+   "best_bid": 66040000.0,
+   "gap": 0.0002,
+   "name": "Unstable Ballistic Control System Mutaplasmid",
+   "s_bid_reach": 66050000.0,
+   "type_id": 49741
   }
  ],
- "types": 3760,
- "types_also_in_jita": 3760,
- "types_bid_over_jita_reaching": 2
+ "types": 3759,
+ "types_also_in_jita": 3759,
+ "types_bid_over_jita_reaching": 1
 }
