@@ -1850,10 +1850,10 @@ type_id,name,volume,group_id
 27375,Dread Guristas Nova Light Missile,0.015,384
 27377,Caldari Navy Mjolnir Cruise Missile,0.05,386
 27381,Caldari Navy Nova Light Missile,0.015,384
-27385,,0.015,384
+27385,Dread Guristas Mjolnir Light Missile,0.015,384
 27387,,0.015,384
 27389,,0.05,386
-27391,,0.05,386
+27391,Guristas Scourge Cruise Missile,0.05,386
 27395,Caldari Navy Scourge Cruise Missile,0.05,386
 27399,Dread Guristas Scourge Cruise Missile,0.05,386
 27401,Caldari Navy Nova Heavy Assault Missile,0.015,772
@@ -1879,7 +1879,7 @@ type_id,name,volume,group_id
 27483,Legion Mjolnir Auto-Targeting Heavy Missile,0.03,395
 27489,Legion Scourge Auto-Targeting Heavy Missile,0.03,395
 27507,Legion Mjolnir Auto-Targeting Light Missile,0.015,394
-27519,,0.015,394
+27519,Legion Inferno Auto-Targeting Light Missile,0.015,394
 27672,Energy Neutralizing Battery,4000,837
 27914,Bomb Launcher I,50,862
 27916,Scorch Bomb,75,90
@@ -2083,7 +2083,7 @@ type_id,name,volume,group_id
 31083,,5,1232
 31085,Medium Salvage Tackle I,,
 31107,Medium Auxiliary Thrusters I,,
-31111,,5,
+31111,,5,782
 31113,Medium Auxiliary Thrusters II,10,782
 31119,Medium Cargohold Optimization I,10,782
 31123,Small Cargohold Optimization II,5,782
