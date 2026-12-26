@@ -148,6 +148,12 @@
    "mode": "fast",
    "min_frac": 0.85,
    "reason": "Amarr import Loki Defensive - Adaptive Defense Node (5, cost 49.1M): bought into a 110M Amarr spike that collapsed to 45M by 12-21; rivals undercut 1 tick 7-18x/day, Jita 37.5M on 40-70 trades/day caps it. Our 51.07M ask never on top (0/27 checks). Exit at market (~0.91 cost, ~-21M), floor 41.7M (2026-12-22)"
+  },
+  {
+   "type_id": 98273,
+   "mode": "fast",
+   "min_frac": 0.6,
+   "reason": "12-26 risk: Cryograph Resolver (new release, Jita 6 at 6.9M, 41M): trades 1.03-1.23x cost 12-20..12-25 but live best ask fell to 0.77x and bid 0.34x; our ask 1.28x sits far above the market. Same pattern as the Wightstorm IV boosters (halved in 5 d). Sell at ask-1 tick while ~1,000/day trade, floor 0.6x. Remove once sold"
   }
  ]
 }

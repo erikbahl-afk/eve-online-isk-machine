@@ -50,3 +50,4 @@ date,topic,tool_calls,notes
 2026-12-23,open questions + time,21,"no OQ due; held items now kept in daily files (rival detection blind spot) + test; main time not tight (1205/1500 s); next main session Fri 12-25"
 2026-12-24,experiments,11,"imports_only extended to 12-31 with adopt rule (robust realized 195M vs 166M, unsold 95->80%); start_1b_defer killed (never time-capped); new flex probe spike_2 (pick_max_spike 2.0)"
 2026-12-25,weekly review,13,"memo; week main -1.78% (Wightstorm exits), imports_only +1.45%, control_fresh -0.98%; 1 main session all week; legacy floors unchanged, user asked on Valdimar/Typhoon; no changes"
+2026-12-26,risk,20,"liq 67% (Fri Wightstorm exits -111M); Boots/Valdimar/Typhoon 1.11B cannot clear at 0.75 floors (user call); stale_step_max_gap 0.25 + test (Standup M-Set stepped down under 600M ask); Cryograph Resolver exit fast 0.6"

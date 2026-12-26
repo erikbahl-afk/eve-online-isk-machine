@@ -319,8 +319,11 @@ class Planner:
             if ((not np.isnan(ba) and ba <= o["price"]) or stale) and not (target >= o["price"] and self.stale_sell(o)):
                 tier1.append(self.step("modify_sell", hub, o["remain"] * o["price"], oid=o["oid"],
                                        type_id=o["type_id"], floor=fl, ref=ba, mine=o["price"], target=target))
-            elif self.stale_sell(o):
-                # on top (or the only seller) for stale_days and nothing sold: the price is the problem, step down
+            elif self.stale_sell(o) and not (not np.isnan(ba) and ba >= o["price"] * (1 + self.cfg["strategy"].get(
+                    "stale_step_max_gap", float("inf")))):
+                # on top (or the only seller) for stale_days and nothing sold: the price is the problem, step down.
+                # Not when the next rival ask is far above ours (12-26: Standup M-Set stepped 374.7M -> 361.6M under a
+                # 599.7M ask while it traded at 600-650M): then demand, not price, is what's missing
                 sp = self.specs.get((hub, o["type_id"]), {})
                 fl = floor_price(self.fees, self.cfg, o["unit_cost"], o.get("since"), t, sp.get("min_sell", 0.0))
                 new = valid_down(o["price"] * (1 - self.cfg["strategy"].get("stale_step", 0.0)))

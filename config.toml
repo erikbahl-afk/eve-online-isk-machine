@@ -91,6 +91,7 @@ stale_loss = 0.03
 buy_stale_days = 4           # behind-rival buy orders with zero fills this long are cancelled (0 = off); 4 not 5: 11-27, sessions ~3.5/wk
 buy_idle_days = 14           # any buy order (even on top) with zero fills this long is cancelled (0 = off); 12-12: 6 Jita bids idle 19-37 d
 stale_step = 0.20             # sell orders on top past stale_days with no fill: cut 20% per session (not below the floor); 0.10 -> 0.20 adopted 12-17 (stale_step_20 probe, 2 wks)
+stale_step_max_gap = 0.25     # ...but no step-down when the next rival ask is >= 25% above ours (12-26 risk: Standup M-Set gave away 13M under a 600M ask)
 max_price_ratio = 2.5        # skip if ask/bid wider than this (dead or manipulated market)
 vwap_band = 0.25             # recent trade prices must be within +-25% of our target prices
 exclude_types = [44992]      # PLEX (global market)

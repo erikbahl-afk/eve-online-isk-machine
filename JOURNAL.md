@@ -994,3 +994,17 @@
 - Grades: all six day topics changed something. No reassignment. Usage week avg 17.8 calls (baseline 22).
 - No changes. Memo: reports/2026-12-25-memo.md. Alerts (25) unchanged since Thu: legacy lot (listed), Standup M-Set (fine), step-down/dust, 10k SP (user). No push line hit.
 - Next: Sat: did tonight's session clear Golem/13933/Loki/Wightstorm and lift liq? 12-28 min_history_30 verdict; 12-31 imports_only adopt-or-kill.
+
+## 2026-12-26 · risk and concentration (Saturday)
+- Fri 18:44 PT session ran: Sunyata 7 sold at 15.6M (cost 27.6M) and Nirvana 1 at 11.2M. That's −111M book NW (5.00 → 4.89B), the planned Wightstorm exits. Liq 3.29B = 67% (62% on 12-19, 61% on 12-12), up only because the worst stock sold.
+- Exit value (live best bid ÷ cost): Typhoon 0.05, Sunyata 0.18 (2 left, floor 0.5), State Sec Token 0.25 (dust), Boots 0.34, Cryograph Resolver 0.34, Golem 0.37, Valdimar 0.49, Dread Guristas RL 0.56, Standup M-Set 0.71, Shrapnel/Loki 0.73. The rest is ≥ 0.76.
+- Concentration: top 5 = 39.1% NW. Typhoon 9.0%, Golem 8.4%, Valdimar 8.3%, Standup M-Set 7.4%. Stock: Jita import 2.35B, Amarr import 0.80B, Jita station 0.14B. Stress test (3 largest −30%) = 377M = 7.7% NW.
+- **Legacy lot vs its 0.75 floors (official Jita trades over 30 d):** Golem 0.85–0.88 (our 0.75 ask is the best ask, should clear). Dread Guristas RL 0.56–0.77 on 236 trades (ours 0.76, moving). **Boots 0.44–0.62, Valdimar 0.49–0.59, Typhoon last 0.32**: none can clear at 0.75.
+  Those three are 1.11B = 23% NW. Cutting the floors to ~0.55 would realize ~−0.45B, so it stays the user's call (memo 12-25). Holding costs no ISK while cash isn't the bottleneck (ISK in use 84%).
+- **Guard gap fixed: the step-down ignored the next rival ask.** Fri cut Standup M-Set 374.7M → 361.6M under a 599.7M rival ask, and the official trades on 12-24/25 were 601–648M (1.67–1.80x cost).
+  Added `stale_step_max_gap = 0.25`: no step-down when the next ask is ≥ 25% above ours (test added). Separate lead for Sun (fills): on 12-24 an inferred 0.8-unit sale at ~600M didn't fill our cheaper 1-unit paper ask. Do thin-market 1-unit orders fill too rarely in the model?
+- **Cryograph Resolver → exit fast, min_frac 0.6** (6 at 6.9M, 41M): trades 1.03–1.23x through 12-25, but the live ask fell to 0.77x and the bid to 0.34x. It's a new release (the Wightstorm pattern), and our ask (1.28x) sits far above the market.
+- Loki: ours (0.91) is now the best ask, 4 trades/day at ~0.9: clearing. Gravid Vorton trades 1.44x, our ask 1.45x: fine. Old small Jita bids (Hezorime 14.7M, Heat Sink II 12.1M, 34–50 d) are on top, so not idle.
+- Alerts (25): liq 67% / Typhoon 9.0% / Golem 8.4% / Valdimar 8.3%: the legacy lot above (user's call on floors). Caracal Navy Issue bid 6 d (81M): on top in a thin market, info. Other stale sells: step-down or dust. Amarr components / Jita ore: dust. 10k SP: user.
+  No push (liq ≥ 50%, max position 9.0% < 15%). Thresholds kept. No new risk probe: slots 6/6, and min_history_30 (new-release guard, the Cryograph/Wightstorm lesson) gets its verdict 12-28.
+- Next: Sun: the thin 1-unit fill question above. Mon 12-28: min_history_30 verdict. 12-31: imports_only adopt-or-kill. Next Sat: did Golem / Dread RL / Loki / Cryograph clear?

@@ -786,3 +786,23 @@ def test_apply_reach_drops_price_spikes():
     df = pd.DataFrame({"ask_t": [140.0, 140.0], "q": [1.0, 1.0], "profit_day": [5.0, 9.0]}, index=[1, 2])
     assert list(apply_reach(df, lv, "jita", now, 0.25).index) == [2, 1]
     assert list(apply_reach(df, lv, "jita", now, 0.25, max_spike=1.6).index) == [1]
+
+
+def test_no_step_down_when_far_below_next_rival_ask():
+    from trader.strategy import Planner
+    pl = Planner.__new__(Planner)
+    pl.cfg = {**CFG, "strategy": {**CFG["strategy"], "stale_step": 0.1, "stale_days": 10, "stale_step_max_gap": 0.25}}
+    pl.t, pl.specs, pl.exits, pl.fees, pl.home, pl.s = 12 * 86400, {}, {}, Fees(CFG), "jita", pl.cfg["strategy"]
+    pl.station = {}
+    pl.pf = {"orders": [{"oid": 1, "hub": "jita", "side": "sell", "type_id": 7, "price": 800.0, "qty": 1, "remain": 1,
+                         "since": 0, "updated": 0, "unit_cost": 400.0}], "inventory": {}, "in_transit": []}
+    pl.lam = lambda hub, ty, side: 0.0
+    pl.step = lambda kind, hub, value, **kw: {"kind": kind, **kw}
+    def steps():
+        out = pl.maintenance("jita")
+        return [s for tier in (out if isinstance(out, tuple) else (out,)) for s in tier
+                if isinstance(s, dict) and s.get("oid") == 1 and s.get("step")]
+    pl.best = lambda hub, ty, col: 1300.0 if col == "best_ask" else float("nan")   # next ask 62% above ours
+    assert not steps()
+    pl.best = lambda hub, ty, col: 900.0 if col == "best_ask" else float("nan")    # only 12% above: step down
+    assert steps() and steps()[0]["target"] == 720.0
