@@ -3115,6 +3115,7 @@ type_id,name,volume,group_id
 60294,Variegated Asteroid Mining Crystal Type A II,10,482
 60295,Variegated Asteroid Mining Crystal Type B II,10,482
 60297,,6,
+60298,,6,482
 60300,Complex Asteroid Mining Crystal Type A II,10,
 60311,Mercoxit Asteroid Mining Crystal Type B II,10,663
 60313,Gas Cloud Harvester I,5,
@@ -3306,6 +3307,7 @@ type_id,name,volume,group_id
 82302,Compressed Kylixium III-Grade,,
 82303,Compressed Kylixium IV-Grade,0.012,4755
 82304,Compressed Nocxite,0.04,4756
+82305,,0.04,4756
 82312,Compressed Hezorime,0.05,4758
 82314,Compressed Hezorime III-Grade,0.05,4758
 82432,Admiral Noir's - Spiced Rum,0.1,1194

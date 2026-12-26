@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0877,
- "buy_orders": 5732,
- "buy_orders_reaching_jita": 5650,
+ "ask_ratio_median": 1.0869,
+ "buy_orders": 5741,
+ "buy_orders_reaching_jita": 5659,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6060,
- "sell_orders": 328,
+ "orders": 6070,
+ "sell_orders": 329,
  "share_ask_below_jita": 0.2846,
  "structure_id": 1042508032148,
- "t": 1798236760.756434,
+ "t": 1798243208.252408,
  "top_ask_below_jita": [
   {
    "best_ask": 7999000.0,
@@ -29,13 +29,6 @@
    "name": "",
    "s_ask": 9000000.0,
    "type_id": 47310
-  },
-  {
-   "best_ask": 59.98,
-   "gap": 0.5297,
-   "name": "",
-   "s_ask": 28.21,
-   "type_id": 23158
   },
   {
    "best_ask": 36620000.0,
@@ -113,53 +106,17 @@
    "name": "",
    "s_ask": 75000000.0,
    "type_id": 48232
-  }
- ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 15060000.0,
-   "gap": 0.0007,
-   "name": "Corpum C-Type Medium Energy Nosferatu",
-   "s_bid_reach": 15070000.0,
-   "type_id": 19107
   },
   {
-   "best_bid": 19200000.0,
-   "gap": 0.0005,
-   "name": "Domination Target Painter",
-   "s_bid_reach": 19210000.0,
-   "type_id": 32414
-  },
-  {
-   "best_bid": 4113.0,
-   "gap": 0.0002,
+   "best_ask": 23420000.0,
+   "gap": 0.4129,
    "name": "",
-   "s_bid_reach": 4114.0,
-   "type_id": 29011
-  },
-  {
-   "best_bid": 46970000.0,
-   "gap": 0.0002,
-   "name": "Federation Navy 100MN Afterburner",
-   "s_bid_reach": 46980000.0,
-   "type_id": 15770
-  },
-  {
-   "best_bid": 50950000.0,
-   "gap": 0.0002,
-   "name": "Federation Navy Magnetic Field Stabilizer",
-   "s_bid_reach": 50960000.0,
-   "type_id": 15895
-  },
-  {
-   "best_bid": 65010000.0,
-   "gap": 0.0002,
-   "name": "Sentient Sensor Booster",
-   "s_bid_reach": 65020000.0,
-   "type_id": 41191
+   "s_ask": 13750000.0,
+   "type_id": 45827
   }
  ],
- "types": 3752,
- "types_also_in_jita": 3752,
- "types_bid_over_jita_reaching": 6
+ "top_bid_over_jita": [],
+ "types": 3757,
+ "types_also_in_jita": 3757,
+ "types_bid_over_jita_reaching": 0
 }
