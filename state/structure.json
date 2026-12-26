@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0869,
- "buy_orders": 5741,
- "buy_orders_reaching_jita": 5659,
+ "ask_ratio_median": 1.0862,
+ "buy_orders": 5736,
+ "buy_orders_reaching_jita": 5654,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6070,
- "sell_orders": 329,
- "share_ask_below_jita": 0.2846,
+ "orders": 6062,
+ "sell_orders": 326,
+ "share_ask_below_jita": 0.278,
  "structure_id": 1042508032148,
- "t": 1798243208.252408,
+ "t": 1798250462.3855217,
  "top_ask_below_jita": [
   {
    "best_ask": 7999000.0,
@@ -50,13 +50,6 @@
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 44906
-  },
-  {
-   "best_ask": 69390000.0,
-   "gap": 0.4956,
-   "name": "",
-   "s_ask": 35000000.0,
-   "type_id": 48220
   },
   {
    "best_ask": 375000000.0,
@@ -113,10 +106,39 @@
    "name": "",
    "s_ask": 13750000.0,
    "type_id": 45827
+  },
+  {
+   "best_ask": 99000000.0,
+   "gap": 0.3939,
+   "name": "",
+   "s_ask": 60000000.0,
+   "type_id": 47320
   }
  ],
- "top_bid_over_jita": [],
- "types": 3757,
- "types_also_in_jita": 3757,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 93280000.0,
+   "gap": 0.0774,
+   "name": "Zor's Custom Navigation Hyper-Link",
+   "s_bid_reach": 100500000.0,
+   "type_id": 24663
+  },
+  {
+   "best_bid": 1787000.0,
+   "gap": 0.0492,
+   "name": "Entropic Radiation Sink II",
+   "s_bid_reach": 1875000.0,
+   "type_id": 47911
+  },
+  {
+   "best_bid": 23000.0,
+   "gap": 0.0061,
+   "name": "Datacore - Mechanical Engineering",
+   "s_bid_reach": 23140.0,
+   "type_id": 20424
+  }
+ ],
+ "types": 3753,
+ "types_also_in_jita": 3753,
+ "types_bid_over_jita_reaching": 3
 }
