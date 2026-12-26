@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.054,
- "buy_orders": 5799,
- "buy_orders_reaching_jita": 5707,
+ "ask_ratio_median": 1.0549,
+ "buy_orders": 5794,
+ "buy_orders_reaching_jita": 5706,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6136,
- "sell_orders": 337,
- "share_ask_below_jita": 0.3026,
+ "orders": 6129,
+ "sell_orders": 335,
+ "share_ask_below_jita": 0.2974,
  "structure_id": 1042508032148,
- "t": 1798300856.4823015,
+ "t": 1798304375.441657,
  "top_ask_below_jita": [
   {
    "best_ask": 7900000.0,
@@ -115,8 +115,86 @@
    "type_id": 34601
   }
  ],
- "top_bid_over_jita": [],
- "types": 3785,
- "types_also_in_jita": 3785,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 100500.0,
+   "gap": 0.001,
+   "name": "Imperial Navy Xray L",
+   "s_bid_reach": 100600.0,
+   "type_id": 23109
+  },
+  {
+   "best_bid": 2036000000.0,
+   "gap": 0.001,
+   "name": "Glorified Unstable 100MN Afterburner Mutaplasmid",
+   "s_bid_reach": 2038000000.0,
+   "type_id": 85478
+  },
+  {
+   "best_bid": 2089000.0,
+   "gap": 0.0005,
+   "name": "Agency 'Hardshell' TB5 Dose II",
+   "s_bid_reach": 2090000.0,
+   "type_id": 46002
+  },
+  {
+   "best_bid": 2544000.0,
+   "gap": 0.0004,
+   "name": "Caldari Navy Warden",
+   "s_bid_reach": 2545000.0,
+   "type_id": 31878
+  },
+  {
+   "best_bid": 31320000.0,
+   "gap": 0.0003,
+   "name": "Agency 'Hardshell' TB9 Dose IV",
+   "s_bid_reach": 31330000.0,
+   "type_id": 48113
+  },
+  {
+   "best_bid": 33070000.0,
+   "gap": 0.0003,
+   "name": "Tengu Propulsion - Fuel Catalyst",
+   "s_bid_reach": 33080000.0,
+   "type_id": 45615
+  },
+  {
+   "best_bid": 40560000.0,
+   "gap": 0.0002,
+   "name": "Dark Blood Multispectrum Energized Membrane",
+   "s_bid_reach": 40570000.0,
+   "type_id": 14070
+  },
+  {
+   "best_bid": 464200000.0,
+   "gap": 0.0002,
+   "name": "Skill Extractor",
+   "s_bid_reach": 464300000.0,
+   "type_id": 40519
+  },
+  {
+   "best_bid": 6152000.0,
+   "gap": 0.0002,
+   "name": "Raging Electrical Filament",
+   "s_bid_reach": 6153000.0,
+   "type_id": 47906
+  },
+  {
+   "best_bid": 688100000.0,
+   "gap": 0.0001,
+   "name": "Large Skill Injector",
+   "s_bid_reach": 688200000.0,
+   "type_id": 40520
+  },
+  {
+   "best_bid": 87560000.0,
+   "gap": 0.0001,
+   "name": "Pith X-Type EM Shield Hardener",
+   "s_bid_reach": 87570000.0,
+   "type_id": 19282
+  }
+ ],
+ "types": 3776,
+ "types_also_in_jita": 3776,
+ "types_bid_over_jita_reaching": 11
 }
