@@ -21,7 +21,7 @@ type_id,name,volume,group_id
 238,,0.025,85
 254,,1,86
 267,,0.05,89
-380,,5,38
+380,Small Shield Extender II,5,38
 421,,5,43
 438,,5,46
 440,5MN Microwarpdrive II,10,46
@@ -3718,6 +3718,7 @@ type_id,name,volume,group_id
 98285,ORE Red Salvage Package,1,1194
 98286,Peculiar Icebound Salvage,1,1194
 98287,Rare Icebound Salvage,1,1194
+98288,Unusual Icebound Salvage,1,1194
 98289,,1,1194
 98290,ORE Faded Cache,1,1194
 98292,ORE Fresh Cache,1,1194
