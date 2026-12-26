@@ -1,14 +1,21 @@
 {
- "ask_ratio_median": 1.0796,
- "buy_orders": 5782,
- "buy_orders_reaching_jita": 5700,
+ "ask_ratio_median": 1.0785,
+ "buy_orders": 5773,
+ "buy_orders_reaching_jita": 5690,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6113,
- "sell_orders": 331,
- "share_ask_below_jita": 0.272,
+ "orders": 6108,
+ "sell_orders": 335,
+ "share_ask_below_jita": 0.2803,
  "structure_id": 1042508032148,
- "t": 1798286466.1352303,
+ "t": 1798290251.522234,
  "top_ask_below_jita": [
+  {
+   "best_ask": 90.79,
+   "gap": 0.8826,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
   {
    "best_ask": 7999000.0,
    "gap": 0.8262,
@@ -106,74 +113,32 @@
    "name": "",
    "s_ask": 75000000.0,
    "type_id": 48232
-  },
-  {
-   "best_ask": 23420000.0,
-   "gap": 0.4129,
-   "name": "",
-   "s_ask": 13750000.0,
-   "type_id": 45827
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 360300.0,
-   "gap": 0.0042,
+   "best_bid": 173400000.0,
+   "gap": 0.0006,
+   "name": "Centum C-Type Multispectrum Energized Membrane",
+   "s_bid_reach": 173500000.0,
+   "type_id": 18831
+  },
+  {
+   "best_bid": 83830000.0,
+   "gap": 0.0004,
+   "name": "Centus C-Type Thermal Armor Hardener",
+   "s_bid_reach": 83860000.0,
+   "type_id": 18899
+  },
+  {
+   "best_bid": 81000000.0,
+   "gap": 0.0001,
    "name": "",
-   "s_bid_reach": 361800.0,
-   "type_id": 86143
-  },
-  {
-   "best_bid": 123900000.0,
-   "gap": 0.0008,
-   "name": "Scimitar",
-   "s_bid_reach": 124000000.0,
-   "type_id": 11978
-  },
-  {
-   "best_bid": 36190000.0,
-   "gap": 0.0003,
-   "name": "Dread Guristas Warp Scrambler",
-   "s_bid_reach": 36200000.0,
-   "type_id": 14256
-  },
-  {
-   "best_bid": 366900000.0,
-   "gap": 0.0003,
-   "name": "Zorya's Supratidal Entropic Disintegrator",
-   "s_bid_reach": 367000000.0,
-   "type_id": 52240
-  },
-  {
-   "best_bid": 6041000.0,
-   "gap": 0.0002,
-   "name": "Inshore EC-300-I",
-   "s_bid_reach": 6042000.0,
-   "type_id": 92039
-  },
-  {
-   "best_bid": 9029.0,
-   "gap": 0.0001,
-   "name": "Stereo-Collapse Signal",
-   "s_bid_reach": 9030.0,
-   "type_id": 97547
-  },
-  {
-   "best_bid": 99020000.0,
-   "gap": 0.0001,
-   "name": "Domination Ballistic Control System",
-   "s_bid_reach": 99030000.0,
-   "type_id": 13935
-  },
-  {
-   "best_bid": 99060000.0,
-   "gap": 0.0001,
-   "name": "Shadow Serpentis Tracking Computer",
-   "s_bid_reach": 99070000.0,
-   "type_id": 14238
+   "s_bid_reach": 81010000.0,
+   "type_id": 18907
   }
  ],
- "types": 3762,
- "types_also_in_jita": 3762,
- "types_bid_over_jita_reaching": 8
+ "types": 3765,
+ "types_also_in_jita": 3765,
+ "types_bid_over_jita_reaching": 3
 }
