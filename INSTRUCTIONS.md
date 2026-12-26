@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Fri 25 Dec 21:53 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Fri 25 Dec 22:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 23 · **Est. time:** 18 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -30,19 +30,20 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 2 | ☐ Gistum A-Type Medium Remote Shield Booster | 97,440,000 | **97,440,000** | 115,800,000 | 97,430,000 |
+| 3 | ☐ Malfunctioning Hull Section | 22,910,000 | **22,930,000** | 28,610,000 | 22,920,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 3 | ☐ type 16249 | 2 | **63,020,000** | 79,530,000 | 63,010,000 |
-| 4 | ☐ Aberrant Kangite | 7,703 | **78.11** | 95.31 | 78.10 |
-| 5 | ☐ Glorified Unstable Entropic Radiation Sink Mutaplasmid | 1 | **243,300,000** | 355,400,000 | 243,200,000 |
-| 6 | ☐ Shadow Serpentis 250mm Railgun | 1 | **13,230,000** | 19,380,000 | 13,220,000 |
-| 7 | ☐ Zephyr | 1 | **250,700,000** | 279,200,000 | 250,600,000 |
+| 4 | ☐ type 16249 | 2 | **63,020,000** | 79,530,000 | 63,010,000 |
+| 5 | ☐ Aberrant Kangite | 7,703 | **78.11** | 95.31 | 78.10 |
+| 6 | ☐ Glorified Unstable Entropic Radiation Sink Mutaplasmid | 1 | **243,300,000** | 355,400,000 | 243,200,000 |
+| 7 | ☐ Shadow Serpentis 250mm Railgun | 1 | **13,230,000** | 19,380,000 | 13,220,000 |
+| 8 | ☐ Zephyr | 1 | **250,700,000** | 279,200,000 | 250,600,000 |
 
-### Block 2 · should do · about 5 min
+### Block 2 · should do · about 4 min
 _Short on time? Skip to the jump (step 20): the next hub's Block 1 is worth more per minute than the rest of this hub._
 
 #### Fix undercut sell orders
@@ -50,16 +51,9 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 8 | ☐ Dread Guristas Rocket Launcher | 37,470,000 | **37,141,300** | 37,141,300 | 36,900,000 |
-| 9 | ☐ Golem Exoplanets Hunter SKIN | 102,400,000 | **102,300,000** | 102,266,166 | 102,400,000 |
-| 10 | ☐ Men's 'Precision' Boots | 39,087,301 | **39,087,301** | 39,087,301 | 37,000,000 |
-
-#### Fix outbid buy orders
-_My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
-
-| # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
-|---|---|---|---|---|---|
-| 11 | ☐ Malfunctioning Hull Section | 22,910,000 | **22,930,000** | 28,610,000 | 22,920,000 |
+| 9 | ☐ Dread Guristas Rocket Launcher | 37,470,000 | **37,141,300** | 37,141,300 | 36,900,000 |
+| 10 | ☐ Golem Exoplanets Hunter SKIN | 102,400,000 | **102,300,000** | 102,266,166 | 102,400,000 |
+| 11 | ☐ Men's 'Precision' Boots | 39,087,301 | **39,087,301** | 39,087,301 | 37,000,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
