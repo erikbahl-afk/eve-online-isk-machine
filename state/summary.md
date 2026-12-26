@@ -1,4 +1,4 @@
-# Summary · Sat 26 Dec 05:03 PST
+# Summary · Sat 26 Dec 06:00 PST
 
 Updated every ~2 hours. **Your real character** is the first section; everything after it is the **practice trader** (pretend ISK, real market data). Each section starts with a line on how to read it.
 
@@ -49,7 +49,7 @@ _The paper trader started with 5.00B on 28 Oct. Net worth counts stock at what w
 - **Where the ISK is:** cash 776.73M · locked in buy orders 805.24M · stock 3.32B · on a courier 0.00
 - **Profit so far (realized):** -95.69M. That's completed sales minus every fee paid. Fees: broker 322.48M, relist 132.54M, sales tax 159.92M, courier 483.00M
 - **Location:** jita · import hub amarr · shipments on the way 0
-- **What's limiting profit** (near 100% = the bottleneck): order slots 44/113 · ISK in use 84% · your time last plan 21 of 25 min
+- **What's limiting profit** (near 100% = the bottleneck): order slots 44/113 · ISK in use 84% · your time last plan 22 of 25 min
 
 ## 3. Results by strategy
 _station = buy and sell in the same hub · import = buy in Jita, ship, sell elsewhere · spec = bets ahead of patches. Realized stays at 0 until items actually sell._
@@ -110,47 +110,47 @@ _Market size = ISK spent per day buying from sell orders in that station. Items 
 
 | Hub | Market size/day | Station items | Station profit/day | Import items | Import profit/day |
 |---|---|---|---|---|---|
-| jita | 5.73T | 731 | 301.57M | - | - |
-| amarr | 585.25B | 112 | 105.39M | 100 | 337.62M |
-| dodixie | 174.36B | 10 | 26.91M | 82 | 258.51M |
-| rens | 34.58B | 1 | 1.47M | 15 | 66.10M |
-| hek | 80.20B | 3 | 7.82M | 35 | 158.82M |
+| jita | 5.73T | 736 | 316.58M | - | - |
+| amarr | 588.85B | 110 | 107.79M | 98 | 340.00M |
+| dodixie | 175.54B | 11 | 27.58M | 89 | 266.09M |
+| rens | 34.47B | 1 | 2.15M | 15 | 65.62M |
+| hek | 80.39B | 3 | 7.80M | 36 | 163.08M |
 
 ## 8. Best items to trade inside Jita
 _Buy at the highest buy price + 1 tick, sell at the lowest sell price − 1 tick. Margin is after all fees. On top = how much of the time between your logins our order would stay the best price before a rival undercuts it (sell side / buy side). Limited by = which resource it eats most: order slots, ISK, or your time._
 
 | Item | Buy → sell price | Margin | Sold per day | On top (sell/buy) | Profit/day | Limited by |
 |---|---|---|---|---|---|---|
-| Glorified Unstable Entropic Radiation Sink Mutaplasmid | 244.20M → 399.90M | 54.3% | 0.2 | 47% / 34% | 20.16M | ISK |
-| Low-grade Crystal Omega | 180.60M → 229.80M | 19.5% | 0.3 | 56% / 74% | 9.42M | time |
-| ORE Red Salvage Package | 6.10M → 8.40M | 29.5% | 10.6 | 27% / 32% | 18.64M | ISK |
-| SCARAB Breacher Pod S | 72.17k → 91.95k | 19.7% | 682.6 | 56% / 53% | 9.48M | time |
-| Compressed Hedbergite | 722.60 → 1.06k | 38.7% | 35466.2 | 55% / 43% | 9.78M | time |
-| Malfunctioning Hull Section | 22.93M → 32.37M | 32.8% | 1.3 | 59% / 19% | 9.90M | time |
-| Zephyr | 251.10M → 315.80M | 18.1% | 0.2 | 46% / 33% | 9.78M | time |
-| Mid-grade Snake Gamma | 48.10M → 70.95M | 38.8% | 0.5 | 46% / 18% | 10.01M | time |
-| Imperial Navy Large Remote Armor Repairer | 37.09M → 74.49M | 89.5% | 0.3 | 25% / 21% | 10.43M | time |
-| Dramiel | 52.56M → 66.98M | 19.7% | 1.0 | 26% / 19% | 10.41M | time |
-| 100MN Analog Booster Afterburner | 119.30M → 153.30M | 20.7% | 0.4 | 23% / 19% | 10.24M | time |
-| Compressed Crokite | 5.32k → 7.08k | 25.2% | 7704.7 | 51% / 19% | 10.04M | ISK |
+| Glorified Unstable Entropic Radiation Sink Mutaplasmid | 244.30M → 399.90M | 54.2% | 0.2 | 47% / 34% | 19.98M | ISK |
+| SCARAB Breacher Pod S | 72.17k → 91.95k | 19.7% | 679.2 | 56% / 53% | 9.43M | time |
+| Compressed Hedbergite | 722.60 → 1.06k | 38.7% | 35351.1 | 55% / 43% | 9.74M | time |
+| ORE Red Salvage Package | 6.11M → 8.35M | 28.6% | 10.5 | 26% / 32% | 17.90M | ISK |
+| Low-grade Crystal Omega | 180.70M → 229.80M | 19.5% | 0.3 | 56% / 69% | 8.63M | time |
+| Malfunctioning Hull Section | 22.93M → 32.37M | 32.8% | 1.3 | 60% / 19% | 9.93M | time |
+| Zephyr | 251.10M → 315.80M | 18.1% | 0.2 | 46% / 33% | 9.73M | time |
+| Hyper-Step Connector | 50.02k → 67.56k | 27.0% | 2291.0 | 22% / 19% | 29.96M | ISK |
+| Imperial Navy Large Remote Armor Repairer | 37.11M → 74.49M | 89.4% | 0.3 | 25% / 21% | 10.32M | time |
+| Mid-grade Snake Gamma | 48.12M → 70.93M | 38.7% | 0.6 | 28% / 18% | 10.19M | time |
+| 16249 | 63.01M → 84.96M | 26.8% | 0.5 | 52% / 69% | 7.89M | time |
+| Unstable Gas Cloud Scoop Mutaplasmid | 1.75M → 2.67M | 43.5% | 13.5 | 22% / 20% | 10.10M | time |
 
 ## 9. Best items to import Jita → Amarr
 _Buy from Jita sellers, ship by courier, sell just under the cheapest seller there. Margin is after shipping and fees. m³ = cargo volume per unit._
 
 | Item | Jita price → sell price | m³ | Margin | Sold per day | On top | Profit/day | Limited by |
 |---|---|---|---|---|---|---|---|
-| Capital Infectious Scoped Energy Neutralizer | 45.45M → 108.40M | 1,000.0 | 122.3% | 0.5 | 61% | 27.76M | time |
-| Cenotaph | 483.30M → 655.00M | 15,000.0 | 24.3% | 0.5 | 50% | 60.91M | ISK |
-| Oscillator Capacitor Unit | 35.26k → 56.36k | 1.0 | 47.4% | 602.5 | 55% | 10.03M | time |
-| Navy Micro Auxiliary Power Core | 11.75M → 19.73M | 20.0 | 55.1% | 1.5 | 54% | 9.55M | time |
-| Caldari Navy Cloaking Device | 24.96M → 35.19M | 100.0 | 29.5% | 1.6 | 75% | 11.53M | ISK |
-| Federation Mobility Booster II | 2.71M → 6.00M | 1.0 | 106.3% | 3.0 | 71% | 8.73M | time |
-| Zainou 'Snapshot' Heavy Missiles HM-703 | 17.54M → 34.51M | 1.0 | 82.6% | 0.6 | 75% | 8.50M | time |
-| Sustained Shield Emitter | 30.42k → 51.52k | 1.0 | 56.5% | 509.2 | 50% | 8.71M | time |
-| Caldari Navy Mjolnir Heavy Missile | 1.20k → 1.57k | 0.0 | 20.5% | 41283.7 | 27% | 9.98M | ISK |
-| Core Temperature Regulator | 3.27M → 4.27M | 180.0 | 18.1% | 15.3 | 27% | 8.86M | time |
-| Medium Vorton Projector II | 146.50M → 195.40M | 25.0 | 22.3% | 0.3 | 26% | 8.35M | time |
-| Imperial Light Token | 6.49M → 8.89M | 0.0 | 25.8% | 4.8 | 46% | 7.92M | time |
+| Capital Infectious Scoped Energy Neutralizer | 45.46M → 108.40M | 1,000.0 | 122.2% | 0.5 | 61% | 27.64M | time |
+| Cenotaph | 482.60M → 655.00M | 15,000.0 | 24.5% | 0.5 | 50% | 61.01M | ISK |
+| Zainou 'Snapshot' Heavy Missiles HM-703 | 17.54M → 35.04M | 1.0 | 85.4% | 0.6 | 75% | 9.57M | time |
+| Oscillator Capacitor Unit | 35.26k → 56.36k | 1.0 | 47.4% | 600.2 | 55% | 9.99M | time |
+| Navy Micro Auxiliary Power Core | 11.75M → 19.73M | 20.0 | 55.1% | 1.5 | 54% | 9.50M | time |
+| Caldari Navy Cloaking Device | 24.95M → 35.19M | 100.0 | 29.6% | 1.6 | 75% | 11.49M | ISK |
+| Federation Mobility Booster II | 2.71M → 6.00M | 1.0 | 106.3% | 3.0 | 71% | 8.69M | time |
+| Sustained Shield Emitter | 30.42k → 51.52k | 1.0 | 56.5% | 506.7 | 50% | 8.67M | time |
+| Mobile Cynosural Beacon | 31.00M → 39.95M | 400.0 | 18.0% | 1.7 | 24% | 9.18M | time |
+| Caldari Navy Mjolnir Heavy Missile | 1.20k → 1.57k | 0.0 | 20.4% | 41200.9 | 27% | 9.91M | ISK |
+| Core Temperature Regulator | 3.27M → 4.27M | 180.0 | 18.1% | 15.3 | 27% | 8.87M | time |
+| Medium Vorton Projector II | 146.50M → 195.40M | 25.0 | 22.3% | 0.3 | 26% | 8.28M | time |
 
 ## 10. Cornering watchlist (read-only, nothing is traded)
 _Items where buying out the cheapest few sell orders and relisting higher would pay on paper. We only watch them, to learn whether such prices hold or get undercut._
@@ -160,10 +160,10 @@ _Items where buying out the cheapest few sell orders and relisting higher would 
 | jita | Eifyr and Co. 'Alchemist' Biology BY-805 | 18.38M | 3 orders / 19 units | 353.68M | 27.60M | 145.16M | 41% | 3.7 | 1.4 |
 | amarr | Large Pulse Laser Specialization | 7.92M | 6 orders / 22 units | 195.63M | 16.08M | 140.88M | 72% | 8.3 | 0.3 |
 | jita | Republic Fleet Large Remote Shield Booster | 38.99M | 2 orders / 7 units | 272.99M | 59.69M | 124.47M | 46% | 1.9 | 1.8 |
-| jita | Capital Energy Turret | 18.00M | 3 orders / 15 units | 270.50M | 27.59M | 123.17M | 46% | 5.0 | 0.9 |
-| jita | Vorton Arc Guidance | 32.75M | 5 orders / 9 units | 304.18M | 49.35M | 118.32M | 39% | 3.0 | 0.5 |
+| jita | Capital Energy Turret | 18.00M | 3 orders / 15 units | 270.50M | 27.59M | 123.17M | 46% | 5.1 | 0.9 |
+| jita | Vorton Arc Guidance | 32.75M | 5 orders / 9 units | 304.18M | 49.35M | 118.32M | 39% | 3.1 | 0.5 |
 | jita | Small Core Defense Field Purger I | 224.40k | 11 orders / 1,263 units | 285.65M | 336.20k | 118.27M | 41% | 7.3 | 0.6 |
-| jita | Typhoon Fleet Issue Penumbral Shadows SKIN | 100.00M | 3 orders / 3 units | 310.00M | 148.30M | 113.21M | 37% | 4.5 | 0.9 |
+| jita | Typhoon Fleet Issue Penumbral Shadows SKIN | 100.00M | 3 orders / 3 units | 310.00M | 148.30M | 113.21M | 37% | 4.6 | 0.9 |
 | jita | Capital Autocannon Specialization | 38.00M | 1 orders / 10 units | 380.00M | 50.00M | 95.62M | 25% | 4.7 | 0.6 |
 | jita | Capital Projectile Turret | 18.00M | 2 orders / 12 units | 219.96M | 26.99M | 88.13M | 40% | 6.4 | 0.3 |
 | jita | Zainou 'Deadeye' Target Navigation Prediction TN-902 | 8.00M | 3 orders / 27 units | 215.90M | 11.66M | 83.57M | 39% | 3.6 | 2.1 |
@@ -173,10 +173,10 @@ _Is the market data flowing? Orders = orders seen in the station · Hours today 
 
 | Hub | Orders | Hours today | Trades seen | Note |
 |---|---|---|---|---|
-| jita | 380,844 | 13.0 | 5,782 |  |
-| amarr | 133,061 | 13.1 | 1,645 |  |
-| dodixie | 75,173 | 13.0 | 701 |  |
-| rens | 34,448 | 13.0 | 229 |  |
-| hek | 42,764 | 13.0 | 362 |  |
+| jita | 381,010 | 14.0 | 6,519 |  |
+| amarr | 133,059 | 14.1 | 1,696 |  |
+| dodixie | 75,136 | 14.0 | 864 |  |
+| rens | 34,528 | 14.0 | 196 |  |
+| hek | 42,735 | 14.0 | 383 |  |
 
-_This run took 94 s (market data 24 s, stats and character 16 s, experiments 50 s, main portfolio 4 s, cornering scan 0 s, ESI back-off 0 s; 1,444 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._
+_This run took 69 s (market data 25 s, stats and character 14 s, experiments 27 s, main portfolio 3 s, cornering scan 0 s, ESI back-off 0 s; 1,444 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._

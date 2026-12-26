@@ -1,21 +1,14 @@
 {
- "ask_ratio_median": 1.0785,
- "buy_orders": 5773,
- "buy_orders_reaching_jita": 5690,
+ "ask_ratio_median": 1.079,
+ "buy_orders": 5780,
+ "buy_orders_reaching_jita": 5698,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6108,
- "sell_orders": 335,
+ "orders": 6114,
+ "sell_orders": 334,
  "share_ask_below_jita": 0.2803,
  "structure_id": 1042508032148,
- "t": 1798290251.522234,
+ "t": 1798293660.7777321,
  "top_ask_below_jita": [
-  {
-   "best_ask": 90.79,
-   "gap": 0.8826,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
-  },
   {
    "best_ask": 7999000.0,
    "gap": 0.8262,
@@ -73,13 +66,6 @@
    "type_id": 45954
   },
   {
-   "best_ask": 477.8,
-   "gap": 0.4768,
-   "name": "",
-   "s_ask": 250.0,
-   "type_id": 90480
-  },
-  {
    "best_ask": 28270000.0,
    "gap": 0.4694,
    "name": "",
@@ -113,32 +99,32 @@
    "name": "",
    "s_ask": 75000000.0,
    "type_id": 48232
+  },
+  {
+   "best_ask": 23420000.0,
+   "gap": 0.4129,
+   "name": "",
+   "s_ask": 13750000.0,
+   "type_id": 45827
+  },
+  {
+   "best_ask": 99000000.0,
+   "gap": 0.3939,
+   "name": "",
+   "s_ask": 60000000.0,
+   "type_id": 47320
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 173400000.0,
-   "gap": 0.0006,
-   "name": "Centum C-Type Multispectrum Energized Membrane",
-   "s_bid_reach": 173500000.0,
-   "type_id": 18831
-  },
-  {
-   "best_bid": 83830000.0,
-   "gap": 0.0004,
-   "name": "Centus C-Type Thermal Armor Hardener",
-   "s_bid_reach": 83860000.0,
-   "type_id": 18899
-  },
-  {
-   "best_bid": 81000000.0,
-   "gap": 0.0001,
+   "best_bid": 22000.0,
+   "gap": 0.0718,
    "name": "",
-   "s_bid_reach": 81010000.0,
-   "type_id": 18907
+   "s_bid_reach": 23580.0,
+   "type_id": 87796
   }
  ],
- "types": 3765,
- "types_also_in_jita": 3765,
- "types_bid_over_jita_reaching": 3
+ "types": 3772,
+ "types_also_in_jita": 3772,
+ "types_bid_over_jita_reaching": 1
 }
