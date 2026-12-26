@@ -1,21 +1,14 @@
 {
- "ask_ratio_median": 1.0815,
- "buy_orders": 5774,
- "buy_orders_reaching_jita": 5690,
+ "ask_ratio_median": 1.0784,
+ "buy_orders": 5761,
+ "buy_orders_reaching_jita": 5678,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6106,
+ "orders": 6093,
  "sell_orders": 332,
- "share_ask_below_jita": 0.2786,
+ "share_ask_below_jita": 0.2824,
  "structure_id": 1042508032148,
- "t": 1798279255.947309,
+ "t": 1798281596.8410926,
  "top_ask_below_jita": [
-  {
-   "best_ask": 90.79,
-   "gap": 0.8826,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
-  },
   {
    "best_ask": 7999000.0,
    "gap": 0.8262,
@@ -113,18 +106,17 @@
    "name": "",
    "s_ask": 13750000.0,
    "type_id": 45827
-  }
- ],
- "top_bid_over_jita": [
+  },
   {
-   "best_bid": 13160000.0,
-   "gap": 0.0008,
-   "name": "Caldari Navy Medium Shield Extender",
-   "s_bid_reach": 13170000.0,
-   "type_id": 31926
+   "best_ask": 99000000.0,
+   "gap": 0.3939,
+   "name": "",
+   "s_ask": 60000000.0,
+   "type_id": 47320
   }
  ],
- "types": 3764,
- "types_also_in_jita": 3764,
- "types_bid_over_jita_reaching": 1
+ "top_bid_over_jita": [],
+ "types": 3756,
+ "types_also_in_jita": 3756,
+ "types_bid_over_jita_reaching": 0
 }
