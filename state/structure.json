@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0784,
- "buy_orders": 5761,
- "buy_orders_reaching_jita": 5678,
+ "ask_ratio_median": 1.0796,
+ "buy_orders": 5782,
+ "buy_orders_reaching_jita": 5700,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6093,
- "sell_orders": 332,
- "share_ask_below_jita": 0.2824,
+ "orders": 6113,
+ "sell_orders": 331,
+ "share_ask_below_jita": 0.272,
  "structure_id": 1042508032148,
- "t": 1798281596.8410926,
+ "t": 1798286466.1352303,
  "top_ask_below_jita": [
   {
    "best_ask": 7999000.0,
@@ -24,8 +24,8 @@
    "type_id": 3301
   },
   {
-   "best_ask": 305500.0,
-   "gap": 0.5732,
+   "best_ask": 305400.0,
+   "gap": 0.573,
    "name": "",
    "s_ask": 130400.0,
    "type_id": 19211
@@ -66,6 +66,13 @@
    "type_id": 45954
   },
   {
+   "best_ask": 477.8,
+   "gap": 0.4768,
+   "name": "",
+   "s_ask": 250.0,
+   "type_id": 90480
+  },
+  {
    "best_ask": 28270000.0,
    "gap": 0.4694,
    "name": "",
@@ -73,8 +80,8 @@
    "type_id": 48226
   },
   {
-   "best_ask": 14990000.0,
-   "gap": 0.4663,
+   "best_ask": 14900000.0,
+   "gap": 0.4631,
    "name": "",
    "s_ask": 8000000.0,
    "type_id": 47635
@@ -106,17 +113,67 @@
    "name": "",
    "s_ask": 13750000.0,
    "type_id": 45827
-  },
-  {
-   "best_ask": 99000000.0,
-   "gap": 0.3939,
-   "name": "",
-   "s_ask": 60000000.0,
-   "type_id": 47320
   }
  ],
- "top_bid_over_jita": [],
- "types": 3756,
- "types_also_in_jita": 3756,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 360300.0,
+   "gap": 0.0042,
+   "name": "",
+   "s_bid_reach": 361800.0,
+   "type_id": 86143
+  },
+  {
+   "best_bid": 123900000.0,
+   "gap": 0.0008,
+   "name": "Scimitar",
+   "s_bid_reach": 124000000.0,
+   "type_id": 11978
+  },
+  {
+   "best_bid": 36190000.0,
+   "gap": 0.0003,
+   "name": "Dread Guristas Warp Scrambler",
+   "s_bid_reach": 36200000.0,
+   "type_id": 14256
+  },
+  {
+   "best_bid": 366900000.0,
+   "gap": 0.0003,
+   "name": "Zorya's Supratidal Entropic Disintegrator",
+   "s_bid_reach": 367000000.0,
+   "type_id": 52240
+  },
+  {
+   "best_bid": 6041000.0,
+   "gap": 0.0002,
+   "name": "Inshore EC-300-I",
+   "s_bid_reach": 6042000.0,
+   "type_id": 92039
+  },
+  {
+   "best_bid": 9029.0,
+   "gap": 0.0001,
+   "name": "Stereo-Collapse Signal",
+   "s_bid_reach": 9030.0,
+   "type_id": 97547
+  },
+  {
+   "best_bid": 99020000.0,
+   "gap": 0.0001,
+   "name": "Domination Ballistic Control System",
+   "s_bid_reach": 99030000.0,
+   "type_id": 13935
+  },
+  {
+   "best_bid": 99060000.0,
+   "gap": 0.0001,
+   "name": "Shadow Serpentis Tracking Computer",
+   "s_bid_reach": 99070000.0,
+   "type_id": 14238
+  }
+ ],
+ "types": 3762,
+ "types_also_in_jita": 3762,
+ "types_bid_over_jita_reaching": 8
 }

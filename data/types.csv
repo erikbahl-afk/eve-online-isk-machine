@@ -1159,6 +1159,7 @@ type_id,name,volume,group_id
 18885,Corpus C-Type EM Armor Hardener,5,328
 18887,,5,328
 18891,Centus C-Type Explosive Armor Hardener,5,328
+18893,,5,328
 18897,Corpus C-Type Thermal Armor Hardener,5,328
 18899,Centus C-Type Thermal Armor Hardener,5,328
 18901,Corpus B-Type EM Armor Hardener,5,328
@@ -2291,6 +2292,7 @@ type_id,name,volume,group_id
 33697,Prospect,2500,1283
 33700,'Packrat' Mobile Tractor Unit,125,1250
 33702,'Magpie' Mobile Tractor Unit,100,1250
+33708,Heavy Hull Maintenance Bot II,,
 33754,Women's 'Strut' Pants (black),,
 33790,Men's 'Rider' Pants (black silver),,
 33816,Garmur,2500,25
