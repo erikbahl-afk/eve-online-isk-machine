@@ -279,7 +279,7 @@ type_id,name,volume,group_id
 3481,Inherent Implants 'Noble' Hull Upgrades HG-1004,,
 3482,Inherent Implants 'Noble' Hull Upgrades HG-1006,1,738
 3488,Small Cap Battery II,5,61
-3496,,10,61
+3496,Medium Cap Battery II,10,61
 3504,Large Cap Battery II,15,61
 3512,Focused Medium Pulse Laser II,10,53
 3520,Heavy Pulse Laser II,10,53
@@ -1425,7 +1425,7 @@ type_id,name,volume,group_id
 20599,'Undertaker' Heavy Missile Launcher,10,
 20613,'Glycerine' Shield Boost Amplifier,5,338
 20623,,50,
-20629,,10,38
+20629,Medium 'Canyon' Shield Extender,10,38
 20631,Large 'Sheriff' Shield Extender,20,38
 20637,'Posse' Multispectrum Shield Hardener,5,77
 20700,,1,1229
