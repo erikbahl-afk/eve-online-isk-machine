@@ -970,7 +970,7 @@ type_id,name,volume,group_id
 16631,Small Artillery Battery,500,426
 16633,Hydrocarbons,0.05,427
 16634,Atmospheric Gases,0.05,427
-16635,,0.05,427
+16635,Evaporite Deposits,0.05,427
 16636,Silicates,0.05,427
 16637,Tungsten,0.05,427
 16638,Titanium,0.05,427
@@ -3139,6 +3139,7 @@ type_id,name,volume,group_id
 60757,,0.01,1950
 60759,Drekavac Copper Lightning SKIN,,
 60766,Aralez,20,100
+60913,,0.01,1950
 60925,Vedmak Aurora Universalis SKIN,,
 60951,,0.01,1950
 61199,Ubiquitous Moon Mining Crystal Type B II,10,
@@ -3225,7 +3226,7 @@ type_id,name,volume,group_id
 62622,Medium Asteroid Ore Compressor I,500,4174
 62624,Medium Gas Compressor I,500,4174
 62625,Large Asteroid Ore Compressor I,1000,4174
-62626,,1000,4174
+62626,Large Gas Compressor I,1000,4174
 62628,Large Ice Compressor I,1000,4174
 62630,Large Mercoxit Compressor I,1000,4174
 62631,Large Moon Ore Compressor I,1000,4174

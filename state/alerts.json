@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 68% of net worth (3.31B of 4.89B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 67% of net worth (3.29B of 4.89B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
@@ -33,7 +33,7 @@
   "key": "idle_buy:176",
   "severity": "info",
   "since": 1798272036.7890697,
-  "text": "Buy order for Caracal Navy Issue in amarr hasn't filled at all in 5 days (81.30M tied up)."
+  "text": "Buy order for Caracal Navy Issue in amarr hasn't filled at all in 6 days (81.30M tied up)."
  },
  {
   "key": "stale_sell:101",
@@ -63,7 +63,7 @@
   "key": "stale_sell:144",
   "severity": "info",
   "since": 1797955235.5182738,
-  "text": "Sell order for Black Market 'Valdimar' Drone Navigation DN-701 in jita still has 3 left after 11 days (repriced 5 d ago: step-down working)."
+  "text": "Sell order for Black Market 'Valdimar' Drone Navigation DN-701 in jita still has 3 left after 11 days (repriced 6 d ago: step-down working)."
  },
  {
   "key": "stale_sell:146",

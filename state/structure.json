@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0607,
- "buy_orders": 5835,
- "buy_orders_reaching_jita": 5747,
+ "ask_ratio_median": 1.0562,
+ "buy_orders": 5813,
+ "buy_orders_reaching_jita": 5725,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6166,
+ "orders": 6144,
  "sell_orders": 331,
  "share_ask_below_jita": 0.2937,
  "structure_id": 1042508032148,
- "t": 1798315254.737595,
+ "t": 1798319172.7646856,
  "top_ask_below_jita": [
   {
    "best_ask": 7900000.0,
@@ -24,8 +24,8 @@
    "type_id": 3301
   },
   {
-   "best_ask": 305300.0,
-   "gap": 0.5729,
+   "best_ask": 305400.0,
+   "gap": 0.573,
    "name": "",
    "s_ask": 130400.0,
    "type_id": 19211
@@ -101,15 +101,15 @@
    "type_id": 25719
   },
   {
-   "best_ask": 17900000.0,
-   "gap": 0.4413,
+   "best_ask": 17890000.0,
+   "gap": 0.441,
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 13235
   },
   {
-   "best_ask": 31950000.0,
-   "gap": 0.4366,
+   "best_ask": 31920000.0,
+   "gap": 0.4361,
    "name": "",
    "s_ask": 18000000.0,
    "type_id": 34601
@@ -117,14 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 8206000.0,
+   "best_bid": 222300.0,
+   "gap": 0.0346,
+   "name": "Drone Cerebral Fragment",
+   "s_bid_reach": 230000.0,
+   "type_id": 28363
+  },
+  {
+   "best_bid": 63060000.0,
+   "gap": 0.0002,
+   "name": "Dread Guristas Heavy Assault Missile Launcher",
+   "s_bid_reach": 63070000.0,
+   "type_id": 28381
+  },
+  {
+   "best_bid": 7442.0,
    "gap": 0.0001,
-   "name": "True Sansha Small Armor Repairer",
-   "s_bid_reach": 8207000.0,
-   "type_id": 13963
+   "name": "",
+   "s_bid_reach": 7443.0,
+   "type_id": 30271
   }
  ],
- "types": 3781,
- "types_also_in_jita": 3781,
- "types_bid_over_jita_reaching": 1
+ "types": 3765,
+ "types_also_in_jita": 3765,
+ "types_bid_over_jita_reaching": 3
 }
