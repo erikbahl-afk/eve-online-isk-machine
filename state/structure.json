@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0592,
- "buy_orders": 5799,
- "buy_orders_reaching_jita": 5711,
+ "ask_ratio_median": 1.0549,
+ "buy_orders": 5804,
+ "buy_orders_reaching_jita": 5716,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6131,
+ "orders": 6136,
  "sell_orders": 332,
- "share_ask_below_jita": 0.2985,
+ "share_ask_below_jita": 0.3048,
  "structure_id": 1042508032148,
- "t": 1798308064.8774047,
+ "t": 1798311158.652,
  "top_ask_below_jita": [
   {
    "best_ask": 7900000.0,
@@ -117,28 +117,56 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 232800000.0,
-   "gap": 0.0013,
-   "name": "Mid-grade Hydra Epsilon",
-   "s_bid_reach": 233100000.0,
-   "type_id": 54402
+   "best_bid": 100300.0,
+   "gap": 0.001,
+   "name": "Warp Disrupt Probe",
+   "s_bid_reach": 100400.0,
+   "type_id": 22778
   },
   {
-   "best_bid": 21270000.0,
+   "best_bid": 10890000.0,
+   "gap": 0.0009,
+   "name": "Unstable Ice Harvester Mutaplasmid",
+   "s_bid_reach": 10900000.0,
+   "type_id": 90523
+  },
+  {
+   "best_bid": 1705000.0,
+   "gap": 0.0006,
+   "name": "Synth Mindflood Booster",
+   "s_bid_reach": 1706000.0,
+   "type_id": 28680
+  },
+  {
+   "best_bid": 209200000.0,
    "gap": 0.0005,
-   "name": "Chaotic Exotic Filament",
-   "s_bid_reach": 21280000.0,
-   "type_id": 47891
+   "name": "Pith X-Type Large Shield Booster",
+   "s_bid_reach": 209300000.0,
+   "type_id": 19207
   },
   {
-   "best_bid": 75600000.0,
-   "gap": 0.0001,
-   "name": "Unstable Ballistic Control System Mutaplasmid",
-   "s_bid_reach": 75610000.0,
-   "type_id": 49741
+   "best_bid": 210800000.0,
+   "gap": 0.0005,
+   "name": "",
+   "s_bid_reach": 210900000.0,
+   "type_id": 54747
+  },
+  {
+   "best_bid": 456700000.0,
+   "gap": 0.0004,
+   "name": "Sansha Ship Blueprint Crate",
+   "s_bid_reach": 456900000.0,
+   "type_id": 98869
+  },
+  {
+   "best_bid": 47900000.0,
+   "gap": 0.0002,
+   "name": "Thukker Large Cap Battery",
+   "s_bid_reach": 47910000.0,
+   "type_id": 41220
   }
  ],
- "types": 3771,
- "types_also_in_jita": 3771,
- "types_bid_over_jita_reaching": 3
+ "types": 3769,
+ "types_also_in_jita": 3769,
+ "types_bid_over_jita_reaching": 7
 }
