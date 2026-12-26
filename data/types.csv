@@ -307,7 +307,7 @@ type_id,name,volume,group_id
 3756,Gnosis,15000,419
 3775,Viral Agent,0.75,1034
 3779,Biomass,0.19,1042
-3828,,0.75,1034
+3828,Construction Blocks,0.75,1034
 3831,Medium Shield Extender II,10,38
 3841,Large Shield Extender II,20,38
 3888,Co-Processor II,5,285
@@ -3515,6 +3515,7 @@ type_id,name,volume,group_id
 92461,,5,5239
 92462,Darter TP-600-I,10,5239
 92463,Meganeura TP-900-I,25,5239
+92465,,10,5239
 92466,Atlas SD-900-I,,
 92468,Immaculate TD-600-I,10,5239
 92469,Torafugu TD-900-I,25,5239

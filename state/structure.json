@@ -1,17 +1,17 @@
 {
- "ask_ratio_median": 1.079,
- "buy_orders": 5780,
- "buy_orders_reaching_jita": 5698,
+ "ask_ratio_median": 1.054,
+ "buy_orders": 5799,
+ "buy_orders_reaching_jita": 5707,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6114,
- "sell_orders": 334,
- "share_ask_below_jita": 0.2803,
+ "orders": 6136,
+ "sell_orders": 337,
+ "share_ask_below_jita": 0.3026,
  "structure_id": 1042508032148,
- "t": 1798293660.7777321,
+ "t": 1798300856.4823015,
  "top_ask_below_jita": [
   {
-   "best_ask": 7999000.0,
-   "gap": 0.8262,
+   "best_ask": 7900000.0,
+   "gap": 0.8241,
    "name": "",
    "s_ask": 1390000.0,
    "type_id": 53053
@@ -24,8 +24,8 @@
    "type_id": 3301
   },
   {
-   "best_ask": 305400.0,
-   "gap": 0.573,
+   "best_ask": 305300.0,
+   "gap": 0.5729,
    "name": "",
    "s_ask": 130400.0,
    "type_id": 19211
@@ -36,6 +36,13 @@
    "name": "",
    "s_ask": 9000000.0,
    "type_id": 47310
+  },
+  {
+   "best_ask": 2130000.0,
+   "gap": 0.5305,
+   "name": "",
+   "s_ask": 1000000.0,
+   "type_id": 45815
   },
   {
    "best_ask": 36620000.0,
@@ -52,6 +59,13 @@
    "type_id": 45877
   },
   {
+   "best_ask": 23990000.0,
+   "gap": 0.4998,
+   "name": "",
+   "s_ask": 12000000.0,
+   "type_id": 45943
+  },
+  {
    "best_ask": 375000000.0,
    "gap": 0.4933,
    "name": "",
@@ -59,11 +73,11 @@
    "type_id": 34650
   },
   {
-   "best_ask": 4900000.0,
-   "gap": 0.4898,
+   "best_ask": 19000000.0,
+   "gap": 0.4737,
    "name": "",
-   "s_ask": 2500000.0,
-   "type_id": 45954
+   "s_ask": 10000000.0,
+   "type_id": 44927
   },
   {
    "best_ask": 28270000.0,
@@ -94,37 +108,15 @@
    "type_id": 13235
   },
   {
-   "best_ask": 128500000.0,
-   "gap": 0.4163,
+   "best_ask": 31950000.0,
+   "gap": 0.4366,
    "name": "",
-   "s_ask": 75000000.0,
-   "type_id": 48232
-  },
-  {
-   "best_ask": 23420000.0,
-   "gap": 0.4129,
-   "name": "",
-   "s_ask": 13750000.0,
-   "type_id": 45827
-  },
-  {
-   "best_ask": 99000000.0,
-   "gap": 0.3939,
-   "name": "",
-   "s_ask": 60000000.0,
-   "type_id": 47320
+   "s_ask": 18000000.0,
+   "type_id": 34601
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 22000.0,
-   "gap": 0.0718,
-   "name": "",
-   "s_bid_reach": 23580.0,
-   "type_id": 87796
-  }
- ],
- "types": 3772,
- "types_also_in_jita": 3772,
- "types_bid_over_jita_reaching": 1
+ "top_bid_over_jita": [],
+ "types": 3785,
+ "types_also_in_jita": 3785,
+ "types_bid_over_jita_reaching": 0
 }
