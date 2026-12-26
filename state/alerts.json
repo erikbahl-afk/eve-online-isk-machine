@@ -3,25 +3,25 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 66% of net worth (3.31B of 4.98B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 67% of net worth (3.32B of 4.93B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
   "severity": "medium",
   "since": 1797840030.7363584,
-  "text": "Golem Exoplanets Hunter SKIN is 8.2% of net worth (409.06M)."
+  "text": "Golem Exoplanets Hunter SKIN is 8.3% of net worth (409.06M)."
  },
  {
   "key": "position:54534",
   "severity": "medium",
   "since": 1797840030.7363584,
-  "text": "Black Market 'Valdimar' Drone Navigation DN-701 is 8.2% of net worth (408.16M)."
+  "text": "Black Market 'Valdimar' Drone Navigation DN-701 is 8.3% of net worth (408.16M)."
  },
  {
   "key": "position:77169",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Typhoon Fleet Issue Capsuleer Elite XX SKIN is 8.8% of net worth (440.10M)."
+  "text": "Typhoon Fleet Issue Capsuleer Elite XX SKIN is 8.9% of net worth (440.10M)."
  },
  {
   "key": "char_unallocated",
@@ -39,31 +39,31 @@
   "key": "stale_sell:118",
   "severity": "info",
   "since": 1797609640.4311218,
-  "text": "Sell order for Dual Heavy Pulse Laser II in amarr still has 12 left after 14 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Dual Heavy Pulse Laser II in amarr still has 12 left after 15 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:139",
   "severity": "info",
   "since": 1797955235.5182738,
-  "text": "Sell order for Gravid Vorton Tuning System Mutaplasmid in jita still has 3 left after 10 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Gravid Vorton Tuning System Mutaplasmid in jita still has 3 left after 11 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:140",
   "severity": "info",
   "since": 1797955235.5182738,
-  "text": "Sell order for Wightstorm Sunyata Booster IV in jita still has 9 left after 10 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Wightstorm Sunyata Booster IV in jita still has 5 left after 11 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:144",
   "severity": "info",
   "since": 1797955235.5182738,
-  "text": "Sell order for Black Market 'Valdimar' Drone Navigation DN-701 in jita still has 3 left after 10 days (repriced 5 d ago: step-down working)."
+  "text": "Sell order for Black Market 'Valdimar' Drone Navigation DN-701 in jita still has 3 left after 11 days (repriced 5 d ago: step-down working)."
  },
  {
   "key": "stale_sell:146",
   "severity": "info",
   "since": 1797955235.5182738,
-  "text": "Sell order for Standup M-Set Basic Small Ship Manufacturing Material Efficiency I in jita still has 1 left after 10 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Standup M-Set Basic Small Ship Manufacturing Material Efficiency I in jita still has 1 left after 11 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:155",
@@ -81,19 +81,19 @@
   "key": "stale_sell:46",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Limited Expanded 'Archiver' Cargo in amarr still has 1 left after 38 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Limited Expanded 'Archiver' Cargo in amarr still has 1 left after 39 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:50",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 128 left after 38 days (small: under the dust line)."
+  "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 128 left after 39 days (small: under the dust line)."
  },
  {
   "key": "stale_sell:52",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Shrapnel Bomb in amarr still has 11 left after 38 days (small: under the dust line)."
+  "text": "Sell order for Shrapnel Bomb in amarr still has 11 left after 39 days (small: under the dust line)."
  },
  {
   "key": "stale_stock:amarr:11540",
@@ -129,7 +129,7 @@
   "key": "stale_stock:jita:62455",
   "severity": "info",
   "since": 1797436836.4289584,
-  "text": "629 \u00d7 Compressed Brimful Bitumens unsold in the jita hangar for 16 days."
+  "text": "629 \u00d7 Compressed Brimful Bitumens unsold in the jita hangar for 17 days."
  },
  {
   "key": "stale_stock:jita:62519",
@@ -141,7 +141,7 @@
   "key": "stale_stock:jita:62587",
   "severity": "info",
   "since": 1796054433.6770391,
-  "text": "41 \u00d7 Compressed Mercoxit II-Grade unsold in the jita hangar for 32 days."
+  "text": "41 \u00d7 Compressed Mercoxit II-Grade unsold in the jita hangar for 33 days."
  },
  {
   "key": "stale_stock:jita:75278",
