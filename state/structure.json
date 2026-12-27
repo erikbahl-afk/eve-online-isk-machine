@@ -1,21 +1,14 @@
 {
- "ask_ratio_median": 1.0601,
- "buy_orders": 5790,
- "buy_orders_reaching_jita": 5700,
+ "ask_ratio_median": 1.0672,
+ "buy_orders": 5779,
+ "buy_orders_reaching_jita": 5689,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6121,
+ "orders": 6110,
  "sell_orders": 331,
- "share_ask_below_jita": 0.3123,
+ "share_ask_below_jita": 0.3234,
  "structure_id": 1042508032148,
- "t": 1798333375.1056316,
+ "t": 1798336852.8855424,
  "top_ask_below_jita": [
-  {
-   "best_ask": 90.79,
-   "gap": 0.8826,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
-  },
   {
    "best_ask": 7900000.0,
    "gap": 0.8241,
@@ -31,8 +24,8 @@
    "type_id": 3301
   },
   {
-   "best_ask": 305300.0,
-   "gap": 0.5729,
+   "best_ask": 305100.0,
+   "gap": 0.5726,
    "name": "",
    "s_ask": 130400.0,
    "type_id": 19211
@@ -113,25 +106,17 @@
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 13235
-  }
- ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 13350000.0,
-   "gap": 0.0007,
-   "name": "Chaotic Dark Filament",
-   "s_bid_reach": 13360000.0,
-   "type_id": 47895
   },
   {
-   "best_bid": 21750000.0,
-   "gap": 0.0005,
-   "name": "Chaotic Electrical Filament",
-   "s_bid_reach": 21760000.0,
-   "type_id": 47907
+   "best_ask": 31900000.0,
+   "gap": 0.4357,
+   "name": "",
+   "s_ask": 18000000.0,
+   "type_id": 34601
   }
  ],
- "types": 3761,
- "types_also_in_jita": 3761,
- "types_bid_over_jita_reaching": 2
+ "top_bid_over_jita": [],
+ "types": 3756,
+ "types_also_in_jita": 3756,
+ "types_bid_over_jita_reaching": 0
 }
