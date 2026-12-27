@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0918,
- "buy_orders": 5637,
- "buy_orders_reaching_jita": 5553,
+ "ask_ratio_median": 1.0922,
+ "buy_orders": 5638,
+ "buy_orders_reaching_jita": 5554,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5956,
+ "orders": 5957,
  "sell_orders": 319,
- "share_ask_below_jita": 0.2759,
+ "share_ask_below_jita": 0.2682,
  "structure_id": 1042508032148,
- "t": 1798407426.3996062,
+ "t": 1798408887.827276,
  "top_ask_below_jita": [
   {
    "best_ask": 90.79,
@@ -117,21 +117,21 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 33150.0,
-   "gap": 0.0012,
-   "name": "Photon Microprocessor",
-   "s_bid_reach": 33190.0,
-   "type_id": 11541
+   "best_bid": 8911000.0,
+   "gap": 0.0006,
+   "name": "Raging Gamma Filament",
+   "s_bid_reach": 8916000.0,
+   "type_id": 47902
   },
   {
-   "best_bid": 42560000.0,
-   "gap": 0.0002,
-   "name": "Gnosis",
-   "s_bid_reach": 42570000.0,
-   "type_id": 3756
+   "best_bid": 21200000.0,
+   "gap": 0.0005,
+   "name": "Chaotic Electrical Filament",
+   "s_bid_reach": 21210000.0,
+   "type_id": 47907
   }
  ],
- "types": 3712,
- "types_also_in_jita": 3712,
+ "types": 3708,
+ "types_also_in_jita": 3708,
  "types_bid_over_jita_reaching": 2
 }

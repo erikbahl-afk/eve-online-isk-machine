@@ -1,6 +1,6 @@
 {
  "est_secs": 245,
- "generated": 1798407396.3075292,
+ "generated": 1798408831.906567,
  "hub": "dodixie",
  "location": "dodixie",
  "min_isk_per_min": 1047076,
@@ -8,7 +8,7 @@
  "skipped_low_value": 6,
  "steps": [
   {
-   "benefit": 17051011.437358424,
+   "benefit": 17029367.742069215,
    "block": 1,
    "floor": 123700000.0,
    "group": 1,
@@ -24,7 +24,7 @@
    "value": 247400000.0
   },
   {
-   "benefit": 8708011.3694215,
+   "benefit": 8710003.616981862,
    "block": 1,
    "floor": 99.15,
    "group": 1,
@@ -40,7 +40,7 @@
    "value": 126358377.60000001
   },
   {
-   "benefit": 6158885.191904774,
+   "benefit": 6159734.678518983,
    "block": 2,
    "floor": 6178.0,
    "group": 1,
@@ -56,7 +56,7 @@
    "value": 193572337.0
   },
   {
-   "benefit": 6004884.977211492,
+   "benefit": 6007936.906574668,
    "block": 2,
    "floor": 27920000.0,
    "group": 1,

@@ -45,3 +45,6 @@ t,event,hub,type_id,qty,price,cash_delta,note
 1798407396,broker,jita,2270,0,0.0,-100,bid o21
 1798407396,jump,amarr,0,0,0.0,0.0,
 1798407396,broker,amarr,98276,0,0.0,-462660.0,bid o22
+1798408825,buy_fill,jita,90491,2,3480000.0,-6960000.0,o7
+1798408825,buy_fill,jita,2400,1,501.3,-501.3,o14
+1798408825,buy_fill,jita,62526,2,19.72,-39.44,o15
