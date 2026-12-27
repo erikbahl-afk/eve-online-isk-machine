@@ -1328,7 +1328,7 @@ type_id,name,volume,group_id
 19351,Gistum A-Type 50MN Microwarpdrive,10,46
 19353,,10,46
 19359,Gist X-Type 500MN Microwarpdrive,10,46
-19361,Corpum B-Type EM Energized Membrane,,
+19361,Corpum B-Type EM Energized Membrane,5,326
 19363,Centum B-Type EM Energized Membrane,5,326
 19419,,0.1,493
 19421,,0.1,493
@@ -1759,7 +1759,7 @@ type_id,name,volume,group_id
 26088,Large Core Defense Field Extender I,20,774
 26288,Large Explosive Armor Reinforcer II,20,773
 26290,Large Kinetic Armor Reinforcer II,20,773
-26292,,20,
+26292,,20,773
 26294,Large Auxiliary Nano Pump II,20,
 26296,Large Nanobot Accelerator II,20,773
 26302,Large Trimark Armor Pump II,20,773
