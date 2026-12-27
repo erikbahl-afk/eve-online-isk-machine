@@ -3,13 +3,13 @@
 
 # Session checklist
 
-**Updated:** Sun 27 Dec 08:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Sun 27 Dec 08:39 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 33 · **Est. time:** 24 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
 **Prices:** "Type this" was correct when written. If the market moved since then, apply the rule instead (4 significant digits: 1 tick below 12,340,000 is 12,330,000). "Lowest/highest" means other people's orders; yours are highlighted.
 
-_Left out 35 small steps worth less than 974.83k per minute of your time (0.02% of net worth per minute)._
+_Left out 35 small steps worth less than 975.21k per minute of your time (0.02% of net worth per minute)._
 
 Each hub's steps come in **priority blocks**: finish Block 1 before anything else, and stop wherever your time runs out. Within a block, steps follow the in-game windows for speed.
 
@@ -22,7 +22,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 1 | ☐ Cryograph Resolver | 8,773,000 | **8,877,000** | 4,122,600 | 8,878,000 |
+| 1 | ☐ Cryograph Resolver | 8,773,000 | **8,879,000** | 4,122,600 | 8,880,000 |
 | 2 | ☐ Typhoon Fleet Issue Capsuleer Elite XX SKIN | 379,800,000 | **379,700,000** | 330,074,574 | 379,800,000 |
 
 #### List new stock
@@ -37,20 +37,20 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 4 | ☐ Gistum A-Type Medium Remote Shield Booster | 97,440,000 | **97,830,000** | 118,200,000 | 97,820,000 |
-| 5 | ☐ Unstable Strip Miner Mutaplasmid | 3,441,000 | **3,477,000** | 3,910,000 | 3,476,000 |
+| 4 | ☐ Gistum A-Type Medium Remote Shield Booster | 97,440,000 | **97,850,000** | 118,200,000 | 97,840,000 |
+| 5 | ☐ Unstable Strip Miner Mutaplasmid | 3,441,000 | **3,478,000** | 3,910,000 | 3,477,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 6 | ☐ Barrage XL | 41,354 | **935.70** | 1,700 | 935.60 |
-| 7 | ☐ Compact Compounds | 6 | **146,100** | 162,500 | 146,000 |
-| 8 | ☐ Einherji I | 41 | **4,518,000** | 5,158,000 | 4,517,000 |
-| 9 | ☐ Glorified Unstable Entropic Radiation Sink Mutaplasmid | 1 | **246,000,000** | 292,100,000 | 245,900,000 |
-| 10 | ☐ Low-grade Amulet Delta | 2 | **35,560,000** | 59,060,000 | 35,550,000 |
-| 11 | ☐ Republic Hardpoint Booster II | 10 | **4,228,000** | 6,188,000 | 4,227,000 |
+| 6 | ☐ Barrage XL | 41,392 | **935.70** | 1,700 | 935.60 |
+| 7 | ☐ Compact Compounds | 367 | **146,100** | 162,500 | 146,000 |
+| 8 | ☐ Compressed Mordunium IV-Grade | 9,717,315 | **19.63** | 21.87 | 19.62 |
+| 9 | ☐ Einherji I | 41 | **4,518,000** | 5,158,000 | 4,517,000 |
+| 10 | ☐ Glorified Unstable Entropic Radiation Sink Mutaplasmid | 1 | **246,000,000** | 292,100,000 | 245,900,000 |
+| 11 | ☐ Low-grade Amulet Delta | 2 | **35,560,000** | 59,060,000 | 35,550,000 |
 
 ### Block 2 · should do · about 6 min
 _Short on time? Skip to the jump (step 27): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -61,7 +61,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 12 | ☐ Dread Guristas Rocket Launcher | 37,470,000 | **37,590,000** | 37,141,300 | 37,600,000 |
-| 13 | ☐ Golem Exoplanets Hunter SKIN | 102,400,000 | **102,266,166** | 102,266,166 | 101,300,000 |
+| 13 | ☐ Golem Exoplanets Hunter SKIN | 102,400,000 | **102,266,166** | 102,266,166 | 101,000,000 |
 | 14 | ☐ Gravid Vorton Tuning System Mutaplasmid | 84,800,000 | **67,840,000** | 58,840,000 | 87,980,000 |
 
 #### List new stock
@@ -69,7 +69,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 15 | ☐ Unstable Strip Miner Mutaplasmid | 3 | **4,760,000** | 3,579,000 | 4,761,000 |
+| 15 | ☐ Unstable Strip Miner Mutaplasmid | 3 | **4,757,000** | 3,579,000 | 4,758,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -84,9 +84,9 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 18 | ☐ type 2270 | 4 | **3.78** | 4.37 | 3.77 |
-| 19 | ☐ Compressed Mordunium IV-Grade | 9,670,822 | **19.63** | 21.87 | 19.62 |
-| 20 | ☐ Compressed Scordite III-Grade | 34 | **18.52** | 19.33 | 18.51 |
+| 18 | ☐ Caldari Navy Mjolnir Heavy Missile | 2 | **1,128** | 1,183 | 1,127 |
+| 19 | ☐ Compressed Scordite III-Grade | 39 | **18.52** | 19.30 | 18.51 |
+| 20 | ☐ Datacore - Minmatar Starship Engineering | 1 | **77,020** | 88,940 | 77,010 |
 
 ### Block 3 · if there's time · about 4 min
 _Short on time? Skip to the jump (step 27): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -104,7 +104,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 23 | ☐ Caldari Navy Antimatter Charge L | 148 | **8,152** | 7,008 | 8,153 |
+| 23 | ☐ Caldari Navy Antimatter Charge L | 148 | **8,149** | 7,008 | 8,150 |
 | 24 | ☐ Compressed Eifyrium | 1,822 | **2,599** | 1,889 | 2,600 |
 | 25 | ☐ Compressed Glistening Zeolites | 1,677 | **2,628** | 2,628 | 2,597 |
 
@@ -113,7 +113,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 26 | ☐ Heat Sink II | 714,200 | **705,100** | 713,300 | 705,000 |
+| 26 | ☐ Heat Sink II | 714,200 | **705,100** | 712,800 | 705,000 |
 
 ## 27. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
@@ -129,7 +129,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 28 | ☐ 'Cartel' Power Diagnostic System I | 66,820,000 | **66,790,000** | 30,280,000 | 66,800,000 |
 | 29 | ☐ Crystalline Carbonide Armor Plate | 9,697 | **9,899** | 8,844 | 9,900 |
-| 30 | ☐ Loki Defensive - Adaptive Defense Node | 44,810,000 | **45,710,000** | 41,735,676 | 45,720,000 |
+| 30 | ☐ Loki Defensive - Adaptive Defense Node | 44,810,000 | **45,720,000** | 41,735,676 | 45,730,000 |
 
 ### Block 2 · should do · about 1 min
 
@@ -138,7 +138,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 31 | ☐ Dual Heavy Pulse Laser II | 3,933,000 | **3,933,000** | 3,933,000 | 3,761,000 |
+| 31 | ☐ Dual Heavy Pulse Laser II | 3,933,000 | **3,933,000** | 3,933,000 | 3,700,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
@@ -157,4 +157,4 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 33 | ☐ Limited Expanded 'Archiver' Cargo | 47,140,000 | **26,990,000** | 25,080,000 | 27,000,000 |
 
 ---
-Wallet 883.14M · escrow 623.36M · stock 3.37B · in transit 0.00 · net worth 4.87B (liquidation 3.32B)
+Wallet 894.84M · escrow 623.36M · stock 3.36B · in transit 0.00 · net worth 4.88B (liquidation 3.33B)

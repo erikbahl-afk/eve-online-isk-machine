@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0751,
- "buy_orders": 5671,
- "buy_orders_reaching_jita": 5582,
+ "ask_ratio_median": 1.0863,
+ "buy_orders": 5666,
+ "buy_orders_reaching_jita": 5577,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5993,
- "sell_orders": 322,
- "share_ask_below_jita": 0.2955,
+ "orders": 5986,
+ "sell_orders": 320,
+ "share_ask_below_jita": 0.2824,
  "structure_id": 1042508032148,
- "t": 1798387283.2108319,
+ "t": 1798389622.1164696,
  "top_ask_below_jita": [
   {
    "best_ask": 7900000.0,
@@ -117,14 +117,21 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 5162.0,
-   "gap": 0.0017,
-   "name": "Fullerite-C60",
-   "s_bid_reach": 5171.0,
-   "type_id": 30371
+   "best_bid": 487.3,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 487.4,
+   "type_id": 11475
+  },
+  {
+   "best_bid": 97620.0,
+   "gap": 0.0001,
+   "name": "Datacore - High Energy Physics",
+   "s_bid_reach": 97630.0,
+   "type_id": 20411
   }
  ],
- "types": 3724,
- "types_also_in_jita": 3724,
- "types_bid_over_jita_reaching": 1
+ "types": 3722,
+ "types_also_in_jita": 3722,
+ "types_bid_over_jita_reaching": 2
 }
