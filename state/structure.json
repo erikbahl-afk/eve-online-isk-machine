@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.063,
+ "ask_ratio_median": 1.0656,
  "buy_orders": 5689,
- "buy_orders_reaching_jita": 5600,
+ "buy_orders_reaching_jita": 5601,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6019,
- "sell_orders": 330,
- "share_ask_below_jita": 0.2985,
+ "orders": 6020,
+ "sell_orders": 331,
+ "share_ask_below_jita": 0.2959,
  "structure_id": 1042508032148,
- "t": 1798351262.2872484,
+ "t": 1798357738.9384956,
  "top_ask_below_jita": [
   {
    "best_ask": 90.79,
@@ -31,8 +31,8 @@
    "type_id": 3301
   },
   {
-   "best_ask": 305000.0,
-   "gap": 0.5725,
+   "best_ask": 304900.0,
+   "gap": 0.5723,
    "name": "",
    "s_ask": 130400.0,
    "type_id": 19211
@@ -115,8 +115,58 @@
    "type_id": 13235
   }
  ],
- "top_bid_over_jita": [],
- "types": 3728,
- "types_also_in_jita": 3728,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 17090.0,
+   "gap": 0.0012,
+   "name": "",
+   "s_bid_reach": 17110.0,
+   "type_id": 15996
+  },
+  {
+   "best_bid": 27450.0,
+   "gap": 0.0011,
+   "name": "",
+   "s_bid_reach": 27480.0,
+   "type_id": 15999
+  },
+  {
+   "best_bid": 29190.0,
+   "gap": 0.0003,
+   "name": "",
+   "s_bid_reach": 29200.0,
+   "type_id": 87829
+  },
+  {
+   "best_bid": 292400.0,
+   "gap": 0.0003,
+   "name": "",
+   "s_bid_reach": 292500.0,
+   "type_id": 16189
+  },
+  {
+   "best_bid": 484.9,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 485.0,
+   "type_id": 11475
+  },
+  {
+   "best_bid": 9269000000.0,
+   "gap": 0.0001,
+   "name": "Fortizar",
+   "s_bid_reach": 9270000000.0,
+   "type_id": 35833
+  },
+  {
+   "best_bid": 97560.0,
+   "gap": 0.0001,
+   "name": "Datacore - High Energy Physics",
+   "s_bid_reach": 97570.0,
+   "type_id": 20411
+  }
+ ],
+ "types": 3730,
+ "types_also_in_jita": 3730,
+ "types_bid_over_jita_reaching": 7
 }
