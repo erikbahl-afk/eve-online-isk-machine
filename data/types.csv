@@ -3057,6 +3057,7 @@ type_id,name,volume,group_id
 57127,High-grade Rapture Epsilon,1,300
 57128,High-grade Rapture Omega,1,300
 57207,Mining Barge Operations,1,4091
+57208,Core Ship Operations,,
 57319,Mobile Cynosural Beacon,400,4093
 57442,Counter-Subversion Sensor Array,2,526
 57443,Meta-Molecular Combiner,1,526
