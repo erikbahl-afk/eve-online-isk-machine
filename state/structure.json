@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0716,
- "buy_orders": 5734,
- "buy_orders_reaching_jita": 5645,
+ "ask_ratio_median": 1.0736,
+ "buy_orders": 5728,
+ "buy_orders_reaching_jita": 5639,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6056,
- "sell_orders": 322,
- "share_ask_below_jita": 0.303,
+ "orders": 6049,
+ "sell_orders": 321,
+ "share_ask_below_jita": 0.2928,
  "structure_id": 1042508032148,
- "t": 1798372887.3185387,
+ "t": 1798377483.607269,
  "top_ask_below_jita": [
   {
    "best_ask": 90.79,
@@ -101,8 +101,8 @@
    "type_id": 25719
   },
   {
-   "best_ask": 17890000.0,
-   "gap": 0.441,
+   "best_ask": 17800000.0,
+   "gap": 0.4382,
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 13235
@@ -117,11 +117,18 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 23190000.0,
+   "best_bid": 2598000.0,
    "gap": 0.0004,
-   "name": "Federation Navy 10MN Afterburner",
-   "s_bid_reach": 23200000.0,
-   "type_id": 15766
+   "name": "X-Large Ancillary Shield Booster",
+   "s_bid_reach": 2599000.0,
+   "type_id": 32780
+  },
+  {
+   "best_bid": 30520000.0,
+   "gap": 0.0003,
+   "name": "Sisters Expanded Probe Launcher",
+   "s_bid_reach": 30530000.0,
+   "type_id": 28756
   },
   {
    "best_bid": 52220000.0,
@@ -129,16 +136,9 @@
    "name": "Metamorphosis",
    "s_bid_reach": 52230000.0,
    "type_id": 77114
-  },
-  {
-   "best_bid": 97200000.0,
-   "gap": 0.0001,
-   "name": "Crane",
-   "s_bid_reach": 97210000.0,
-   "type_id": 12729
   }
  ],
- "types": 3735,
- "types_also_in_jita": 3735,
+ "types": 3728,
+ "types_also_in_jita": 3728,
  "types_bid_over_jita_reaching": 3
 }
