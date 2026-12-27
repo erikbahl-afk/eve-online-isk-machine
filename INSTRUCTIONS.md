@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sun 27 Dec 10:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Sun 27 Dec 10:52 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 33 · **Est. time:** 24 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -36,22 +36,22 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 3 | ☐ Gistum A-Type Medium Remote Shield Booster | 97,440,000 | **97,900,000** | 118,500,000 | 97,890,000 |
-| 4 | ☐ Unstable Strip Miner Mutaplasmid | 3,441,000 | **3,478,000** | 3,910,000 | 3,477,000 |
+| 3 | ☐ Gistum A-Type Medium Remote Shield Booster | 97,440,000 | **97,900,000** | 118,600,000 | 97,890,000 |
+| 4 | ☐ Unstable Strip Miner Mutaplasmid | 3,441,000 | **3,478,000** | 3,912,000 | 3,477,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 5 | ☐ Barrage XL | 41,481 | **935.70** | 1,700 | 935.60 |
-| 6 | ☐ Caldari Navy Scourge Heavy Missile | 247 | **902.00** | 971.60 | 901.90 |
-| 7 | ☐ Compressed Mordunium IV-Grade | 9,644,460 | **19.63** | 21.87 | 19.62 |
-| 8 | ☐ Cryostatic Estimator | 3 | **2,210,000** | 2,553,000 | 2,209,000 |
+| 5 | ☐ Barrage XL | 41,592 | **935.70** | 1,700 | 935.60 |
+| 6 | ☐ Caldari Navy Scourge Heavy Missile | 89 | **902.30** | 969.00 | 902.20 |
+| 7 | ☐ Compact Compounds | 485 | **146,500** | 162,500 | 146,400 |
+| 8 | ☐ Compressed Dark Ochre IV-Grade | 21,484 | **4,805** | 6,179 | 4,804 |
 | 9 | ☐ Glorified Unstable Entropic Radiation Sink Mutaplasmid | 1 | **246,200,000** | 292,100,000 | 246,100,000 |
-| 10 | ☐ Pith C-Type X-Large Shield Booster | 1 | **190,100,000** | 211,300,000 | 190,000,000 |
+| 10 | ☐ Pith C-Type X-Large Shield Booster | 1 | **190,200,000** | 211,100,000 | 190,100,000 |
 
-### Block 2 · should do · about 5 min
+### Block 2 · should do · about 6 min
 _Short on time? Skip to the jump (step 26): the next hub's Block 1 is worth more per minute than the rest of this hub._
 
 #### Fix undercut sell orders
@@ -60,34 +60,35 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 11 | ☐ Compressed Eifyrium | 2,699 | **4,190** | 1,889 | 4,191 |
-| 12 | ☐ Dread Guristas Rocket Launcher | 37,470,000 | **37,590,000** | 37,141,300 | 37,600,000 |
-| 13 | ☐ Golem Exoplanets Hunter SKIN | 102,400,000 | **102,266,166** | 102,266,166 | 101,000,000 |
-| 14 | ☐ Gravid Vorton Tuning System Mutaplasmid | 84,800,000 | **67,840,000** | 58,840,000 | 87,980,000 |
+| 12 | ☐ Cryograph Resolver | 8,773,000 | **7,995,000** | 4,122,600 | 7,996,000 |
+| 13 | ☐ Dread Guristas Rocket Launcher | 37,470,000 | **37,590,000** | 37,141,300 | 37,600,000 |
+| 14 | ☐ Golem Exoplanets Hunter SKIN | 102,400,000 | **102,266,166** | 102,266,166 | 101,000,000 |
+| 15 | ☐ Gravid Vorton Tuning System Mutaplasmid | 84,800,000 | **67,840,000** | 58,840,000 | 87,980,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 15 | ☐ Compressed Eifyrium | 1,822 | **4,190** | 1,889 | 4,191 |
+| 16 | ☐ Compressed Eifyrium | 1,822 | **4,190** | 1,889 | 4,191 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 16 | ☐ Low-grade Crystal Omega | 180,600,000 | **180,600,000** | 208,600,000 | 180,500,000 |
-| 17 | ☐ Malfunctioning Hull Section | 22,910,000 | **22,940,000** | 28,840,000 | 22,930,000 |
+| 17 | ☐ Low-grade Crystal Omega | 180,600,000 | **180,600,000** | 208,600,000 | 180,500,000 |
+| 18 | ☐ Malfunctioning Hull Section | 22,910,000 | **22,930,000** | 28,840,000 | 22,920,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 18 | ☐ type 62526 | 7 | **19.67** | 26.48 | 19.66 |
-| 19 | ☐ Low-grade Amulet Delta | 2 | **35,560,000** | 59,060,000 | 35,550,000 |
+| 19 | ☐ Aberrant Polycrase | 4 | **85.39** | 90.53 | 85.38 |
+| 20 | ☐ Low-grade Amulet Delta | 2 | **35,560,000** | 59,060,000 | 35,550,000 |
 
-### Block 3 · if there's time · about 4 min
+### Block 3 · if there's time · about 3 min
 _Short on time? Skip to the jump (step 26): the next hub's Block 1 is worth more per minute than the rest of this hub._
 
 #### Fix undercut sell orders
@@ -95,24 +96,23 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 20 | ☐ Cryograph Resolver | 8,773,000 | **6,887,000** | 4,122,600 | 6,888,000 |
-| 21 | ☐ Wightstorm Sunyata Booster IV | 15,620,000 | **13,785,000** | 13,785,000 | 8,900,000 |
+| 21 | ☐ Wightstorm Sunyata Booster IV | 15,620,000 | **13,785,000** | 13,785,000 | 8,980,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 22 | ☐ Caldari Navy Antimatter Charge L | 148 | **8,147** | 7,008 | 8,148 |
-| 23 | ☐ Compressed Glistening Zeolites | 1,677 | **2,628** | 2,628 | 2,447 |
-| 24 | ☐ Unstable Strip Miner Mutaplasmid | 3 | **4,699,000** | 3,579,000 | 4,700,000 |
+| 22 | ☐ Caldari Navy Antimatter Charge L | 148 | **8,145** | 7,008 | 8,146 |
+| 23 | ☐ Compressed Glistening Zeolites | 1,677 | **2,628** | 2,628 | 2,596 |
+| 24 | ☐ Unstable Strip Miner Mutaplasmid | 3 | **4,697,000** | 3,579,000 | 4,698,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 25 | ☐ Heat Sink II | 714,200 | **705,100** | 712,800 | 705,000 |
+| 25 | ☐ Heat Sink II | 714,200 | **705,200** | 712,500 | 705,100 |
 
 ## 26. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
@@ -134,7 +134,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 29 | ☐ Potent 'Brainfreeze' Cerebral Accelerator | 6 | **7,202,000** | 11,040,000 | 7,201,000 |
+| 29 | ☐ Potent 'Brainfreeze' Cerebral Accelerator | 9 | **7,202,000** | 11,040,000 | 7,201,000 |
 
 ### Block 2 · should do · about 1 min
 
@@ -159,8 +159,8 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 32 | ☐ Dual Heavy Pulse Laser II | 3,933,000 | **3,933,000** | 3,933,000 | 3,700,000 |
-| 33 | ☐ Limited Expanded 'Archiver' Cargo | 47,140,000 | **26,980,000** | 25,080,000 | 26,990,000 |
+| 32 | ☐ Dual Heavy Pulse Laser II | 3,933,000 | **3,933,000** | 3,933,000 | 3,690,000 |
+| 33 | ☐ Limited Expanded 'Archiver' Cargo | 47,140,000 | **26,970,000** | 25,080,000 | 26,980,000 |
 
 ---
-Wallet 894.93M · escrow 623.36M · stock 3.36B · in transit 0.00 · net worth 4.88B (liquidation 3.34B)
+Wallet 894.93M · escrow 623.36M · stock 3.36B · in transit 0.00 · net worth 4.88B (liquidation 3.19B)
