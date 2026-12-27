@@ -1130,6 +1130,7 @@ type_id,name,volume,group_id
 18789,Coreli A-Type Multispectrum Coating,5,98
 18797,Coreli A-Type Thermal Coating,5,98
 18799,Corelum C-Type Multispectrum Energized Membrane,5,326
+18803,,5,326
 18807,Corelum C-Type Thermal Energized Membrane,5,326
 18809,Corelum B-Type Multispectrum Energized Membrane,5,326
 18811,Corelum B-Type Kinetic Energized Membrane,,
@@ -3739,6 +3740,7 @@ type_id,name,volume,group_id
 98288,Unusual Icebound Salvage,1,1194
 98289,,1,1194
 98290,ORE Faded Cache,1,1194
+98291,,1,1194
 98292,ORE Fresh Cache,1,1194
 98296,Gradated Sunrise - Unlimited,,
 98306,Minmatar Republic Emblem - Unlimited,,
