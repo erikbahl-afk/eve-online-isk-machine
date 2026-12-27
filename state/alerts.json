@@ -120,6 +120,12 @@
   "text": "1 \u00d7 Heat Sink II unsold in the jita hangar for 13 days."
  },
  {
+  "key": "stale_stock:jita:2506",
+  "severity": "info",
+  "since": 1798351240.0985131,
+  "text": "60 \u00d7 Mjolnir Torpedo unsold in the jita hangar for 7 days."
+ },
+ {
   "key": "stale_stock:jita:30024",
   "severity": "info",
   "since": 1796688032.8351166,
