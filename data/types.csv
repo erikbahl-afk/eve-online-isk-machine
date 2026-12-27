@@ -238,6 +238,7 @@ type_id,name,volume,group_id
 3130,Heavy Electron Blaster II,10,74
 3134,Zainou 'Deadeye' Missile Projection MP-704,,
 3135,Zainou 'Deadeye' Missile Projection MP-706,1,746
+3136,Zainou 'Deadeye' Rapid Launch RL-1002,,
 3137,Zainou 'Deadeye' Rapid Launch RL-1004,1,746
 3138,Heavy Ion Blaster II,10,74
 3140,Zainou 'Deadeye' Rapid Launch RL-1006,1,746
@@ -647,7 +648,7 @@ type_id,name,volume,group_id
 13243,,1,
 13244,Eifyr and Co. 'Gunslinger' Surgical Strike SS-903,1,742
 13245,Zainou 'Deadeye' Trajectory Analysis TA-703,1,742
-13247,,1,746
+13247,Zainou 'Deadeye' Missile Bombardment MB-703,1,746
 13248,Zainou 'Deadeye' Missile Projection MP-703,1,746
 13249,Zainou 'Deadeye' Rapid Launch RL-1003,1,746
 13250,Zainou 'Deadeye' Target Navigation Prediction TN-903,1,746
@@ -993,6 +994,7 @@ type_id,name,volume,group_id
 16653,Thulium,0.05,427
 16654,,0.2,428
 16655,,0.2,428
+16656,,0.2,428
 16660,,0.2,428
 16661,,0.2,428
 16666,Hyperflurite,0.2,428
@@ -1105,6 +1107,7 @@ type_id,name,volume,group_id
 18670,Gistii A-Type 1MN Afterburner,5,46
 18672,Gistum A-Type 10MN Afterburner,5,46
 18676,Gist X-Type 100MN Afterburner,5,46
+18680,,5,46
 18682,,5,46
 18684,Core C-Type 100MN Afterburner,5,46
 18686,Coreli B-Type 1MN Afterburner,5,46
@@ -2567,6 +2570,7 @@ type_id,name,volume,group_id
 41308,Restrained Compounds,0.001,1676
 41312,Scoped Conductors,,
 41314,Hail XL,0.125,
+41316,Barrage XL,0.125,372
 41322,Void XL,0.125,
 41332,,1,375
 41334,Gleam XL,1,374
@@ -3459,7 +3463,7 @@ type_id,name,volume,group_id
 90459,,1,1964
 90468,Gravid Modulated Strip Miner Mutaplasmid,1,1964
 90469,Unstable Modulated Strip Miner Mutaplasmid,1,1964
-90475,,1000,1706
+90475,Integrated Sensor Array,1000,1706
 90491,Unstable Strip Miner Mutaplasmid,1,1964
 90501,Unstable Ice Mining Laser Mutaplasmid,1,1964
 90522,Gravid Ice Harvester Mutaplasmid,,
@@ -3476,6 +3480,7 @@ type_id,name,volume,group_id
 91174,Perseverance,5000,420
 91233,Perseverance Blueprint Crate,1,1194
 91238,Paladin Aurora Universalis SKIN,,
+91246,,0.01,1950
 91247,,0.01,1950
 91248,,0.01,1950
 91251,Pioneer Consortium Issue Aurora Universalis SKIN,,
