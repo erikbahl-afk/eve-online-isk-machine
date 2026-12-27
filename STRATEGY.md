@@ -116,6 +116,13 @@ same sessions but different settings (at most 6: 1 bold slot, 1 flex, the rest r
    second trading character (a third hub, more slots). Revisit at about 15B net worth.
 6. **Calibration**: when live, compare real fills against what the simulation predicted and
    adjust `alpha` and `gone_weight`.
+   Check first (2026-12-27): **thin 1-unit asks.** On thin days (≤ 3 units traded in the region, all at or above our ask)
+   paper asks that were on top 91% of checks filled on 30% of the days, 0.20 units per inferred hub sale. The model
+   discounts each eligible print by `alpha` (0.6) × predicted survival (raw 0.32 here), but a print at or above our ask already
+   means no real rival was cheaper at that moment. So thin markets may sell 2–3x faster for real than on paper.
+   Liquid items aren't affected (eligible volume ≫ remain). Unconditionally, the ask floors still fit (1–3 trades/day:
+   observed top 0.41–0.50 vs model ~0.57–0.64). Not changed on paper: rivals reacting to a real order can't be measured
+   without one. Compare real single-unit fills on thin books with the paper prediction in the first live weeks.
 7. **Exports**: experiment `exports` running since 2026-11-05. The reverse trip. Buy cheap at the import hub (loot and mission
    drops get dumped there) and courier it to Jita on the same trip. That uses the session we're
    already in and the second clone.

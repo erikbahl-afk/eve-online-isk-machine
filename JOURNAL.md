@@ -1008,3 +1008,17 @@
 - Alerts (25): liq 67% / Typhoon 9.0% / Golem 8.4% / Valdimar 8.3%: the legacy lot above (user's call on floors). Caracal Navy Issue bid 6 d (81M): on top in a thin market, info. Other stale sells: step-down or dust. Amarr components / Jita ore: dust. 10k SP: user.
   No push (liq ≥ 50%, max position 9.0% < 15%). Thresholds kept. No new risk probe: slots 6/6, and min_history_30 (new-release guard, the Cryograph/Wightstorm lesson) gets its verdict 12-28.
 - Next: Sun: the thin 1-unit fill question above. Mon 12-28: min_history_30 verdict. 12-31: imports_only adopt-or-kill. Next Sat: did Golem / Dread RL / Loki / Cryograph clear?
+
+## 2026-12-27 · is the fill model realistic? (Sunday)
+- Calibration (inferred ÷ official, top 60 items): Jita median **0.808** (0.809 last Sun), Amarr **0.822** (0.803). Thin items too (70 random items each, 0.2–3 units/day, ≥ 5M): Jita 0.85 median / 0.83 pooled,
+  Amarr 0.80 / 0.72; mid items (3–30/day) 0.88 / 0.84. So gone_weight 0.8 holds for thin books too. alpha 0.6 / gone_weight 0.8 stay.
+- Fill sanity, sell fill-days 12-20..12-26, all portfolios (103 with official data): none over 50% of the official day's volume. The 18 with no data are today's (history not published yet).
+- **Sat's lead (thin 1-unit asks fill too rarely?): yes, on paper.** I rebuilt each sell order's daily price from the ledgers and joined time_on_top and official history.
+  On days with ≤ 3 units traded in the region, all at or above our ask, and our ask on top ≥ 80% of checks: paper filled on **28% of days (26/153 units)**; Jita 10% (21 days), Amarr 33%.
+  On 87 of those days there was an inferred sale at the hub, and we filled 0.20 units per inferred unit. Fills track alpha × raw predicted survival (0.32), at 0.68x, while the observed top was 0.91.
+  Cause: a print at or above our ask already means no real rival was cheaper at that moment, so the survival discount partly double-counts. Liquid items aren't affected (elig ≫ remain, so fills cap at remain).
+  Unconditionally the ask floors still fit (1–3 trades/day: observed top 0.41–0.50 vs model ~0.6; 3–10/day 0.50–0.55 vs ~0.45). **No model change:** rivals reacting to a real order can't be measured
+  on paper, and under-filling thin books is the safe direction before go-live. Logged under STRATEGY Q6 as the first live check: compare real 1-unit fills on thin books with paper. Implication: paper is pessimistic on clearing times for thin stock (Standup M-Set, Golem).
+- Alerts (25): liq 66% / Typhoon 9.1% / Golem 8.4% / Valdimar 8.4%: the legacy lot (floors are the user's call, memo 12-25). Mjolnir Torpedo 60 × 8 d (new) and the Amarr components / Jita ore: dust.
+  Other stale sells: step-down or dust. 10k SP: user. No push lines. Thresholds kept.
+- Next: Mon 12-28: min_history_30 verdict (frees a slot?) and audit. 12-31: imports_only adopt-or-kill. Next Sun: bid ToT vs the 0.25/0.15 floors (skipped today for the thin-ask question).
