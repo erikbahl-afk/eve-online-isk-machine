@@ -161,7 +161,7 @@ type_id,name,volume,group_id
 2404,Light Missile Launcher II,5,509
 2410,Heavy Missile Launcher II,10,510
 2420,Torpedo Launcher II,20,508
-2436,,25,100
+2436,Wasp II,25,100
 2444,,25,100
 2446,Ogre II,25,100
 2456,Hobgoblin II,5,100
@@ -1616,7 +1616,7 @@ type_id,name,volume,group_id
 23117,,1,86
 23119,Imperial Navy Radio L,1,86
 23128,,0.1,528
-23132,,0.1,528
+23132,Yan Jung Tachyon Stetoscope,0.1,528
 23134,Takmahl Dynamic Gauge,0.1,528
 23137,Takmahl Quantum Sphere,0.1,528
 23139,Yan Jung Glass Scale,,

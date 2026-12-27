@@ -1,21 +1,14 @@
 {
- "ask_ratio_median": 1.0736,
- "buy_orders": 5728,
- "buy_orders_reaching_jita": 5639,
+ "ask_ratio_median": 1.0658,
+ "buy_orders": 5713,
+ "buy_orders_reaching_jita": 5625,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6049,
+ "orders": 6034,
  "sell_orders": 321,
  "share_ask_below_jita": 0.2928,
  "structure_id": 1042508032148,
- "t": 1798377483.607269,
+ "t": 1798380078.8212812,
  "top_ask_below_jita": [
-  {
-   "best_ask": 90.79,
-   "gap": 0.8826,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
-  },
   {
    "best_ask": 7900000.0,
    "gap": 0.8241,
@@ -94,13 +87,6 @@
    "type_id": 47635
   },
   {
-   "best_ask": 249800.0,
-   "gap": 0.4596,
-   "name": "",
-   "s_ask": 135000.0,
-   "type_id": 25719
-  },
-  {
    "best_ask": 17800000.0,
    "gap": 0.4382,
    "name": "",
@@ -113,32 +99,39 @@
    "name": "",
    "s_ask": 18000000.0,
    "type_id": 34601
+  },
+  {
+   "best_ask": 1200000000.0,
+   "gap": 0.4167,
+   "name": "",
+   "s_ask": 700000000.0,
+   "type_id": 46042
+  },
+  {
+   "best_ask": 128500000.0,
+   "gap": 0.4163,
+   "name": "",
+   "s_ask": 75000000.0,
+   "type_id": 48232
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 2598000.0,
-   "gap": 0.0004,
-   "name": "X-Large Ancillary Shield Booster",
-   "s_bid_reach": 2599000.0,
-   "type_id": 32780
+   "best_bid": 125400000.0,
+   "gap": 0.0223,
+   "name": "Drake Navy Issue",
+   "s_bid_reach": 128200000.0,
+   "type_id": 33153
   },
   {
-   "best_bid": 30520000.0,
-   "gap": 0.0003,
-   "name": "Sisters Expanded Probe Launcher",
-   "s_bid_reach": 30530000.0,
-   "type_id": 28756
-  },
-  {
-   "best_bid": 52220000.0,
-   "gap": 0.0002,
-   "name": "Metamorphosis",
-   "s_bid_reach": 52230000.0,
-   "type_id": 77114
+   "best_bid": 1807000.0,
+   "gap": 0.01,
+   "name": "Self-Harmonizing Power Core",
+   "s_bid_reach": 1825000.0,
+   "type_id": 2872
   }
  ],
- "types": 3728,
- "types_also_in_jita": 3728,
- "types_bid_over_jita_reaching": 3
+ "types": 3729,
+ "types_also_in_jita": 3729,
+ "types_bid_over_jita_reaching": 2
 }
