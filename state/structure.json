@@ -1,14 +1,21 @@
 {
- "ask_ratio_median": 1.0567,
- "buy_orders": 5803,
- "buy_orders_reaching_jita": 5713,
+ "ask_ratio_median": 1.0601,
+ "buy_orders": 5790,
+ "buy_orders_reaching_jita": 5700,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6134,
+ "orders": 6121,
  "sell_orders": 331,
- "share_ask_below_jita": 0.3086,
+ "share_ask_below_jita": 0.3123,
  "structure_id": 1042508032148,
- "t": 1798329672.7030983,
+ "t": 1798333375.1056316,
  "top_ask_below_jita": [
+  {
+   "best_ask": 90.79,
+   "gap": 0.8826,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
   {
    "best_ask": 7900000.0,
    "gap": 0.8241,
@@ -106,39 +113,25 @@
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 13235
-  },
-  {
-   "best_ask": 31900000.0,
-   "gap": 0.4357,
-   "name": "",
-   "s_ask": 18000000.0,
-   "type_id": 34601
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 39120000.0,
-   "gap": 0.1503,
-   "name": "Domination Inertial Stabilizers",
-   "s_bid_reach": 45000000.0,
-   "type_id": 34481
+   "best_bid": 13350000.0,
+   "gap": 0.0007,
+   "name": "Chaotic Dark Filament",
+   "s_bid_reach": 13360000.0,
+   "type_id": 47895
   },
   {
-   "best_bid": 15120000.0,
-   "gap": 0.004,
-   "name": "Domination Heavy Assault Missile Launcher",
-   "s_bid_reach": 15180000.0,
-   "type_id": 28379
-  },
-  {
-   "best_bid": 128200000.0,
-   "gap": 0.0008,
-   "name": "Drake Navy Issue",
-   "s_bid_reach": 128300000.0,
-   "type_id": 33153
+   "best_bid": 21750000.0,
+   "gap": 0.0005,
+   "name": "Chaotic Electrical Filament",
+   "s_bid_reach": 21760000.0,
+   "type_id": 47907
   }
  ],
- "types": 3766,
- "types_also_in_jita": 3766,
- "types_bid_over_jita_reaching": 3
+ "types": 3761,
+ "types_also_in_jita": 3761,
+ "types_bid_over_jita_reaching": 2
 }
