@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0639,
- "buy_orders": 5748,
- "buy_orders_reaching_jita": 5660,
+ "ask_ratio_median": 1.0716,
+ "buy_orders": 5734,
+ "buy_orders_reaching_jita": 5645,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6069,
- "sell_orders": 321,
- "share_ask_below_jita": 0.308,
+ "orders": 6056,
+ "sell_orders": 322,
+ "share_ask_below_jita": 0.303,
  "structure_id": 1042508032148,
- "t": 1798365658.7037244,
+ "t": 1798372887.3185387,
  "top_ask_below_jita": [
   {
    "best_ask": 90.79,
@@ -94,8 +94,8 @@
    "type_id": 47635
   },
   {
-   "best_ask": 249900.0,
-   "gap": 0.4598,
+   "best_ask": 249800.0,
+   "gap": 0.4596,
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
@@ -115,8 +115,30 @@
    "type_id": 34601
   }
  ],
- "top_bid_over_jita": [],
- "types": 3737,
- "types_also_in_jita": 3737,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 23190000.0,
+   "gap": 0.0004,
+   "name": "Federation Navy 10MN Afterburner",
+   "s_bid_reach": 23200000.0,
+   "type_id": 15766
+  },
+  {
+   "best_bid": 52220000.0,
+   "gap": 0.0002,
+   "name": "Metamorphosis",
+   "s_bid_reach": 52230000.0,
+   "type_id": 77114
+  },
+  {
+   "best_bid": 97200000.0,
+   "gap": 0.0001,
+   "name": "Crane",
+   "s_bid_reach": 97210000.0,
+   "type_id": 12729
+  }
+ ],
+ "types": 3735,
+ "types_also_in_jita": 3735,
+ "types_bid_over_jita_reaching": 3
 }

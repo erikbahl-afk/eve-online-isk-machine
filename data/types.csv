@@ -1378,7 +1378,7 @@ type_id,name,volume,group_id
 20172,Datacore - Minmatar Starship Engineering,0.1,333
 20183,Providence,1300000,513
 20185,Charon,1300000,513
-20187,,1300000,513
+20187,Obelisk,1300000,513
 20189,,1300000,513
 20199,Dread Guristas Multispectral ECM,5,201
 20211,Heavy Missile Specialization,,
@@ -1416,7 +1416,7 @@ type_id,name,volume,group_id
 20504,High-grade Halo Epsilon,1,300
 20505,High-grade Amulet Epsilon,1,300
 20507,High-grade Amulet Gamma,1,
-20508,High-grade Halo Omega,1,
+20508,High-grade Halo Omega,1,300
 20509,High-grade Amulet Omega,1,300
 20527,Gallente Freighter,,
 20528,Minmatar Freighter,,
@@ -1780,6 +1780,7 @@ type_id,name,volume,group_id
 26414,Large Warhead Rigor Catalyst II,20,
 26416,Large Hydraulic Bay Thrusters II,20,
 26418,,20,779
+26420,,20,779
 26424,Large Projectile Collision Accelerator II,20,
 26428,Large Projectile Ambit Extension II,20,
 26430,Large Projectile Burst Aerator II,20,777
