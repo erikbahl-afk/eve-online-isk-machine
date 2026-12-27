@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0735,
- "buy_orders": 5610,
- "buy_orders_reaching_jita": 5520,
+ "ask_ratio_median": 1.0918,
+ "buy_orders": 5637,
+ "buy_orders_reaching_jita": 5553,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5929,
+ "orders": 5956,
  "sell_orders": 319,
  "share_ask_below_jita": 0.2759,
  "structure_id": 1042508032148,
- "t": 1798401697.5716448,
+ "t": 1798407426.3996062,
  "top_ask_below_jita": [
   {
    "best_ask": 90.79,
@@ -45,8 +45,8 @@
    "type_id": 45815
   },
   {
-   "best_ask": 36620000.0,
-   "gap": 0.5085,
+   "best_ask": 36610000.0,
+   "gap": 0.5083,
    "name": "",
    "s_ask": 18000000.0,
    "type_id": 48219
@@ -57,13 +57,6 @@
    "name": "",
    "s_ask": 1400000.0,
    "type_id": 45877
-  },
-  {
-   "best_ask": 23990000.0,
-   "gap": 0.4998,
-   "name": "",
-   "s_ask": 12000000.0,
-   "type_id": 45943
   },
   {
    "best_ask": 375000000.0,
@@ -113,10 +106,32 @@
    "name": "",
    "s_ask": 75000000.0,
    "type_id": 48232
+  },
+  {
+   "best_ask": 23420000.0,
+   "gap": 0.4129,
+   "name": "",
+   "s_ask": 13750000.0,
+   "type_id": 45827
   }
  ],
- "top_bid_over_jita": [],
- "types": 3706,
- "types_also_in_jita": 3706,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 33150.0,
+   "gap": 0.0012,
+   "name": "Photon Microprocessor",
+   "s_bid_reach": 33190.0,
+   "type_id": 11541
+  },
+  {
+   "best_bid": 42560000.0,
+   "gap": 0.0002,
+   "name": "Gnosis",
+   "s_bid_reach": 42570000.0,
+   "type_id": 3756
+  }
+ ],
+ "types": 3712,
+ "types_also_in_jita": 3712,
+ "types_bid_over_jita_reaching": 2
 }

@@ -111,7 +111,7 @@ type_id,name,volume,group_id
 2195,Praetor II,25,100
 2205,Acolyte II,5,100
 2268,Aqueous Liquids,,
-2270,,0.005,1032
+2270,Noble Metals,0.005,1032
 2272,Heavy Metals,0.005,1032
 2281,Multispectrum Shield Hardener II,5,77
 2286,,0.005,
@@ -173,7 +173,7 @@ type_id,name,volume,group_id
 2547,Kinetic Shield Amplifier II,5,295
 2553,EM Shield Amplifier II,5,295
 2559,,5,201
-2563,,5,201
+2563,Magnetometric ECM II,5,201
 2567,Multispectral ECM II,5,201
 2571,Gravimetric ECM II,5,201
 2575,,5,201
@@ -564,6 +564,7 @@ type_id,name,volume,group_id
 12199,Mobile Medium Warp Disruptor I,,
 12200,Mobile Large Warp Disruptor I,585,361
 12203,Large Artillery Specialization,0.01,255
+12205,Large Beam Laser Specialization,,
 12209,Large Autocannon Specialization,,
 12212,Large Blaster Specialization,,
 12214,Medium Pulse Laser Specialization,,
@@ -708,7 +709,7 @@ type_id,name,volume,group_id
 13947,Dread Guristas Large Shield Booster,25,40
 13948,Domination Large Shield Booster,25,40
 13949,Dread Guristas Medium Shield Booster,10,40
-13950,,10,40
+13950,Domination Medium Shield Booster,10,40
 13951,Dread Guristas Small Shield Booster,5,40
 13952,Domination Small Shield Booster,,
 13953,Dread Guristas X-Large Shield Booster,50,40
@@ -1414,7 +1415,7 @@ type_id,name,volume,group_id
 20499,,1,300
 20500,,1,300
 20501,High-grade Amulet Beta,1,300
-20502,,1,300
+20502,High-grade Halo Delta,1,300
 20503,High-grade Amulet Delta,1,300
 20504,High-grade Halo Epsilon,1,300
 20505,High-grade Amulet Epsilon,1,300
@@ -1672,7 +1673,7 @@ type_id,name,volume,group_id
 24539,Mjolnir Precision Cruise Missile,0.05,656
 24541,,0.05,656
 24558,,2000,873
-24560,,2000,873
+24560,Capital Corporate Hangar Bay,2000,873
 24632,Zainou 'Deadeye' Guided Missile Precision GP-803,1,746
 24636,Zainou 'Deadeye' Missile Bombardment MB-705,1,746
 24637,Zainou 'Deadeye' Missile Projection MP-705,1,746
@@ -1711,7 +1712,7 @@ type_id,name,volume,group_id
 25594,Tangled Power Conduit,0.01,754
 25597,Damaged Artificial Neural Network,0.01,754
 25598,Tripped Power Circuit,0.01,754
-25599,,0.01,754
+25599,Charred Micro Circuit,0.01,754
 25600,Burned Logic Circuit,0.01,754
 25601,Fried Interface Circuit,0.01,754
 25603,,0.01,754
@@ -1855,7 +1856,7 @@ type_id,name,volume,group_id
 27359,,0.05,89
 27361,Caldari Navy Scourge Light Missile,0.015,384
 27363,,0.05,89
-27365,,0.015,384
+27365,Dread Guristas Scourge Light Missile,0.015,384
 27369,Dread Guristas Inferno Light Missile,0.015,384
 27375,Dread Guristas Nova Light Missile,0.015,384
 27377,Caldari Navy Mjolnir Cruise Missile,0.05,386
@@ -3197,7 +3198,7 @@ type_id,name,volume,group_id
 62523,Compressed Scordite IV-Grade,0.0015,460
 62524,Compressed Pyroxeres,0.003,459
 62525,Compressed Pyroxeres II-Grade,0.003,459
-62526,,0.003,
+62526,Compressed Pyroxeres III-Grade,0.003,
 62528,Compressed Plagioclase,0.0035,458
 62529,Compressed Plagioclase II-Grade,0.0035,458
 62530,Compressed Plagioclase III-Grade,0.0035,458
