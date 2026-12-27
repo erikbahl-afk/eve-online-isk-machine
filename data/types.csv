@@ -554,6 +554,7 @@ type_id,name,volume,group_id
 12068,100MN Afterburner II,5,46
 12076,50MN Microwarpdrive II,10,46
 12084,500MN Microwarpdrive II,10,46
+12093,Covert Ops,,
 12098,Interdictors,,
 12102,Large Remote Capacitor Transmitter II,25,67
 12108,Deep Core Mining Laser I,5,54
@@ -1686,7 +1687,7 @@ type_id,name,volume,group_id
 25239,Blood Gold Tag,0.1,370
 25252,Pure Standard Frentix Booster,1,712
 25266,Gas Cloud Scoop I,5,737
-25267,,0.01,
+25267,Gas Cloud Scoop I Blueprint,0.01,
 25273,,10,711
 25274,,10,711
 25277,,10,711
@@ -2150,6 +2151,7 @@ type_id,name,volume,group_id
 31652,Medium Warhead Rigor Catalyst II,10,779
 31654,Capital Warhead Rigor Catalyst II,40,
 31662,,5,
+31664,Medium Projectile Ambit Extension II,,
 31674,Small Projectile Burst Aerator II,,
 31676,,10,
 31688,,10,777
@@ -2284,7 +2286,7 @@ type_id,name,volume,group_id
 33528,High-grade Ascendancy Gamma,1,300
 33529,High-grade Ascendancy Omega,1,300
 33539,Shattered Villard Wheel,0.1,526
-33557,Mid-grade Ascendancy Beta,1,
+33557,Mid-grade Ascendancy Beta,1,300
 33561,,1,300
 33563,,1,300
 33618,,0.1,314

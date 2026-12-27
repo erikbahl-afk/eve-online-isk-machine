@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0592,
- "buy_orders": 5795,
- "buy_orders_reaching_jita": 5705,
+ "ask_ratio_median": 1.0567,
+ "buy_orders": 5803,
+ "buy_orders_reaching_jita": 5713,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6125,
- "sell_orders": 330,
- "share_ask_below_jita": 0.3022,
+ "orders": 6134,
+ "sell_orders": 331,
+ "share_ask_below_jita": 0.3086,
  "structure_id": 1042508032148,
- "t": 1798328449.3667634,
+ "t": 1798329672.7030983,
  "top_ask_below_jita": [
   {
    "best_ask": 7900000.0,
@@ -24,8 +24,8 @@
    "type_id": 3301
   },
   {
-   "best_ask": 305200.0,
-   "gap": 0.5727,
+   "best_ask": 305300.0,
+   "gap": 0.5729,
    "name": "",
    "s_ask": 130400.0,
    "type_id": 19211
@@ -115,8 +115,30 @@
    "type_id": 34601
   }
  ],
- "top_bid_over_jita": [],
- "types": 3759,
- "types_also_in_jita": 3759,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 39120000.0,
+   "gap": 0.1503,
+   "name": "Domination Inertial Stabilizers",
+   "s_bid_reach": 45000000.0,
+   "type_id": 34481
+  },
+  {
+   "best_bid": 15120000.0,
+   "gap": 0.004,
+   "name": "Domination Heavy Assault Missile Launcher",
+   "s_bid_reach": 15180000.0,
+   "type_id": 28379
+  },
+  {
+   "best_bid": 128200000.0,
+   "gap": 0.0008,
+   "name": "Drake Navy Issue",
+   "s_bid_reach": 128300000.0,
+   "type_id": 33153
+  }
+ ],
+ "types": 3766,
+ "types_also_in_jita": 3766,
+ "types_bid_over_jita_reaching": 3
 }
