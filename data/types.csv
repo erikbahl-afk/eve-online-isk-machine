@@ -146,6 +146,7 @@ type_id,name,volume,group_id
 2361,Hermetic Membranes,3,1040
 2364,Heat Sink II,5,205
 2366,Hazmat Detection Systems,3,1040
+2367,,3,1040
 2389,Plasmoids,0.19,1042
 2390,Electrolytes,0.19,1042
 2392,Oxidizing Compound,0.19,1042
@@ -2516,6 +2517,7 @@ type_id,name,volume,group_id
 40571,Dromi II,3000,1537
 40636,Energy Neutralization Burst Projector,2000,842
 40659,Capital Energy Neutralizer I,1000,71
+40660,,1000,71
 40661,Capital Infectious Scoped Energy Neutralizer,1000,71
 40662,,1000,71
 40690,Sentient Burst Jammer,5,80
@@ -3513,6 +3515,7 @@ type_id,name,volume,group_id
 92282,Tenzin YC128 Campaign Bus,10000,5087
 92283,Moreau YC128 Campaign Bus,10000,5087
 92284,Roden YC128 Campaign Bus,10000,5087
+92372,Compressed Veldspar 0-Grade,,
 92387,Vedmak Unbridled Glory SKIN,,
 92453,Moreau’s Modified Expanded Scan Probe Launcher,5,481
 92454,Roden’s Modified Nanofiber Internal Structure,5,763

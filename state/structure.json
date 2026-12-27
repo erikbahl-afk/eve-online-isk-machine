@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0575,
- "buy_orders": 5689,
- "buy_orders_reaching_jita": 5601,
+ "ask_ratio_median": 1.0639,
+ "buy_orders": 5748,
+ "buy_orders_reaching_jita": 5660,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 6020,
- "sell_orders": 331,
- "share_ask_below_jita": 0.2996,
+ "orders": 6069,
+ "sell_orders": 321,
+ "share_ask_below_jita": 0.308,
  "structure_id": 1042508032148,
- "t": 1798358457.6851022,
+ "t": 1798365658.7037244,
  "top_ask_below_jita": [
   {
    "best_ask": 90.79,
@@ -31,13 +31,6 @@
    "type_id": 3301
   },
   {
-   "best_ask": 304900.0,
-   "gap": 0.5723,
-   "name": "",
-   "s_ask": 130400.0,
-   "type_id": 19211
-  },
-  {
    "best_ask": 19760000.0,
    "gap": 0.5445,
    "name": "",
@@ -45,8 +38,8 @@
    "type_id": 47310
   },
   {
-   "best_ask": 2130000.0,
-   "gap": 0.5305,
+   "best_ask": 2100000.0,
+   "gap": 0.5238,
    "name": "",
    "s_ask": 1000000.0,
    "type_id": 45815
@@ -113,18 +106,17 @@
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 13235
-  }
- ],
- "top_bid_over_jita": [
+  },
   {
-   "best_bid": 76830000.0,
-   "gap": 0.0001,
-   "name": "Imperial Navy Stasis Webifier",
-   "s_bid_reach": 76840000.0,
-   "type_id": 98845
+   "best_ask": 31900000.0,
+   "gap": 0.4357,
+   "name": "",
+   "s_ask": 18000000.0,
+   "type_id": 34601
   }
  ],
- "types": 3731,
- "types_also_in_jita": 3731,
- "types_bid_over_jita_reaching": 1
+ "top_bid_over_jita": [],
+ "types": 3737,
+ "types_also_in_jita": 3737,
+ "types_bid_over_jita_reaching": 0
 }
