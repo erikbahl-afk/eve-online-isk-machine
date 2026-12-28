@@ -1417,7 +1417,7 @@ type_id,name,volume,group_id
 20446,Dual Giga Beam Laser I,,
 20498,High-grade Halo Alpha,,
 20499,,1,300
-20500,,1,300
+20500,High-grade Halo Beta,1,300
 20501,High-grade Amulet Beta,1,300
 20502,High-grade Halo Delta,1,300
 20503,High-grade Amulet Delta,1,300
@@ -2984,6 +2984,7 @@ type_id,name,volume,group_id
 53984,Signal-5 'Needlejack' Filament,0.1,4041
 53986,Signal-15 'Needlejack' Filament,0.1,4041
 54162,Bouquet of Flowers,1,1194
+54363,,0.1,1088
 54364,,0.1,1088
 54375,,0.1,1088
 54376,,0.1,1088
