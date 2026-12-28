@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0918,
- "buy_orders": 5637,
- "buy_orders_reaching_jita": 5550,
+ "ask_ratio_median": 1.1092,
+ "buy_orders": 5619,
+ "buy_orders_reaching_jita": 5532,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5955,
+ "orders": 5937,
  "sell_orders": 318,
- "share_ask_below_jita": 0.2682,
+ "share_ask_below_jita": 0.2797,
  "structure_id": 1042508032148,
- "t": 1798416078.4029307,
+ "t": 1798422227.9989717,
  "top_ask_below_jita": [
   {
    "best_ask": 7900000.0,
@@ -117,35 +117,42 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 56310000.0,
-   "gap": 0.0007,
-   "name": "Gist X-Type EM Shield Hardener",
-   "s_bid_reach": 56350000.0,
-   "type_id": 19281
+   "best_bid": 377900.0,
+   "gap": 0.0077,
+   "name": "",
+   "s_bid_reach": 380800.0,
+   "type_id": 85406
   },
   {
-   "best_bid": 6306000.0,
-   "gap": 0.0005,
-   "name": "Huntsman SW-600-I",
-   "s_bid_reach": 6309000.0,
-   "type_id": 92034
+   "best_bid": 806100.0,
+   "gap": 0.0033,
+   "name": "Blooded Steel Metallic - Limited",
+   "s_bid_reach": 808800.0,
+   "type_id": 85307
   },
   {
-   "best_bid": 4402000.0,
-   "gap": 0.0002,
-   "name": "'Dunk' Salvage Drone",
-   "s_bid_reach": 4403000.0,
-   "type_id": 55761
+   "best_bid": 1131000.0,
+   "gap": 0.0009,
+   "name": "",
+   "s_bid_reach": 1132000.0,
+   "type_id": 94150
   },
   {
-   "best_bid": 63410000.0,
-   "gap": 0.0002,
-   "name": "Pithum A-Type Medium Remote Shield Booster",
-   "s_bid_reach": 63420000.0,
-   "type_id": 19151
+   "best_bid": 770700.0,
+   "gap": 0.0003,
+   "name": "",
+   "s_bid_reach": 770900.0,
+   "type_id": 15643
+  },
+  {
+   "best_bid": 707200.0,
+   "gap": 0.0001,
+   "name": "'Vigilant' Vital Shield Boost Amplifier",
+   "s_bid_reach": 707300.0,
+   "type_id": 97975
   }
  ],
- "types": 3705,
- "types_also_in_jita": 3705,
- "types_bid_over_jita_reaching": 4
+ "types": 3706,
+ "types_also_in_jita": 3706,
+ "types_bid_over_jita_reaching": 5
 }
