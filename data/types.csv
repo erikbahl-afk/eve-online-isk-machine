@@ -3130,7 +3130,7 @@ type_id,name,volume,group_id
 58972,,5,
 59630,Covert Mobile Cynosural Beacon,210,4093
 59633,Strong Veilguard Booster,1,303
-60032,Golem State Police SKIN,0.01,
+60032,Golem State Police SKIN,0.01,1950
 60244,CONCORD Rogue Analysis Beacon,100,4137
 60279,Simple Asteroid Mining Crystal Type B I,6,482
 60281,Simple Asteroid Mining Crystal Type A II,10,482
@@ -3423,6 +3423,7 @@ type_id,name,volume,group_id
 87324,Navy Scan Pinpointing Array,5,1223
 87325,Navy Scan Acquisition Array,5,1238
 87504,Paladin Imperial Police SKIN,0.01,
+87506,Purifier Imperial Police SKIN,,
 87511,Sabre Republic Police SKIN,,
 87562,ORE Deep Core Strip Miner,5,464
 87572,,0.1,1088

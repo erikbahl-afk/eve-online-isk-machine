@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1078,
- "buy_orders": 5607,
- "buy_orders_reaching_jita": 5518,
+ "ask_ratio_median": 1.1103,
+ "buy_orders": 5619,
+ "buy_orders_reaching_jita": 5531,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5913,
+ "orders": 5925,
  "sell_orders": 306,
- "share_ask_below_jita": 0.264,
+ "share_ask_below_jita": 0.256,
  "structure_id": 1042508032148,
- "t": 1798466493.4056952,
+ "t": 1798473698.6095138,
  "top_ask_below_jita": [
   {
    "best_ask": 300000000.0,
@@ -115,8 +115,16 @@
    "type_id": 47320
   }
  ],
- "top_bid_over_jita": [],
- "types": 3688,
- "types_also_in_jita": 3688,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 258300000.0,
+   "gap": 0.0008,
+   "name": "Glorified Unstable Magnetic Field Stabilizer Mutaplasmid",
+   "s_bid_reach": 258500000.0,
+   "type_id": 85668
+  }
+ ],
+ "types": 3700,
+ "types_also_in_jita": 3700,
+ "types_bid_over_jita_reaching": 1
 }
