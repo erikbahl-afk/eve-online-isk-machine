@@ -116,7 +116,7 @@
    },
    "90491": {
     "cost": 3480000.0,
-    "qty": 6,
+    "qty": 7,
     "since": 1798408825.0,
     "tag": "station"
    },
@@ -129,7 +129,7 @@
   }
  },
  "last_jump": 1798407396.3075292,
- "last_t": 1798439684.297581,
+ "last_t": 1798444929.083103,
  "location": "amarr",
  "next_oid": 24,
  "orders": [
@@ -211,7 +211,7 @@
    "oid": 7,
    "price": 3480000.0,
    "qty": 63,
-   "remain": 54,
+   "remain": 53,
    "side": "buy",
    "tag": "station",
    "type_id": 90491,
@@ -390,7 +390,7 @@
    "sales": 0.0
   },
   "station": {
-   "buys": 357065026.97,
+   "buys": 360545026.97,
    "fees": 44919628.676,
    "realized": -44919628.676,
    "sales": 0.0
@@ -614,8 +614,8 @@
    "sold_units": 0
   },
   "jita:90491": {
-   "bought_isk": 31203000.0,
-   "bought_units": 9,
+   "bought_isk": 34683000.0,
+   "bought_units": 10,
    "fees": 4124160.0,
    "realized": -4124160.0,
    "sold_net": 0.0,
@@ -648,7 +648,7 @@
  },
  "pnl": {
   "broker": 40212541.076,
-  "buys": 2792864996.9700003,
+  "buys": 2796344996.9700003,
   "courier": 138000000.0,
   "realized": -44919628.676,
   "relist": 4707087.599999999,
