@@ -1801,7 +1801,7 @@ type_id,name,volume,group_id
 26890,Mobile Medium Warp Disruptor II,195,361
 26892,Mobile Small Warp Disruptor II,65,361
 26912,Small Remote Armor Repairer II,5,325
-26913,,10,325
+26913,Medium Remote Armor Repairer II,10,325
 26914,Large Remote Armor Repairer II,25,325
 26931,,5,781
 27064,,40,773
@@ -3383,6 +3383,7 @@ type_id,name,volume,group_id
 85531,Glorified Unstable Small Shield Booster Mutaplasmid,,
 85539,Glorified Unstable Medium Shield Extender Mutaplasmid,1,1964
 85543,Glorified Gravid Large Shield Booster Mutaplasmid,1,1964
+85549,Glorified Unstable X-Large Shield Booster Mutaplasmid,1,1964
 85551,Glorified Gravid X-Large Shield Booster Mutaplasmid,,
 85558,Glorified Unstable Stasis Webifier Mutaplasmid,1,1964
 85559,Glorified Gravid Stasis Webifier Mutaplasmid,1,1964
