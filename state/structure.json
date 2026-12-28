@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.1104,
- "buy_orders": 5648,
- "buy_orders_reaching_jita": 5563,
+ "buy_orders": 5632,
+ "buy_orders_reaching_jita": 5547,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5953,
+ "orders": 5937,
  "sell_orders": 305,
- "share_ask_below_jita": 0.253,
+ "share_ask_below_jita": 0.245,
  "structure_id": 1042508032148,
- "t": 1798480904.562499,
+ "t": 1798484530.9851992,
  "top_ask_below_jita": [
   {
    "best_ask": 300000000.0,
@@ -117,56 +117,35 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 1163.0,
-   "gap": 0.0086,
-   "name": "Republic Fleet EMP L",
-   "s_bid_reach": 1173.0,
-   "type_id": 21894
+   "best_bid": 220500000.0,
+   "gap": 0.0005,
+   "name": "Radical Drone Damage Amplifier Mutaplasmid",
+   "s_bid_reach": 220600000.0,
+   "type_id": 60476
   },
   {
-   "best_bid": 133600000.0,
-   "gap": 0.0007,
-   "name": "",
-   "s_bid_reach": 133700000.0,
-   "type_id": 57809
-  },
-  {
-   "best_bid": 33180000.0,
-   "gap": 0.0006,
-   "name": "",
-   "s_bid_reach": 33200000.0,
-   "type_id": 19343
-  },
-  {
-   "best_bid": 7329000.0,
+   "best_bid": 24510000.0,
    "gap": 0.0004,
-   "name": "Proximity-5 'Extraction' Filament",
-   "s_bid_reach": 7332000.0,
-   "type_id": 56068
+   "name": "Exigent Medium Drone Firepower Mutaplasmid",
+   "s_bid_reach": 24520000.0,
+   "type_id": 60473
   },
   {
-   "best_bid": 24650.0,
-   "gap": 0.0004,
-   "name": "Nanite Repair Paste",
-   "s_bid_reach": 24660.0,
-   "type_id": 28668
-  },
-  {
-   "best_bid": 2599000.0,
-   "gap": 0.0004,
-   "name": "X-Large Ancillary Shield Booster",
-   "s_bid_reach": 2600000.0,
-   "type_id": 32780
-  },
-  {
-   "best_bid": 37080000.0,
+   "best_bid": 3710000.0,
    "gap": 0.0003,
-   "name": "Loki Defensive - Covert Reconfiguration",
-   "s_bid_reach": 37090000.0,
-   "type_id": 45595
+   "name": "Torpedo Launcher II",
+   "s_bid_reach": 3711000.0,
+   "type_id": 2420
+  },
+  {
+   "best_bid": 924200000.0,
+   "gap": 0.0002,
+   "name": "Mid-grade Nomad Omega",
+   "s_bid_reach": 924400000.0,
+   "type_id": 28801
   }
  ],
- "types": 3706,
- "types_also_in_jita": 3706,
- "types_bid_over_jita_reaching": 7
+ "types": 3699,
+ "types_also_in_jita": 3699,
+ "types_bid_over_jita_reaching": 4
 }

@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Mon 28 Dec 10:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Mon 28 Dec 11:01 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 38 · **Est. time:** 24 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -23,14 +23,14 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 1 | ☐ 'Cartel' Power Diagnostic System I | 66,020,000 | **66,010,000** | 30,280,000 | 66,020,000 |
-| 2 | ☐ Crystalline Carbonide Armor Plate | 9,697 | **9,849** | 8,844 | 9,850 |
+| 2 | ☐ Crystalline Carbonide Armor Plate | 9,697 | **9,844** | 8,844 | 9,845 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 3 | ☐ Cryostatic Nullifier | 7,711,000 | **7,801,000** | 9,716,000 | 7,800,000 |
+| 3 | ☐ Cryostatic Nullifier | 7,711,000 | **7,801,000** | 8,840,000 | 7,800,000 |
 
 ### Block 2 · should do · about 1 min
 _Short on time? Skip to the jump (step 8): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -40,14 +40,14 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 4 | ☐ Cryostatic Nullifier | 11,990,000 | **10,990,000** | 8,021,000 | 11,000,000 |
+| 4 | ☐ Cryostatic Nullifier | 11,990,000 | **9,999,000** | 8,021,000 | 10,000,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 5 | ☐ Cryostorm Clarifier | 7 | **2,112,000** | 2,872,000 | 2,111,000 |
+| 5 | ☐ Potent 'Brainfreeze' Cerebral Accelerator | 6 | **8,327,000** | 12,360,000 | 8,326,000 |
 
 ### Block 3 · if there's time · about 1 min
 _Short on time? Skip to the jump (step 8): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -81,21 +81,20 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 11 | ☐ Compact Compounds | 146,700 | **147,500** | 162,400 | 147,400 |
-| 12 | ☐ Eifyr and Co. 'Alchemist' Biology BY-805 | 14,520,000 | **15,530,000** | 18,080,000 | 15,520,000 |
+| 12 | ☐ Eifyr and Co. 'Alchemist' Biology BY-805 | 14,520,000 | **15,590,000** | 18,080,000 | 15,580,000 |
 | 13 | ☐ Gistum A-Type Medium Remote Shield Booster | 97,950,000 | **98,220,000** | 116,300,000 | 98,210,000 |
-| 14 | ☐ Low-grade Amulet Delta | 35,560,000 | **36,530,000** | 59,710,000 | 36,520,000 |
-| 15 | ☐ Unstable Strip Miner Mutaplasmid | 3,480,000 | **3,481,000** | 3,961,000 | 3,480,000 |
+| 14 | ☐ Low-grade Amulet Delta | 35,560,000 | **36,530,000** | 60,140,000 | 36,520,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 16 | ☐ Aberrant Moissanite | 4 | **70.03** | 88.23 | 70.02 |
-| 17 | ☐ Capital Remote Capacitor Transmitter II | 1 | **35,360,000** | 65,680,000 | 35,350,000 |
-| 18 | ☐ Conflagration L | 2 | **143,400** | 193,900 | 143,300 |
-| 19 | ☐ Federal Equilibrium Token | 20 | **4,234,000** | 6,467,000 | 4,233,000 |
-| 20 | ☐ Unusual Icebound Salvage | 2 | **26,820,000** | 50,240,000 | 26,810,000 |
+| 15 | ☐ Aberrant Moissanite | 6 | **70.04** | 88.23 | 70.03 |
+| 16 | ☐ Caldari Navy Scourge Heavy Missile | 72 | **906.50** | 965.40 | 906.40 |
+| 17 | ☐ Conflagration L | 1 | **143,400** | 193,800 | 143,300 |
+| 18 | ☐ Federal Equilibrium Token | 20 | **4,235,000** | 6,467,000 | 4,234,000 |
+| 19 | ☐ Unusual Icebound Salvage | 2 | **26,940,000** | 50,240,000 | 26,930,000 |
 
 ### Block 2 · should do · about 6 min
 
@@ -104,11 +103,12 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 21 | ☐ Compressed Eifyrium | 4,190 | **3,287** | 1,889 | 3,288 |
-| 22 | ☐ Compressed Eifyrium | 2,699 | **3,287** | 1,889 | 3,288 |
+| 20 | ☐ Compressed Eifyrium | 4,190 | **2,999** | 1,889 | 3,000 |
+| 21 | ☐ Compressed Eifyrium | 2,699 | **2,999** | 1,889 | 3,000 |
+| 22 | ☐ Cryograph Resolver | 7,987,000 | **7,498,000** | 4,122,600 | 7,499,000 |
 | 23 | ☐ Dread Guristas Rocket Launcher | 37,470,000 | **37,360,000** | 37,141,300 | 37,370,000 |
 | 24 | ☐ Golem Exoplanets Hunter SKIN | 102,266,166 | **102,266,166** | 102,266,166 | 99,950,000 |
-| 25 | ☐ Unstable Strip Miner Mutaplasmid | 4,687,000 | **4,481,000** | 3,579,000 | 4,482,000 |
+| 25 | ☐ Unstable Strip Miner Mutaplasmid | 4,687,000 | **4,479,000** | 3,579,000 | 4,480,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -116,18 +116,18 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 26 | ☐ Compact Compounds | 73 | **183,700** | 152,600 | 183,800 |
-| 27 | ☐ Unstable Strip Miner Mutaplasmid | 7 | **4,481,000** | 3,620,000 | 4,482,000 |
+| 27 | ☐ Unstable Strip Miner Mutaplasmid | 8 | **4,479,000** | 3,620,000 | 4,480,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 28 | ☐ Barrage XL | 935.70 | **936.30** | 1,696 | 936.20 |
-| 29 | ☐ Compressed Dark Ochre IV-Grade | 4,805 | **4,809** | 5,957 | 4,808 |
-| 30 | ☐ Domination EMP M | 162,100 | **172,400** | 212,400 | 172,300 |
-| 31 | ☐ Glorified Unstable Entropic Radiation Sink Mutaplasmid | 246,400,000 | **247,700,000** | 316,700,000 | 247,600,000 |
-| 32 | ☐ Malfunctioning Hull Section | 22,930,000 | **22,960,000** | 28,940,000 | 22,950,000 |
+| 28 | ☐ Compressed Dark Ochre IV-Grade | 4,805 | **4,809** | 5,956 | 4,808 |
+| 29 | ☐ Domination EMP M | 162,100 | **172,600** | 212,400 | 172,500 |
+| 30 | ☐ Glorified Unstable Entropic Radiation Sink Mutaplasmid | 246,400,000 | **248,100,000** | 316,800,000 | 248,000,000 |
+| 31 | ☐ Malfunctioning Hull Section | 22,930,000 | **22,970,000** | 28,940,000 | 22,960,000 |
+| 32 | ☐ Unstable Strip Miner Mutaplasmid | 3,480,000 | **3,479,000** | 3,960,000 | 3,478,000 |
 
 ### Block 3 · if there's time · about 3 min
 
@@ -136,24 +136,24 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 33 | ☐ Cryograph Resolver | 7,987,000 | **7,000,000** | 4,122,600 | 7,001,000 |
-| 34 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **13,785,000** | 13,785,000 | 10,020,000 |
+| 33 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **13,785,000** | 13,785,000 | 10,030,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 35 | ☐ Bomb Launcher II | 1 | **2,861,000** | 2,341,000 | 2,862,000 |
-| 36 | ☐ Compressed Dark Ochre IV-Grade | 854 | **6,738** | 4,998 | 6,739 |
+| 34 | ☐ Bomb Launcher II | 1 | **2,861,000** | 2,341,000 | 2,862,000 |
+| 35 | ☐ Compressed Dark Ochre IV-Grade | 854 | **6,737** | 4,998 | 6,738 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 37 | ☐ Federation Navy Hobgoblin | 933,700 | **950,100** | 1,041,000 | 950,000 |
-| 38 | ☐ Heat Sink II | 705,300 | **707,000** | 713,500 | 706,900 |
+| 36 | ☐ Barrage XL | 935.70 | **936.30** | 1,695 | 936.20 |
+| 37 | ☐ Federation Navy Hobgoblin | 933,700 | **950,300** | 1,041,000 | 950,200 |
+| 38 | ☐ Heat Sink II | 705,300 | **707,200** | 713,300 | 707,100 |
 
 ---
-Wallet 288.45M · escrow 1.28B · stock 3.27B · in transit 0.00 · net worth 4.84B (liquidation 3.23B)
+Wallet 288.45M · escrow 1.28B · stock 3.28B · in transit 0.00 · net worth 4.84B (liquidation 3.23B)
