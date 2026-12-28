@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1101,
- "buy_orders": 5654,
- "buy_orders_reaching_jita": 5569,
+ "ask_ratio_median": 1.1098,
+ "buy_orders": 5642,
+ "buy_orders_reaching_jita": 5558,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5961,
- "sell_orders": 307,
- "share_ask_below_jita": 0.253,
+ "orders": 5947,
+ "sell_orders": 305,
+ "share_ask_below_jita": 0.249,
  "structure_id": 1042508032148,
- "t": 1798489303.5663257,
+ "t": 1798495276.0411727,
  "top_ask_below_jita": [
   {
    "best_ask": 300000000.0,
@@ -15,6 +15,13 @@
    "name": "",
    "s_ask": 399000.0,
    "type_id": 21260
+  },
+  {
+   "best_ask": 90.77,
+   "gap": 0.8826,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
   },
   {
    "best_ask": 7899000.0,
@@ -106,32 +113,18 @@
    "name": "",
    "s_ask": 60000000.0,
    "type_id": 47320
-  },
-  {
-   "best_ask": 123600000.0,
-   "gap": 0.3932,
-   "name": "",
-   "s_ask": 75000000.0,
-   "type_id": 48223
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 37100000.0,
+   "best_bid": 28800000.0,
    "gap": 0.0003,
-   "name": "Loki Defensive - Covert Reconfiguration",
-   "s_bid_reach": 37110000.0,
-   "type_id": 45595
-  },
-  {
-   "best_bid": 463300000.0,
-   "gap": 0.0002,
-   "name": "Sansha Ship Blueprint Crate",
-   "s_bid_reach": 463400000.0,
-   "type_id": 98869
+   "name": "",
+   "s_bid_reach": 28810000.0,
+   "type_id": 98709
   }
  ],
- "types": 3707,
- "types_also_in_jita": 3707,
- "types_bid_over_jita_reaching": 2
+ "types": 3706,
+ "types_also_in_jita": 3706,
+ "types_bid_over_jita_reaching": 1
 }

@@ -1731,6 +1731,7 @@ type_id,name,volume,group_id
 25611,Current Pump,0.01,754
 25612,Trigger Unit,0.01,754
 25613,,0.01,754
+25615,,0.01,754
 25616,Artificial Neural Network,0.01,754
 25617,Power Circuit,0.01,754
 25618,,0.01,754
@@ -1771,6 +1772,7 @@ type_id,name,volume,group_id
 26302,Large Trimark Armor Pump II,20,773
 26310,Large Low Friction Nozzle Joints II,20,
 26312,Large Polycarbon Engine Housing II,20,782
+26318,Large Auxiliary Thrusters II,,
 26322,,20,
 26324,,20,
 26326,Large Drone Durability Enhancer II,,
@@ -2301,7 +2303,7 @@ type_id,name,volume,group_id
 33529,High-grade Ascendancy Omega,1,300
 33539,Shattered Villard Wheel,0.1,526
 33557,Mid-grade Ascendancy Beta,1,300
-33561,,1,300
+33561,Mid-grade Ascendancy Epsilon,1,300
 33563,,1,300
 33618,,0.1,314
 33619,Rogue Drone 43-X Nexus Chip,0.1,314
@@ -3492,6 +3494,7 @@ type_id,name,volume,group_id
 90734,Mining Laser Efficiency Charge Blueprint,0.01,1810
 90739,Historic Yoiul Festival SKIN Crate,1,1194
 91105,,0.1,4843
+91121,Icelink Reflection - Unlimited,,
 91174,Perseverance,5000,420
 91233,Perseverance Blueprint Crate,1,1194
 91238,Paladin Aurora Universalis SKIN,,
