@@ -1762,7 +1762,7 @@ type_id,name,volume,group_id
 26088,Large Core Defense Field Extender I,20,774
 26288,Large Explosive Armor Reinforcer II,20,773
 26290,Large Kinetic Armor Reinforcer II,20,773
-26292,,20,773
+26292,Large Thermal Armor Reinforcer II,20,773
 26294,Large Auxiliary Nano Pump II,20,
 26296,Large Nanobot Accelerator II,20,773
 26302,Large Trimark Armor Pump II,20,773
@@ -1889,6 +1889,7 @@ type_id,name,volume,group_id
 27455,Dread Guristas Nova Heavy Missile,,
 27459,,0.05,
 27465,Legion Scourge Auto-Targeting Cruise Missile,,
+27477,Legion Nova Auto-Targeting Cruise Missile,,
 27483,Legion Mjolnir Auto-Targeting Heavy Missile,0.03,395
 27489,Legion Scourge Auto-Targeting Heavy Missile,0.03,395
 27507,Legion Mjolnir Auto-Targeting Light Missile,0.015,394
@@ -2666,7 +2667,7 @@ type_id,name,volume,group_id
 43898,,20,
 43920,Standup M-Set Equipment Manufacturing Material Efficiency I,10,1816
 44102,Defender Launcher I,5,512
-44109,,20,501
+44109,Display Launcher,20,501
 44993,Pacifier,2500,830
 44995,,10000,833
 44996,Marshal,50000,898

@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.0959,
- "buy_orders": 5618,
- "buy_orders_reaching_jita": 5531,
+ "ask_ratio_median": 1.1007,
+ "buy_orders": 5620,
+ "buy_orders_reaching_jita": 5532,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5929,
- "sell_orders": 311,
- "share_ask_below_jita": 0.2724,
+ "orders": 5927,
+ "sell_orders": 307,
+ "share_ask_below_jita": 0.2598,
  "structure_id": 1042508032148,
- "t": 1798430479.8905423,
+ "t": 1798437676.7968469,
  "top_ask_below_jita": [
   {
    "best_ask": 7900000.0,
@@ -115,16 +115,8 @@
    "type_id": 25719
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 18550000.0,
-   "gap": 0.0054,
-   "name": "Strong Blue Pill Booster",
-   "s_bid_reach": 18650000.0,
-   "type_id": 10156
-  }
- ],
- "types": 3703,
- "types_also_in_jita": 3703,
- "types_bid_over_jita_reaching": 1
+ "top_bid_over_jita": [],
+ "types": 3697,
+ "types_also_in_jita": 3697,
+ "types_bid_over_jita_reaching": 0
 }
