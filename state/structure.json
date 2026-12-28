@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1104,
- "buy_orders": 5632,
- "buy_orders_reaching_jita": 5547,
+ "ask_ratio_median": 1.1101,
+ "buy_orders": 5664,
+ "buy_orders_reaching_jita": 5579,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5937,
- "sell_orders": 305,
- "share_ask_below_jita": 0.245,
+ "orders": 5971,
+ "sell_orders": 307,
+ "share_ask_below_jita": 0.249,
  "structure_id": 1042508032148,
- "t": 1798484530.9851992,
+ "t": 1798488091.6572185,
  "top_ask_below_jita": [
   {
    "best_ask": 300000000.0,
@@ -52,8 +52,8 @@
    "type_id": 45877
   },
   {
-   "best_ask": 477.8,
-   "gap": 0.4768,
+   "best_ask": 475.0,
+   "gap": 0.4737,
    "name": "",
    "s_ask": 250.0,
    "type_id": 90480
@@ -117,35 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 220500000.0,
-   "gap": 0.0005,
-   "name": "Radical Drone Damage Amplifier Mutaplasmid",
-   "s_bid_reach": 220600000.0,
-   "type_id": 60476
-  },
-  {
-   "best_bid": 24510000.0,
-   "gap": 0.0004,
-   "name": "Exigent Medium Drone Firepower Mutaplasmid",
-   "s_bid_reach": 24520000.0,
-   "type_id": 60473
-  },
-  {
-   "best_bid": 3710000.0,
+   "best_bid": 3094000.0,
    "gap": 0.0003,
-   "name": "Torpedo Launcher II",
-   "s_bid_reach": 3711000.0,
-   "type_id": 2420
-  },
-  {
-   "best_bid": 924200000.0,
-   "gap": 0.0002,
-   "name": "Mid-grade Nomad Omega",
-   "s_bid_reach": 924400000.0,
-   "type_id": 28801
+   "name": "",
+   "s_bid_reach": 3095000.0,
+   "type_id": 32122
   }
  ],
- "types": 3699,
- "types_also_in_jita": 3699,
- "types_bid_over_jita_reaching": 4
+ "types": 3705,
+ "types_also_in_jita": 3705,
+ "types_bid_over_jita_reaching": 1
 }
