@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1007,
- "buy_orders": 5620,
- "buy_orders_reaching_jita": 5532,
+ "ask_ratio_median": 1.0903,
+ "buy_orders": 5611,
+ "buy_orders_reaching_jita": 5522,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5927,
+ "orders": 5918,
  "sell_orders": 307,
- "share_ask_below_jita": 0.2598,
+ "share_ask_below_jita": 0.2677,
  "structure_id": 1042508032148,
- "t": 1798437676.7968469,
+ "t": 1798439719.3657866,
  "top_ask_below_jita": [
   {
    "best_ask": 7900000.0,
@@ -59,6 +59,13 @@
    "type_id": 34650
   },
   {
+   "best_ask": 477.8,
+   "gap": 0.4768,
+   "name": "",
+   "s_ask": 250.0,
+   "type_id": 90480
+  },
+  {
    "best_ask": 19000000.0,
    "gap": 0.4737,
    "name": "",
@@ -106,17 +113,39 @@
    "name": "",
    "s_ask": 13750000.0,
    "type_id": 45827
-  },
-  {
-   "best_ask": 225000.0,
-   "gap": 0.4,
-   "name": "",
-   "s_ask": 135000.0,
-   "type_id": 25719
   }
  ],
- "top_bid_over_jita": [],
- "types": 3697,
- "types_also_in_jita": 3697,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 77520.0,
+   "gap": 0.0003,
+   "name": "Datacore - Minmatar Starship Engineering",
+   "s_bid_reach": 77540.0,
+   "type_id": 20172
+  },
+  {
+   "best_bid": 75570.0,
+   "gap": 0.0001,
+   "name": "Datacore - Nanite Engineering",
+   "s_bid_reach": 75580.0,
+   "type_id": 20416
+  },
+  {
+   "best_bid": 90200.0,
+   "gap": 0.0001,
+   "name": "Datacore - Quantum Physics",
+   "s_bid_reach": 90210.0,
+   "type_id": 20414
+  },
+  {
+   "best_bid": 95110.0,
+   "gap": 0.0001,
+   "name": "Datacore - Laser Physics",
+   "s_bid_reach": 95120.0,
+   "type_id": 20413
+  }
+ ],
+ "types": 3696,
+ "types_also_in_jita": 3696,
+ "types_bid_over_jita_reaching": 4
 }
