@@ -56,6 +56,7 @@ type_id,name,volume,group_id
 644,Typhoon,50000,27
 645,Dominix,50000,27
 648,Badger,20000,28
+651,,20000,28
 652,,20000,28
 655,Epithal,20000,28
 686,,0.01,
@@ -86,7 +87,7 @@ type_id,name,volume,group_id
 1818,Scourge Auto-Targeting Heavy Missile I,0.03,395
 1820,Mjolnir Auto-Targeting Heavy Missile I,0.03,395
 1826,Scourge Auto-Targeting Cruise Missile I,0.05,396
-1828,,0.05,396
+1828,Mjolnir Auto-Targeting Cruise Missile I,0.05,396
 1830,,0.05,
 1832,,0.05,396
 1855,,5,
@@ -2925,7 +2926,7 @@ type_id,name,volume,group_id
 49924,Vedmak Blackfire Steel SKIN,0.01,1950
 50149,Kronos Caille Neon SKIN,0.01,
 50153,Nemesis Caille Neon SKIN,,
-52224,,1,1964
+52224,Decayed Damage Control Mutaplasmid,1,1964
 52225,Gravid Damage Control Mutaplasmid,1,1964
 52226,Unstable Damage Control Mutaplasmid,1,1964
 52228,Decayed Assault Damage Control Mutaplasmid,,
