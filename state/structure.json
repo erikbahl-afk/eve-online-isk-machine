@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.0918,
- "buy_orders": 5640,
- "buy_orders_reaching_jita": 5553,
+ "buy_orders": 5637,
+ "buy_orders_reaching_jita": 5550,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5958,
+ "orders": 5955,
  "sell_orders": 318,
- "share_ask_below_jita": 0.272,
+ "share_ask_below_jita": 0.2682,
  "structure_id": 1042508032148,
- "t": 1798415724.378838,
+ "t": 1798416078.4029307,
  "top_ask_below_jita": [
   {
    "best_ask": 7900000.0,
@@ -117,28 +117,35 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 1438000.0,
+   "best_bid": 56310000.0,
    "gap": 0.0007,
-   "name": "",
-   "s_bid_reach": 1439000.0,
-   "type_id": 30746
+   "name": "Gist X-Type EM Shield Hardener",
+   "s_bid_reach": 56350000.0,
+   "type_id": 19281
   },
   {
-   "best_bid": 191200.0,
+   "best_bid": 6306000.0,
    "gap": 0.0005,
-   "name": "",
-   "s_bid_reach": 191300.0,
-   "type_id": 30744
+   "name": "Huntsman SW-600-I",
+   "s_bid_reach": 6309000.0,
+   "type_id": 92034
   },
   {
-   "best_bid": 28300000.0,
-   "gap": 0.0004,
-   "name": "Centum C-Type Thermal Energized Membrane",
-   "s_bid_reach": 28310000.0,
-   "type_id": 18847
+   "best_bid": 4402000.0,
+   "gap": 0.0002,
+   "name": "'Dunk' Salvage Drone",
+   "s_bid_reach": 4403000.0,
+   "type_id": 55761
+  },
+  {
+   "best_bid": 63410000.0,
+   "gap": 0.0002,
+   "name": "Pithum A-Type Medium Remote Shield Booster",
+   "s_bid_reach": 63420000.0,
+   "type_id": 19151
   }
  ],
- "types": 3707,
- "types_also_in_jita": 3707,
- "types_bid_over_jita_reaching": 3
+ "types": 3705,
+ "types_also_in_jita": 3705,
+ "types_bid_over_jita_reaching": 4
 }

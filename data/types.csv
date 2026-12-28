@@ -23,7 +23,7 @@ type_id,name,volume,group_id
 267,,0.05,89
 380,Small Shield Extender II,5,38
 421,,5,43
-438,,5,46
+438,1MN Afterburner II,5,46
 440,5MN Microwarpdrive II,10,46
 448,Warp Scrambler II,5,52
 462,,50,53
@@ -1661,7 +1661,7 @@ type_id,name,volume,group_id
 24509,,0.03,655
 24511,Inferno Fury Heavy Missile,0.03,655
 24513,,0.03,655
-24515,,0.03,
+24515,,0.03,655
 24517,Mjolnir Precision Heavy Missile,0.03,655
 24519,Nova Rage Torpedo,0.05,657
 24521,Scourge Rage Torpedo,0.05,657
@@ -2386,6 +2386,7 @@ type_id,name,volume,group_id
 34278,Polarized Light Neutron Blaster,5,74
 34280,Polarized Heavy Neutron Blaster,10,74
 34282,Polarized Neutron Blaster Cannon,20,74
+34284,Polarized 200mm AutoCannon,,
 34290,Polarized Rocket Launcher,5,507
 34292,,10,771
 34294,Polarized Torpedo Launcher,20,508
@@ -2599,6 +2600,7 @@ type_id,name,volume,group_id
 41498,Capital I-a Enduring Armor Repairer,1000,62
 41503,Capital Ancillary Armor Repairer,1000,1199
 41504,,1000,1156
+41506,,1000,40
 41507,Capital Shield Booster II,1000,40
 41525,Capital Flex Armor Hardener II,1000,1699
 41528,Capital Flex Shield Hardener II,1000,1700
@@ -2978,6 +2980,7 @@ type_id,name,volume,group_id
 53986,Signal-15 'Needlejack' Filament,0.1,4041
 54162,Bouquet of Flowers,1,1194
 54364,,0.1,1088
+54375,,0.1,1088
 54376,,0.1,1088
 54382,,0.1,1088
 54393,High-grade Hydra Beta,1,300
@@ -3487,6 +3490,7 @@ type_id,name,volume,group_id
 91247,,0.01,1950
 91248,,0.01,1950
 91251,Pioneer Consortium Issue Aurora Universalis SKIN,,
+91256,,0.01,1950
 91260,Odysseus Aurora Universalis SKIN,,
 91283,Hulk Refined Resourcer SKIN,,
 91619,Golem Media Miasma SKIN,0.01,1950
@@ -3812,9 +3816,11 @@ type_id,name,volume,group_id
 98845,Imperial Navy Stasis Webifier,5,65
 98869,Sansha Ship Blueprint Crate,1,1194
 98870,Yoiul Kattar Mask Crate,1,1194
+98874,,1,1194
 99213,,0.01,1950
 99214,Coercer Navy Issue Frost Thorn SKIN,0.01,1950
 99215,,0.01,1950
+99216,,0.01,1950
 99217,,0.01,1950
 99218,,0.01,1950
 99219,,0.01,1950
