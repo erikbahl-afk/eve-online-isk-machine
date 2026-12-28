@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sun 27 Dec 17:43 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Sun 27 Dec 18:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 35 · **Est. time:** 22 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -74,7 +74,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 |---|---|---|---|---|---|
 | 9 | ☐ Barrage XL | 935.70 | **936.10** | 1,698 | 936.00 |
 | 10 | ☐ Compact Compounds | 146,700 | **146,700** | 161,700 | 146,600 |
-| 11 | ☐ Eifyr and Co. 'Alchemist' Biology BY-805 | 14,520,000 | **14,600,000** | 17,570,000 | 14,590,000 |
+| 11 | ☐ Eifyr and Co. 'Alchemist' Biology BY-805 | 14,520,000 | **14,610,000** | 17,570,000 | 14,600,000 |
 | 12 | ☐ Gistum A-Type Medium Remote Shield Booster | 97,950,000 | **98,010,000** | 117,500,000 | 98,000,000 |
 | 13 | ☐ Low-grade Amulet Delta | 35,560,000 | **36,450,000** | 59,710,000 | 36,440,000 |
 | 14 | ☐ Unstable Strip Miner Mutaplasmid | 3,480,000 | **3,480,000** | 3,997,000 | 3,479,000 |
@@ -84,7 +84,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 15 | ☐ Aberrant Kangite | 9,451 | **80.42** | 91.86 | 80.41 |
+| 15 | ☐ Aberrant Kangite | 9,451 | **80.42** | 91.77 | 80.41 |
 | 16 | ☐ Compressed Scordite III-Grade | 3 | **18.51** | 19.30 | 18.50 |
 | 17 | ☐ Information Command Mindlink | 4 | **34,220,000** | 38,000,000 | 34,210,000 |
 | 18 | ☐ Inherent Implants 'Highwall' Mining MX-1003 | 1 | **19,210,000** | 20,810,000 | 19,200,000 |
@@ -96,10 +96,10 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 19 | ☐ Compressed Eifyrium | 4,190 | **4,189** | 1,889 | 4,190 |
-| 20 | ☐ Compressed Eifyrium | 2,699 | **4,189** | 1,889 | 4,190 |
+| 19 | ☐ Compressed Eifyrium | 4,190 | **3,998** | 1,889 | 3,999 |
+| 20 | ☐ Compressed Eifyrium | 2,699 | **3,998** | 1,889 | 3,999 |
 | 21 | ☐ Dread Guristas Rocket Launcher | 37,470,000 | **37,470,000** | 37,141,300 | 37,480,000 |
-| 22 | ☐ Unstable Strip Miner Mutaplasmid | 4,687,000 | **4,661,000** | 3,579,000 | 4,662,000 |
+| 22 | ☐ Unstable Strip Miner Mutaplasmid | 4,687,000 | **4,660,000** | 3,579,000 | 4,661,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -107,7 +107,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 23 | ☐ Compact Compounds | 73 | **182,900** | 152,600 | 183,000 |
-| 24 | ☐ Unstable Strip Miner Mutaplasmid | 4 | **4,661,000** | 3,620,000 | 4,662,000 |
+| 24 | ☐ Unstable Strip Miner Mutaplasmid | 4 | **4,660,000** | 3,620,000 | 4,661,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._

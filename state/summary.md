@@ -1,4 +1,4 @@
-# Summary · Sun 27 Dec 17:43 PST
+# Summary · Sun 27 Dec 18:00 PST
 
 Updated every ~2 hours. **Your real character** is the first section; everything after it is the **practice trader** (pretend ISK, real market data). Each section starts with a line on how to read it.
 
@@ -110,11 +110,11 @@ _Market size = ISK spent per day buying from sell orders in that station. Items 
 
 | Hub | Market size/day | Station items | Station profit/day | Import items | Import profit/day |
 |---|---|---|---|---|---|
-| jita | 5.59T | 672 | 232.90M | - | - |
-| amarr | 573.07B | 123 | 126.24M | 92 | 316.46M |
-| dodixie | 173.18B | 16 | 29.85M | 84 | 279.56M |
-| rens | 26.10B | 2 | 2.64M | 17 | 71.70M |
-| hek | 89.76B | 3 | 8.26M | 37 | 217.10M |
+| jita | 5.59T | 685 | 232.94M | - | - |
+| amarr | 573.35B | 127 | 129.18M | 89 | 310.31M |
+| dodixie | 173.15B | 16 | 29.77M | 80 | 276.73M |
+| rens | 26.09B | 2 | 2.64M | 17 | 71.61M |
+| hek | 89.61B | 4 | 9.51M | 37 | 216.22M |
 
 ## 8. Best items to trade inside Jita
 _Buy at the highest buy price + 1 tick, sell at the lowest sell price − 1 tick. Margin is after all fees. On top = how much of the time between your logins our order would stay the best price before a rival undercuts it (sell side / buy side). Limited by = which resource it eats most: order slots, ISK, or your time._
@@ -122,35 +122,35 @@ _Buy at the highest buy price + 1 tick, sell at the lowest sell price − 1 tick
 | Item | Buy → sell price | Margin | Sold per day | On top (sell/buy) | Profit/day | Limited by |
 |---|---|---|---|---|---|---|
 | Information Command Mindlink | 34.22M → 42.99M | 18.0% | 1.4 | 57% / 61% | 8.50M | time |
-| Zainou 'Beancounter' Science SC-805 | 127.70M → 169.50M | 24.8% | 0.3 | 51% / 36% | 8.37M | time |
-| Corelum B-Type 50MN Microwarpdrive | 227.70M → 316.10M | 30.6% | 0.1 | 24% / 17% | 9.52M | time |
-| Low-grade Amulet Delta | 36.45M → 67.54M | 74.8% | 0.3 | 48% / 34% | 8.18M | time |
-| 26420 | 75.79M → 94.78M | 17.5% | 0.5 | 65% / 90% | 6.00M | time |
-| Echelon | 126.20M → 182.80M | 36.3% | 0.2 | 63% / 50% | 6.95M | time |
-| Yan Jung Tachyon Stetoscope | 67.97M → 81.93M | 13.2% | 0.9 | 53% / 41% | 7.77M | ISK |
-| Inherent Implants 'Highwall' Mining MX-1003 | 19.21M → 23.54M | 15.1% | 3.1 | 24% / 22% | 8.43M | time |
-| Standup Cloning Center I | 178.80M → 237.90M | 25.1% | 0.2 | 26% / 20% | 8.42M | time |
-| Low-grade Nirvana Omega | 126.30M → 177.90M | 32.5% | 0.2 | 49% / 20% | 7.81M | time |
-| Eifyr and Co. 'Alchemist' Biology BY-805 | 14.60M → 19.88M | 28.0% | 1.7 | 57% / 47% | 6.91M | time |
-| Dread Guristas Stasis Webifier | 32.96M → 42.35M | 20.7% | 1.3 | 23% / 23% | 8.28M | time |
+| Zainou 'Beancounter' Science SC-805 | 127.70M → 169.50M | 24.8% | 0.3 | 51% / 36% | 8.35M | time |
+| Corelum B-Type 50MN Microwarpdrive | 227.70M → 316.10M | 30.6% | 0.1 | 24% / 17% | 9.50M | time |
+| Low-grade Amulet Delta | 36.45M → 67.54M | 74.8% | 0.3 | 48% / 34% | 8.16M | time |
+| 26420 | 75.79M → 94.78M | 17.5% | 0.5 | 65% / 90% | 5.99M | time |
+| Yan Jung Tachyon Stetoscope | 67.97M → 82.19M | 13.5% | 0.9 | 53% / 41% | 7.98M | ISK |
+| Echelon | 126.20M → 182.80M | 36.3% | 0.2 | 63% / 50% | 6.94M | time |
+| Standup Cloning Center I | 178.80M → 238.00M | 25.1% | 0.2 | 26% / 20% | 8.43M | time |
+| Inherent Implants 'Highwall' Mining MX-1003 | 19.21M → 23.54M | 15.1% | 3.1 | 24% / 22% | 8.44M | time |
+| Low-grade Nirvana Omega | 126.30M → 177.90M | 32.5% | 0.2 | 49% / 20% | 7.80M | time |
+| Roden’s Modified Nanofiber Internal Structure | 250.10M → 320.90M | 20.6% | 0.2 | 23% / 21% | 8.35M | time |
+| Dread Guristas Stasis Webifier | 32.96M → 42.35M | 20.7% | 1.3 | 23% / 23% | 8.26M | time |
 
 ## 9. Best items to import Jita → Amarr
 _Buy from Jita sellers, ship by courier, sell just under the cheapest seller there. Margin is after shipping and fees. m³ = cargo volume per unit._
 
 | Item | Jita price → sell price | m³ | Margin | Sold per day | On top | Profit/day | Limited by |
 |---|---|---|---|---|---|---|---|
-| Oscillator Capacitor Unit | 34.01k → 61.05k | 1.0 | 66.2% | 861.7 | 51% | 19.31M | time |
-| Cenotaph | 477.10M → 732.70M | 15,000.0 | 41.5% | 0.3 | 49% | 51.29M | ISK |
-| 'Augmented' Acolyte | 15.99M → 25.37M | 5.0 | 46.3% | 2.2 | 23% | 16.32M | time |
-| Cryostatic Estimator | 2.52M → 3.50M | 0.1 | 27.7% | 21.0 | 22% | 14.45M | time |
-| Stormbringer | 346.90M → 460.80M | 10,000.0 | 21.8% | 0.3 | 25% | 22.54M | ISK |
-| 'Augmented' Infiltrator | 24.99M → 42.37M | 10.0 | 56.7% | 0.8 | 25% | 11.05M | time |
-| Caldari Navy Cloaking Device | 25.00M → 38.72M | 100.0 | 42.7% | 1.0 | 48% | 10.13M | time |
-| Poteque 'Prospector' Astrometric Rangefinding AR-806 | 26.46M → 39.77M | 1.0 | 38.4% | 1.0 | 24% | 10.37M | time |
-| Pulse Shield Emitter | 28.00k → 35.99k | 1.0 | 17.7% | 1715.1 | 79% | 8.45M | time |
-| Inherent Implants 'Noble' Repair Systems RS-605 | 120.80M → 160.40M | 1.0 | 21.7% | 0.3 | 78% | 8.46M | time |
-| Mining Laser Upgrade II | 286.80k → 584.90k | 5.0 | 89.4% | 36.7 | 25% | 9.37M | time |
-| Unstable Medium Armor Repairer Mutaplasmid | 6.85M → 14.98M | 1.0 | 103.5% | 0.9 | 84% | 6.71M | time |
+| Oscillator Capacitor Unit | 34.01k → 61.05k | 1.0 | 66.2% | 860.1 | 51% | 19.27M | time |
+| Cenotaph | 477.10M → 732.70M | 15,000.0 | 41.5% | 0.3 | 49% | 51.21M | ISK |
+| 'Augmented' Acolyte | 15.99M → 25.34M | 5.0 | 46.1% | 2.2 | 23% | 16.21M | time |
+| Cryostatic Estimator | 2.52M → 3.50M | 0.1 | 27.7% | 21.0 | 22% | 14.44M | time |
+| Stormbringer | 346.90M → 460.80M | 10,000.0 | 21.8% | 0.3 | 25% | 22.56M | ISK |
+| 'Augmented' Infiltrator | 24.99M → 42.37M | 10.0 | 56.7% | 0.8 | 25% | 10.98M | time |
+| Caldari Navy Cloaking Device | 24.98M → 38.72M | 100.0 | 42.8% | 0.9 | 47% | 10.05M | time |
+| Poteque 'Prospector' Astrometric Rangefinding AR-806 | 26.46M → 39.74M | 1.0 | 38.3% | 1.0 | 24% | 10.30M | time |
+| Pulse Shield Emitter | 27.99k → 35.99k | 1.0 | 17.7% | 1715.1 | 79% | 8.47M | time |
+| Inherent Implants 'Noble' Repair Systems RS-605 | 120.80M → 160.40M | 1.0 | 21.7% | 0.3 | 78% | 8.44M | time |
+| Unstable Medium Armor Repairer Mutaplasmid | 6.85M → 14.98M | 1.0 | 103.5% | 0.9 | 84% | 6.70M | time |
+| Mobile Cynosural Beacon | 32.20M → 39.90M | 400.0 | 13.3% | 3.2 | 25% | 13.34M | ISK |
 
 ## 10. Cornering watchlist (read-only, nothing is traded)
 _Items where buying out the cheapest few sell orders and relisting higher would pay on paper. We only watch them, to learn whether such prices hold or get undercut._
@@ -158,25 +158,25 @@ _Items where buying out the cheapest few sell orders and relisting higher would 
 | Hub | Item | Cheapest now | Buy out | Cost | Relist at | Paper profit | Return | Days to sell | Rival updates/day |
 |---|---|---|---|---|---|---|---|---|---|
 | jita | Abyssal Ore Processing | 24.10M | 2 orders / 16 units | 385.80M | 36.05M | 162.88M | 42% | 2.8 | 1.8 |
-| jita | Polarized 200mm AutoCannon | 1.60M | 7 orders / 223 units | 375.52M | 2.47M | 148.02M | 39% | 5.2 | 3.0 |
 | jita | Zainou 'Deadeye' Target Navigation Prediction TN-902 | 7.99M | 5 orders / 39 units | 311.71M | 12.12M | 137.93M | 44% | 7.5 | 2.5 |
-| amarr | Large Pulse Laser Specialization | 7.92M | 6 orders / 19 units | 171.86M | 15.88M | 115.15M | 67% | 6.6 | 0.0 |
-| jita | Inherent Implants 'Squire' Capacitor Emission Systems ES-703 | 19.29M | 2 orders / 14 units | 270.06M | 28.67M | 111.75M | 41% | 7.2 | 0.8 |
+| amarr | Large Pulse Laser Specialization | 7.92M | 6 orders / 19 units | 171.86M | 15.88M | 115.15M | 67% | 6.7 | 0.0 |
+| jita | Inherent Implants 'Squire' Capacitor Emission Systems ES-703 | 19.29M | 2 orders / 14 units | 270.06M | 28.67M | 111.75M | 41% | 7.3 | 0.8 |
 | jita | Compressed Veldspar 0-Grade | 7.52 | 12 orders / 40,160,072 units | 329.11M | 11.52 | 110.98M | 34% | 3.4 | 1.3 |
 | jita | Advanced Armor Layering | 15.74M | 3 orders / 16 units | 252.40M | 23.81M | 109.99M | 44% | 3.0 | 0.8 |
 | jita | Advanced Broker Relations | 21.33M | 3 orders / 17 units | 376.59M | 29.99M | 108.39M | 29% | 4.0 | 2.0 |
 | jita | Zainou 'Deadeye' Medium Hybrid Turret MH-803 | 19.34M | 4 orders / 14 units | 272.32M | 28.30M | 104.57M | 38% | 3.6 | 2.3 |
-| jita | Kinetic Shield Amplifier II | 627.20k | 19 orders / 557 units | 352.96M | 830.80k | 87.24M | 25% | 6.1 | 2.3 |
+| jita | Kinetic Shield Amplifier II | 627.20k | 19 orders / 556 units | 352.33M | 830.80k | 87.08M | 25% | 6.1 | 2.3 |
+| jita | Coreli B-Type 5MN Microwarpdrive | 39.38M | 5 orders / 8 units | 315.85M | 52.87M | 86.49M | 27% | 8.8 | 2.8 |
 
 ## 11. Data health
 _Is the market data flowing? Orders = orders seen in the station · Hours today = hours of data collected since 00:00 UTC · Trades seen = trades inferred since the last snapshot. Any note means something went wrong._
 
 | Hub | Orders | Hours today | Trades seen | Note |
 |---|---|---|---|---|
-| jita | 382,445 | 1.8 | 6,949 |  |
-| amarr | 134,494 | 1.8 | 2,594 |  |
-| dodixie | 75,070 | 1.8 | 1,375 |  |
-| rens | 35,047 | 1.8 | 349 |  |
-| hek | 43,005 | 1.8 | 642 |  |
+| jita | 382,245 | 2.2 | 2,248 |  |
+| amarr | 134,462 | 2.1 | 675 |  |
+| dodixie | 75,069 | 2.1 | 298 |  |
+| rens | 35,058 | 2.1 | 27 |  |
+| hek | 43,063 | 2.2 | 76 |  |
 
-_This run took 44 s (market data 18 s, stats and character 4 s, experiments 19 s, main portfolio 2 s, cornering scan 0 s, ESI back-off 0 s; 1,452 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._
+_This run took 86 s (market data 44 s, stats and character 10 s, experiments 29 s, main portfolio 2 s, cornering scan 0 s, ESI back-off 2 s; 1,442 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._

@@ -920,6 +920,7 @@ type_id,name,volume,group_id
 15905,Caldari Navy Shield Boost Amplifier,5,338
 15907,Republic Fleet Shield Boost Amplifier,5,338
 15909,Caldari Navy EM Shield Amplifier,5,295
+15917,Republic Fleet EM Shield Amplifier,,
 15925,Caldari Navy Small Graviton Smartbomb,5,72
 15931,Caldari Navy Large Graviton Smartbomb,50,72
 15935,Republic Fleet Small Proton Smartbomb,5,72
