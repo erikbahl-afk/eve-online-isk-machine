@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1103,
- "buy_orders": 5619,
- "buy_orders_reaching_jita": 5531,
+ "ask_ratio_median": 1.1104,
+ "buy_orders": 5648,
+ "buy_orders_reaching_jita": 5563,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5925,
- "sell_orders": 306,
- "share_ask_below_jita": 0.256,
+ "orders": 5953,
+ "sell_orders": 305,
+ "share_ask_below_jita": 0.253,
  "structure_id": 1042508032148,
- "t": 1798473698.6095138,
+ "t": 1798480904.562499,
  "top_ask_below_jita": [
   {
    "best_ask": 300000000.0,
@@ -17,8 +17,8 @@
    "type_id": 21260
   },
   {
-   "best_ask": 7900000.0,
-   "gap": 0.8241,
+   "best_ask": 7899000.0,
+   "gap": 0.824,
    "name": "",
    "s_ask": 1390000.0,
    "type_id": 53053
@@ -36,13 +36,6 @@
    "name": "",
    "s_ask": 9000000.0,
    "type_id": 47310
-  },
-  {
-   "best_ask": 2099000.0,
-   "gap": 0.5236,
-   "name": "",
-   "s_ask": 1000000.0,
-   "type_id": 45815
   },
   {
    "best_ask": 36610000.0,
@@ -113,18 +106,67 @@
    "name": "",
    "s_ask": 60000000.0,
    "type_id": 47320
+  },
+  {
+   "best_ask": 123600000.0,
+   "gap": 0.3932,
+   "name": "",
+   "s_ask": 75000000.0,
+   "type_id": 48223
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 258300000.0,
-   "gap": 0.0008,
-   "name": "Glorified Unstable Magnetic Field Stabilizer Mutaplasmid",
-   "s_bid_reach": 258500000.0,
-   "type_id": 85668
+   "best_bid": 1163.0,
+   "gap": 0.0086,
+   "name": "Republic Fleet EMP L",
+   "s_bid_reach": 1173.0,
+   "type_id": 21894
+  },
+  {
+   "best_bid": 133600000.0,
+   "gap": 0.0007,
+   "name": "",
+   "s_bid_reach": 133700000.0,
+   "type_id": 57809
+  },
+  {
+   "best_bid": 33180000.0,
+   "gap": 0.0006,
+   "name": "",
+   "s_bid_reach": 33200000.0,
+   "type_id": 19343
+  },
+  {
+   "best_bid": 7329000.0,
+   "gap": 0.0004,
+   "name": "Proximity-5 'Extraction' Filament",
+   "s_bid_reach": 7332000.0,
+   "type_id": 56068
+  },
+  {
+   "best_bid": 24650.0,
+   "gap": 0.0004,
+   "name": "Nanite Repair Paste",
+   "s_bid_reach": 24660.0,
+   "type_id": 28668
+  },
+  {
+   "best_bid": 2599000.0,
+   "gap": 0.0004,
+   "name": "X-Large Ancillary Shield Booster",
+   "s_bid_reach": 2600000.0,
+   "type_id": 32780
+  },
+  {
+   "best_bid": 37080000.0,
+   "gap": 0.0003,
+   "name": "Loki Defensive - Covert Reconfiguration",
+   "s_bid_reach": 37090000.0,
+   "type_id": 45595
   }
  ],
- "types": 3700,
- "types_also_in_jita": 3700,
- "types_bid_over_jita_reaching": 1
+ "types": 3706,
+ "types_also_in_jita": 3706,
+ "types_bid_over_jita_reaching": 7
 }

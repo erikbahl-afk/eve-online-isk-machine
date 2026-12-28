@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1793915372.8054109,
-  "text": "Liquidation value is 67% of net worth (3.24B of 4.84B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 67% of net worth (3.23B of 4.84B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
@@ -105,7 +105,7 @@
   "key": "stale_sell:173",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Crystalline Carbonide Armor Plate in amarr still has 29,076 left after 7 days (repriced 3 d ago: step-down working)."
+  "text": "Sell order for Crystalline Carbonide Armor Plate in amarr still has 28,266 left after 7 days (repriced 3 d ago: step-down working)."
  },
  {
   "key": "stale_sell:175",
@@ -153,13 +153,13 @@
   "key": "stale_stock:jita:2506",
   "severity": "info",
   "since": 1798351240.0985131,
-  "text": "60 \u00d7 Mjolnir Torpedo unsold in the jita hangar for 8 days."
+  "text": "60 \u00d7 Mjolnir Torpedo unsold in the jita hangar for 9 days."
  },
  {
   "key": "stale_stock:jita:30024",
   "severity": "info",
   "since": 1796688032.8351166,
-  "text": "1 \u00d7 Cartesian Temporal Coordinator unsold in the jita hangar for 29 days."
+  "text": "1 \u00d7 Cartesian Temporal Coordinator unsold in the jita hangar for 30 days."
  },
  {
   "key": "stale_stock:jita:62455",
@@ -171,7 +171,7 @@
   "key": "stale_stock:jita:62519",
   "severity": "info",
   "since": 1797314429.0253208,
-  "text": "5 \u00d7 Compressed Veldspar IV-Grade unsold in the jita hangar for 20 days."
+  "text": "5 \u00d7 Compressed Veldspar IV-Grade unsold in the jita hangar for 21 days."
  },
  {
   "key": "stale_stock:jita:62587",
@@ -183,6 +183,6 @@
   "key": "stale_stock:jita:75278",
   "severity": "info",
   "since": 1797314429.0253208,
-  "text": "1 \u00d7 Compressed Mordunium IV-Grade unsold in the jita hangar for 20 days."
+  "text": "1 \u00d7 Compressed Mordunium IV-Grade unsold in the jita hangar for 21 days."
  }
 ]

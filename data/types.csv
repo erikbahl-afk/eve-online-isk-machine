@@ -570,7 +570,7 @@ type_id,name,volume,group_id
 12212,Large Blaster Specialization,,
 12214,Medium Pulse Laser Specialization,,
 12215,Large Pulse Laser Specialization,0.01,255
-12221,Medium Remote Capacitor Transmitter II,10,
+12221,Medium Remote Capacitor Transmitter II,10,67
 12223,Capital Remote Capacitor Transmitter II,1000,67
 12235,Amarr Control Tower,8000,365
 12237,,8000,363
@@ -939,7 +939,7 @@ type_id,name,volume,group_id
 16050,Republic Fleet 200mm Autocannon,5,55
 16053,Republic Fleet 280mm Howitzer Artillery,5,55
 16056,Republic Fleet 720mm Howitzer Artillery,10,55
-16057,Republic Fleet 800mm Repeating Cannon,,
+16057,Republic Fleet 800mm Repeating Cannon,20,55
 16061,Caldari Navy Rapid Light Missile Launcher,10,511
 16062,Caldari Navy Cruise Missile Launcher,20,506
 16064,Caldari Navy Heavy Missile Launcher,10,510
@@ -2105,6 +2105,7 @@ type_id,name,volume,group_id
 31119,Medium Cargohold Optimization I,10,782
 31123,Small Cargohold Optimization II,5,782
 31125,Medium Cargohold Optimization II,10,782
+31127,Capital Cargohold Optimization II,,
 31155,,10,782
 31161,Medium Hyperspatial Velocity Optimizer I,10,782
 31165,Small Hyperspatial Velocity Optimizer II,5,782
@@ -3001,7 +3002,7 @@ type_id,name,volume,group_id
 54403,Mid-grade Hydra Omega,1,300
 54404,Low-grade Hydra Alpha,,
 54407,Low-grade Hydra Delta,,
-54408,,1,300
+54408,Low-grade Hydra Epsilon,1,300
 54534,Black Market 'Valdimar' Drone Navigation DN-701,1,
 54543,Black Market 'Valdimar' Drone Durability DD-1001,,
 54562,Korako's Modified Drone Control Unit,,
@@ -3282,7 +3283,7 @@ type_id,name,volume,group_id
 75279,Compressed Ytirium,0.006,4514
 75282,Compressed Ytirium IV-Grade,0.006,4514
 75283,Compressed Eifyrium,0.16,4515
-75287,Compressed Ducinium,,
+75287,Compressed Ducinium,0.16,4516
 75908,Barghest Red Stargazer SKIN,,
 76178,Hurricane Fleet Issue Versus Blueforce SKIN,,
 76492,,0.01,1950
