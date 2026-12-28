@@ -57,13 +57,13 @@
   "key": "stale_sell:139",
   "severity": "info",
   "since": 1797955235.5182738,
-  "text": "Sell order for Gravid Vorton Tuning System Mutaplasmid in jita still has 3 left after 13 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Gravid Vorton Tuning System Mutaplasmid in jita still has 3 left after 13 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:140",
   "severity": "info",
   "since": 1797955235.5182738,
-  "text": "Sell order for Wightstorm Sunyata Booster IV in jita still has 2 left after 13 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Wightstorm Sunyata Booster IV in jita still has 2 left after 13 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:146",
@@ -75,13 +75,13 @@
   "key": "stale_sell:162",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Golem Exoplanets Hunter SKIN in jita still has 3 left after 7 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Golem Exoplanets Hunter SKIN in jita still has 3 left after 7 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:163",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Typhoon Fleet Issue Capsuleer Elite XX SKIN in jita still has 1 left after 7 days (repriced 0 d ago: step-down working)."
+  "text": "Sell order for Typhoon Fleet Issue Capsuleer Elite XX SKIN in jita still has 1 left after 7 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:168",
@@ -105,7 +105,7 @@
   "key": "stale_sell:173",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Crystalline Carbonide Armor Plate in amarr still has 29,154 left after 7 days (repriced 2 d ago: step-down working)."
+  "text": "Sell order for Crystalline Carbonide Armor Plate in amarr still has 29,084 left after 7 days (repriced 2 d ago: step-down working)."
  },
  {
   "key": "stale_sell:175",
