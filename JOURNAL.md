@@ -1022,3 +1022,16 @@
 - Alerts (25): liq 66% / Typhoon 9.1% / Golem 8.4% / Valdimar 8.4%: the legacy lot (floors are the user's call, memo 12-25). Mjolnir Torpedo 60 × 8 d (new) and the Amarr components / Jita ore: dust.
   Other stale sells: step-down or dust. 10k SP: user. No push lines. Thresholds kept.
 - Next: Mon 12-28: min_history_30 verdict (frees a slot?) and audit. 12-31: imports_only adopt-or-kill. Next Sun: bid ToT vs the 0.25/0.15 floors (skipped today for the thin-ask question).
+
+## 2026-12-28 · audit the picks (Monday)
+- **min_history_30 verdict: adopted** (`pick_min_history_days = 30` in main and every variant). In its window control_fresh bought <30 d items 12-13..12-17 and lost **191M** on them (98251 −125M, 98235 −85M, 98239 −20M, 98243 −18M; winners 98275 +40M, 98283 +14M).
+  The probe made +34M on young items. Without the worst item that's still −66M vs +6M. Since 12-15: probe −0.57% / realized −29M / liq 87%, vs control_fresh −1.05% / −55M / 80%. This repeats main's Wightstorm (−206M) and Cryograph lessons. Probe killed, slot freed.
+- Audited the 24 summary picks (12 Jita station + 12 Amarr import) against 90 d official history. The new guard would drop 3 of them: Unusual Icebound Salvage (15 d old, #2 Jita pick) and Potent / Extended 'Brainfreeze' Cerebral Accelerator (20 d, event items: supply is seeded by the event, so the price only goes down).
+- **Falling prices pass the guards:** Federal Equilibrium Token (#1 Jita pick, 7 d avg 0.59x the 90 d avg; our 7.32M sell price is above the 7 d avg of ~5.5M) and Extended Brainfreeze (0.67x). The 14 d reach check accepts them because of older highs.
+  **Built `pick_min_spike`** (apply_reach drops a pick whose 7 d ÷ 90 d avg is under it). Off in main (0.0). Test added. New regular probe **drop_07** (fresh 5B, 0.7). Success = realized ≥ control_fresh with no worse worst item and liq within 3 pt, judged ~01-11.
+- The other 19 picks: 33–422 d old, 1.6–69 orders/day, 7 d avg 0.88–1.32x. Watch 'Augmented' Infiltrator (Amarr import, 1.58x, just under the 1.6 guard), Corelum B-Type MWD 1.32x and Cenotaph 1.29x (~2 trades/day, ISK-limited).
+- Main holdings outside the legacy lot are small (Jita ore/compressed dust, Amarr components). No new trap among the large positions, so no push. The legacy lot is unchanged and still waits on the user's floor call (memo 12-25).
+- Alerts (32): liq 67% / Typhoon 9.1% / Golem 8.4% / Valdimar 8.4% are the legacy lot. Valdimar is stale 13 d and Boots (new, medium) stale 8 d: both are held at the 0.75 floor, which they can't reach (user's call, Sat). Other stale sells are stepping down or dust.
+  Stale stock (Mjolnir Torpedo, Amarr components, Jita ore) is dust. 10k SP is for the user. No push line hit. Thresholds kept.
+- Slots 6/6: bold imports_only, flex spike_2, regular control_fresh / start_1b / start_1b_imports / drop_07. Not checked (budget): predicted vs actual margin.
+- Next: 12-31 imports_only adopt-or-kill. ~01-03 start_1b_imports. Next Mon: did min_history_30 in main cut any good picks, and how many picks does drop_07 drop?

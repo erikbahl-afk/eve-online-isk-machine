@@ -100,7 +100,8 @@ min_exit_frac = 0.6          # imports: destination buy orders must return >=60%
 max_trend_drop = 0.10        # skip new buys if trade prices fell >10% vs the prior days
 pick_min_reach = 0.25          # picks: official daily trades must reach our ask (and station bid) on >=25% of days
 pick_reach_top = 40          # how many top picks per hub get that check (one history call each)
-pick_min_history_days = 0    # >0: drop checked picks with fewer official history days (new releases); probe min_history_30 from 12-14
+pick_min_history_days = 30   # drop checked picks with <30 official history days (new releases). Adopted 12-28 from probe min_history_30: control_fresh lost 191M on <30 d items 12-13..12-17, the probe made +34M
+pick_min_spike = 0.0         # >0: drop checked picks whose 7 d official avg < that x the 90 d avg (falling price); probe drop_07 from 12-28
 pick_max_spike = 1.6         # drop checked picks whose 7 d official avg > 1.6x the 90 d avg (12-21: automates 3 weeks of manual spike avoids)
 list_after_days = 3          # stock unlisted this long is listed even if the step looks low-value
 aged_min_frac = 0.0002       # ...unless it is dust: under 0.02% of net worth at cost (~1M at 5B), 12-02
@@ -211,11 +212,11 @@ import_min_nw = 500_000_000
 import_hub = "dodixie"
 
 [[variants]]
-name = "min_history_30"
+name = "drop_07"
 kind = "regular"
-note = "audit probe (12-14): pick_min_history_days 30: no new buys in items with <30 d of official history (main holds 0.96B = 19% NW in 6-day-old Wightstorm/Cryo items); judged vs control_fresh on realized, liq, worst position"
+note = "audit probe (12-28): pick_min_spike 0.7: no new buys where the 7 d official avg is under 0.7x the 90 d avg (Federal Equilibrium Token 0.59x, Extended Brainfreeze 0.67x were picks); judged vs control_fresh ~01-11 on realized, liq, worst position"
 [variants.strategy]
-pick_min_history_days = 30
+pick_min_spike = 0.7
 
 # Skill plan for the trading character, in training order (progress shows in state/summary.md once SSO is connected).
 [training]

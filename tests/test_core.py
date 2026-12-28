@@ -786,6 +786,11 @@ def test_apply_reach_drops_price_spikes():
     df = pd.DataFrame({"ask_t": [140.0, 140.0], "q": [1.0, 1.0], "profit_day": [5.0, 9.0]}, index=[1, 2])
     assert list(apply_reach(df, lv, "jita", now, 0.25).index) == [2, 1]
     assert list(apply_reach(df, lv, "jita", now, 0.25, max_spike=1.6).index) == [1]
+    drop = flat.copy()
+    drop.loc[53:, "average"] = 60.0                  # last 7 days at 0.6x: falling price
+    lv2 = PriceLevels(None, {}, days=14, fetch=lambda hub, ty: flat if ty == 1 else drop)
+    assert list(apply_reach(df, lv2, "jita", now, 0.25).index) == [2, 1]
+    assert list(apply_reach(df, lv2, "jita", now, 0.25, min_spike=0.7).index) == [1]
 
 
 def test_no_step_down_when_far_below_next_rival_ask():

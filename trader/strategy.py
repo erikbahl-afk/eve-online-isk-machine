@@ -168,7 +168,7 @@ def seed_candidates(cfg, fees, src_top, dst_stats, dst_top, vols, route, start_w
 
 
 def apply_reach(df, levels, hub, now, min_reach, top_n=40, buy_col=None, sell_col="ask_t", max_check=None,
-                min_age_days=0, max_spike=0.0):
+                min_age_days=0, max_spike=0.0, min_spike=0.0):
     """Scale the top picks by how often official trades reached our prices (same check the sim applies to fills).
 
     reach = share of recent trading days whose official high reached our ask (and, for station bids, whose
@@ -178,6 +178,8 @@ def apply_reach(df, levels, hub, now, min_reach, top_n=40, buy_col=None, sell_co
     by unchecked rows. The unchecked rest keep their place after the checked survivors.
     min_age_days > 0 also drops checked picks with fewer days of official history than that (prices still settling).
     max_spike > 0 also drops checked picks whose 7-day official average is over that multiple of the 90-day one.
+    min_spike > 0 also drops checked picks whose 7-day average is under that multiple (a falling price: 12-28 audit,
+    Federal Equilibrium Token 0.59x and Extended 'Brainfreeze' 0.67x passed the 14-day reach check on older highs).
     """
     if levels is None or df is None or len(df) == 0:
         return df
@@ -197,9 +199,9 @@ def apply_reach(df, levels, hub, now, min_reach, top_n=40, buy_col=None, sell_co
                 age = levels.age_days(hub, ty, now)
                 if age is not None and age < min_age_days:
                     x = 0.0
-            if max_spike and hasattr(levels, "spike_ratio"):
+            if (max_spike or min_spike) and hasattr(levels, "spike_ratio"):
                 sp = levels.spike_ratio(hub, ty, now)
-                if sp is not None and sp > max_spike:
+                if sp is not None and ((max_spike and sp > max_spike) or (min_spike and sp < min_spike)):
                     x = 0.0
             r.append(x)
         head["reach"] = r
