@@ -114,12 +114,6 @@
   "text": "Sell order for Loki Defensive - Adaptive Defense Node in amarr still has 2 left after 7 days (repriced 2 d ago: step-down working)."
  },
  {
-  "key": "stale_sell:46",
-  "severity": "info",
-  "since": 1795536033.3301058,
-  "text": "Sell order for Limited Expanded 'Archiver' Cargo in amarr still has 1 left after 41 days (repriced 0 d ago: step-down working)."
- },
- {
   "key": "stale_sell:50",
   "severity": "info",
   "since": 1795536033.3301058,
@@ -153,7 +147,7 @@
   "key": "stale_stock:jita:2364",
   "severity": "info",
   "since": 1797811248.1230798,
-  "text": "1 \u00d7 Heat Sink II unsold in the jita hangar for 14 days."
+  "text": "1 \u00d7 Heat Sink II unsold in the jita hangar for 15 days."
  },
  {
   "key": "stale_stock:jita:2506",

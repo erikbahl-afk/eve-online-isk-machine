@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.097,
- "buy_orders": 5635,
- "buy_orders_reaching_jita": 5547,
+ "ask_ratio_median": 1.105,
+ "buy_orders": 5618,
+ "buy_orders_reaching_jita": 5528,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5942,
+ "orders": 5925,
  "sell_orders": 307,
- "share_ask_below_jita": 0.2698,
+ "share_ask_below_jita": 0.259,
  "structure_id": 1042508032148,
- "t": 1798452077.3210273,
+ "t": 1798459284.8051417,
  "top_ask_below_jita": [
   {
    "best_ask": 7900000.0,
@@ -50,13 +50,6 @@
    "name": "",
    "s_ask": 1400000.0,
    "type_id": 45877
-  },
-  {
-   "best_ask": 375000000.0,
-   "gap": 0.4933,
-   "name": "",
-   "s_ask": 190000000.0,
-   "type_id": 34650
   },
   {
    "best_ask": 477.8,
@@ -113,25 +106,17 @@
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
-  }
- ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 728000.0,
-   "gap": 0.0192,
-   "name": "",
-   "s_bid_reach": 742000.0,
-   "type_id": 21638
   },
   {
-   "best_bid": 6231000.0,
-   "gap": 0.0002,
-   "name": "Raging Electrical Filament",
-   "s_bid_reach": 6232000.0,
-   "type_id": 47906
+   "best_ask": 99000000.0,
+   "gap": 0.3939,
+   "name": "",
+   "s_ask": 60000000.0,
+   "type_id": 47320
   }
  ],
- "types": 3707,
- "types_also_in_jita": 3707,
- "types_bid_over_jita_reaching": 2
+ "top_bid_over_jita": [],
+ "types": 3700,
+ "types_also_in_jita": 3700,
+ "types_bid_over_jita_reaching": 0
 }
