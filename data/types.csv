@@ -1542,6 +1542,7 @@ type_id,name,volume,group_id
 22129,Mid-grade Snake Gamma,1,300
 22130,Mid-grade Snake Omega,1,300
 22134,Mid-grade Talisman Delta,,
+22135,Mid-grade Talisman Epsilon,,
 22137,Mid-grade Talisman Omega,1,300
 22229,Ice Harvester II,5,464
 22242,,0.01,268
@@ -1631,6 +1632,7 @@ type_id,name,volume,group_id
 23139,Yan Jung Glass Scale,,
 23149,,0.1,528
 23152,,0.1,528
+23154,,0.1,528
 23172,Yan Jung Singularity Fact Sheet,1,733
 23174,Takmahl Fractal Sheet,,
 23177,Takmahl Astral Treatment,,
@@ -2991,6 +2993,7 @@ type_id,name,volume,group_id
 54364,,0.1,1088
 54375,,0.1,1088
 54376,,0.1,1088
+54381,,0.1,1088
 54382,,0.1,1088
 54393,High-grade Hydra Beta,1,300
 54394,High-grade Hydra Gamma,1,300
@@ -3064,6 +3067,7 @@ type_id,name,volume,group_id
 56716,Protective Equipment Patterns,0.1,526
 57004,Capsule Aurora Universalis SKIN,0.01,1950
 57064,Rifter Zakura Shumyu SKIN,,
+57110,,1,300
 57111,Low-grade Rapture Beta,1,300
 57112,Low-grade Rapture Gamma,,
 57113,Low-grade Rapture Delta,1,300
@@ -3503,7 +3507,7 @@ type_id,name,volume,group_id
 91248,,0.01,1950
 91251,Pioneer Consortium Issue Aurora Universalis SKIN,,
 91256,,0.01,1950
-91260,Odysseus Aurora Universalis SKIN,,
+91260,Odysseus Aurora Universalis SKIN,0.01,1950
 91283,Hulk Refined Resourcer SKIN,,
 91619,Golem Media Miasma SKIN,0.01,1950
 91636,,0.01,1950
@@ -3816,7 +3820,7 @@ type_id,name,volume,group_id
 98711,Cryonic Missile Guidance Computer,,
 98712,Cryonic Stasis Webifier,5,65
 98715,,25,40
-98716,Cryonic Medium Capacitor Booster,,
+98716,Cryonic Medium Capacitor Booster,10,76
 98717,Cryonic 10MN Afterburner,5,46
 98718,,50,62
 98720,Cryonic Heavy Capacitor Booster,,
