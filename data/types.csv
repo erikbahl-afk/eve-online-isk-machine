@@ -1115,7 +1115,7 @@ type_id,name,volume,group_id
 18670,Gistii A-Type 1MN Afterburner,5,46
 18672,Gistum A-Type 10MN Afterburner,5,46
 18676,Gist X-Type 100MN Afterburner,5,46
-18680,,5,46
+18680,Coreli C-Type 1MN Afterburner,5,46
 18682,,5,46
 18684,Core C-Type 100MN Afterburner,5,46
 18686,Coreli B-Type 1MN Afterburner,5,46
@@ -1137,7 +1137,7 @@ type_id,name,volume,group_id
 18789,Coreli A-Type Multispectrum Coating,5,98
 18797,Coreli A-Type Thermal Coating,5,98
 18799,Corelum C-Type Multispectrum Energized Membrane,5,326
-18803,,5,326
+18803,Corelum C-Type Explosive Energized Membrane,5,326
 18807,Corelum C-Type Thermal Energized Membrane,5,326
 18809,Corelum B-Type Multispectrum Energized Membrane,5,326
 18811,Corelum B-Type Kinetic Energized Membrane,,
@@ -2191,7 +2191,7 @@ type_id,name,volume,group_id
 31770,,5,
 31774,Capital Core Defense Capacitor Safeguard II,40,774
 31790,Medium Core Defense Field Extender I,10,774
-31792,,40,
+31792,,40,774
 31794,Small Core Defense Field Extender II,5,774
 31796,Medium Core Defense Field Extender II,10,774
 31800,Small Core Defense Field Purger I,,
@@ -3141,6 +3141,7 @@ type_id,name,volume,group_id
 57494,Thermosetting Polymer Reaction Formula,0.01,1888
 57497,Axosomatic Neurolink Enhancer Reaction Formula,,
 57733,Golem GalNet StreamCast Unit SKIN,0.01,1950
+57811,,0.01,1950
 58876,,0.01,1950
 58904,Mobile Observatory,100,4107
 58945,Large Industrial Core I,3500,515
@@ -3330,7 +3331,7 @@ type_id,name,volume,group_id
 81019,Scythe Fleet Issue Arkombine Arisen SKIN,0.01,1950
 81023,,0.01,1950
 81024,Corax Arkombine Arisen SKIN,,
-81025,,0.01,1950
+81025,Osprey Navy Issue Arkombine Arisen SKIN,0.01,1950
 81040,Avalanche,1300000,513
 81046,Deluge,20000,1202
 81047,Torrent,20000,380

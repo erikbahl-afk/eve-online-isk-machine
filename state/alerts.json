@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1798538441.1021004,
-  "text": "Liquidation value is 65% of net worth (3.14B of 4.85B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 65% of net worth (3.16B of 4.85B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
@@ -51,7 +51,7 @@
   "key": "stale_sell:118",
   "severity": "info",
   "since": 1797609640.4311218,
-  "text": "Sell order for Dual Heavy Pulse Laser II in amarr still has 12 left after 18 days (repriced 3 d ago: step-down working)."
+  "text": "Sell order for Dual Heavy Pulse Laser II in amarr still has 12 left after 18 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_sell:139",
@@ -69,7 +69,7 @@
   "key": "stale_sell:146",
   "severity": "info",
   "since": 1797955235.5182738,
-  "text": "Sell order for Standup M-Set Basic Small Ship Manufacturing Material Efficiency I in jita still has 1 left after 14 days (repriced 3 d ago: step-down working)."
+  "text": "Sell order for Standup M-Set Basic Small Ship Manufacturing Material Efficiency I in jita still has 1 left after 14 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_sell:162",
@@ -87,7 +87,7 @@
   "key": "stale_sell:168",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Dread Guristas Rocket Launcher in jita still has 5 left after 8 days (repriced 3 d ago: step-down working)."
+  "text": "Sell order for Dread Guristas Rocket Launcher in jita still has 5 left after 8 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_sell:17",
@@ -105,13 +105,13 @@
   "key": "stale_sell:173",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Crystalline Carbonide Armor Plate in amarr still has 25,296 left after 8 days (repriced 3 d ago: step-down working)."
+  "text": "Sell order for Crystalline Carbonide Armor Plate in amarr still has 25,296 left after 8 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_sell:175",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Loki Defensive - Adaptive Defense Node in amarr still has 2 left after 8 days (repriced 3 d ago: step-down working)."
+  "text": "Sell order for Loki Defensive - Adaptive Defense Node in amarr still has 2 left after 8 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_sell:50",
