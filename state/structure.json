@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1104,
- "buy_orders": 5615,
- "buy_orders_reaching_jita": 5531,
+ "ask_ratio_median": 1.1101,
+ "buy_orders": 5593,
+ "buy_orders_reaching_jita": 5509,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5900,
- "sell_orders": 285,
- "share_ask_below_jita": 0.249,
+ "orders": 5879,
+ "sell_orders": 286,
+ "share_ask_below_jita": 0.257,
  "structure_id": 1042508032148,
- "t": 1798513121.0366087,
+ "t": 1798516881.9546928,
  "top_ask_below_jita": [
   {
    "best_ask": 300000000.0,
@@ -117,14 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 1401000000.0,
-   "gap": 0.0007,
-   "name": "",
-   "s_bid_reach": 1402000000.0,
-   "type_id": 20189
+   "best_bid": 474700000.0,
+   "gap": 0.0002,
+   "name": "Skill Extractor",
+   "s_bid_reach": 474800000.0,
+   "type_id": 40519
   }
  ],
- "types": 3689,
- "types_also_in_jita": 3689,
+ "types": 3685,
+ "types_also_in_jita": 3685,
  "types_bid_over_jita_reaching": 1
 }

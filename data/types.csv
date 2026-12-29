@@ -3155,7 +3155,7 @@ type_id,name,volume,group_id
 60298,,6,482
 60300,Complex Asteroid Mining Crystal Type A II,10,
 60311,Mercoxit Asteroid Mining Crystal Type B II,10,663
-60313,Gas Cloud Harvester I,5,
+60313,Gas Cloud Harvester I,5,4138
 60314,Gas Cloud Harvester II,5,4138
 60381,Abyssal Ore Processing,,
 60461,Exigent Light Drone Firepower Mutaplasmid,1,1964
@@ -3854,3 +3854,4 @@ type_id,name,volume,group_id
 99271,,0.01,1950
 99273,,0.01,1950
 99327,LAD Foundry Background,,
+99328,,0.1,5082
