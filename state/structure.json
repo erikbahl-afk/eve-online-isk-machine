@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1104,
- "buy_orders": 5623,
- "buy_orders_reaching_jita": 5538,
+ "ask_ratio_median": 1.1102,
+ "buy_orders": 5608,
+ "buy_orders_reaching_jita": 5521,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5911,
+ "orders": 5896,
  "sell_orders": 288,
- "share_ask_below_jita": 0.2709,
+ "share_ask_below_jita": 0.2629,
  "structure_id": 1042508032148,
- "t": 1798578795.4018266,
+ "t": 1798581398.446332,
  "top_ask_below_jita": [
   {
    "best_ask": 169700.0,
@@ -24,15 +24,15 @@
    "type_id": 53053
   },
   {
-   "best_ask": 7988.0,
+   "best_ask": 7989.0,
    "gap": 0.668,
    "name": "",
    "s_ask": 2652.0,
    "type_id": 19660
   },
   {
-   "best_ask": 644.9,
-   "gap": 0.6533,
+   "best_ask": 644.8,
+   "gap": 0.6532,
    "name": "",
    "s_ask": 223.6,
    "type_id": 74386
@@ -73,18 +73,18 @@
    "type_id": 45877
   },
   {
-   "best_ask": 475.0,
-   "gap": 0.4737,
-   "name": "",
-   "s_ask": 250.0,
-   "type_id": 90480
-  },
-  {
    "best_ask": 19000000.0,
    "gap": 0.4737,
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 44927
+  },
+  {
+   "best_ask": 475.0,
+   "gap": 0.4737,
+   "name": "",
+   "s_ask": 250.0,
+   "type_id": 90480
   },
   {
    "best_ask": 14900000.0,
@@ -117,35 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 194100000.0,
-   "gap": 0.0005,
-   "name": "Gila",
-   "s_bid_reach": 194200000.0,
-   "type_id": 17715
-  },
-  {
-   "best_bid": 2555000.0,
-   "gap": 0.0004,
-   "name": "X-Large Ancillary Shield Booster",
-   "s_bid_reach": 2556000.0,
-   "type_id": 32780
-  },
-  {
-   "best_bid": 28770000.0,
-   "gap": 0.0003,
-   "name": "Sisters Core Probe Launcher",
-   "s_bid_reach": 28780000.0,
-   "type_id": 28758
-  },
-  {
-   "best_bid": 31090000.0,
-   "gap": 0.0003,
-   "name": "Dread Guristas X-Large Shield Booster",
-   "s_bid_reach": 31100000.0,
-   "type_id": 13953
+   "best_bid": 78270000.0,
+   "gap": 0.0001,
+   "name": "Astero",
+   "s_bid_reach": 78280000.0,
+   "type_id": 33468
   }
  ],
- "types": 3694,
- "types_also_in_jita": 3694,
- "types_bid_over_jita_reaching": 4
+ "types": 3685,
+ "types_also_in_jita": 3685,
+ "types_bid_over_jita_reaching": 1
 }
