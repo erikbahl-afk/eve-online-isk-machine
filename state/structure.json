@@ -1,21 +1,14 @@
 {
- "ask_ratio_median": 1.1089,
- "buy_orders": 5554,
- "buy_orders_reaching_jita": 5473,
+ "ask_ratio_median": 1.1078,
+ "buy_orders": 5587,
+ "buy_orders_reaching_jita": 5506,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5837,
- "sell_orders": 283,
- "share_ask_below_jita": 0.2702,
+ "orders": 5871,
+ "sell_orders": 284,
+ "share_ask_below_jita": 0.2651,
  "structure_id": 1042508032148,
- "t": 1798547653.837867,
+ "t": 1798552816.1232295,
  "top_ask_below_jita": [
-  {
-   "best_ask": 300000000.0,
-   "gap": 0.9987,
-   "name": "",
-   "s_ask": 399000.0,
-   "type_id": 21260
-  },
   {
    "best_ask": 169700.0,
    "gap": 0.8232,
@@ -24,7 +17,7 @@
    "type_id": 3301
   },
   {
-   "best_ask": 7800000.0,
+   "best_ask": 7799000.0,
    "gap": 0.8218,
    "name": "",
    "s_ask": 1390000.0,
@@ -113,25 +106,60 @@
    "name": "",
    "s_ask": 60000000.0,
    "type_id": 47320
+  },
+  {
+   "best_ask": 123600000.0,
+   "gap": 0.3932,
+   "name": "",
+   "s_ask": 75000000.0,
+   "type_id": 48223
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 46590.0,
-   "gap": 0.0002,
-   "name": "Auto-Integrity Preservation Seal",
-   "s_bid_reach": 46600.0,
-   "type_id": 57478
+   "best_bid": 119300000.0,
+   "gap": 0.0008,
+   "name": "Drake Navy Issue",
+   "s_bid_reach": 119400000.0,
+   "type_id": 33153
   },
   {
-   "best_bid": 86450.0,
+   "best_bid": 66080000.0,
+   "gap": 0.0006,
+   "name": "Domination Ballistic Control System",
+   "s_bid_reach": 66120000.0,
+   "type_id": 13935
+  },
+  {
+   "best_bid": 29960000.0,
+   "gap": 0.0003,
+   "name": "Federation Navy 1600mm Steel Plates",
+   "s_bid_reach": 29970000.0,
+   "type_id": 31902
+  },
+  {
+   "best_bid": 6722000.0,
+   "gap": 0.0003,
+   "name": "Gravid Modulated Strip Miner Mutaplasmid",
+   "s_bid_reach": 6724000.0,
+   "type_id": 90468
+  },
+  {
+   "best_bid": 9030000.0,
+   "gap": 0.0002,
+   "name": "Chaotic Firestorm Filament",
+   "s_bid_reach": 9032000.0,
+   "type_id": 47899
+  },
+  {
+   "best_bid": 9924000.0,
    "gap": 0.0001,
-   "name": "Data Chips",
-   "s_bid_reach": 86460.0,
-   "type_id": 17392
+   "name": "Agency 'Hardshell' TB7 Dose III",
+   "s_bid_reach": 9925000.0,
+   "type_id": 46003
   }
  ],
- "types": 3678,
- "types_also_in_jita": 3678,
- "types_bid_over_jita_reaching": 2
+ "types": 3685,
+ "types_also_in_jita": 3685,
+ "types_bid_over_jita_reaching": 6
 }

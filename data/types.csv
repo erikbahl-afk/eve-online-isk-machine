@@ -1368,7 +1368,7 @@ type_id,name,volume,group_id
 19697,Zainou 'Deadeye' Trajectory Analysis TA-705,1,742
 19698,Zainou 'Deadeye' Large Hybrid Turret LH-1005,1,
 19699,Zainou 'Deadeye' Medium Hybrid Turret MH-805,1,742
-19700,,1,742
+19700,Zainou 'Deadeye' Small Hybrid Turret SH-605,1,742
 19719,Transport Ships,,
 19739,Cruise Missile Launcher II,20,506
 19744,,20000,28
@@ -1826,7 +1826,7 @@ type_id,name,volume,group_id
 27116,Inherent Implants 'Squire' Capacitor Management EM-805,1,741
 27118,Inherent Implants 'Squire' Capacitor Systems Operation EO-605,1,741
 27126,Inherent Implants 'Squire' Power Grid Management EG-605,1,741
-27142,Zainou 'Gypsy' CPU Management EE-605,1,
+27142,Zainou 'Gypsy' CPU Management EE-605,1,741
 27143,Zainou 'Gypsy' CPU Management EE-601,1,741
 27147,Eifyr and Co. 'Alchemist' Biology BY-805,1,1231
 27148,Eifyr and Co. 'Alchemist' Biology BY-810,1,1231
@@ -2817,6 +2817,7 @@ type_id,name,volume,group_id
 47448,C3-X 'Hivaa Saitsuo' Ballistic Control System,5,367
 47466,Praxis,50000,27
 47532,,0.01,1950
+47651,,0.01,1950
 47700,Unstable Stasis Webifier Mutaplasmid,1,1964
 47701,Gravid Stasis Webifier Mutaplasmid,1,1964
 47730,Unstable Warp Scrambler Mutaplasmid,1,1964
