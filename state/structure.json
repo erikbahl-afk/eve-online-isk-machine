@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1078,
- "buy_orders": 5567,
- "buy_orders_reaching_jita": 5483,
+ "ask_ratio_median": 1.1024,
+ "buy_orders": 5563,
+ "buy_orders_reaching_jita": 5480,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5852,
- "sell_orders": 285,
- "share_ask_below_jita": 0.253,
+ "orders": 5847,
+ "sell_orders": 284,
+ "share_ask_below_jita": 0.2661,
  "structure_id": 1042508032148,
- "t": 1798524073.1442952,
+ "t": 1798538475.2831624,
  "top_ask_below_jita": [
   {
    "best_ask": 300000000.0,
@@ -24,13 +24,6 @@
    "type_id": 23165
   },
   {
-   "best_ask": 7899000.0,
-   "gap": 0.824,
-   "name": "",
-   "s_ask": 1390000.0,
-   "type_id": 53053
-  },
-  {
    "best_ask": 169700.0,
    "gap": 0.8232,
    "name": "",
@@ -38,8 +31,22 @@
    "type_id": 3301
   },
   {
-   "best_ask": 19760000.0,
-   "gap": 0.5445,
+   "best_ask": 7800000.0,
+   "gap": 0.8218,
+   "name": "",
+   "s_ask": 1390000.0,
+   "type_id": 53053
+  },
+  {
+   "best_ask": 10000000000.0,
+   "gap": 0.6,
+   "name": "",
+   "s_ask": 4000000000.0,
+   "type_id": 52643
+  },
+  {
+   "best_ask": 19750000.0,
+   "gap": 0.5443,
    "name": "",
    "s_ask": 9000000.0,
    "type_id": 47310
@@ -106,25 +113,18 @@
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
-  },
-  {
-   "best_ask": 99000000.0,
-   "gap": 0.3939,
-   "name": "",
-   "s_ask": 60000000.0,
-   "type_id": 47320
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 14.05,
-   "gap": 0.0007,
-   "name": "Pyerite",
-   "s_bid_reach": 14.06,
-   "type_id": 35
+   "best_bid": 18450000.0,
+   "gap": 0.0022,
+   "name": "Medium Core Defense Field Extender II",
+   "s_bid_reach": 18490000.0,
+   "type_id": 31796
   }
  ],
- "types": 3675,
- "types_also_in_jita": 3675,
+ "types": 3683,
+ "types_also_in_jita": 3683,
  "types_bid_over_jita_reaching": 1
 }

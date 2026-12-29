@@ -1959,6 +1959,7 @@ type_id,name,volume,group_id
 28438,Compressed Glacial Mass,100,465
 28439,Compressed Glare Crust,100,465
 28440,Compressed Krystallos,100,465
+28444,,100,465
 28576,Mining Laser Upgrade II,5,546
 28578,Ice Harvester Upgrade II,5,546
 28606,Orca,500000,941
@@ -2315,6 +2316,7 @@ type_id,name,volume,group_id
 33557,Mid-grade Ascendancy Beta,1,300
 33561,Mid-grade Ascendancy Epsilon,1,300
 33563,,1,300
+33589,,100,1275
 33618,,0.1,314
 33619,Rogue Drone 43-X Nexus Chip,0.1,314
 33620,,0.1,314
@@ -2764,6 +2766,7 @@ type_id,name,volume,group_id
 46210,,0.01,1888
 46213,Ferrogel Reaction Formula,,
 46218,,0.01,1888
+46237,Improved Drop Booster Reaction Formula,,
 46251,Improved Blue Pill Booster Reaction Formula,,
 46325,Standup M-Set Moon Drilling Stability I,10,1913
 46355,Ubiquitous Moon Mining Crystal Type A I,6,482
