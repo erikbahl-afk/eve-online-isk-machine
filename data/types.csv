@@ -1667,7 +1667,7 @@ type_id,name,volume,group_id
 24509,Mjolnir Fury Heavy Missile,0.03,655
 24511,Inferno Fury Heavy Missile,0.03,655
 24513,,0.03,655
-24515,,0.03,655
+24515,Inferno Precision Heavy Missile,0.03,655
 24517,Mjolnir Precision Heavy Missile,0.03,655
 24519,Nova Rage Torpedo,0.05,657
 24521,Scourge Rage Torpedo,0.05,657
@@ -2091,7 +2091,7 @@ type_id,name,volume,group_id
 31041,Medium Thermal Armor Reinforcer II,10,773
 31045,Small Auxiliary Nano Pump I,5,773
 31047,Medium Auxiliary Nano Pump I,10,773
-31051,,5,773
+31051,Small Auxiliary Nano Pump II,5,773
 31053,Medium Auxiliary Nano Pump II,10,773
 31055,Medium Trimark Armor Pump I,10,773
 31057,Small Trimark Armor Pump II,5,773
@@ -2356,6 +2356,7 @@ type_id,name,volume,group_id
 33950,Low-grade Nomad Epsilon,1,300
 33951,Low-grade Nomad Gamma,1,300
 33952,Low-grade Nomad Omega,1,300
+33953,,1,300
 33954,Low-grade Amulet Beta,1,300
 33955,Low-grade Amulet Delta,1,300
 33956,Low-grade Amulet Epsilon,1,300
@@ -2714,7 +2715,7 @@ type_id,name,volume,group_id
 45613,Tengu Propulsion - Interdiction Nullifier,40,957
 45614,Tengu Propulsion - Chassis Optimization,40,957
 45615,Tengu Propulsion - Fuel Catalyst,40,957
-45616,Proteus Propulsion - Interdiction Nullifier,,
+45616,Proteus Propulsion - Interdiction Nullifier,40,957
 45617,Proteus Propulsion - Hyperspatial Optimization,40,957
 45618,Proteus Propulsion - Localized Injectors,40,957
 45619,Loki Propulsion - Interdiction Nullifier,40,957
