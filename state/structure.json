@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1101,
- "buy_orders": 5633,
- "buy_orders_reaching_jita": 5550,
+ "ask_ratio_median": 1.1104,
+ "buy_orders": 5623,
+ "buy_orders_reaching_jita": 5538,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5923,
- "sell_orders": 290,
- "share_ask_below_jita": 0.255,
+ "orders": 5911,
+ "sell_orders": 288,
+ "share_ask_below_jita": 0.2709,
  "structure_id": 1042508032148,
- "t": 1798574461.8314857,
+ "t": 1798578795.4018266,
  "top_ask_below_jita": [
   {
    "best_ask": 169700.0,
@@ -24,11 +24,18 @@
    "type_id": 53053
   },
   {
-   "best_ask": 7989.0,
+   "best_ask": 7988.0,
    "gap": 0.668,
    "name": "",
    "s_ask": 2652.0,
    "type_id": 19660
+  },
+  {
+   "best_ask": 644.9,
+   "gap": 0.6533,
+   "name": "",
+   "s_ask": 223.6,
+   "type_id": 74386
   },
   {
    "best_ask": 10000000000.0,
@@ -106,25 +113,39 @@
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
-  },
-  {
-   "best_ask": 123600000.0,
-   "gap": 0.3932,
-   "name": "",
-   "s_ask": 75000000.0,
-   "type_id": 48223
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 37580000.0,
+   "best_bid": 194100000.0,
+   "gap": 0.0005,
+   "name": "Gila",
+   "s_bid_reach": 194200000.0,
+   "type_id": 17715
+  },
+  {
+   "best_bid": 2555000.0,
+   "gap": 0.0004,
+   "name": "X-Large Ancillary Shield Booster",
+   "s_bid_reach": 2556000.0,
+   "type_id": 32780
+  },
+  {
+   "best_bid": 28770000.0,
    "gap": 0.0003,
-   "name": "Loki Defensive - Covert Reconfiguration",
-   "s_bid_reach": 37590000.0,
-   "type_id": 45595
+   "name": "Sisters Core Probe Launcher",
+   "s_bid_reach": 28780000.0,
+   "type_id": 28758
+  },
+  {
+   "best_bid": 31090000.0,
+   "gap": 0.0003,
+   "name": "Dread Guristas X-Large Shield Booster",
+   "s_bid_reach": 31100000.0,
+   "type_id": 13953
   }
  ],
- "types": 3685,
- "types_also_in_jita": 3685,
- "types_bid_over_jita_reaching": 1
+ "types": 3694,
+ "types_also_in_jita": 3694,
+ "types_bid_over_jita_reaching": 4
 }
