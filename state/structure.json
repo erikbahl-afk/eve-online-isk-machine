@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.108,
- "buy_orders": 5589,
- "buy_orders_reaching_jita": 5506,
+ "ask_ratio_median": 1.1101,
+ "buy_orders": 5633,
+ "buy_orders_reaching_jita": 5550,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5878,
- "sell_orders": 289,
- "share_ask_below_jita": 0.2579,
+ "orders": 5923,
+ "sell_orders": 290,
+ "share_ask_below_jita": 0.255,
  "structure_id": 1042508032148,
- "t": 1798567272.6179333,
+ "t": 1798574461.8314857,
  "top_ask_below_jita": [
   {
    "best_ask": 169700.0,
@@ -24,11 +24,25 @@
    "type_id": 53053
   },
   {
+   "best_ask": 7989.0,
+   "gap": 0.668,
+   "name": "",
+   "s_ask": 2652.0,
+   "type_id": 19660
+  },
+  {
    "best_ask": 10000000000.0,
    "gap": 0.6,
    "name": "",
    "s_ask": 4000000000.0,
    "type_id": 52643
+  },
+  {
+   "best_ask": 136700000.0,
+   "gap": 0.5611,
+   "name": "",
+   "s_ask": 60000000.0,
+   "type_id": 47320
   },
   {
    "best_ask": 19750000.0,
@@ -66,13 +80,6 @@
    "type_id": 44927
   },
   {
-   "best_ask": 28270000.0,
-   "gap": 0.4694,
-   "name": "",
-   "s_ask": 15000000.0,
-   "type_id": 48226
-  },
-  {
    "best_ask": 14900000.0,
    "gap": 0.4631,
    "name": "",
@@ -101,13 +108,6 @@
    "type_id": 25719
   },
   {
-   "best_ask": 99000000.0,
-   "gap": 0.3939,
-   "name": "",
-   "s_ask": 60000000.0,
-   "type_id": 47320
-  },
-  {
    "best_ask": 123600000.0,
    "gap": 0.3932,
    "name": "",
@@ -117,35 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 22970000.0,
-   "gap": 0.0009,
-   "name": "Cataclysmic Firestorm Filament",
-   "s_bid_reach": 22990000.0,
-   "type_id": 56142
-  },
-  {
-   "best_bid": 37630000.0,
+   "best_bid": 37580000.0,
    "gap": 0.0003,
-   "name": "True Sansha Capacitor Power Relay",
-   "s_bid_reach": 37640000.0,
-   "type_id": 14146
-  },
-  {
-   "best_bid": 6347000.0,
-   "gap": 0.0002,
-   "name": "Raging Electrical Filament",
-   "s_bid_reach": 6348000.0,
-   "type_id": 47906
-  },
-  {
-   "best_bid": 8616000.0,
-   "gap": 0.0001,
-   "name": "Gravid Ballistic Control System Mutaplasmid",
-   "s_bid_reach": 8617000.0,
-   "type_id": 49740
+   "name": "Loki Defensive - Covert Reconfiguration",
+   "s_bid_reach": 37590000.0,
+   "type_id": 45595
   }
  ],
- "types": 3668,
- "types_also_in_jita": 3668,
- "types_bid_over_jita_reaching": 4
+ "types": 3685,
+ "types_also_in_jita": 3685,
+ "types_bid_over_jita_reaching": 1
 }

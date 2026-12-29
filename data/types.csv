@@ -2496,7 +2496,7 @@ type_id,name,volume,group_id
 37480,Bifrost,5000,1534
 37481,,5000,1534
 37482,Stork,5000,1534
-37483,,5000,1534
+37483,Magus,5000,1534
 37546,,5,291
 37599,,3000,1537
 37608,Pitfall Compact Warp Disruption Field Generator,50,899
@@ -2733,7 +2733,7 @@ type_id,name,volume,group_id
 45621,Loki Propulsion - Wake Limiter,40,957
 45622,Legion Core - Dissolution Sequencer,40,958
 45623,Legion Core - Augmented Antimatter Reactor,40,958
-45624,,40,958
+45624,Legion Core - Energy Parasitic Complex,40,958
 45625,Tengu Core - Electronic Efficiency Gate,40,958
 45626,Tengu Core - Augmented Graviton Reactor,40,958
 45627,,40,958
