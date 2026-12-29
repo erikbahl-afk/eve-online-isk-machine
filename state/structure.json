@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1101,
- "buy_orders": 5593,
- "buy_orders_reaching_jita": 5509,
+ "ask_ratio_median": 1.1078,
+ "buy_orders": 5567,
+ "buy_orders_reaching_jita": 5483,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5879,
- "sell_orders": 286,
- "share_ask_below_jita": 0.257,
+ "orders": 5852,
+ "sell_orders": 285,
+ "share_ask_below_jita": 0.253,
  "structure_id": 1042508032148,
- "t": 1798516881.9546928,
+ "t": 1798524073.1442952,
  "top_ask_below_jita": [
   {
    "best_ask": 300000000.0,
@@ -59,18 +59,18 @@
    "type_id": 45877
   },
   {
-   "best_ask": 19000000.0,
-   "gap": 0.4737,
-   "name": "",
-   "s_ask": 10000000.0,
-   "type_id": 44927
-  },
-  {
    "best_ask": 475.0,
    "gap": 0.4737,
    "name": "",
    "s_ask": 250.0,
    "type_id": 90480
+  },
+  {
+   "best_ask": 19000000.0,
+   "gap": 0.4737,
+   "name": "",
+   "s_ask": 10000000.0,
+   "type_id": 44927
   },
   {
    "best_ask": 28270000.0,
@@ -117,14 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 474700000.0,
-   "gap": 0.0002,
-   "name": "Skill Extractor",
-   "s_bid_reach": 474800000.0,
-   "type_id": 40519
+   "best_bid": 14.05,
+   "gap": 0.0007,
+   "name": "Pyerite",
+   "s_bid_reach": 14.06,
+   "type_id": 35
   }
  ],
- "types": 3685,
- "types_also_in_jita": 3685,
+ "types": 3675,
+ "types_also_in_jita": 3675,
  "types_bid_over_jita_reaching": 1
 }

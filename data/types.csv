@@ -1199,6 +1199,7 @@ type_id,name,volume,group_id
 18975,Core X-Type Explosive Armor Hardener,5,328
 18977,Core X-Type Kinetic Armor Hardener,5,328
 18979,Core X-Type Thermal Armor Hardener,5,328
+18981,Coreli C-Type Small Remote Armor Repairer,,
 18983,Coreli B-Type Small Remote Armor Repairer,5,325
 18985,Coreli A-Type Small Remote Armor Repairer,5,325
 18987,Corelum C-Type Medium Remote Armor Repairer,10,325
@@ -1681,6 +1682,7 @@ type_id,name,volume,group_id
 24541,,0.05,656
 24558,,2000,873
 24560,Capital Corporate Hangar Bay,2000,873
+24569,,1000,325
 24632,Zainou 'Deadeye' Guided Missile Precision GP-803,1,746
 24636,Zainou 'Deadeye' Missile Bombardment MB-705,1,746
 24637,Zainou 'Deadeye' Missile Projection MP-705,1,746
@@ -3025,7 +3027,7 @@ type_id,name,volume,group_id
 54753,Large Vorton Projector II,50,4060
 54754,Large Consortium Vorton Projector,50,
 54773,GalvaSurge Condenser Pack M,0.0125,4062
-54775,,0.0125,4062
+54775,BlastShot Condenser Pack M,0.0125,4062
 54779,,0.025,4062
 54781,,0.0025,4061
 54782,,0.025,
