@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1053,
- "buy_orders": 5550,
- "buy_orders_reaching_jita": 5469,
+ "ask_ratio_median": 1.1089,
+ "buy_orders": 5554,
+ "buy_orders_reaching_jita": 5473,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5833,
+ "orders": 5837,
  "sell_orders": 283,
- "share_ask_below_jita": 0.2621,
+ "share_ask_below_jita": 0.2702,
  "structure_id": 1042508032148,
- "t": 1798545663.736549,
+ "t": 1798547653.837867,
  "top_ask_below_jita": [
   {
    "best_ask": 300000000.0,
@@ -59,18 +59,18 @@
    "type_id": 45877
   },
   {
-   "best_ask": 19000000.0,
-   "gap": 0.4737,
-   "name": "",
-   "s_ask": 10000000.0,
-   "type_id": 44927
-  },
-  {
    "best_ask": 475.0,
    "gap": 0.4737,
    "name": "",
    "s_ask": 250.0,
    "type_id": 90480
+  },
+  {
+   "best_ask": 19000000.0,
+   "gap": 0.4737,
+   "name": "",
+   "s_ask": 10000000.0,
+   "type_id": 44927
   },
   {
    "best_ask": 28270000.0,
@@ -117,14 +117,21 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 1049000.0,
-   "gap": 0.001,
-   "name": "SARO Monitoring Booster",
-   "s_bid_reach": 1050000.0,
-   "type_id": 98134
+   "best_bid": 46590.0,
+   "gap": 0.0002,
+   "name": "Auto-Integrity Preservation Seal",
+   "s_bid_reach": 46600.0,
+   "type_id": 57478
+  },
+  {
+   "best_bid": 86450.0,
+   "gap": 0.0001,
+   "name": "Data Chips",
+   "s_bid_reach": 86460.0,
+   "type_id": 17392
   }
  ],
- "types": 3679,
- "types_also_in_jita": 3679,
- "types_bid_over_jita_reaching": 1
+ "types": 3678,
+ "types_also_in_jita": 3678,
+ "types_bid_over_jita_reaching": 2
 }
