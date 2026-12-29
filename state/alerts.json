@@ -1,9 +1,9 @@
 [
  {
-  "key": "liquidation",
-  "severity": "medium",
-  "since": 1793915372.8054109,
-  "text": "Liquidation value is 65% of net worth (3.15B of 4.85B): much of the stock couldn't be sold quickly without a big loss."
+  "key": "data:jita",
+  "severity": "high",
+  "since": 1798531240.5925279,
+  "text": "Data problem in jita: fetch failed: ESI GET /markets/10000002/orders/ failed after 6 tries"
  },
  {
   "key": "position:45856",
@@ -189,6 +189,6 @@
   "key": "stale_stock:jita:82312",
   "severity": "info",
   "since": 1798489274.5036223,
-  "text": "1 \u00d7 Compressed Hezorime unsold in the jita hangar for 7 days."
+  "text": "1 \u00d7 Compressed Hezorime unsold in the jita hangar for 8 days."
  }
 ]

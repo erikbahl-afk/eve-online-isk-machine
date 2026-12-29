@@ -10,7 +10,7 @@ type_id,name,volume,group_id
 44,Enriched Uranium,0.75,1034
 193,EMP M,0.0125,83
 200,,0.025,83
-201,,0.025,83
+201,EMP L,0.025,83
 202,Mjolnir Cruise Missile,0.05,386
 203,,0.05,386
 204,Inferno Cruise Missile,0.05,386
@@ -30,6 +30,7 @@ type_id,name,volume,group_id
 482,,5,54
 509,'Basic' Capacitor Flux Coil,,
 519,Gyrostabilizer II,5,59
+526,Stasis Webifier I,,
 527,,5,65
 573,Neutron Blaster Cannon I,50,74
 620,,10000,26
@@ -154,7 +155,7 @@ type_id,name,volume,group_id
 2393,Bacteria,0.19,1042
 2395,Proteins,0.19,1042
 2396,Biofuels,0.19,1042
-2397,,0.19,1042
+2397,Industrial Fibers,0.19,1042
 2398,Reactive Metals,0.19,1042
 2399,Precious Metals,0.19,1042
 2400,Toxic Metals,0.19,1042
@@ -361,6 +362,7 @@ type_id,name,volume,group_id
 4401,Large Processor Overclocking Unit II,,
 4403,Reactive Armor Hardener,25,1150
 4405,Drone Damage Amplifier II,5,645
+4871,Large Compact Pb-Acid Cap Battery,,
 4959,'Seed' Micro Capacitor Booster I,,
 5051,Heavy F-RX Compact Capacitor Booster,20,76
 5697,,50,63
@@ -369,6 +371,7 @@ type_id,name,volume,group_id
 5973,5MN Y-T8 Compact Microwarpdrive,10,46
 6719,,5,
 6809,Focused Modulated Pulse Energy Beam I,10,53
+6963,Heavy Modulated Energy Beam I,,
 7087,Mega Modulated Pulse Energy Beam I,20,53
 7127,Mega Modulated Energy Beam I,20,53
 7171,Tachyon Modulated Energy Beam I,20,53
@@ -436,6 +439,7 @@ type_id,name,volume,group_id
 10247,Mining Drone I Blueprint,,
 10631,Rocket Launcher II,5,507
 10694,,5,74
+10840,X-Large Shield Booster I,,
 10842,,50,40
 10858,Large Shield Booster II,25,40
 11172,Helios,2500,830
@@ -826,7 +830,7 @@ type_id,name,volume,group_id
 14268,True Sansha Stasis Webifier,5,65
 14270,Shadow Serpentis Stasis Webifier,5,65
 14278,,10,
-14295,,1,745
+14295,Limited Ocular Filter - Beta,1,745
 14296,,1,745
 14297,Limited Memory Augmentation - Beta,1,745
 14299,,1,745
@@ -2272,6 +2276,7 @@ type_id,name,volume,group_id
 33153,Drake Navy Issue,15000,419
 33155,Harbinger Navy Issue,15000,419
 33157,Hurricane Fleet Issue,15000,419
+33180,Scan Rangefinding Array I,,
 33199,,5,1223
 33201,,5,
 33332,Navy Cap Booster 50,1.5,87
