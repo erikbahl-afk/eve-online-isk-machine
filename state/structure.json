@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.1102,
- "buy_orders": 5608,
- "buy_orders_reaching_jita": 5521,
+ "buy_orders": 5605,
+ "buy_orders_reaching_jita": 5518,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5896,
+ "orders": 5893,
  "sell_orders": 288,
- "share_ask_below_jita": 0.2629,
+ "share_ask_below_jita": 0.2709,
  "structure_id": 1042508032148,
- "t": 1798581398.446332,
+ "t": 1798581666.8047729,
  "top_ask_below_jita": [
   {
    "best_ask": 169700.0,
@@ -73,18 +73,18 @@
    "type_id": 45877
   },
   {
-   "best_ask": 19000000.0,
-   "gap": 0.4737,
-   "name": "",
-   "s_ask": 10000000.0,
-   "type_id": 44927
-  },
-  {
    "best_ask": 475.0,
    "gap": 0.4737,
    "name": "",
    "s_ask": 250.0,
    "type_id": 90480
+  },
+  {
+   "best_ask": 19000000.0,
+   "gap": 0.4737,
+   "name": "",
+   "s_ask": 10000000.0,
+   "type_id": 44927
   },
   {
    "best_ask": 14900000.0,
@@ -117,14 +117,35 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 78270000.0,
-   "gap": 0.0001,
-   "name": "Astero",
-   "s_bid_reach": 78280000.0,
-   "type_id": 33468
+   "best_bid": 160900000.0,
+   "gap": 0.0006,
+   "name": "'Magpie' Mobile Tractor Unit",
+   "s_bid_reach": 161000000.0,
+   "type_id": 33702
+  },
+  {
+   "best_bid": 17.0,
+   "gap": 0.0006,
+   "name": "",
+   "s_bid_reach": 17.01,
+   "type_id": 17464
+  },
+  {
+   "best_bid": 24650.0,
+   "gap": 0.0004,
+   "name": "Nanite Repair Paste",
+   "s_bid_reach": 24660.0,
+   "type_id": 28668
+  },
+  {
+   "best_bid": 6177000.0,
+   "gap": 0.0002,
+   "name": "Inshore EC-300-I",
+   "s_bid_reach": 6178000.0,
+   "type_id": 92039
   }
  ],
  "types": 3685,
  "types_also_in_jita": 3685,
- "types_bid_over_jita_reaching": 1
+ "types_bid_over_jita_reaching": 4
 }

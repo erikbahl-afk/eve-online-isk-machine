@@ -3,8 +3,8 @@
 
 # Session checklist
 
-**Updated:** Tue 29 Dec 13:56 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
-**Steps:** 33 · **Est. time:** 22 min. Work top to bottom; stop any time.  
+**Updated:** Tue 29 Dec 14:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Steps:** 32 · **Est. time:** 21 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
 **Prices:** "Type this" was correct when written. If the market moved since then, apply the rule instead (4 significant digits: 1 tick below 12,340,000 is 12,330,000). "Lowest/highest" means other people's orders; yours are highlighted.
@@ -81,13 +81,13 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 12 | ☐ Compressed Kylixium | 15,280 | **258.30** | 291.00 | 258.20 |
-| 13 | ☐ Compressed Pyroxeres III-Grade | 1 | **20.11** | 29.80 | 20.10 |
+| 12 | ☐ Compressed Kylixium II-Grade | 14,020 | **281.50** | 315.30 | 281.40 |
+| 13 | ☐ Compressed Pyroxeres III-Grade | 11 | **20.11** | 29.80 | 20.10 |
 | 14 | ☐ High-grade Halo Beta | 5 | **13,800,000** | 20,110,000 | 13,790,000 |
 | 15 | ☐ Unstable Damage Control Mutaplasmid | 1 | **91,680,000** | 103,600,000 | 91,670,000 |
 | 16 | ☐ Unstable Large Ancillary Shield Booster Mutaplasmid | 7 | **15,080,000** | 19,750,000 | 15,070,000 |
 
-### Block 2 · should do · about 6 min
+### Block 2 · should do · about 5 min
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
@@ -103,35 +103,29 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 20 | ☐ Unstable Strip Miner Mutaplasmid | 13 | **4,190,000** | 3,620,000 | 4,191,000 |
+| 20 | ☐ Compact Compounds | 73 | **175,300** | 152,600 | 175,400 |
+| 21 | ☐ Unstable Strip Miner Mutaplasmid | 13 | **4,190,000** | 3,620,000 | 4,191,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 21 | ☐ Barrage XL | 935.70 | **937.40** | 1,698 | 937.30 |
-| 22 | ☐ Compact Compounds | 146,700 | **150,200** | 154,900 | 150,100 |
-| 23 | ☐ Domination EMP M | 162,100 | **174,300** | 227,300 | 174,200 |
-| 24 | ☐ Gistum A-Type Medium Remote Shield Booster | 97,950,000 | **98,270,000** | 101,300,000 | 98,260,000 |
-| 25 | ☐ Malfunctioning Hull Section | 22,930,000 | **24,070,000** | 29,900,000 | 24,060,000 |
-| 26 | ☐ Unstable Strip Miner Mutaplasmid | 3,480,000 | **3,471,000** | 3,704,000 | 3,470,000 |
+| 22 | ☐ Barrage XL | 935.70 | **937.40** | 1,698 | 937.30 |
+| 23 | ☐ Compact Compounds | 146,700 | **150,200** | 154,900 | 150,100 |
+| 24 | ☐ Domination EMP M | 162,100 | **174,300** | 227,300 | 174,200 |
+| 25 | ☐ Gistum A-Type Medium Remote Shield Booster | 97,950,000 | **98,270,000** | 101,300,000 | 98,260,000 |
+| 26 | ☐ Malfunctioning Hull Section | 22,930,000 | **24,070,000** | 29,900,000 | 24,060,000 |
+| 27 | ☐ Unstable Strip Miner Mutaplasmid | 3,480,000 | **3,471,000** | 3,704,000 | 3,470,000 |
 
-#### New buy orders
-_Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
-
-| # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
-|---|---|---|---|---|---|
-| 27 | ☐ Compressed Scordite | 1 | **17.03** | 17.39 | 17.02 |
-
-### Block 3 · if there's time · about 4 min
+### Block 3 · if there's time · about 3 min
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 28 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **13,785,000** | 13,785,000 | 9,990,000 |
+| 28 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **13,785,000** | 13,785,000 | 8,454,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -139,16 +133,15 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 29 | ☐ Bomb Launcher II | 1 | **2,861,000** | 2,341,000 | 2,862,000 |
-| 30 | ☐ Compact Compounds | 73 | **175,300** | 152,600 | 175,400 |
-| 31 | ☐ Compressed Dark Ochre IV-Grade | 854 | **6,699** | 4,998 | 6,700 |
+| 30 | ☐ Compressed Dark Ochre IV-Grade | 854 | **6,699** | 4,998 | 6,700 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 32 | ☐ Federation Navy Hobgoblin | 933,700 | **951,700** | 1,033,000 | 951,600 |
-| 33 | ☐ Heat Sink II | 705,300 | **711,900** | 711,900 | 711,800 |
+| 31 | ☐ Federation Navy Hobgoblin | 933,700 | **951,700** | 1,033,000 | 951,600 |
+| 32 | ☐ Heat Sink II | 705,300 | **711,900** | 711,900 | 711,800 |
 
 ---
 Wallet 371.34M · escrow 1.26B · stock 3.22B · in transit 0.00 · net worth 4.85B (liquidation 3.16B)
