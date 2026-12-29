@@ -1035,3 +1035,15 @@
   Stale stock (Mjolnir Torpedo, Amarr components, Jita ore) is dust. 10k SP is for the user. No push line hit. Thresholds kept.
 - Slots 6/6: bold imports_only, flex spike_2, regular control_fresh / start_1b / start_1b_imports / drop_07. Not checked (budget): predicted vs actual margin.
 - Next: 12-31 imports_only adopt-or-kill. ~01-03 start_1b_imports. Next Mon: did min_history_30 in main cut any good picks, and how many picks does drop_07 drop?
+
+## 2026-12-29 · competition and timing (Tuesday)
+- Rival timing, 12-22..12-28 (6 days, **12-25 missing**): near-top updates/h per item by UTC block ask 0.138 / 0.180 / 0.244 / 0.218, bid 0.082 / 0.120 / 0.157 / 0.145. Same shape for the 4th week: 00-06 UTC quietest, ~1.8x under 12-18.
+  By weekday it's flat (ask 0.18–0.21, Sun/Mon top, Tue/Thu lowest). Bot books (≥ 1 undercut/h on ≥ 5 of 6 days): Jita 72 ask + 61 bid, Amarr 4, Dodixie 1. Busy books per day rose over the holiday weekend (ask 266–314 → 384 / 447 / 370 on 12-26..28). Watch whether that holds next week.
+- Share of new orders on bot books since 12-22: **5/132 = 3.8%** across all portfolios (last week 9%). Main 1/25, a 0.8M Unusual salvage ask. The floor fixes hold.
+- Legacy lot, live Jita: **Golem: two rivals now 1-tick each other hourly at 99.66 / 99.69M** (issued 12-29), under our 102.3M floor (0.75), and 3 trades on 12-27 averaged 50.2M. Sat's "should clear" no longer applies.
+  Boots: rivals at 35.9M vs our 39.1M floor, trades 17.5–32M. Valdimar trades 67–99M vs the 102M floor. Typhoon: ours 379.4M is the best ask (rivals 379.5–379.9M), no trade since 11-21. Floors are still the user's call (memo 12-25), unchanged.
+- **Ops bug found and fixed: queued runs replayed stale state.** 6 market runs failed at the push step since 12-18 (12-18 ×2, 12-25 06:00, 12-26 00:00, 12-29 ×2). A run queued behind another (concurrency group) checks out the commit from its *trigger* time, so it trades on an old portfolio and its push conflicts.
+  The 12-26 00:00 one was the rollover run: it flushed 12-25's daily file, saved the cache (already on 12-26), then failed to push, so **12-25's file is lost** for good. Fixes: the workflow checks out `ref: github.ref_name` (branch head at run time).
+  New `run.roll_day` keeps a cached copy of each flushed day (last 7) and rewrites any that git lost (test added). Side note: 12-24 has 25.5 h (block 3 7.5 h), likely overlap from the same race. Minor.
+- Alerts (32): liq 65% / Typhoon 9.1% / Golem 8.4% / Valdimar 8.4% are the legacy lot. Valdimar stale 14 d and Boots 9 d (medium) are held at floors they can't reach (user's call). Other stale sells: step-down or dust. Amarr components and Jita ore: dust. 10k SP: user. Thresholds kept.
+- Next: Wed: confirm no market-run push failures after the checkout fix. 12-31: imports_only adopt-or-kill. Sat: Golem price war vs its floor.

@@ -5,6 +5,7 @@ python -m trader.run
 import csv
 import datetime as dt
 import pickle
+import shutil
 import sys
 import time
 
@@ -31,6 +32,31 @@ def load_day(today):
         return day if hasattr(day, "hb") else market.Day(today)  # older format
     except (FileNotFoundError, EOFError, pickle.UnpicklingError, AttributeError):
         return market.Day(today)
+
+
+def roll_day(day, today, min_isk, keep=7):
+    """Flush a finished day to data/daily, with a copy in the cache, and restore any copy git lost.
+
+    12-25's file was lost: the first run after midnight flushed it, saved the cache (already on 12-26),
+    then failed to push. The cached copy lets the next run write the file again.
+    """
+    backup = CACHE / "daily"
+    if day.date != today:
+        f = day.flush(min_isk)
+        if len(f):
+            backup.mkdir(parents=True, exist_ok=True)
+            f.to_csv(backup / f"{day.date}.csv.gz", index=False, float_format="%.6g")
+        day = market.Day(today)
+    if backup.exists():
+        copies = sorted(backup.glob("*.csv.gz"))
+        for p in copies:
+            target = DATA / "daily" / p.name
+            if not target.exists():
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(p, target)
+        for p in copies[:-keep]:
+            p.unlink()
+    return day
 
 
 def collect(cfg, esi, now, day):
@@ -153,10 +179,7 @@ def main():
         timing[name] = timing.get(name, 0.0) + now_ - clock.get("last", clock["start"])
         clock["last"] = now_
 
-    day = load_day(today)
-    if day.date != today:
-        day.flush(cfg["collect"]["daily_min_isk"])
-        day = market.Day(today)
+    day = roll_day(load_day(today), today, cfg["collect"]["daily_min_isk"])
     if hasattr(esi, "healthy") and not esi.healthy():
         skip_run(now, "ESI (CCP's API) is not answering; this run was skipped and the previous checklist kept.")
         return

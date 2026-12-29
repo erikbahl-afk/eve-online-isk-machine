@@ -811,3 +811,22 @@ def test_no_step_down_when_far_below_next_rival_ask():
     assert not steps()
     pl.best = lambda hub, ty, col: 900.0 if col == "best_ask" else float("nan")    # only 12% above: step down
     assert steps() and steps()[0]["target"] == 720.0
+
+
+def test_roll_day_backs_up_and_restores_daily(tmp_path, monkeypatch):
+    # 12-25: the rollover run flushed the day, saved the cache, then failed to push: the file was lost
+    from trader import run
+    monkeypatch.setattr(run, "CACHE", tmp_path / "cache")
+    monkeypatch.setattr(run, "DATA", tmp_path / "data")
+    monkeypatch.setattr(market, "DATA", tmp_path / "data")
+    day = market.Day("2026-12-25")
+    agg = pd.DataFrame({c: [1.0] for c in market.SUM_COLS}, index=pd.Index([34], name="type_id"))
+    agg["best_ask"], agg["best_bid"] = 10.0, 9.0
+    day.add("jita", agg, 0.0, 3600.0)
+    new = run.roll_day(day, "2026-12-26", 0.0)
+    assert new.date == "2026-12-26"
+    lost = tmp_path / "data" / "daily" / "2026-12-25.csv.gz"
+    assert lost.exists() and (tmp_path / "cache" / "daily" / lost.name).exists()
+    lost.unlink()  # the push failed
+    run.roll_day(new, "2026-12-26", 0.0)
+    assert lost.exists()

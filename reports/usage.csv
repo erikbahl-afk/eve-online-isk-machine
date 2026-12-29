@@ -53,3 +53,4 @@ date,topic,tool_calls,notes
 2026-12-26,risk,20,"liq 67% (Fri Wightstorm exits -111M); Boots/Valdimar/Typhoon 1.11B cannot clear at 0.75 floors (user call); stale_step_max_gap 0.25 + test (Standup M-Set stepped down under 600M ask); Cryograph Resolver exit fast 0.6"
 2026-12-27,fills,23,"calibration steady 0.81/0.82 (thin items 0.83/0.72 too); thin 1-unit asks on top fill on 28% of thin days (alpha x surv double-discount) -> logged as first live check (STRATEGY Q6), no model change"
 2026-12-28,audit picks,24,"min_history_30 adopted (control_fresh -191M on <30 d items vs probe +34M); new pick_min_spike guard + test, probe drop_07 (0.7); Federal Equilibrium Token 0.59x and Brainfreeze event items flagged"
+2026-12-29,competition,27,"bot-book share of new orders 3.8%; Golem 1-tick war under 0.75 floor; workflow checkout ref fix (6 failed runs, 12-25 daily lost) + roll_day cached backup + test"

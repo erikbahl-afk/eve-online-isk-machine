@@ -20,6 +20,10 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
+        with:
+          # the branch head at run time, not the commit at trigger time: a queued run otherwise
+          # replays stale state and its push conflicts (6 failed runs 12-18..12-29, 12-25 daily file lost)
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v6
         with:
