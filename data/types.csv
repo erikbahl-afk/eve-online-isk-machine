@@ -1361,7 +1361,7 @@ type_id,name,volume,group_id
 19687,Eifyr and Co. 'Gunslinger' Surgical Strike SS-905,1,742
 19688,,1,742
 19689,,1,742
-19693,,1,742
+19693,Inherent Implants 'Lancer' Gunnery RF-905,1,742
 19694,Inherent Implants 'Lancer' Large Energy Turret LE-1005,1,742
 19695,,1,742
 19696,,1,742
@@ -2856,7 +2856,7 @@ type_id,name,volume,group_id
 47830,Unstable Heavy Energy Neutralizer Mutaplasmid,1,1964
 47831,,1,1964
 47835,,1,1964
-47837,,1,1964
+47837,Unstable Large Ancillary Shield Booster Mutaplasmid,1,1964
 47839,Unstable X-Large Ancillary Shield Booster Mutaplasmid,1,1964
 47841,Unstable Small Ancillary Armor Repairer Mutaplasmid,1,1964
 47843,Unstable Medium Ancillary Armor Repairer Mutaplasmid,1,1964
@@ -3229,7 +3229,7 @@ type_id,name,volume,group_id
 62523,Compressed Scordite IV-Grade,0.0015,460
 62524,Compressed Pyroxeres,0.003,459
 62525,Compressed Pyroxeres II-Grade,0.003,459
-62526,Compressed Pyroxeres III-Grade,0.003,
+62526,Compressed Pyroxeres III-Grade,0.003,459
 62528,Compressed Plagioclase,0.0035,458
 62529,Compressed Plagioclase II-Grade,0.0035,458
 62530,Compressed Plagioclase III-Grade,0.0035,458

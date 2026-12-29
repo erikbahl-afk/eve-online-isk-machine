@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1028,
- "buy_orders": 5609,
- "buy_orders_reaching_jita": 5527,
+ "ask_ratio_median": 1.108,
+ "buy_orders": 5589,
+ "buy_orders_reaching_jita": 5506,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5895,
- "sell_orders": 286,
- "share_ask_below_jita": 0.255,
+ "orders": 5878,
+ "sell_orders": 289,
+ "share_ask_below_jita": 0.2579,
  "structure_id": 1042508032148,
- "t": 1798560060.4871507,
+ "t": 1798567272.6179333,
  "top_ask_below_jita": [
   {
    "best_ask": 169700.0,
@@ -50,13 +50,6 @@
    "name": "",
    "s_ask": 1400000.0,
    "type_id": 45877
-  },
-  {
-   "best_ask": 1449.0,
-   "gap": 0.4824,
-   "name": "",
-   "s_ask": 750.0,
-   "type_id": 49991
   },
   {
    "best_ask": 475.0,
@@ -113,10 +106,46 @@
    "name": "",
    "s_ask": 60000000.0,
    "type_id": 47320
+  },
+  {
+   "best_ask": 123600000.0,
+   "gap": 0.3932,
+   "name": "",
+   "s_ask": 75000000.0,
+   "type_id": 48223
   }
  ],
- "top_bid_over_jita": [],
- "types": 3685,
- "types_also_in_jita": 3685,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 22970000.0,
+   "gap": 0.0009,
+   "name": "Cataclysmic Firestorm Filament",
+   "s_bid_reach": 22990000.0,
+   "type_id": 56142
+  },
+  {
+   "best_bid": 37630000.0,
+   "gap": 0.0003,
+   "name": "True Sansha Capacitor Power Relay",
+   "s_bid_reach": 37640000.0,
+   "type_id": 14146
+  },
+  {
+   "best_bid": 6347000.0,
+   "gap": 0.0002,
+   "name": "Raging Electrical Filament",
+   "s_bid_reach": 6348000.0,
+   "type_id": 47906
+  },
+  {
+   "best_bid": 8616000.0,
+   "gap": 0.0001,
+   "name": "Gravid Ballistic Control System Mutaplasmid",
+   "s_bid_reach": 8617000.0,
+   "type_id": 49740
+  }
+ ],
+ "types": 3668,
+ "types_also_in_jita": 3668,
+ "types_bid_over_jita_reaching": 4
 }
