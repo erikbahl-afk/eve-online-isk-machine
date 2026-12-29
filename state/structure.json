@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1024,
- "buy_orders": 5563,
- "buy_orders_reaching_jita": 5480,
+ "ask_ratio_median": 1.1053,
+ "buy_orders": 5550,
+ "buy_orders_reaching_jita": 5469,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5847,
- "sell_orders": 284,
- "share_ask_below_jita": 0.2661,
+ "orders": 5833,
+ "sell_orders": 283,
+ "share_ask_below_jita": 0.2621,
  "structure_id": 1042508032148,
- "t": 1798538475.2831624,
+ "t": 1798545663.736549,
  "top_ask_below_jita": [
   {
    "best_ask": 300000000.0,
@@ -15,13 +15,6 @@
    "name": "",
    "s_ask": 399000.0,
    "type_id": 21260
-  },
-  {
-   "best_ask": 80.0,
-   "gap": 0.8668,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
   },
   {
    "best_ask": 169700.0,
@@ -66,18 +59,18 @@
    "type_id": 45877
   },
   {
-   "best_ask": 475.0,
-   "gap": 0.4737,
-   "name": "",
-   "s_ask": 250.0,
-   "type_id": 90480
-  },
-  {
    "best_ask": 19000000.0,
    "gap": 0.4737,
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 44927
+  },
+  {
+   "best_ask": 475.0,
+   "gap": 0.4737,
+   "name": "",
+   "s_ask": 250.0,
+   "type_id": 90480
   },
   {
    "best_ask": 28270000.0,
@@ -113,18 +106,25 @@
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
+  },
+  {
+   "best_ask": 99000000.0,
+   "gap": 0.3939,
+   "name": "",
+   "s_ask": 60000000.0,
+   "type_id": 47320
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 18450000.0,
-   "gap": 0.0022,
-   "name": "Medium Core Defense Field Extender II",
-   "s_bid_reach": 18490000.0,
-   "type_id": 31796
+   "best_bid": 1049000.0,
+   "gap": 0.001,
+   "name": "SARO Monitoring Booster",
+   "s_bid_reach": 1050000.0,
+   "type_id": 98134
   }
  ],
- "types": 3683,
- "types_also_in_jita": 3683,
+ "types": 3679,
+ "types_also_in_jita": 3679,
  "types_bid_over_jita_reaching": 1
 }
