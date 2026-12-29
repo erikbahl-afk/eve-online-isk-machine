@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.1104,
- "buy_orders": 5613,
- "buy_orders_reaching_jita": 5529,
+ "buy_orders": 5615,
+ "buy_orders_reaching_jita": 5531,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5898,
+ "orders": 5900,
  "sell_orders": 285,
  "share_ask_below_jita": 0.249,
  "structure_id": 1042508032148,
- "t": 1798509674.2079637,
+ "t": 1798513121.0366087,
  "top_ask_below_jita": [
   {
    "best_ask": 300000000.0,
@@ -17,8 +17,8 @@
    "type_id": 21260
   },
   {
-   "best_ask": 90.77,
-   "gap": 0.8826,
+   "best_ask": 80.0,
+   "gap": 0.8668,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
@@ -117,11 +117,11 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 16840.0,
-   "gap": 0.0036,
+   "best_bid": 1401000000.0,
+   "gap": 0.0007,
    "name": "",
-   "s_bid_reach": 16900.0,
-   "type_id": 90307
+   "s_bid_reach": 1402000000.0,
+   "type_id": 20189
   }
  ],
  "types": 3689,
