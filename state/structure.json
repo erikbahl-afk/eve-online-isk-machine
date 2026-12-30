@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1262,
- "buy_orders": 5690,
- "buy_orders_reaching_jita": 5605,
+ "ask_ratio_median": 1.1249,
+ "buy_orders": 5695,
+ "buy_orders_reaching_jita": 5610,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5967,
+ "orders": 5972,
  "sell_orders": 277,
  "share_ask_below_jita": 0.2418,
  "structure_id": 1042508032148,
- "t": 1798659162.1866894,
+ "t": 1798660875.7659426,
  "top_ask_below_jita": [
   {
    "best_ask": 74990.0,
@@ -115,44 +115,8 @@
    "type_id": 48224
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 202300000.0,
-   "gap": 0.0025,
-   "name": "Gila",
-   "s_bid_reach": 202800000.0,
-   "type_id": 17715
-  },
-  {
-   "best_bid": 392300000.0,
-   "gap": 0.0003,
-   "name": "Apocalypse Navy Issue",
-   "s_bid_reach": 392400000.0,
-   "type_id": 17726
-  },
-  {
-   "best_bid": 6164000.0,
-   "gap": 0.0002,
-   "name": "Inshore EC-300-I",
-   "s_bid_reach": 6165000.0,
-   "type_id": 92039
-  },
-  {
-   "best_bid": 6523000.0,
-   "gap": 0.0002,
-   "name": "Orbweaver SW-300-I",
-   "s_bid_reach": 6524000.0,
-   "type_id": 92033
-  },
-  {
-   "best_bid": 7215000.0,
-   "gap": 0.0001,
-   "name": "Huntsman SW-600-I",
-   "s_bid_reach": 7216000.0,
-   "type_id": 92034
-  }
- ],
- "types": 3743,
- "types_also_in_jita": 3743,
- "types_bid_over_jita_reaching": 5
+ "top_bid_over_jita": [],
+ "types": 3744,
+ "types_also_in_jita": 3744,
+ "types_bid_over_jita_reaching": 0
 }
