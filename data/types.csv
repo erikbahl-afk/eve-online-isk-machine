@@ -1379,7 +1379,7 @@ type_id,name,volume,group_id
 20062,Caldari Control Tower Small,2000,365
 20064,Gallente Control Tower Small,2000,365
 20065,Minmatar Control Tower Medium,4000,
-20066,,2000,365
+20066,Minmatar Control Tower Small,2000,365
 20110,,1,530
 20121,High-grade Crystal Alpha,1,300
 20125,Curse,10000,906
