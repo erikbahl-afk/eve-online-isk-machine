@@ -1300,6 +1300,7 @@ type_id,name,volume,group_id
 19253,Gistum A-Type Kinetic Shield Amplifier,5,295
 19255,,5,295
 19263,Gist C-Type EM Shield Hardener,5,77
+19264,,5,77
 19265,Gist B-Type EM Shield Hardener,,
 19268,,5,
 19279,,5,77
@@ -1907,7 +1908,7 @@ type_id,name,volume,group_id
 27477,Legion Nova Auto-Targeting Cruise Missile,,
 27483,Legion Mjolnir Auto-Targeting Heavy Missile,0.03,395
 27489,Legion Scourge Auto-Targeting Heavy Missile,0.03,395
-27495,,0.03,395
+27495,Legion Inferno Auto-Targeting Heavy Missile,0.03,395
 27507,Legion Mjolnir Auto-Targeting Light Missile,0.015,394
 27519,Legion Inferno Auto-Targeting Light Missile,0.015,394
 27672,Energy Neutralizing Battery,4000,837
@@ -3476,6 +3477,7 @@ type_id,name,volume,group_id
 89485,,0.01,
 89508,Svipul Hrada-Oki Offender SKIN,,
 89607,Odysseus,50000,4902
+89609,Expedition Command Ships,,
 89615,Expedition Command Burst II,60,
 89647,Pioneer Consortium Issue,5000,420
 89648,Venture Consortium Issue,2500,25

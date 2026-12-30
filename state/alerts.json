@@ -93,7 +93,7 @@
   "key": "stale_sell:17",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 54 days (repriced 1 d ago: step-down working)."
+  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 55 days (repriced 1 d ago: step-down working)."
  },
  {
   "key": "stale_sell:171",
@@ -105,7 +105,7 @@
   "key": "stale_sell:173",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Crystalline Carbonide Armor Plate in amarr still has 23,628 left after 9 days (repriced 5 d ago: step-down working)."
+  "text": "Sell order for Crystalline Carbonide Armor Plate in amarr still has 23,450 left after 9 days (repriced 5 d ago: step-down working)."
  },
  {
   "key": "stale_sell:175",
@@ -123,7 +123,7 @@
   "key": "stale_sell:52",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Shrapnel Bomb in amarr still has 11 left after 43 days (small: under the dust line)."
+  "text": "Sell order for Shrapnel Bomb in amarr still has 10 left after 43 days (small: under the dust line)."
  },
  {
   "key": "stale_stock:amarr:11540",
@@ -153,13 +153,13 @@
   "key": "stale_stock:jita:2506",
   "severity": "info",
   "since": 1798351240.0985131,
-  "text": "60 \u00d7 Mjolnir Torpedo unsold in the jita hangar for 10 days."
+  "text": "60 \u00d7 Mjolnir Torpedo unsold in the jita hangar for 11 days."
  },
  {
   "key": "stale_stock:jita:30024",
   "severity": "info",
   "since": 1796688032.8351166,
-  "text": "1 \u00d7 Cartesian Temporal Coordinator unsold in the jita hangar for 31 days."
+  "text": "1 \u00d7 Cartesian Temporal Coordinator unsold in the jita hangar for 32 days."
  },
  {
   "key": "stale_stock:jita:62455",
@@ -171,7 +171,7 @@
   "key": "stale_stock:jita:62519",
   "severity": "info",
   "since": 1797314429.0253208,
-  "text": "5 \u00d7 Compressed Veldspar IV-Grade unsold in the jita hangar for 22 days."
+  "text": "5 \u00d7 Compressed Veldspar IV-Grade unsold in the jita hangar for 23 days."
  },
  {
   "key": "stale_stock:jita:62587",
@@ -183,7 +183,7 @@
   "key": "stale_stock:jita:75278",
   "severity": "info",
   "since": 1797314429.0253208,
-  "text": "1 \u00d7 Compressed Mordunium IV-Grade unsold in the jita hangar for 22 days."
+  "text": "1 \u00d7 Compressed Mordunium IV-Grade unsold in the jita hangar for 23 days."
  },
  {
   "key": "stale_stock:jita:82312",

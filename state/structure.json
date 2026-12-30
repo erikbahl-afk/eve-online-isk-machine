@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1195,
- "buy_orders": 5646,
- "buy_orders_reaching_jita": 5560,
+ "ask_ratio_median": 1.1354,
+ "buy_orders": 5691,
+ "buy_orders_reaching_jita": 5606,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5922,
+ "orders": 5967,
  "sell_orders": 276,
- "share_ask_below_jita": 0.2273,
+ "share_ask_below_jita": 0.2231,
  "structure_id": 1042508032148,
- "t": 1798646472.9856725,
+ "t": 1798653686.8431373,
  "top_ask_below_jita": [
   {
    "best_ask": 74990.0,
@@ -115,8 +115,44 @@
    "type_id": 48224
   }
  ],
- "top_bid_over_jita": [],
- "types": 3717,
- "types_also_in_jita": 3717,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 1031000.0,
+   "gap": 0.0097,
+   "name": "",
+   "s_bid_reach": 1041000.0,
+   "type_id": 47748
+  },
+  {
+   "best_bid": 55100000.0,
+   "gap": 0.0015,
+   "name": "Cataclysmic Electrical Filament",
+   "s_bid_reach": 55180000.0,
+   "type_id": 56139
+  },
+  {
+   "best_bid": 23100000.0,
+   "gap": 0.0013,
+   "name": "Cataclysmic Firestorm Filament",
+   "s_bid_reach": 23130000.0,
+   "type_id": 56142
+  },
+  {
+   "best_bid": 21720000.0,
+   "gap": 0.0005,
+   "name": "Chaotic Exotic Filament",
+   "s_bid_reach": 21730000.0,
+   "type_id": 47891
+  },
+  {
+   "best_bid": 8627000.0,
+   "gap": 0.0001,
+   "name": "Gravid Ballistic Control System Mutaplasmid",
+   "s_bid_reach": 8628000.0,
+   "type_id": 49740
+  }
+ ],
+ "types": 3744,
+ "types_also_in_jita": 3744,
+ "types_bid_over_jita_reaching": 5
 }
