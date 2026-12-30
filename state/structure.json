@@ -1,20 +1,20 @@
 {
- "ask_ratio_median": 1.1157,
- "buy_orders": 5678,
- "buy_orders_reaching_jita": 5591,
+ "ask_ratio_median": 1.1195,
+ "buy_orders": 5646,
+ "buy_orders_reaching_jita": 5560,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5956,
- "sell_orders": 278,
- "share_ask_below_jita": 0.2245,
+ "orders": 5922,
+ "sell_orders": 276,
+ "share_ask_below_jita": 0.2273,
  "structure_id": 1042508032148,
- "t": 1798639274.9888148,
+ "t": 1798646472.9856725,
  "top_ask_below_jita": [
   {
-   "best_ask": 113.0,
-   "gap": 0.9057,
+   "best_ask": 74990.0,
+   "gap": 0.9975,
    "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
+   "s_ask": 186.5,
+   "type_id": 90484
   },
   {
    "best_ask": 7700000.0,
@@ -22,13 +22,6 @@
    "name": "",
    "s_ask": 1390000.0,
    "type_id": 53053
-  },
-  {
-   "best_ask": 10000000000.0,
-   "gap": 0.6,
-   "name": "",
-   "s_ask": 4000000000.0,
-   "type_id": 52643
   },
   {
    "best_ask": 136700000.0,
@@ -59,6 +52,13 @@
    "type_id": 46940
   },
   {
+   "best_ask": 476.9,
+   "gap": 0.4758,
+   "name": "",
+   "s_ask": 250.0,
+   "type_id": 90480
+  },
+  {
    "best_ask": 19000000.0,
    "gap": 0.4737,
    "name": "",
@@ -87,8 +87,8 @@
    "type_id": 48232
   },
   {
-   "best_ask": 224900.0,
-   "gap": 0.3997,
+   "best_ask": 224800.0,
+   "gap": 0.3995,
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
@@ -115,58 +115,8 @@
    "type_id": 48224
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 103500000.0,
-   "gap": 0.001,
-   "name": "Zor's Custom Navigation Hyper-Link",
-   "s_bid_reach": 103600000.0,
-   "type_id": 24663
-  },
-  {
-   "best_bid": 149900000.0,
-   "gap": 0.0007,
-   "name": "Oracle Navy Issue",
-   "s_bid_reach": 150000000.0,
-   "type_id": 95629
-  },
-  {
-   "best_bid": 27460000.0,
-   "gap": 0.0004,
-   "name": "Domination 500MN Microwarpdrive",
-   "s_bid_reach": 27470000.0,
-   "type_id": 14114
-  },
-  {
-   "best_bid": 6506.0,
-   "gap": 0.0002,
-   "name": "Caldari Navy Antimatter Charge L",
-   "s_bid_reach": 6507.0,
-   "type_id": 21740
-  },
-  {
-   "best_bid": 72410000.0,
-   "gap": 0.0001,
-   "name": "Domination Ballistic Control System",
-   "s_bid_reach": 72420000.0,
-   "type_id": 13935
-  },
-  {
-   "best_bid": 76610000.0,
-   "gap": 0.0001,
-   "name": "Dark Blood Heat Sink",
-   "s_bid_reach": 76620000.0,
-   "type_id": 13941
-  },
-  {
-   "best_bid": 88090000.0,
-   "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 88100000.0,
-   "type_id": 57812
-  }
- ],
- "types": 3727,
- "types_also_in_jita": 3727,
- "types_bid_over_jita_reaching": 7
+ "top_bid_over_jita": [],
+ "types": 3717,
+ "types_also_in_jita": 3717,
+ "types_bid_over_jita_reaching": 0
 }

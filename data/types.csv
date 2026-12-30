@@ -2561,7 +2561,7 @@ type_id,name,volume,group_id
 41058,Shadow Serpentis Heavy Stasis Grappler,50,1672
 41059,Domination Heavy Stasis Grappler,50,1672
 41061,Federation Navy Warp Scrambler,5,52
-41062,,5,52
+41062,Federation Navy Warp Disruptor,5,52
 41066,Dark Blood Quad Mega Pulse Laser,,
 41191,Sentient Sensor Booster,5,212
 41193,Unit F-435454's Modified Sensor Booster,,
@@ -3009,7 +3009,7 @@ type_id,name,volume,group_id
 54364,,0.1,1088
 54375,,0.1,1088
 54376,,0.1,1088
-54381,,0.1,1088
+54381,Men's Rubedo Richesse Jacket,0.1,1088
 54382,,0.1,1088
 54393,High-grade Hydra Beta,1,300
 54394,High-grade Hydra Gamma,1,300
@@ -3300,6 +3300,7 @@ type_id,name,volume,group_id
 73794,,5000,420
 73795,Cormorant Navy Issue,5000,420
 73796,Catalyst Navy Issue,5000,420
+74148,,0.01,1950
 74160,Ishtar Aurora Universalis SKIN,0.01,
 75275,Compressed Mordunium,0.001,4513
 75276,Compressed Mordunium II-Grade,0.001,4513
