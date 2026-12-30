@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1131,
- "buy_orders": 5635,
- "buy_orders_reaching_jita": 5547,
+ "ask_ratio_median": 1.1167,
+ "buy_orders": 5641,
+ "buy_orders_reaching_jita": 5553,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5914,
- "sell_orders": 279,
+ "orders": 5919,
+ "sell_orders": 278,
  "share_ask_below_jita": 0.248,
  "structure_id": 1042508032148,
- "t": 1798629658.8856392,
+ "t": 1798631645.6835265,
  "top_ask_below_jita": [
   {
    "best_ask": 169700.0,
@@ -117,14 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 10650.0,
-   "gap": 0.0009,
+   "best_bid": 235200000.0,
+   "gap": 0.0038,
    "name": "",
-   "s_bid_reach": 10660.0,
-   "type_id": 30258
+   "s_bid_reach": 236100000.0,
+   "type_id": 45736
+  },
+  {
+   "best_bid": 105500.0,
+   "gap": 0.0009,
+   "name": "Synthetic Aperture Ladar Receiver",
+   "s_bid_reach": 105600.0,
+   "type_id": 45663
+  },
+  {
+   "best_bid": 3320000.0,
+   "gap": 0.0003,
+   "name": "",
+   "s_bid_reach": 3321000.0,
+   "type_id": 89240
   }
  ],
- "types": 3702,
- "types_also_in_jita": 3702,
- "types_bid_over_jita_reaching": 1
+ "types": 3701,
+ "types_also_in_jita": 3701,
+ "types_bid_over_jita_reaching": 3
 }
