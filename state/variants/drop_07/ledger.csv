@@ -20,3 +20,4 @@ t,event,hub,type_id,qty,price,cash_delta,note
 1798602303,broker,jita,85656,0,0.0,-3765000.0,bid o6
 1798602303,broker,jita,20500,0,0.0,-1035000.0,bid o7
 1798602303,broker,jita,21889,0,0.0,-3081600.0,bid o8
+1798624821,buy_fill,jita,20500,1,13800000.0,-13800000.0,o7

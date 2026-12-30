@@ -7,6 +7,7 @@ type_id,name,volume,group_id
 38,Nocxium,0.01,18
 39,Zydrine,0.01,18
 40,Megacyte,0.01,18
+42,Spiced Wine,,
 44,Enriched Uranium,0.75,1034
 193,EMP M,0.0125,83
 200,,0.025,83
@@ -3129,7 +3130,7 @@ type_id,name,volume,group_id
 57472,S-R Trigger Neurolink Conduit,16,334
 57473,G-O Trigger Neurolink Conduit,16,334
 57474,Radar-FTL Interlink Communicator,100,913
-57475,,100,913
+57475,Gravimetric-FTL Interlink Communicator,100,913
 57476,Magnetometric-FTL Interlink Communicator,100,913
 57478,Auto-Integrity Preservation Seal,16,334
 57479,Core Temperature Regulator,180,334
@@ -3171,6 +3172,7 @@ type_id,name,volume,group_id
 60311,Mercoxit Asteroid Mining Crystal Type B II,10,663
 60313,Gas Cloud Harvester I,5,4138
 60314,Gas Cloud Harvester II,5,4138
+60315,,5,4138
 60381,Abyssal Ore Processing,,
 60461,Exigent Light Drone Firepower Mutaplasmid,1,1964
 60464,Exigent Heavy Drone Firepower Mutaplasmid,1,1964

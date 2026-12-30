@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1798538441.1021004,
-  "text": "Liquidation value is 65% of net worth (3.15B of 4.85B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 65% of net worth (3.14B of 4.84B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
@@ -57,13 +57,13 @@
   "key": "stale_sell:139",
   "severity": "info",
   "since": 1797955235.5182738,
-  "text": "Sell order for Gravid Vorton Tuning System Mutaplasmid in jita still has 3 left after 15 days (repriced 2 d ago: step-down working)."
+  "text": "Sell order for Gravid Vorton Tuning System Mutaplasmid in jita still has 3 left after 15 days (repriced 3 d ago: step-down working)."
  },
  {
   "key": "stale_sell:140",
   "severity": "info",
   "since": 1797955235.5182738,
-  "text": "Sell order for Wightstorm Sunyata Booster IV in jita still has 2 left after 15 days (repriced 2 d ago: step-down working)."
+  "text": "Sell order for Wightstorm Sunyata Booster IV in jita still has 2 left after 15 days (repriced 3 d ago: step-down working)."
  },
  {
   "key": "stale_sell:146",
@@ -75,13 +75,13 @@
   "key": "stale_sell:162",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Golem Exoplanets Hunter SKIN in jita still has 3 left after 9 days (repriced 2 d ago: step-down working)."
+  "text": "Sell order for Golem Exoplanets Hunter SKIN in jita still has 3 left after 9 days (repriced 3 d ago: step-down working)."
  },
  {
   "key": "stale_sell:163",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Typhoon Fleet Issue Capsuleer Elite XX SKIN in jita still has 1 left after 9 days (repriced 2 d ago: step-down working)."
+  "text": "Sell order for Typhoon Fleet Issue Capsuleer Elite XX SKIN in jita still has 1 left after 9 days (repriced 3 d ago: step-down working)."
  },
  {
   "key": "stale_sell:168",
@@ -105,13 +105,13 @@
   "key": "stale_sell:173",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Crystalline Carbonide Armor Plate in amarr still has 25,056 left after 9 days (repriced 4 d ago: step-down working)."
+  "text": "Sell order for Crystalline Carbonide Armor Plate in amarr still has 24,984 left after 9 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_sell:175",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Loki Defensive - Adaptive Defense Node in amarr still has 2 left after 9 days (repriced 4 d ago: step-down working)."
+  "text": "Sell order for Loki Defensive - Adaptive Defense Node in amarr still has 1 left after 9 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_sell:50",
@@ -189,6 +189,6 @@
   "key": "stale_stock:jita:82312",
   "severity": "info",
   "since": 1798489274.5036223,
-  "text": "1 \u00d7 Compressed Hezorime unsold in the jita hangar for 8 days."
+  "text": "1 \u00d7 Compressed Hezorime unsold in the jita hangar for 9 days."
  }
 ]
