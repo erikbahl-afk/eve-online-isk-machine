@@ -1,14 +1,21 @@
 {
- "ask_ratio_median": 1.1101,
- "buy_orders": 5633,
- "buy_orders_reaching_jita": 5545,
+ "ask_ratio_median": 1.1102,
+ "buy_orders": 5670,
+ "buy_orders_reaching_jita": 5582,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5915,
- "sell_orders": 282,
- "share_ask_below_jita": 0.257,
+ "orders": 5953,
+ "sell_orders": 283,
+ "share_ask_below_jita": 0.2661,
  "structure_id": 1042508032148,
- "t": 1798596058.6466696,
+ "t": 1798598551.7410834,
  "top_ask_below_jita": [
+  {
+   "best_ask": 79.0,
+   "gap": 0.8651,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
   {
    "best_ask": 169700.0,
    "gap": 0.8232,
@@ -22,13 +29,6 @@
    "name": "",
    "s_ask": 1390000.0,
    "type_id": 53053
-  },
-  {
-   "best_ask": 644.9,
-   "gap": 0.6533,
-   "name": "",
-   "s_ask": 223.6,
-   "type_id": 74386
   },
   {
    "best_ask": 10000000000.0,
@@ -66,18 +66,25 @@
    "type_id": 45877
   },
   {
+   "best_ask": 1360000.0,
+   "gap": 0.4853,
+   "name": "",
+   "s_ask": 700000.0,
+   "type_id": 46940
+  },
+  {
+   "best_ask": 477.1,
+   "gap": 0.476,
+   "name": "",
+   "s_ask": 250.0,
+   "type_id": 90480
+  },
+  {
    "best_ask": 19000000.0,
    "gap": 0.4737,
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 44927
-  },
-  {
-   "best_ask": 475.0,
-   "gap": 0.4737,
-   "name": "",
-   "s_ask": 250.0,
-   "type_id": 90480
   },
   {
    "best_ask": 14900000.0,
@@ -106,39 +113,10 @@
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
-  },
-  {
-   "best_ask": 123600000.0,
-   "gap": 0.3932,
-   "name": "",
-   "s_ask": 75000000.0,
-   "type_id": 48223
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 102000000.0,
-   "gap": 0.7324,
-   "name": "",
-   "s_bid_reach": 176700000.0,
-   "type_id": 57809
-  },
-  {
-   "best_bid": 61340000.0,
-   "gap": 0.0013,
-   "name": "",
-   "s_bid_reach": 61420000.0,
-   "type_id": 57812
-  },
-  {
-   "best_bid": 4712000.0,
-   "gap": 0.0002,
-   "name": "Cryograph Resolver",
-   "s_bid_reach": 4713000.0,
-   "type_id": 98273
-  }
- ],
- "types": 3704,
- "types_also_in_jita": 3704,
- "types_bid_over_jita_reaching": 3
+ "top_bid_over_jita": [],
+ "types": 3722,
+ "types_also_in_jita": 3722,
+ "types_bid_over_jita_reaching": 0
 }
