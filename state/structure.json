@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1354,
- "buy_orders": 5691,
- "buy_orders_reaching_jita": 5606,
+ "ask_ratio_median": 1.1342,
+ "buy_orders": 5670,
+ "buy_orders_reaching_jita": 5585,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5967,
+ "orders": 5946,
  "sell_orders": 276,
- "share_ask_below_jita": 0.2231,
+ "share_ask_below_jita": 0.2222,
  "structure_id": 1042508032148,
- "t": 1798653686.8431373,
+ "t": 1798656237.5947423,
  "top_ask_below_jita": [
   {
    "best_ask": 74990.0,
@@ -117,42 +117,49 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 1031000.0,
-   "gap": 0.0097,
-   "name": "",
-   "s_bid_reach": 1041000.0,
-   "type_id": 47748
+   "best_bid": 104000000.0,
+   "gap": 0.001,
+   "name": "Federation Navy Large Plasma Smartbomb",
+   "s_bid_reach": 104100000.0,
+   "type_id": 15955
   },
   {
-   "best_bid": 55100000.0,
-   "gap": 0.0015,
-   "name": "Cataclysmic Electrical Filament",
-   "s_bid_reach": 55180000.0,
-   "type_id": 56139
+   "best_bid": 116000000.0,
+   "gap": 0.0009,
+   "name": "Sacrilege",
+   "s_bid_reach": 116100000.0,
+   "type_id": 12019
   },
   {
-   "best_bid": 23100000.0,
-   "gap": 0.0013,
-   "name": "Cataclysmic Firestorm Filament",
-   "s_bid_reach": 23130000.0,
-   "type_id": 56142
+   "best_bid": 1303000.0,
+   "gap": 0.0008,
+   "name": "Dark Blood Explosive Armor Hardener",
+   "s_bid_reach": 1304000.0,
+   "type_id": 13976
   },
   {
-   "best_bid": 21720000.0,
+   "best_bid": 179700000.0,
+   "gap": 0.0006,
+   "name": "ORE Strip Miner",
+   "s_bid_reach": 179800000.0,
+   "type_id": 28754
+  },
+  {
+   "best_bid": 20340000.0,
    "gap": 0.0005,
-   "name": "Chaotic Exotic Filament",
-   "s_bid_reach": 21730000.0,
-   "type_id": 47891
+   "name": "Republic Fleet Large Shield Extender",
+   "s_bid_reach": 20350000.0,
+   "type_id": 31932
   },
   {
-   "best_bid": 8627000.0,
-   "gap": 0.0001,
-   "name": "Gravid Ballistic Control System Mutaplasmid",
-   "s_bid_reach": 8628000.0,
-   "type_id": 49740
+   "best_bid": 5575000.0,
+   "gap": 0.0002,
+   "name": "Republic Electronics Booster III",
+   "s_bid_reach": 5576000.0,
+   "type_id": 98446
   }
  ],
- "types": 3744,
- "types_also_in_jita": 3744,
- "types_bid_over_jita_reaching": 5
+ "types": 3742,
+ "types_also_in_jita": 3742,
+ "types_bid_over_jita_reaching": 6
 }
