@@ -2191,7 +2191,7 @@ type_id,name,volume,group_id
 31770,,5,
 31774,Capital Core Defense Capacitor Safeguard II,40,774
 31790,Medium Core Defense Field Extender I,10,774
-31792,,40,774
+31792,Capital Core Defense Field Extender I,40,774
 31794,Small Core Defense Field Extender II,5,774
 31796,Medium Core Defense Field Extender II,10,774
 31800,Small Core Defense Field Purger I,,
@@ -3118,6 +3118,7 @@ type_id,name,volume,group_id
 57459,Hypnagogic Neurolink Enhancer,4,4096
 57460,Axosomatic Neurolink Enhancer,4,4096
 57461,,4,4096
+57462,,4,4096
 57463,,8,4096
 57464,,8,4096
 57465,,8,4096
@@ -3205,7 +3206,7 @@ type_id,name,volume,group_id
 62404,Compressed Fullerite-C32,0.5,4168
 62405,Compressed Fullerite-C540,1,4168
 62406,Compressed Fullerite-C320,0.5,4168
-62450,Shipboard Compression Technology,,
+62450,Shipboard Compression Technology,0.01,1218
 62451,Capital Shipboard Compression Technology,,
 62454,Compressed Bitumens,0.1,1884
 62455,Compressed Brimful Bitumens,0.1,1884
@@ -3483,6 +3484,7 @@ type_id,name,volume,group_id
 89664,,0.01,1950
 89665,,0.01,1950
 89689,Advanced Armor Layering,,
+89711,Zealot Arkombine Arisen SKIN,,
 90022,Babaroga Deathglow Remnant SKIN,0.01,1950
 90037,Mobile Phase Anchor,50,
 90122,Stork Cold Wind's Call SKIN,,
