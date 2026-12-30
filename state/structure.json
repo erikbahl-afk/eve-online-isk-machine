@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1103,
- "buy_orders": 5605,
- "buy_orders_reaching_jita": 5515,
+ "ask_ratio_median": 1.1101,
+ "buy_orders": 5633,
+ "buy_orders_reaching_jita": 5545,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5887,
+ "orders": 5915,
  "sell_orders": 282,
- "share_ask_below_jita": 0.245,
+ "share_ask_below_jita": 0.257,
  "structure_id": 1042508032148,
- "t": 1798588867.7255344,
+ "t": 1798596058.6466696,
  "top_ask_below_jita": [
   {
    "best_ask": 169700.0,
@@ -22,6 +22,13 @@
    "name": "",
    "s_ask": 1390000.0,
    "type_id": 53053
+  },
+  {
+   "best_ask": 644.9,
+   "gap": 0.6533,
+   "name": "",
+   "s_ask": 223.6,
+   "type_id": 74386
   },
   {
    "best_ask": 10000000000.0,
@@ -59,18 +66,18 @@
    "type_id": 45877
   },
   {
-   "best_ask": 475.0,
-   "gap": 0.4737,
-   "name": "",
-   "s_ask": 250.0,
-   "type_id": 90480
-  },
-  {
    "best_ask": 19000000.0,
    "gap": 0.4737,
    "name": "",
    "s_ask": 10000000.0,
    "type_id": 44927
+  },
+  {
+   "best_ask": 475.0,
+   "gap": 0.4737,
+   "name": "",
+   "s_ask": 250.0,
+   "type_id": 90480
   },
   {
    "best_ask": 14900000.0,
@@ -106,25 +113,32 @@
    "name": "",
    "s_ask": 75000000.0,
    "type_id": 48223
-  },
-  {
-   "best_ask": 4800000.0,
-   "gap": 0.375,
-   "name": "",
-   "s_ask": 3000000.0,
-   "type_id": 44891
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 1763000.0,
-   "gap": 0.0023,
-   "name": "Fierce Gamma Filament",
-   "s_bid_reach": 1767000.0,
-   "type_id": 47901
+   "best_bid": 102000000.0,
+   "gap": 0.7324,
+   "name": "",
+   "s_bid_reach": 176700000.0,
+   "type_id": 57809
+  },
+  {
+   "best_bid": 61340000.0,
+   "gap": 0.0013,
+   "name": "",
+   "s_bid_reach": 61420000.0,
+   "type_id": 57812
+  },
+  {
+   "best_bid": 4712000.0,
+   "gap": 0.0002,
+   "name": "Cryograph Resolver",
+   "s_bid_reach": 4713000.0,
+   "type_id": 98273
   }
  ],
- "types": 3691,
- "types_also_in_jita": 3691,
- "types_bid_over_jita_reaching": 1
+ "types": 3704,
+ "types_also_in_jita": 3704,
+ "types_bid_over_jita_reaching": 3
 }

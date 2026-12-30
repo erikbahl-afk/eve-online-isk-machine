@@ -2978,6 +2978,7 @@ type_id,name,volume,group_id
 53436,,0.01,1950
 53437,Stratios Yoiul Star SKIN,,
 53704,Mid-grade Nirvana Alpha,1,300
+53705,,1,300
 53706,Mid-grade Nirvana Delta,1,300
 53707,Mid-grade Nirvana Epsilon,1,300
 53708,Mid-grade Nirvana Gamma,1,300
@@ -3860,7 +3861,7 @@ type_id,name,volume,group_id
 99220,,0.01,1950
 99227,Retriever Frostline HazOps SKIN,,
 99228,Covetor Frostline HazOps SKIN,,
-99262,True Chaos - Unlimited,,
+99262,True Chaos - Unlimited,0.1,4726
 99264,Cryo-Convergence - Unlimited,,
 99267,,0.01,1950
 99268,,0.01,1950
