@@ -1047,3 +1047,16 @@
   New `run.roll_day` keeps a cached copy of each flushed day (last 7) and rewrites any that git lost (test added). Side note: 12-24 has 25.5 h (block 3 7.5 h), likely overlap from the same race. Minor.
 - Alerts (32): liq 65% / Typhoon 9.1% / Golem 8.4% / Valdimar 8.4% are the legacy lot. Valdimar stale 14 d and Boots 9 d (medium) are held at floors they can't reach (user's call). Other stale sells: step-down or dust. Amarr components and Jita ore: dust. 10k SP: user. Thresholds kept.
 - Next: Wed: confirm no market-run push failures after the checkout fix. 12-31: imports_only adopt-or-kill. Sat: Golem price war vs its floor.
+
+## 2026-12-30 · open questions (none due) → time efficiency (Wednesday)
+- Tue's fix holds: all 29 market runs since 12-29 16:00 UTC succeeded. The one failure was 12-29 14:00 UTC, before the fix. The 12-28 and 12-29 daily files are complete (15.5k / 16.6k rows).
+- Open questions: none due (Q4 parked; Q5/6/9 only once live). Q1 reopen test: since 12-16 Amarr led import profit on 10 of 15 days and Dodixie on 5, with at most 5 days in a row (12-24..12-28). That's far short of 14, so Amarr stays.
+- Time, simulated main sessions: 12-25 and 12-27 12:40 were full. **12-27 20:53 was partial** (frac 0.56, 26/35 steps) and stopped before the jump, so it ended amarr→amarr and Jita went unrepriced until Tue. 12-29 was frac 0.82, 32/32 steps.
+  Today's plan: 29 steps, 1085 of 1800 s, 43 steps skipped under 0.97 M/min. Main isn't time-limited, so min_step_value_frac stays.
+- **Is the step order robust to early stops?** Across the 13 current plans, I compared the share of plan benefit done when a session stops at 30/50/70/90% with a greedy benefit-per-second order inside each hub.
+  The block order captures nearly the same: main 0.83/0.93/1.00/1.00 vs greedy 0.85/0.93/1.00/1.00. The worst gap is 6 pt (min_history_30 and start_1b_more_time at 30–50%).
+  What's lost at 30% (control_fresh 0.39, spike_2 0.50) is the other hub's steps after the jump, and that's structural. **No change:** assign_blocks already does the job.
+- secs_* still can't be checked without real session logs. Stale plan.json files of killed variants are still in state/variants/ (harmless).
+- Alerts (32): same set as Tue. Liq 66% / Typhoon 9.1% / Golem 8.4% / Valdimar 8.4% and the Valdimar (15 d) and Boots (10 d) stale sells are the legacy lot at floors that are the user's call (memo 12-25).
+  Other stale sells are stepping down or dust. Amarr components and Jita ore: dust. 10k SP: user. No push line. Thresholds kept.
+- Next: Thu 12-31: imports_only adopt-or-kill. Sat: Golem price war vs its floor. Fri memo: the partial-session stranding (jump not reached) as a session-habit note for go-live (do the jump before the tail).
