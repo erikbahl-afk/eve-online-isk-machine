@@ -1,5 +1,5 @@
 {
- "cash": 204764332.4309639,
+ "cash": 210848228.9309639,
  "created": 1793209927.0295653,
  "import_hub": "amarr",
  "in_transit": [],
@@ -108,11 +108,17 @@
     "qty": 1,
     "since": 1797883239.0,
     "tag": "station"
+   },
+   "90491": {
+    "cost": 3480000.0,
+    "qty": 1,
+    "since": 1798617620.0,
+    "tag": "station"
    }
   }
  },
  "last_jump": 1798602303.7997065,
- "last_t": 1798610456.5027397,
+ "last_t": 1798617636.1850305,
  "location": "jita",
  "next_oid": 211,
  "orders": [
@@ -598,7 +604,7 @@
    "oid": 181,
    "price": 3480000.0,
    "qty": 19,
-   "remain": 3,
+   "remain": 2,
    "side": "buy",
    "tag": "station",
    "type_id": 90491,
@@ -860,7 +866,7 @@
    "oid": 210,
    "price": 174900.0,
    "qty": 73,
-   "remain": 73,
+   "remain": 37,
    "side": "sell",
    "since": 1798408825.0,
    "tag": "station",
@@ -877,10 +883,10 @@
    "sales": 2947564835.0
   },
   "station": {
-   "buys": 2479907369.6399994,
+   "buys": 2483387369.6399994,
    "fees": 205146404.90179995,
-   "realized": -267041032.76542494,
-   "sales": 2129356576.6999998
+   "realized": -266238336.26542494,
+   "sales": 2135652976.6999998
   }
  },
  "per_type": {
@@ -1696,9 +1702,9 @@
    "bought_isk": 15544000.0,
    "bought_units": 101,
    "fees": 4211961.0,
-   "realized": -4211961.0,
-   "sold_net": 0.0,
-   "sold_units": 0
+   "realized": -3409264.5,
+   "sold_net": 6083896.5,
+   "sold_units": 36
   },
   "jita:41316": {
    "bought_isk": 0.0,
@@ -2061,8 +2067,8 @@
    "sold_units": 0
   },
   "jita:90491": {
-   "bought_isk": 55563000.0,
-   "bought_units": 16,
+   "bought_isk": 59043000.0,
+   "bought_units": 17,
    "fees": 2203584.0,
    "realized": -2203584.0,
    "sold_net": 0.0,
@@ -2231,12 +2237,12 @@
  },
  "pnl": {
   "broker": 342718759.2763381,
-  "buys": 7335678250.64,
+  "buys": 7339158250.64,
   "courier": 483000000.0,
-  "realized": -154311895.0606927,
+  "realized": -153509198.5606927,
   "relist": 144446387.427823,
-  "sales": 5076921411.7,
-  "tax": 171346097.64487496
+  "sales": 5083217811.7,
+  "tax": 171558601.14487496
  },
  "report_week": "2026-W53",
  "start_isk": 5000000000,

@@ -1,17 +1,17 @@
 {
- "ask_ratio_median": 1.1104,
- "buy_orders": 5643,
- "buy_orders_reaching_jita": 5554,
+ "ask_ratio_median": 1.1144,
+ "buy_orders": 5622,
+ "buy_orders_reaching_jita": 5533,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5923,
- "sell_orders": 280,
- "share_ask_below_jita": 0.251,
+ "orders": 5903,
+ "sell_orders": 281,
+ "share_ask_below_jita": 0.247,
  "structure_id": 1042508032148,
- "t": 1798610481.6393175,
+ "t": 1798617667.171692,
  "top_ask_below_jita": [
   {
-   "best_ask": 90.78,
-   "gap": 0.8826,
+   "best_ask": 100.0,
+   "gap": 0.8934,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
@@ -117,14 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 12460000.0,
-   "gap": 0.004,
-   "name": "Coercer Navy Issue Frost Thorn SKIN",
-   "s_bid_reach": 12510000.0,
-   "type_id": 99214
+   "best_bid": 1330000.0,
+   "gap": 0.0008,
+   "name": "Ogre II",
+   "s_bid_reach": 1331000.0,
+   "type_id": 2446
   }
  ],
- "types": 3706,
- "types_also_in_jita": 3706,
+ "types": 3697,
+ "types_also_in_jita": 3697,
  "types_bid_over_jita_reaching": 1
 }
