@@ -98,7 +98,7 @@
   "week": "2026-12-21"
  },
  {
-  "done": false,
+  "done": true,
   "frac": 0.82,
   "local": "Tue 29 Dec 19:03",
   "t": 1798599780.0,
