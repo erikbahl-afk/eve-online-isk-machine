@@ -1,17 +1,17 @@
 {
  "ask_ratio_median": 1.1104,
- "buy_orders": 5639,
- "buy_orders_reaching_jita": 5551,
+ "buy_orders": 5643,
+ "buy_orders_reaching_jita": 5554,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5920,
- "sell_orders": 281,
- "share_ask_below_jita": 0.2581,
+ "orders": 5923,
+ "sell_orders": 280,
+ "share_ask_below_jita": 0.251,
  "structure_id": 1042508032148,
- "t": 1798603263.0309803,
+ "t": 1798610481.6393175,
  "top_ask_below_jita": [
   {
-   "best_ask": 79.0,
-   "gap": 0.8651,
+   "best_ask": 90.78,
+   "gap": 0.8826,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
@@ -29,13 +29,6 @@
    "name": "",
    "s_ask": 1390000.0,
    "type_id": 53053
-  },
-  {
-   "best_ask": 644.9,
-   "gap": 0.6533,
-   "name": "",
-   "s_ask": 223.6,
-   "type_id": 74386
   },
   {
    "best_ask": 10000000000.0,
@@ -113,25 +106,25 @@
    "name": "",
    "s_ask": 75000000.0,
    "type_id": 48232
+  },
+  {
+   "best_ask": 225000.0,
+   "gap": 0.4,
+   "name": "",
+   "s_ask": 135000.0,
+   "type_id": 25719
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 11.39,
-   "gap": 0.0009,
-   "name": "Compressed Veldspar III-Grade",
-   "s_bid_reach": 11.4,
-   "type_id": 62518
-  },
-  {
-   "best_bid": 915600.0,
-   "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 915700.0,
-   "type_id": 41478
+   "best_bid": 12460000.0,
+   "gap": 0.004,
+   "name": "Coercer Navy Issue Frost Thorn SKIN",
+   "s_bid_reach": 12510000.0,
+   "type_id": 99214
   }
  ],
- "types": 3710,
- "types_also_in_jita": 3710,
- "types_bid_over_jita_reaching": 2
+ "types": 3706,
+ "types_also_in_jita": 3706,
+ "types_bid_over_jita_reaching": 1
 }
