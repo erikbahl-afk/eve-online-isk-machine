@@ -7,7 +7,7 @@
   "amarr": {
    "98276": {
     "cost": 10010000.0,
-    "qty": 2,
+    "qty": 3,
     "since": 1798624793.0,
     "tag": "station"
    }
@@ -39,7 +39,7 @@
    },
    "90491": {
     "cost": 3480000.0,
-    "qty": 3,
+    "qty": 4,
     "since": 1798617620.0,
     "tag": "station"
    },
@@ -52,7 +52,7 @@
   }
  },
  "last_jump": 1798602303.7997065,
- "last_t": 1798632028.761289,
+ "last_t": 1798639230.3095067,
  "location": "jita",
  "next_oid": 40,
  "orders": [
@@ -122,7 +122,7 @@
    "oid": 7,
    "price": 3480000.0,
    "qty": 63,
-   "remain": 44,
+   "remain": 43,
    "side": "buy",
    "tag": "station",
    "type_id": 90491,
@@ -253,18 +253,6 @@
    "tag": "station",
    "type_id": 2270,
    "updated": 1798407396.3075292
-  },
-  {
-   "created": 1798407396.3075292,
-   "hub": "amarr",
-   "oid": 22,
-   "price": 10010000.0,
-   "qty": 4,
-   "remain": 1,
-   "side": "buy",
-   "tag": "station",
-   "type_id": 98276,
-   "updated": 1798602303.7997065
   },
   {
    "created": 1798437637.3797202,
@@ -511,7 +499,7 @@
    "sales": 33463320.0
   },
   "station": {
-   "buys": 614225026.97,
+   "buys": 627715026.97,
    "fees": 52516689.615,
    "realized": -52516689.615,
    "sales": 0.0
@@ -607,8 +595,8 @@
    "sold_units": 0
   },
   "amarr:98276": {
-   "bought_isk": 27731000.0,
-   "bought_units": 3,
+   "bought_isk": 37741000.0,
+   "bought_units": 4,
    "fees": 836055.0,
    "realized": -836055.0,
    "sold_net": 0.0,
@@ -831,8 +819,8 @@
    "sold_units": 0
   },
   "jita:90491": {
-   "bought_isk": 66003000.0,
-   "bought_units": 19,
+   "bought_isk": 69483000.0,
+   "bought_units": 20,
    "fees": 4959744.0,
    "realized": -4959744.0,
    "sold_net": 0.0,
@@ -865,7 +853,7 @@
  },
  "pnl": {
   "broker": 90853860.576,
-  "buys": 3050024996.9700003,
+  "buys": 3063514996.9700003,
   "courier": 138000000.0,
   "realized": -92312464.1987758,
   "relist": 9122124.038999999,

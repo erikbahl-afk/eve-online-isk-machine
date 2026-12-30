@@ -1907,6 +1907,7 @@ type_id,name,volume,group_id
 27477,Legion Nova Auto-Targeting Cruise Missile,,
 27483,Legion Mjolnir Auto-Targeting Heavy Missile,0.03,395
 27489,Legion Scourge Auto-Targeting Heavy Missile,0.03,395
+27495,,0.03,395
 27507,Legion Mjolnir Auto-Targeting Light Missile,0.015,394
 27519,Legion Inferno Auto-Targeting Light Missile,0.015,394
 27672,Energy Neutralizing Battery,4000,837

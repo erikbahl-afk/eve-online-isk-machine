@@ -1,20 +1,20 @@
 {
- "ask_ratio_median": 1.1167,
- "buy_orders": 5630,
- "buy_orders_reaching_jita": 5542,
+ "ask_ratio_median": 1.1157,
+ "buy_orders": 5678,
+ "buy_orders_reaching_jita": 5591,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5908,
+ "orders": 5956,
  "sell_orders": 278,
- "share_ask_below_jita": 0.248,
+ "share_ask_below_jita": 0.2245,
  "structure_id": 1042508032148,
- "t": 1798632055.2271693,
+ "t": 1798639274.9888148,
  "top_ask_below_jita": [
   {
-   "best_ask": 169700.0,
-   "gap": 0.8232,
+   "best_ask": 113.0,
+   "gap": 0.9057,
    "name": "",
-   "s_ask": 30000.0,
-   "type_id": 3301
+   "s_ask": 10.66,
+   "type_id": 23165
   },
   {
    "best_ask": 7700000.0,
@@ -45,13 +45,6 @@
    "type_id": 47310
   },
   {
-   "best_ask": 36610000.0,
-   "gap": 0.5083,
-   "name": "",
-   "s_ask": 18000000.0,
-   "type_id": 48219
-  },
-  {
    "best_ask": 2800000.0,
    "gap": 0.5,
    "name": "",
@@ -59,18 +52,11 @@
    "type_id": 45877
   },
   {
-   "best_ask": 1345000.0,
-   "gap": 0.4796,
+   "best_ask": 1344000.0,
+   "gap": 0.4792,
    "name": "",
    "s_ask": 700000.0,
    "type_id": 46940
-  },
-  {
-   "best_ask": 477.1,
-   "gap": 0.476,
-   "name": "",
-   "s_ask": 250.0,
-   "type_id": 90480
   },
   {
    "best_ask": 19000000.0,
@@ -101,8 +87,8 @@
    "type_id": 48232
   },
   {
-   "best_ask": 225000.0,
-   "gap": 0.4,
+   "best_ask": 224900.0,
+   "gap": 0.3997,
    "name": "",
    "s_ask": 135000.0,
    "type_id": 25719
@@ -113,18 +99,74 @@
    "name": "",
    "s_ask": 75000000.0,
    "type_id": 48223
+  },
+  {
+   "best_ask": 4800000.0,
+   "gap": 0.375,
+   "name": "",
+   "s_ask": 3000000.0,
+   "type_id": 44891
+  },
+  {
+   "best_ask": 125800000.0,
+   "gap": 0.3243,
+   "name": "",
+   "s_ask": 85000000.0,
+   "type_id": 48224
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 43190000.0,
+   "best_bid": 103500000.0,
+   "gap": 0.001,
+   "name": "Zor's Custom Navigation Hyper-Link",
+   "s_bid_reach": 103600000.0,
+   "type_id": 24663
+  },
+  {
+   "best_bid": 149900000.0,
+   "gap": 0.0007,
+   "name": "Oracle Navy Issue",
+   "s_bid_reach": 150000000.0,
+   "type_id": 95629
+  },
+  {
+   "best_bid": 27460000.0,
+   "gap": 0.0004,
+   "name": "Domination 500MN Microwarpdrive",
+   "s_bid_reach": 27470000.0,
+   "type_id": 14114
+  },
+  {
+   "best_bid": 6506.0,
    "gap": 0.0002,
-   "name": "Federation Navy 100MN Afterburner",
-   "s_bid_reach": 43200000.0,
-   "type_id": 15770
+   "name": "Caldari Navy Antimatter Charge L",
+   "s_bid_reach": 6507.0,
+   "type_id": 21740
+  },
+  {
+   "best_bid": 72410000.0,
+   "gap": 0.0001,
+   "name": "Domination Ballistic Control System",
+   "s_bid_reach": 72420000.0,
+   "type_id": 13935
+  },
+  {
+   "best_bid": 76610000.0,
+   "gap": 0.0001,
+   "name": "Dark Blood Heat Sink",
+   "s_bid_reach": 76620000.0,
+   "type_id": 13941
+  },
+  {
+   "best_bid": 88090000.0,
+   "gap": 0.0001,
+   "name": "",
+   "s_bid_reach": 88100000.0,
+   "type_id": 57812
   }
  ],
- "types": 3699,
- "types_also_in_jita": 3699,
- "types_bid_over_jita_reaching": 1
+ "types": 3727,
+ "types_also_in_jita": 3727,
+ "types_bid_over_jita_reaching": 7
 }
