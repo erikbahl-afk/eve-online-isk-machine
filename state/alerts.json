@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1798538441.1021004,
-  "text": "Liquidation value is 65% of net worth (3.14B of 4.85B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 66% of net worth (3.20B of 4.85B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
@@ -105,7 +105,7 @@
   "key": "stale_sell:173",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Crystalline Carbonide Armor Plate in amarr still has 23,450 left after 10 days (repriced 5 d ago: step-down working)."
+  "text": "Sell order for Crystalline Carbonide Armor Plate in amarr still has 23,352 left after 10 days (repriced 5 d ago: step-down working)."
  },
  {
   "key": "stale_sell:175",

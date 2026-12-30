@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1249,
- "buy_orders": 5695,
- "buy_orders_reaching_jita": 5610,
+ "ask_ratio_median": 1.1346,
+ "buy_orders": 5678,
+ "buy_orders_reaching_jita": 5593,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5972,
- "sell_orders": 277,
- "share_ask_below_jita": 0.2418,
+ "orders": 5956,
+ "sell_orders": 278,
+ "share_ask_below_jita": 0.2295,
  "structure_id": 1042508032148,
- "t": 1798660875.7659426,
+ "t": 1798668064.243812,
  "top_ask_below_jita": [
   {
    "best_ask": 74990.0,
@@ -15,6 +15,13 @@
    "name": "",
    "s_ask": 186.5,
    "type_id": 90484
+  },
+  {
+   "best_ask": 113.0,
+   "gap": 0.9057,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
   },
   {
    "best_ask": 7700000.0,
@@ -106,17 +113,46 @@
    "name": "",
    "s_ask": 3000000.0,
    "type_id": 44891
-  },
-  {
-   "best_ask": 125800000.0,
-   "gap": 0.3243,
-   "name": "",
-   "s_ask": 85000000.0,
-   "type_id": 48224
   }
  ],
- "top_bid_over_jita": [],
- "types": 3744,
- "types_also_in_jita": 3744,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 200200000.0,
+   "gap": 0.013,
+   "name": "Gila",
+   "s_bid_reach": 202800000.0,
+   "type_id": 17715
+  },
+  {
+   "best_bid": 25680000.0,
+   "gap": 0.0113,
+   "name": "Kikimora",
+   "s_bid_reach": 25970000.0,
+   "type_id": 49710
+  },
+  {
+   "best_bid": 242500000.0,
+   "gap": 0.0004,
+   "name": "Stratios",
+   "s_bid_reach": 242600000.0,
+   "type_id": 33470
+  },
+  {
+   "best_bid": 41850000.0,
+   "gap": 0.0002,
+   "name": "Coreli A-Type 1MN Afterburner",
+   "s_bid_reach": 41860000.0,
+   "type_id": 18692
+  },
+  {
+   "best_bid": 43000000.0,
+   "gap": 0.0002,
+   "name": "Brutix",
+   "s_bid_reach": 43010000.0,
+   "type_id": 16229
+  }
+ ],
+ "types": 3738,
+ "types_also_in_jita": 3738,
+ "types_bid_over_jita_reaching": 5
 }

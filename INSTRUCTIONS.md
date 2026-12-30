@@ -3,13 +3,13 @@
 
 # Session checklist
 
-**Updated:** Wed 30 Dec 12:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
-**Steps:** 32 · **Est. time:** 20 min. Work top to bottom; stop any time.  
+**Updated:** Wed 30 Dec 14:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Steps:** 29 · **Est. time:** 18 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
 **Prices:** "Type this" was correct when written. If the market moved since then, apply the rule instead (4 significant digits: 1 tick below 12,340,000 is 12,330,000). "Lowest/highest" means other people's orders; yours are highlighted.
 
-_Left out 41 small steps worth less than 970.07k per minute of your time (0.02% of net worth per minute)._
+_Left out 43 small steps worth less than 970.08k per minute of your time (0.02% of net worth per minute)._
 
 Each hub's steps come in **priority blocks**: finish Block 1 before anything else, and stop wherever your time runs out. Within a block, steps follow the in-game windows for speed.
 
@@ -24,7 +24,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 1 | ☐ Gravid Vorton Tuning System Mutaplasmid | 67,840,000 | **111,300,000** | 58,840,000 | 111,400,000 |
 | 2 | ☐ Low-grade Crystal Omega | 249,900,000 | **249,500,000** | 187,900,000 | 249,600,000 |
-| 3 | ☐ Unstable Strip Miner Mutaplasmid | 4,096,000 | **3,958,000** | 3,620,000 | 3,959,000 |
+| 3 | ☐ Unstable Strip Miner Mutaplasmid | 4,096,000 | **3,957,000** | 3,620,000 | 3,958,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -33,127 +33,130 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 |---|---|---|---|---|---|
 | 4 | ☐ Barrage XL | 938.00 | **1,001** | 1,695 | 1,000 |
 | 5 | ☐ Caldari Control Tower Small | 47,940,000 | **48,010,000** | 102,200,000 | 48,000,000 |
-| 6 | ☐ Eifyr and Co. 'Alchemist' Biology BY-805 | 15,370,000 | **15,400,000** | 19,410,000 | 15,390,000 |
-| 7 | ☐ Glorified Unstable Entropic Radiation Sink Mutaplasmid | 251,000,000 | **253,400,000** | 362,700,000 | 253,300,000 |
-| 8 | ☐ High-grade Halo Beta | 13,800,000 | **13,810,000** | 18,550,000 | 13,800,000 |
+| 6 | ☐ Eifyr and Co. 'Alchemist' Biology BY-805 | 15,370,000 | **15,420,000** | 19,880,000 | 15,410,000 |
+| 7 | ☐ Glorified Unstable Entropic Radiation Sink Mutaplasmid | 251,000,000 | **254,200,000** | 362,700,000 | 254,100,000 |
+| 8 | ☐ High-grade Halo Beta | 13,800,000 | **13,810,000** | 18,540,000 | 13,800,000 |
 | 9 | ☐ Low-grade Amulet Delta | 42,700,000 | **42,730,000** | 63,820,000 | 42,720,000 |
-| 10 | ☐ Malfunctioning Hull Section | 24,080,000 | **25,020,000** | 30,400,000 | 25,010,000 |
+| 10 | ☐ Malfunctioning Hull Section | 24,080,000 | **25,020,000** | 29,060,000 | 25,010,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Compressed Kylixium II-Grade | 87,987 | **282.00** | 315.30 | 281.90 |
+| 11 | ☐ Compressed Kylixium II-Grade | 91,189 | **282.00** | 315.30 | 281.90 |
 
-### Block 2 · should do · about 5 min
-_Short on time? Skip to the jump (step 25): the next hub's Block 1 is worth more per minute than the rest of this hub._
+### Block 2 · should do · about 4 min
+_Short on time? Skip to the jump (step 23): the next hub's Block 1 is worth more per minute than the rest of this hub._
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 12 | ☐ Compressed Eifyrium | 3,020 | **3,017** | 1,889 | 3,018 |
-| 13 | ☐ Dread Guristas Rocket Launcher | 37,470,000 | **38,160,000** | 37,141,300 | 38,170,000 |
-| 14 | ☐ Unstable Strip Miner Mutaplasmid | 4,096,000 | **3,958,000** | 3,579,000 | 3,959,000 |
-| 15 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **18,890,000** | 13,785,000 | 18,900,000 |
+| 12 | ☐ Compressed Eifyrium | 3,020 | **2,299** | 1,889 | 2,300 |
+| 13 | ☐ Dread Guristas Rocket Launcher | 37,470,000 | **38,150,000** | 37,141,300 | 38,160,000 |
+| 14 | ☐ Unstable Strip Miner Mutaplasmid | 4,096,000 | **3,957,000** | 3,579,000 | 3,958,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 16 | ☐ Malfunctioning Hull Section | 2 | **34,390,000** | 25,050,000 | 34,400,000 |
+| 15 | ☐ Domination EMP M | 19 | **249,400** | 181,900 | 249,500 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 17 | ☐ Compact Compounds | 150,400 | **151,400** | 163,300 | 151,300 |
+| 16 | ☐ Compact Compounds | 150,400 | **151,700** | 163,200 | 151,600 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
 
 | # | Item | Your price |
 |---|---|---|
-| 18 | ☐ Gistum A-Type Medium Remote Shield Booster | 98,300,000 |
+| 17 | ☐ Gistum A-Type Medium Remote Shield Booster | 98,300,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 19 | ☐ type 24495 | 5 | **40.81** | 61.76 | 40.80 |
-| 20 | ☐ Noble Metals | 5 | **3.85** | 4.34 | 3.84 |
+| 18 | ☐ type 24495 | 6 | **40.91** | 61.74 | 40.90 |
 
 ### Block 3 · if there's time · about 2 min
-_Short on time? Skip to the jump (step 25): the next hub's Block 1 is worth more per minute than the rest of this hub._
+_Short on time? Skip to the jump (step 23): the next hub's Block 1 is worth more per minute than the rest of this hub._
+
+#### Fix undercut sell orders
+_My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
+
+| # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
+|---|---|---|---|---|---|
+| 19 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **13,785,000** | 13,785,000 | 10,650,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 21 | ☐ Domination EMP M | 19 | **249,400** | 181,900 | 249,500 |
-| 22 | ☐ Unstable Strip Miner Mutaplasmid | 3 | **3,958,000** | 3,620,000 | 3,959,000 |
+| 20 | ☐ Malfunctioning Hull Section | 2 | **32,870,000** | 25,050,000 | 32,880,000 |
+| 21 | ☐ Unstable Strip Miner Mutaplasmid | 3 | **3,957,000** | 3,620,000 | 3,958,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 23 | ☐ Compressed Omber IV-Grade | 139.50 | **140.00** | 141.10 | 139.90 |
-| 24 | ☐ Heat Sink II | 712,000 | **713,200** | 713,400 | 713,100 |
+| 22 | ☐ Heat Sink II | 712,000 | **712,700** | 712,700 | 714,400 |
 
-## 25. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
+## 23. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
 
 ## At Amarr VIII (Oris) - Emperor Family Academy
 
-### Block 1 · must do · about 2 min
+### Block 1 · must do · about 1 min
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 26 | ☐ 'Cartel' Power Diagnostic System I | 65,970,000 | **65,950,000** | 30,280,000 | 65,960,000 |
-| 27 | ☐ Crystalline Carbonide Armor Plate | 9,697 | **9,794** | 8,536 | 9,795 |
+| 24 | ☐ 'Cartel' Power Diagnostic System I | 65,970,000 | **65,940,000** | 30,280,000 | 65,950,000 |
+| 25 | ☐ Crystalline Carbonide Armor Plate | 9,697 | **9,793** | 8,536 | 9,794 |
+
+### Block 2 · should do · about 2 min
+
+#### Fix undercut sell orders
+_My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
+
+| # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
+|---|---|---|---|---|---|
+| 26 | ☐ Loki Defensive - Adaptive Defense Node | 44,810,000 | **48,990,000** | 41,735,676 | 49,000,000 |
+
+#### Cancel orders
+_My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
+
+| # | Item | Your price |
+|---|---|---|
+| 27 | ☐ Cryostatic Nullifier | 10,010,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 28 | ☐ Shadow Serpentis Damage Control | 1 | **219,500,000** | 362,700,000 | 219,400,000 |
+| 28 | ☐ Shadow Serpentis Damage Control | 1 | **219,500,000** | 362,500,000 | 219,400,000 |
 
-### Block 2 · should do · about 1 min
+### Block 3 · if there's time · about 1 min
 
 #### Fix undercut sell orders
 _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 29 | ☐ Dual Heavy Pulse Laser II | 3,933,000 | **3,933,000** | 3,933,000 | 3,500,000 |
-| 30 | ☐ Loki Defensive - Adaptive Defense Node | 44,810,000 | **48,990,000** | 41,735,676 | 49,000,000 |
-
-#### Fix outbid buy orders
-_My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
-
-| # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
-|---|---|---|---|---|---|
-| 31 | ☐ Cryostatic Nullifier | 10,010,000 | **7,808,000** | 9,716,000 | 7,807,000 |
-
-### Block 3 · if there's time · about 1 min
-
-#### List new stock
-_Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
-
-| # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
-|---|---|---|---|---|---|
-| 32 | ☐ Cryostatic Nullifier | 1 | **10,990,000** | 10,420,000 | 11,000,000 |
+| 29 | ☐ Dual Heavy Pulse Laser II | 3,933,000 | **3,933,000** | 3,933,000 | 3,499,000 |
 
 ---
-Wallet 344.98M · escrow 1.35B · stock 3.16B · in transit 0.00 · net worth 4.85B (liquidation 3.14B)
+Wallet 345.90M · escrow 1.35B · stock 3.16B · in transit 0.00 · net worth 4.85B (liquidation 3.20B)
