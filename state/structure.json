@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1342,
- "buy_orders": 5670,
- "buy_orders_reaching_jita": 5585,
+ "ask_ratio_median": 1.1262,
+ "buy_orders": 5690,
+ "buy_orders_reaching_jita": 5605,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5946,
- "sell_orders": 276,
- "share_ask_below_jita": 0.2222,
+ "orders": 5967,
+ "sell_orders": 277,
+ "share_ask_below_jita": 0.2418,
  "structure_id": 1042508032148,
- "t": 1798656237.5947423,
+ "t": 1798659162.1866894,
  "top_ask_below_jita": [
   {
    "best_ask": 74990.0,
@@ -117,49 +117,42 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 104000000.0,
-   "gap": 0.001,
-   "name": "Federation Navy Large Plasma Smartbomb",
-   "s_bid_reach": 104100000.0,
-   "type_id": 15955
+   "best_bid": 202300000.0,
+   "gap": 0.0025,
+   "name": "Gila",
+   "s_bid_reach": 202800000.0,
+   "type_id": 17715
   },
   {
-   "best_bid": 116000000.0,
-   "gap": 0.0009,
-   "name": "Sacrilege",
-   "s_bid_reach": 116100000.0,
-   "type_id": 12019
+   "best_bid": 392300000.0,
+   "gap": 0.0003,
+   "name": "Apocalypse Navy Issue",
+   "s_bid_reach": 392400000.0,
+   "type_id": 17726
   },
   {
-   "best_bid": 1303000.0,
-   "gap": 0.0008,
-   "name": "Dark Blood Explosive Armor Hardener",
-   "s_bid_reach": 1304000.0,
-   "type_id": 13976
-  },
-  {
-   "best_bid": 179700000.0,
-   "gap": 0.0006,
-   "name": "ORE Strip Miner",
-   "s_bid_reach": 179800000.0,
-   "type_id": 28754
-  },
-  {
-   "best_bid": 20340000.0,
-   "gap": 0.0005,
-   "name": "Republic Fleet Large Shield Extender",
-   "s_bid_reach": 20350000.0,
-   "type_id": 31932
-  },
-  {
-   "best_bid": 5575000.0,
+   "best_bid": 6164000.0,
    "gap": 0.0002,
-   "name": "Republic Electronics Booster III",
-   "s_bid_reach": 5576000.0,
-   "type_id": 98446
+   "name": "Inshore EC-300-I",
+   "s_bid_reach": 6165000.0,
+   "type_id": 92039
+  },
+  {
+   "best_bid": 6523000.0,
+   "gap": 0.0002,
+   "name": "Orbweaver SW-300-I",
+   "s_bid_reach": 6524000.0,
+   "type_id": 92033
+  },
+  {
+   "best_bid": 7215000.0,
+   "gap": 0.0001,
+   "name": "Huntsman SW-600-I",
+   "s_bid_reach": 7216000.0,
+   "type_id": 92034
   }
  ],
- "types": 3742,
- "types_also_in_jita": 3742,
- "types_bid_over_jita_reaching": 6
+ "types": 3743,
+ "types_also_in_jita": 3743,
+ "types_bid_over_jita_reaching": 5
 }

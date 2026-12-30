@@ -2779,7 +2779,7 @@ type_id,name,volume,group_id
 46381,Agency Support Drop,1,1818
 46488,,10,1935
 46490,,10,1936
-46536,Paladin Imperial Jubilee SKIN,,
+46536,Paladin Imperial Jubilee SKIN,0.01,1950
 46633,Standup M-Set Asteroid Ore Grading Processor I,10,
 46637,Standup M-Set Moon Ore Grading Processor I,10,1943
 46847,Tengu Glacial Drift SKIN,0.01,1950
@@ -3852,6 +3852,7 @@ type_id,name,volume,group_id
 98721,,5,212
 98722,Cryonic 100MN Afterburner,5,46
 98817,True Sansha Reactive Shield Hardener,25,5272
+98827,True Sansha Medium Shield Extender,,
 98831,Kattar’s Modified Tracking Disruptor,5,291
 98839,Cryonic Component,0.001,1194
 98840,True Cryonic Component,0.001,1194

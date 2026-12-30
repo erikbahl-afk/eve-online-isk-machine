@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Wed 30 Dec 10:43 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Wed 30 Dec 11:32 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 33 · **Est. time:** 21 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -24,15 +24,15 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 1 | ☐ Gravid Vorton Tuning System Mutaplasmid | 67,840,000 | **111,300,000** | 58,840,000 | 111,400,000 |
 | 2 | ☐ Low-grade Crystal Omega | 249,900,000 | **249,600,000** | 187,900,000 | 249,700,000 |
-| 3 | ☐ Unstable Strip Miner Mutaplasmid | 4,096,000 | **3,959,000** | 3,620,000 | 3,960,000 |
+| 3 | ☐ Unstable Strip Miner Mutaplasmid | 4,096,000 | **3,958,000** | 3,620,000 | 3,959,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 4 | ☐ Barrage XL | 938.00 | **1,001** | 1,696 | 1,000 |
-| 5 | ☐ Caldari Control Tower Small | 47,940,000 | **47,960,000** | 102,200,000 | 47,950,000 |
+| 4 | ☐ Barrage XL | 938.00 | **1,001** | 1,695 | 1,000 |
+| 5 | ☐ Caldari Control Tower Small | 47,940,000 | **48,010,000** | 102,200,000 | 48,000,000 |
 | 6 | ☐ Eifyr and Co. 'Alchemist' Biology BY-805 | 15,370,000 | **15,400,000** | 19,410,000 | 15,390,000 |
 | 7 | ☐ Glorified Unstable Entropic Radiation Sink Mutaplasmid | 251,000,000 | **253,400,000** | 362,700,000 | 253,300,000 |
 | 8 | ☐ High-grade Halo Beta | 13,800,000 | **13,810,000** | 18,550,000 | 13,800,000 |
@@ -44,8 +44,8 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Compressed Kylixium II-Grade | 14,016 | **282.00** | 315.30 | 281.90 |
-| 12 | ☐ Mysterious GalNet Crate | 1 | **20,860,000** | 35,620,000 | 20,850,000 |
+| 11 | ☐ type 47139 | 3 | **6,624,000** | 8,600,000 | 6,623,000 |
+| 12 | ☐ Compressed Kylixium II-Grade | 17,519 | **282.00** | 315.30 | 281.90 |
 
 ### Block 2 · should do · about 5 min
 _Short on time? Skip to the jump (step 27): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -56,15 +56,15 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 13 | ☐ Compressed Eifyrium | 3,020 | **3,017** | 1,889 | 3,018 |
-| 14 | ☐ Dread Guristas Rocket Launcher | 37,470,000 | **38,170,000** | 37,141,300 | 38,180,000 |
-| 15 | ☐ Unstable Strip Miner Mutaplasmid | 4,096,000 | **3,959,000** | 3,579,000 | 3,960,000 |
-| 16 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **18,940,000** | 13,785,000 | 18,950,000 |
+| 14 | ☐ Dread Guristas Rocket Launcher | 37,470,000 | **38,160,000** | 37,141,300 | 38,170,000 |
+| 15 | ☐ Unstable Strip Miner Mutaplasmid | 4,096,000 | **3,958,000** | 3,579,000 | 3,959,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
+| 16 | ☐ Compressed Dark Ochre IV-Grade | 854 | **6,697** | 4,998 | 6,698 |
 | 17 | ☐ Malfunctioning Hull Section | 2 | **34,390,000** | 25,050,000 | 34,400,000 |
 
 #### Fix outbid buy orders
@@ -86,28 +86,34 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 20 | ☐ type 24495 | 1 | **40.80** | 61.76 | 40.79 |
-| 21 | ☐ Noble Metals | 1 | **3.85** | 4.34 | 3.84 |
+| 20 | ☐ type 24495 | 4 | **40.81** | 61.76 | 40.80 |
+| 21 | ☐ Noble Metals | 9 | **3.85** | 4.34 | 3.84 |
 
 ### Block 3 · if there's time · about 3 min
 _Short on time? Skip to the jump (step 27): the next hub's Block 1 is worth more per minute than the rest of this hub._
+
+#### Fix undercut sell orders
+_My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
+
+| # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
+|---|---|---|---|---|---|
+| 22 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **18,910,000** | 13,785,000 | 18,920,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 22 | ☐ Domination EMP M | 19 | **249,400** | 181,900 | 249,500 |
-| 23 | ☐ Unstable Strip Miner Mutaplasmid | 3 | **3,959,000** | 3,620,000 | 3,960,000 |
+| 23 | ☐ Domination EMP M | 19 | **249,400** | 181,900 | 249,500 |
+| 24 | ☐ Unstable Strip Miner Mutaplasmid | 3 | **3,958,000** | 3,620,000 | 3,959,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 24 | ☐ Compressed Omber IV-Grade | 139.50 | **140.00** | 141.20 | 139.90 |
-| 25 | ☐ Federation Navy Hobgoblin | 952,400 | **961,000** | 1,039,000 | 960,900 |
-| 26 | ☐ Heat Sink II | 712,000 | **713,000** | 713,600 | 712,900 |
+| 25 | ☐ Compressed Omber IV-Grade | 139.50 | **140.00** | 141.10 | 139.90 |
+| 26 | ☐ Heat Sink II | 712,000 | **713,100** | 713,400 | 713,000 |
 
 ## 27. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
@@ -145,7 +151,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 32 | ☐ Cryostatic Nullifier | 10,010,000 | **7,808,000** | 10,600,000 | 7,807,000 |
+| 32 | ☐ Cryostatic Nullifier | 10,010,000 | **7,808,000** | 9,716,000 | 7,807,000 |
 
 ### Block 3 · if there's time · about 1 min
 
