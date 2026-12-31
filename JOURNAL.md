@@ -1060,3 +1060,17 @@
 - Alerts (32): same set as Tue. Liq 66% / Typhoon 9.1% / Golem 8.4% / Valdimar 8.4% and the Valdimar (15 d) and Boots (10 d) stale sells are the legacy lot at floors that are the user's call (memo 12-25).
   Other stale sells are stepping down or dust. Amarr components and Jita ore: dust. 10k SP: user. No push line. Thresholds kept.
 - Next: Thu 12-31: imports_only adopt-or-kill. Sat: Golem price war vs its floor. Fri memo: the partial-session stranding (jump not reached) as a session-habit note for go-live (do the jump before the tail).
+
+## 2026-12-31 · experiments (Thursday)
+- Scoreboard 12-04..12-31: control_fresh +1.44% (realized 72M, ex best+worst 44M, liq 84%, unsold 90%), imports_only +4.21% (210M / 176M, 83%, 83%), start_1b +13.56% (166M, 84%, 29%),
+  spike_2 −1.44% since 12-24 (−72M, 86%), start_1b_imports +2.18% since 12-18 (22M, liq 100%), drop_07 −0.30% (−15M, 2 days, 3.0B in transit). Main −6.12% (legacy lot).
+- **imports_only killed** (bold, due today). It's ahead on return and robust realized, but it fails unsold < 60% (83%), and the thesis is refuted: its import realized (210M) is *below* control_fresh's own import leg (+324M).
+  The lead is control_fresh's station leg (−252M, of which −277M on four <30 d items 98251/98235/98239/98243, now blocked by min_history_30). 2.4B of its 4.35B stock has been listed > 14 d at ask/cost 1.00–1.05. Realized +46M since 12-17.
+- **start_1b_imports reworked:** 0 couriers in 13 days. At min_contract_fill 0.6 a contract needs ~0.9B free, and station bids held 929M of 1.02B. It was a station clone (52 trades).
+  Now station_enabled false + min_contract_fill 0.3 (450M contracts): a 1B imports-only test vs start_1b, judged ~01-14 (clock restarts today).
+- **New bold fast_turn** (fresh 5B): min_margin 0.10 / import 0.15, stale_days 5, stale_loss 0.06. Hypothesis: unsold stock (83–90% NW in every 5B book, liq 66% in main) is the core drag, so enter only on wide margins and cut sooner.
+  Success ~01-21 vs control_fresh: liq ≥ 90%, unsold < 60% NW, return not below control_fresh. Slots 6/6: bold fast_turn, flex spike_2 (~01-07), regular control_fresh / start_1b / start_1b_imports (~01-14) / drop_07 (~01-11).
+- 1B projection (start_1b): 56 d +16.6% → 1.93%/wk → ~73 weeks to 4B. On the last 2 weeks (+2.7%/wk) ~52 weeks. That's still a long road, so the live plan shouldn't count on reaching 4B within a year.
+- Alerts (33): new Gistum A-Type bid idle 6 d (98M, info): on top in a thin book, and buy_idle_days 14 cancels it. Fine. Liq 66% / Typhoon 9.1% / Golem 8.5% / Valdimar 8.4% and the Valdimar (16 d) / Boots (11 d) stale sells are the legacy lot, held at floors that are the user's call (memo 12-25).
+  Other stale sells: step-down or dust. Amarr components and Jita ore: dust. 10k SP: user. No push line. Thresholds kept.
+- Next: Fri memo: imports_only lesson (the mix beats either pure approach: no_imports and imports_only are both killed). Sat: Golem price war. Thu 01-07: spike_2 verdict, first fast_turn read.

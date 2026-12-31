@@ -183,12 +183,19 @@ start_isk = 1_000_000_000
 # untouched); its picker bought big-ticket thin items. Revive only with a per-item value cap.
 # rotation killed 2026-11-26: one Dodixie bid and no Dodixie courier in 21 d; its only courier was the 11-06 Amarr one.
 # Imports in all 5B portfolios are cash-gated (min_contract_fill needs ~0.9B free), see imports_only.
+# imports_only killed 2026-12-31: thesis refuted. 12-04..12-31 +4.21% vs control_fresh +1.44% (realized 210M vs 72M), but its
+# import realized (210M) is below control_fresh's own import leg (+324M): freeing cash did not buy more import profit.
+# The lead came from control_fresh's station leg (-252M, of which -277M on <30 d items now blocked by min_history_30).
+# Unsold 83% NW (goal < 60%), 2.4B of 4.35B stock listed > 14 d at ask/cost 1.00-1.05, realized +46M since 12-17.
 [[variants]]
-name = "imports_only"
+name = "fast_turn"
 kind = "bold"
-note = "BOLD (clock restarts 12-04): no Jita station bids at all, so cash stays free for full import contracts. 12-24: extended to 12-31; adopt if still ahead of control_fresh on return and robust realized with unsold < 60% NW"
+note = "BOLD (12-31): turnover over hold: min_margin 0.10 / import 0.15 entry, stale after 5 d (not 10) with up to 6% loss; success ~01-21 vs control_fresh: liq >= 90%, unsold < 60% NW, return not below"
 [variants.strategy]
-station_enabled = false
+min_margin = 0.10
+min_import_margin = 0.15
+stale_days = 5
+stale_loss = 0.06
 
 # start_1b_defer killed 2026-12-24: sessions never hit the 1500 s cap (915-1390 s), so deferral only reordered steps;
 # 12-10..12-24 +3.89% vs start_1b +5.22%, level since 12-17 (+2.78% vs +2.66%). Revive only if 1B sessions get time-capped.
@@ -204,12 +211,14 @@ pick_max_spike = 2.0
 [[variants]]
 name = "start_1b_imports"
 kind = "regular"
-note = "probe (12-17): 1B start with imports allowed (import_min_nw 0.5B, hub dodixie): do imports pay at the likely live capital, and settle Q1 there? judged vs start_1b on return, liq, worst position"
+note = "probe (12-17, reworked 12-31): 1B start, imports only (station off, min_contract_fill 0.3, hub dodixie): do imports pay at the likely live capital? judged vs start_1b ~01-14 on return, liq, worst position"
 [variants.capital]
 start_isk = 1_000_000_000
 [variants.strategy]
 import_min_nw = 500_000_000
 import_hub = "dodixie"
+min_contract_fill = 0.3       # 12-31: 0 couriers in 13 d at 0.6 (needs ~0.9B free; station bids held 929M of 1.02B)
+station_enabled = false       # 12-31: so cash frees up for contracts; now a 1B imports-only test vs start_1b, judged ~01-14
 
 [[variants]]
 name = "drop_07"
