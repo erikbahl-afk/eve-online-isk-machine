@@ -1,17 +1,17 @@
 {
- "ask_ratio_median": 1.1302,
- "buy_orders": 5598,
- "buy_orders_reaching_jita": 5511,
+ "ask_ratio_median": 1.134,
+ "buy_orders": 5587,
+ "buy_orders_reaching_jita": 5501,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5870,
- "sell_orders": 272,
+ "orders": 5858,
+ "sell_orders": 271,
  "share_ask_below_jita": 0.2385,
  "structure_id": 1042508032148,
- "t": 1798738301.8887568,
+ "t": 1798739700.00382,
  "top_ask_below_jita": [
   {
-   "best_ask": 113.0,
-   "gap": 0.9057,
+   "best_ask": 112.9,
+   "gap": 0.9056,
    "name": "",
    "s_ask": 10.66,
    "type_id": 23165
@@ -115,37 +115,8 @@
    "type_id": 37515
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 12160000.0,
-   "gap": 0.0535,
-   "name": "'Augmented' Vespa",
-   "s_bid_reach": 12810000.0,
-   "type_id": 28300
-  },
-  {
-   "best_bid": 12060000.0,
-   "gap": 0.0116,
-   "name": "'Augmented' Valkyrie",
-   "s_bid_reach": 12200000.0,
-   "type_id": 28296
-  },
-  {
-   "best_bid": 63960.0,
-   "gap": 0.0005,
-   "name": "C3-FTM Acid",
-   "s_bid_reach": 63990.0,
-   "type_id": 30311
-  },
-  {
-   "best_bid": 63450000.0,
-   "gap": 0.0002,
-   "name": "Dread Guristas Heavy Assault Missile Launcher",
-   "s_bid_reach": 63460000.0,
-   "type_id": 28381
-  }
- ],
- "types": 3676,
- "types_also_in_jita": 3676,
- "types_bid_over_jita_reaching": 4
+ "top_bid_over_jita": [],
+ "types": 3672,
+ "types_also_in_jita": 3672,
+ "types_bid_over_jita_reaching": 0
 }
