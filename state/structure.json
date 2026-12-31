@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1375,
- "buy_orders": 5576,
- "buy_orders_reaching_jita": 5489,
+ "ask_ratio_median": 1.136,
+ "buy_orders": 5572,
+ "buy_orders_reaching_jita": 5484,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5854,
+ "orders": 5850,
  "sell_orders": 278,
  "share_ask_below_jita": 0.2449,
  "structure_id": 1042508032148,
- "t": 1798709248.1392,
+ "t": 1798711261.9547384,
  "top_ask_below_jita": [
   {
    "best_ask": 40000.0,
@@ -115,16 +115,8 @@
    "type_id": 48224
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 11750.0,
-   "gap": 0.0119,
-   "name": "ElectroPunch Ultra L",
-   "s_bid_reach": 11890.0,
-   "type_id": 54783
-  }
- ],
- "types": 3695,
- "types_also_in_jita": 3695,
- "types_bid_over_jita_reaching": 1
+ "top_bid_over_jita": [],
+ "types": 3693,
+ "types_also_in_jita": 3693,
+ "types_bid_over_jita_reaching": 0
 }
