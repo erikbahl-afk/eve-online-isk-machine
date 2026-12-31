@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1798538441.1021004,
-  "text": "Liquidation value is 66% of net worth (3.21B of 4.84B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 66% of net worth (3.20B of 4.84B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
@@ -40,6 +40,12 @@
   "severity": "info",
   "since": 1796241637.073004,
   "text": "10,000 unallocated SP on the trading character."
+ },
+ {
+  "key": "idle_buy:178",
+  "severity": "info",
+  "since": 1798689631.2718914,
+  "text": "Buy order for Gistum A-Type Medium Remote Shield Booster in jita hasn't filled at all in 5 days (98.30M tied up)."
  },
  {
   "key": "stale_sell:101",
@@ -117,13 +123,13 @@
   "key": "stale_sell:50",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 128 left after 43 days (small: under the dust line)."
+  "text": "Sell order for Legion Mjolnir Auto-Targeting Light Missile in amarr still has 128 left after 44 days (small: under the dust line)."
  },
  {
   "key": "stale_sell:52",
   "severity": "info",
   "since": 1795536033.3301058,
-  "text": "Sell order for Shrapnel Bomb in amarr still has 10 left after 43 days (small: under the dust line)."
+  "text": "Sell order for Shrapnel Bomb in amarr still has 10 left after 44 days (small: under the dust line)."
  },
  {
   "key": "stale_stock:amarr:11540",
@@ -165,7 +171,7 @@
   "key": "stale_stock:jita:62455",
   "severity": "info",
   "since": 1797436836.4289584,
-  "text": "629 \u00d7 Compressed Brimful Bitumens unsold in the jita hangar for 21 days."
+  "text": "629 \u00d7 Compressed Brimful Bitumens unsold in the jita hangar for 22 days."
  },
  {
   "key": "stale_stock:jita:62519",
@@ -177,7 +183,7 @@
   "key": "stale_stock:jita:62587",
   "severity": "info",
   "since": 1796054433.6770391,
-  "text": "41 \u00d7 Compressed Mercoxit II-Grade unsold in the jita hangar for 37 days."
+  "text": "41 \u00d7 Compressed Mercoxit II-Grade unsold in the jita hangar for 38 days."
  },
  {
   "key": "stale_stock:jita:75278",
