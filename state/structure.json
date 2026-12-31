@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1394,
- "buy_orders": 5594,
- "buy_orders_reaching_jita": 5505,
+ "ask_ratio_median": 1.1235,
+ "buy_orders": 5617,
+ "buy_orders_reaching_jita": 5529,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5870,
- "sell_orders": 276,
- "share_ask_below_jita": 0.2418,
+ "orders": 5890,
+ "sell_orders": 273,
+ "share_ask_below_jita": 0.2479,
  "structure_id": 1042508032148,
- "t": 1798718463.5449536,
+ "t": 1798725660.7610352,
  "top_ask_below_jita": [
   {
    "best_ask": 40000.0,
@@ -115,8 +115,23 @@
    "type_id": 48224
   }
  ],
- "top_bid_over_jita": [],
- "types": 3696,
- "types_also_in_jita": 3696,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 30060000.0,
+   "gap": 0.0003,
+   "name": "Agency 'Pyrolancea' DB7 Dose III",
+   "s_bid_reach": 30070000.0,
+   "type_id": 46000
+  },
+  {
+   "best_bid": 6079.0,
+   "gap": 0.0002,
+   "name": "Compressed Fullerite-C50",
+   "s_bid_reach": 6080.0,
+   "type_id": 62399
+  }
+ ],
+ "types": 3699,
+ "types_also_in_jita": 3699,
+ "types_bid_over_jita_reaching": 2
 }

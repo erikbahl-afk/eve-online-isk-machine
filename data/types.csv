@@ -29,6 +29,7 @@ type_id,name,volume,group_id
 448,Warp Scrambler II,5,52
 462,,50,53
 482,,5,54
+498,1400mm Howitzer Artillery I,,
 509,'Basic' Capacitor Flux Coil,,
 519,Gyrostabilizer II,5,59
 526,Stasis Webifier I,,
@@ -598,7 +599,7 @@ type_id,name,volume,group_id
 12536,Blood Crystal Tag,,
 12537,Serpentis Bronze Tag,0.1,370
 12542,Guristas Bronze Tag,0.1,370
-12547,,0.1,370
+12547,Sansha Bronze Tag,0.1,370
 12548,Sansha Silver Tag,,
 12563,Scorch S,1,375
 12565,,1,375
@@ -2064,7 +2065,7 @@ type_id,name,volume,group_id
 30305,Fullerene Intercalated Graphite,0.8,974
 30306,Methanofullerene,0.75,974
 30307,Lanthanum Metallofullerene,1,974
-30308,,0.65,974
+30308,Scandium Metallofullerene,0.65,974
 30309,,1.5,974
 30310,Carbon-86 Epoxy Resin,0.4,974
 30311,C3-FTM Acid,0.2,974
@@ -2372,6 +2373,7 @@ type_id,name,volume,group_id
 33944,Low-grade Harvest Epsilon,1,300
 33945,,1,300
 33946,Low-grade Harvest Omega,1,300
+33947,,1,300
 33948,Low-grade Nomad Beta,1,300
 33949,Low-grade Nomad Delta,1,300
 33950,Low-grade Nomad Epsilon,1,300
