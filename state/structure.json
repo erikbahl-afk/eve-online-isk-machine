@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.134,
- "buy_orders": 5606,
- "buy_orders_reaching_jita": 5522,
+ "ask_ratio_median": 1.1253,
+ "buy_orders": 5584,
+ "buy_orders_reaching_jita": 5500,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5879,
- "sell_orders": 273,
- "share_ask_below_jita": 0.2385,
+ "orders": 5856,
+ "sell_orders": 272,
+ "share_ask_below_jita": 0.2427,
  "structure_id": 1042508032148,
- "t": 1798747274.1499894,
+ "t": 1798754471.9831686,
  "top_ask_below_jita": [
   {
    "best_ask": 7700000.0,
@@ -66,6 +66,13 @@
    "type_id": 48232
   },
   {
+   "best_ask": 224900.0,
+   "gap": 0.3997,
+   "name": "",
+   "s_ask": 135000.0,
+   "type_id": 25719
+  },
+  {
    "best_ask": 123600000.0,
    "gap": 0.3932,
    "name": "",
@@ -106,25 +113,10 @@
    "name": "",
    "s_ask": 7000000.0,
    "type_id": 44923
-  },
-  {
-   "best_ask": 350.0,
-   "gap": 0.2857,
-   "name": "",
-   "s_ask": 250.0,
-   "type_id": 90480
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 4135000.0,
-   "gap": 0.0002,
-   "name": "Covert Ops Cloaking Device II",
-   "s_bid_reach": 4136000.0,
-   "type_id": 11578
-  }
- ],
- "types": 3686,
- "types_also_in_jita": 3686,
- "types_bid_over_jita_reaching": 1
+ "top_bid_over_jita": [],
+ "types": 3675,
+ "types_also_in_jita": 3675,
+ "types_bid_over_jita_reaching": 0
 }

@@ -3,13 +3,13 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1798538441.1021004,
-  "text": "Liquidation value is 66% of net worth (3.20B of 4.85B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 66% of net worth (3.21B of 4.84B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
   "severity": "medium",
   "since": 1797840030.7363584,
-  "text": "Golem Exoplanets Hunter SKIN is 8.4% of net worth (409.06M)."
+  "text": "Golem Exoplanets Hunter SKIN is 8.5% of net worth (409.06M)."
  },
  {
   "key": "position:54534",
@@ -33,7 +33,7 @@
   "key": "stale_sell:169",
   "severity": "medium",
   "since": 1798444929.083103,
-  "text": "Sell order for Men's 'Precision' Boots in jita still has 5 left after 10 days."
+  "text": "Sell order for Men's 'Precision' Boots in jita still has 5 left after 11 days."
  },
  {
   "key": "char_unallocated",
@@ -81,19 +81,19 @@
   "key": "stale_sell:162",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Golem Exoplanets Hunter SKIN in jita still has 3 left after 10 days (repriced 4 d ago: step-down working)."
+  "text": "Sell order for Golem Exoplanets Hunter SKIN in jita still has 3 left after 11 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_sell:163",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Typhoon Fleet Issue Capsuleer Elite XX SKIN in jita still has 1 left after 10 days (repriced 4 d ago: step-down working)."
+  "text": "Sell order for Typhoon Fleet Issue Capsuleer Elite XX SKIN in jita still has 1 left after 11 days (repriced 4 d ago: step-down working)."
  },
  {
   "key": "stale_sell:168",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Dread Guristas Rocket Launcher in jita still has 5 left after 10 days (repriced 6 d ago: step-down working)."
+  "text": "Sell order for Dread Guristas Rocket Launcher in jita still has 5 left after 11 days (repriced 6 d ago: step-down working)."
  },
  {
   "key": "stale_sell:17",
@@ -105,19 +105,13 @@
   "key": "stale_sell:171",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Compact Compounds in jita still has 11 left after 10 days (small: under the dust line)."
+  "text": "Sell order for Compact Compounds in jita still has 11 left after 11 days (small: under the dust line)."
  },
  {
   "key": "stale_sell:173",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Crystalline Carbonide Armor Plate in amarr still has 23,352 left after 10 days (repriced 6 d ago: step-down working)."
- },
- {
-  "key": "stale_sell:175",
-  "severity": "info",
-  "since": 1798444929.083103,
-  "text": "Sell order for Loki Defensive - Adaptive Defense Node in amarr still has 1 left after 10 days (repriced 6 d ago: step-down working)."
+  "text": "Sell order for Crystalline Carbonide Armor Plate in amarr still has 23,352 left after 11 days (repriced 6 d ago: step-down working)."
  },
  {
   "key": "stale_sell:50",
