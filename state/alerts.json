@@ -3,7 +3,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1798538441.1021004,
-  "text": "Liquidation value is 66% of net worth (3.21B of 4.84B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 66% of net worth (3.21B of 4.85B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
@@ -153,7 +153,7 @@
   "key": "stale_stock:jita:2364",
   "severity": "info",
   "since": 1797811248.1230798,
-  "text": "1 \u00d7 Heat Sink II unsold in the jita hangar for 17 days."
+  "text": "1 \u00d7 Heat Sink II unsold in the jita hangar for 18 days."
  },
  {
   "key": "stale_stock:jita:2506",
