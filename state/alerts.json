@@ -3,13 +3,13 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1798538441.1021004,
-  "text": "Liquidation value is 66% of net worth (3.18B of 4.84B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 66% of net worth (3.21B of 4.84B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
   "severity": "medium",
   "since": 1797840030.7363584,
-  "text": "Golem Exoplanets Hunter SKIN is 8.5% of net worth (409.06M)."
+  "text": "Golem Exoplanets Hunter SKIN is 8.4% of net worth (409.06M)."
  },
  {
   "key": "position:54534",
@@ -195,6 +195,6 @@
   "key": "stale_stock:jita:82312",
   "severity": "info",
   "since": 1798489274.5036223,
-  "text": "1 \u00d7 Compressed Hezorime unsold in the jita hangar for 9 days."
+  "text": "1 \u00d7 Compressed Hezorime unsold in the jita hangar for 10 days."
  }
 ]
