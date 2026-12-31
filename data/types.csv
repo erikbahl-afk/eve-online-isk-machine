@@ -1442,7 +1442,7 @@ type_id,name,volume,group_id
 20561,Prototype 'Poncho' Cloaking Device I,100,330
 20563,'Smokescreen' Covert Ops Cloaking Device II,100,330
 20565,Improved 'Guise' Cloaking Device II,100,330
-20567,'Dyad' Co-Processor I,5,
+20567,'Dyad' Co-Processor I,5,285
 20569,,5,285
 20579,'Heist' Radar ECM,,
 20595,'Gallows' Light Missile Launcher,5,509

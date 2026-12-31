@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Thu 31 Dec 00:37 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Thu 31 Dec 01:27 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 31 · **Est. time:** 20 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -22,7 +22,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 1 | ☐ Low-grade Crystal Omega | 249,900,000 | **244,800,000** | 187,900,000 | 244,900,000 |
+| 1 | ☐ Low-grade Crystal Omega | 249,900,000 | **244,900,000** | 187,900,000 | 245,000,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -30,20 +30,19 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 2 | ☐ Caldari Control Tower Small | 47,940,000 | **48,080,000** | 101,500,000 | 48,070,000 |
-| 3 | ☐ Eifyr and Co. 'Alchemist' Biology BY-805 | 15,370,000 | **15,460,000** | 20,080,000 | 15,450,000 |
-| 4 | ☐ Glorified Unstable Entropic Radiation Sink Mutaplasmid | 251,000,000 | **254,500,000** | 362,700,000 | 254,400,000 |
-| 5 | ☐ High-grade Halo Beta | 13,800,000 | **13,790,000** | 18,190,000 | 13,780,000 |
-| 6 | ☐ Information Command Mindlink | 34,240,000 | **34,240,000** | 36,240,000 | 34,230,000 |
-| 7 | ☐ Low-grade Amulet Delta | 42,700,000 | **42,770,000** | 64,560,000 | 42,760,000 |
+| 3 | ☐ Eifyr and Co. 'Alchemist' Biology BY-805 | 15,370,000 | **15,470,000** | 20,080,000 | 15,460,000 |
+| 4 | ☐ Glorified Unstable Entropic Radiation Sink Mutaplasmid | 251,000,000 | **254,600,000** | 362,700,000 | 254,500,000 |
+| 5 | ☐ Information Command Mindlink | 34,240,000 | **34,240,000** | 36,240,000 | 34,230,000 |
+| 6 | ☐ Low-grade Amulet Delta | 42,700,000 | **42,770,000** | 64,560,000 | 42,760,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 8 | ☐ Aberrant Moissanite | 12 | **74.06** | 84.24 | 74.05 |
-| 9 | ☐ Compressed Ducinium | 33,876 | **2,986** | 3,531 | 2,985 |
-| 10 | ☐ Compressed Veldspar III-Grade | 1 | **11.43** | 11.49 | 11.42 |
+| 7 | ☐ Aberrant Moissanite | 12 | **74.07** | 84.24 | 74.06 |
+| 8 | ☐ Compressed Ducinium | 33,876 | **2,986** | 3,531 | 2,985 |
+| 9 | ☐ Compressed Veldspar III-Grade | 1 | **11.43** | 11.50 | 11.42 |
 
 ### Block 2 · should do · about 4 min
 _Short on time? Skip to the jump (step 24): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -53,23 +52,24 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 11 | ☐ Compressed Eifyrium | 3,020 | **3,283** | 1,889 | 3,284 |
-| 12 | ☐ Dread Guristas Rocket Launcher | 37,470,000 | **37,141,300** | 37,141,300 | 36,000,000 |
-| 13 | ☐ Gravid Vorton Tuning System Mutaplasmid | 67,840,000 | **111,300,000** | 58,840,000 | 111,400,000 |
-
-#### List new stock
-_Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
-
-| # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
-|---|---|---|---|---|---|
-| 14 | ☐ Unstable Strip Miner Mutaplasmid | 3 | **4,699,000** | 3,620,000 | 4,700,000 |
+| 10 | ☐ Compressed Eifyrium | 3,020 | **3,282** | 1,889 | 3,283 |
+| 11 | ☐ Dread Guristas Rocket Launcher | 37,470,000 | **37,141,300** | 37,141,300 | 36,000,000 |
+| 12 | ☐ Gravid Vorton Tuning System Mutaplasmid | 67,840,000 | **111,300,000** | 58,840,000 | 111,400,000 |
 
 #### Sell straight to buy orders
 _The buy price here is close to what listing would net, so take it now: hangar → right-click → Sell This Item (Immediate). Only fill buy orders at or above the minimum._
 
 | # | Item | Qty | Accept no less than | Highest buy when written |
 |---|---|---|---|---|
-| 15 | ☐ Malfunctioning Hull Section | 2 | **25,480,000** | 26,000,000 |
+| 13 | ☐ Malfunctioning Hull Section | 2 | **25,480,000** | 26,000,000 |
+
+#### Fix outbid buy orders
+_My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
+
+| # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
+|---|---|---|---|---|---|
+| 14 | ☐ Compact Compounds | 150,400 | **152,200** | 156,500 | 152,100 |
+| 15 | ☐ High-grade Halo Beta | 13,800,000 | **13,790,000** | 18,190,000 | 13,780,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
@@ -94,7 +94,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 19 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **13,785,000** | 13,785,000 | 9,888,000 |
+| 19 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **13,785,000** | 13,785,000 | 9,989,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -102,15 +102,15 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 20 | ☐ Compressed Dark Ochre IV-Grade | 854 | **5,564** | 4,998 | 5,565 |
-| 21 | ☐ Domination EMP M | 19 | **247,900** | 181,900 | 248,000 |
+| 21 | ☐ Domination EMP M | 19 | **247,800** | 181,900 | 247,900 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 22 | ☐ Compact Compounds | 150,400 | **152,200** | 156,500 | 152,100 |
-| 23 | ☐ Compressed Omber IV-Grade | 139.50 | **140.50** | 141.30 | 140.40 |
+| 22 | ☐ Compressed Omber IV-Grade | 139.50 | **140.50** | 141.30 | 140.40 |
+| 23 | ☐ Heat Sink II | 712,000 | **714,200** | 714,200 | 714,900 |
 
 ## 24. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
