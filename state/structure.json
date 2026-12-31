@@ -1,17 +1,17 @@
 {
- "ask_ratio_median": 1.1328,
- "buy_orders": 5631,
- "buy_orders_reaching_jita": 5545,
+ "ask_ratio_median": 1.1293,
+ "buy_orders": 5601,
+ "buy_orders_reaching_jita": 5515,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5911,
- "sell_orders": 280,
- "share_ask_below_jita": 0.2276,
+ "orders": 5880,
+ "sell_orders": 279,
+ "share_ask_below_jita": 0.2236,
  "structure_id": 1042508032148,
- "t": 1798675257.670627,
+ "t": 1798677668.5725234,
  "top_ask_below_jita": [
   {
-   "best_ask": 68500.0,
-   "gap": 0.9973,
+   "best_ask": 49500.0,
+   "gap": 0.9962,
    "name": "",
    "s_ask": 186.5,
    "type_id": 90484
@@ -38,8 +38,8 @@
    "type_id": 47320
   },
   {
-   "best_ask": 19730000.0,
-   "gap": 0.5438,
+   "best_ask": 19720000.0,
+   "gap": 0.5436,
    "name": "",
    "s_ask": 9000000.0,
    "type_id": 47310
@@ -57,13 +57,6 @@
    "name": "",
    "s_ask": 700000.0,
    "type_id": 46940
-  },
-  {
-   "best_ask": 476.9,
-   "gap": 0.4758,
-   "name": "",
-   "s_ask": 250.0,
-   "type_id": 90480
   },
   {
    "best_ask": 19000000.0,
@@ -113,32 +106,25 @@
    "name": "",
    "s_ask": 3000000.0,
    "type_id": 44891
+  },
+  {
+   "best_ask": 125800000.0,
+   "gap": 0.3243,
+   "name": "",
+   "s_ask": 85000000.0,
+   "type_id": 48224
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 12230000.0,
-   "gap": 0.0057,
-   "name": "Capital Propulsion Engine",
-   "s_bid_reach": 12300000.0,
-   "type_id": 21009
-  },
-  {
-   "best_bid": 15800000.0,
-   "gap": 0.0019,
-   "name": "'Gallows' Light Missile Launcher",
-   "s_bid_reach": 15830000.0,
-   "type_id": 20595
-  },
-  {
-   "best_bid": 14210000.0,
-   "gap": 0.0014,
-   "name": "Icelink Reflection - Unlimited",
-   "s_bid_reach": 14230000.0,
-   "type_id": 91121
+   "best_bid": 343200.0,
+   "gap": 0.0251,
+   "name": "Cartesian Temporal Coordinator",
+   "s_bid_reach": 351800.0,
+   "type_id": 30024
   }
  ],
- "types": 3726,
- "types_also_in_jita": 3726,
- "types_bid_over_jita_reaching": 3
+ "types": 3713,
+ "types_also_in_jita": 3713,
+ "types_bid_over_jita_reaching": 1
 }

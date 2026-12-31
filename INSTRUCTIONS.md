@@ -3,13 +3,13 @@
 
 # Session checklist
 
-**Updated:** Wed 30 Dec 16:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Wed 30 Dec 16:40 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 34 · **Est. time:** 22 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
 **Prices:** "Type this" was correct when written. If the market moved since then, apply the rule instead (4 significant digits: 1 tick below 12,340,000 is 12,330,000). "Lowest/highest" means other people's orders; yours are highlighted.
 
-_Left out 42 small steps worth less than 970.08k per minute of your time (0.02% of net worth per minute)._
+_Left out 42 small steps worth less than 967.23k per minute of your time (0.02% of net worth per minute)._
 
 Each hub's steps come in **priority blocks**: finish Block 1 before anything else, and stop wherever your time runs out. Within a block, steps follow the in-game windows for speed.
 
@@ -42,9 +42,9 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 9 | ☐ Aberrant Moissanite | 4 | **74.06** | 84.24 | 74.05 |
-| 10 | ☐ Gravimetric Sensor Cluster | 288 | **17,350** | 19,700 | 17,340 |
-| 11 | ☐ Mjolnir Auto-Targeting Cruise Missile I | 2 | **351.70** | 536.60 | 351.60 |
+| 9 | ☐ Aberrant Moissanite | 3 | **74.06** | 84.24 | 74.05 |
+| 10 | ☐ Compressed Veldspar II-Grade | 1 | **10.57** | 10.59 | 10.56 |
+| 11 | ☐ Imperial Navy 'Atonement' Tracking Enhancer | 1 | **20,510,000** | 23,800,000 | 20,500,000 |
 
 ### Block 2 · should do · about 6 min
 _Short on time? Skip to the jump (step 28): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -78,7 +78,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 18 | ☐ Compact Compounds | 150,400 | **151,900** | 163,300 | 151,800 |
+| 18 | ☐ Compact Compounds | 150,400 | **152,000** | 163,300 | 151,900 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
@@ -93,8 +93,8 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 21 | ☐ Imperial Navy 'Atonement' Tracking Enhancer | 1 | **20,510,000** | 23,800,000 | 20,500,000 |
-| 22 | ☐ Republic Fleet Phased Plasma L | 7 | **1,106** | 1,205 | 1,105 |
+| 21 | ☐ type 24495 | 1 | **42.11** | 61.74 | 42.10 |
+| 22 | ☐ Legion Inferno Auto-Targeting Heavy Missile | 15,405 | **1,195** | 1,490 | 1,194 |
 
 ### Block 3 · if there's time · about 3 min
 _Short on time? Skip to the jump (step 28): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -104,7 +104,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 23 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **14,800,000** | 13,785,000 | 14,810,000 |
+| 23 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **14,850,000** | 13,785,000 | 14,860,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -170,4 +170,4 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 | 34 | ☐ Dual Heavy Pulse Laser II | 3,933,000 | **3,933,000** | 3,933,000 | 3,499,000 |
 
 ---
-Wallet 345.90M · escrow 1.35B · stock 3.16B · in transit 0.00 · net worth 4.85B (liquidation 3.20B)
+Wallet 359.22M · escrow 1.35B · stock 3.13B · in transit 0.00 · net worth 4.84B (liquidation 3.21B)

@@ -1660,6 +1660,7 @@ type_id,name,volume,group_id
 23894,'Page' Capacitor Flux Coil I,5,768
 23896,,5,767
 24242,Infomorph Psychology,,
+24268,Supply Chain Management,,
 24283,Fighter Support Unit I,1000,407
 24305,Modulated Deep Core Strip Miner II,5,483
 24348,Small Tractor Beam I,50,650
@@ -3586,7 +3587,7 @@ type_id,name,volume,group_id
 92463,Meganeura TP-900-I,25,5239
 92465,,10,5239
 92466,Atlas SD-900-I,,
-92467,,5,5239
+92467,Stellate TD-300-I,5,5239
 92468,Immaculate TD-600-I,10,5239
 92469,Torafugu TD-900-I,25,5239
 92514,Ultratidal Entropic Disintegrator II,1600,1986

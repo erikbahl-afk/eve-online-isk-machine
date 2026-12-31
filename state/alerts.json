@@ -3,13 +3,13 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1798538441.1021004,
-  "text": "Liquidation value is 66% of net worth (3.20B of 4.85B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 66% of net worth (3.21B of 4.84B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
   "severity": "medium",
   "since": 1797840030.7363584,
-  "text": "Golem Exoplanets Hunter SKIN is 8.4% of net worth (409.06M)."
+  "text": "Golem Exoplanets Hunter SKIN is 8.5% of net worth (409.06M)."
  },
  {
   "key": "position:54534",
@@ -63,7 +63,7 @@
   "key": "stale_sell:140",
   "severity": "info",
   "since": 1797955235.5182738,
-  "text": "Sell order for Wightstorm Sunyata Booster IV in jita still has 2 left after 15 days (repriced 3 d ago: step-down working)."
+  "text": "Sell order for Wightstorm Sunyata Booster IV in jita still has 1 left after 15 days (repriced 3 d ago: step-down working)."
  },
  {
   "key": "stale_sell:146",
