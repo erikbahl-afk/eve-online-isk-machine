@@ -1,20 +1,20 @@
 {
- "ask_ratio_median": 1.1218,
- "buy_orders": 5604,
- "buy_orders_reaching_jita": 5517,
+ "ask_ratio_median": 1.1302,
+ "buy_orders": 5598,
+ "buy_orders_reaching_jita": 5511,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5875,
- "sell_orders": 271,
- "share_ask_below_jita": 0.2333,
+ "orders": 5870,
+ "sell_orders": 272,
+ "share_ask_below_jita": 0.2385,
  "structure_id": 1042508032148,
- "t": 1798732872.7566884,
+ "t": 1798738301.8887568,
  "top_ask_below_jita": [
   {
-   "best_ask": 40000.0,
-   "gap": 0.9953,
+   "best_ask": 113.0,
+   "gap": 0.9057,
    "name": "",
-   "s_ask": 186.5,
-   "type_id": 90484
+   "s_ask": 10.66,
+   "type_id": 23165
   },
   {
    "best_ask": 7700000.0,
@@ -73,13 +73,6 @@
    "type_id": 48232
   },
   {
-   "best_ask": 18.0,
-   "gap": 0.4078,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
-  },
-  {
    "best_ask": 224900.0,
    "gap": 0.3997,
    "name": "",
@@ -113,32 +106,46 @@
    "name": "",
    "s_ask": 85000000.0,
    "type_id": 48224
+  },
+  {
+   "best_ask": 99990000.0,
+   "gap": 0.2999,
+   "name": "",
+   "s_ask": 70000000.0,
+   "type_id": 37515
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 2559000.0,
-   "gap": 0.0004,
-   "name": "X-Large Ancillary Shield Booster",
-   "s_bid_reach": 2560000.0,
-   "type_id": 32780
+   "best_bid": 12160000.0,
+   "gap": 0.0535,
+   "name": "'Augmented' Vespa",
+   "s_bid_reach": 12810000.0,
+   "type_id": 28300
   },
   {
-   "best_bid": 442800.0,
+   "best_bid": 12060000.0,
+   "gap": 0.0116,
+   "name": "'Augmented' Valkyrie",
+   "s_bid_reach": 12200000.0,
+   "type_id": 28296
+  },
+  {
+   "best_bid": 63960.0,
+   "gap": 0.0005,
+   "name": "C3-FTM Acid",
+   "s_bid_reach": 63990.0,
+   "type_id": 30311
+  },
+  {
+   "best_bid": 63450000.0,
    "gap": 0.0002,
-   "name": "Gravid Warp Scrambler Mutaplasmid",
-   "s_bid_reach": 442900.0,
-   "type_id": 47731
-  },
-  {
-   "best_bid": 9079000.0,
-   "gap": 0.0001,
-   "name": "Raging Gamma Filament",
-   "s_bid_reach": 9080000.0,
-   "type_id": 47902
+   "name": "Dread Guristas Heavy Assault Missile Launcher",
+   "s_bid_reach": 63460000.0,
+   "type_id": 28381
   }
  ],
- "types": 3680,
- "types_also_in_jita": 3680,
- "types_bid_over_jita_reaching": 3
+ "types": 3676,
+ "types_also_in_jita": 3676,
+ "types_bid_over_jita_reaching": 4
 }

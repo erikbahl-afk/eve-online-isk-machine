@@ -2973,6 +2973,7 @@ type_id,name,volume,group_id
 52252,Ikitursa,10000,358
 52254,,5000,1534
 52278,Praxis Capsuleer Day XVI SKIN,0.01,
+52298,Capsuleer Day XVI Praxis & SKIN Crate,4,1194
 52311,Singularity Radiation Convertor,1,334
 52312,Zero-Point Field Manipulator,1,334
 52313,Trinary State Processor,1,334
@@ -3524,6 +3525,7 @@ type_id,name,volume,group_id
 90459,,1,1964
 90468,Gravid Modulated Strip Miner Mutaplasmid,1,1964
 90469,Unstable Modulated Strip Miner Mutaplasmid,1,1964
+90471,Unstable Modulated Deep Core Miner Mutaplasmid,,
 90475,Integrated Sensor Array,1000,1706
 90491,Unstable Strip Miner Mutaplasmid,1,1964
 90501,Unstable Ice Mining Laser Mutaplasmid,1,1964
