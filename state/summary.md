@@ -1,4 +1,4 @@
-# Summary · Thu 31 Dec 10:00 PST
+# Summary · Thu 31 Dec 12:00 PST
 
 Updated every ~2 hours. **Your real character** is the first section; everything after it is the **practice trader** (pretend ISK, real market data). Each section starts with a line on how to read it.
 
@@ -32,7 +32,7 @@ _Automatic red flags from this run. The daily analysis must deal with each one: 
 - 🔵 2 × Photonic Metamaterials unsold in the amarr hangar for 20 days. _(open 13 days)_
 - 🔵 1 × Compressed Raspite X-Grade unsold in the amarr hangar for 20 days. _(open 13 days)_
 - 🔵 1 × Heat Sink II unsold in the jita hangar for 18 days. _(open 11 days)_
-- 🔵 60 × Mjolnir Torpedo unsold in the jita hangar for 12 days. _(open 4 days)_
+- 🔵 60 × Mjolnir Torpedo unsold in the jita hangar for 12 days. _(open 5 days)_
 - 🔵 1 × Cartesian Temporal Coordinator unsold in the jita hangar for 33 days. _(open 24 days)_
 - 🔵 629 × Compressed Brimful Bitumens unsold in the jita hangar for 22 days. _(open 15 days)_
 - 🔵 5 × Compressed Veldspar IV-Grade unsold in the jita hangar for 24 days. _(open 17 days)_
@@ -53,7 +53,7 @@ _Read from the game over SSO. Shows how far the skill plan is and what needs you
 ## 2. Practice portfolio
 _The paper trader started with 5.00B on 28 Oct. Net worth counts stock at what we paid; liquidation is the worst case if we dumped everything into buy orders right now._
 
-- **Net worth:** 4.85B (-3.08% in 64.0 days) · liquidation 3.20B
+- **Net worth:** 4.85B (-3.08% in 64.1 days) · liquidation 3.20B
 - **Where the ISK is:** cash 427.86M · locked in buy orders 1.28B · stock 3.14B · on a courier 0.00
 - **Profit so far (realized):** -154.07M. That's completed sales minus every fee paid. Fees: broker 342.72M, relist 144.45M, sales tax 179.14M, courier 483.00M
 - **Location:** jita · import hub amarr · shipments on the way 0
@@ -75,8 +75,8 @@ _Separate pretend portfolios trading the same market with the same logins but di
 | main | main | 4.85B | -3.08% | 66% | -154.07M | current settings (drives INSTRUCTIONS.md) |
 | control_fresh | regular | 5.07B | +1.44% | 84% | 72.09M | fresh 5B on current settings from 12-03: fair baseline for the fresh probes (main carries the 10-31 legacy lot) |
 | start_1b | regular | 1.17B | +16.58% | 84% | 165.85M | 1B starting capital, normal sessions: the likely live start |
-| imports_only | bold | 5.21B | +4.21% | 83% | 210.34M | BOLD (clock restarts 12-04): no Jita station bids at all, so cash stays free for full import contracts. 12-24: extended to 12-31; adopt if still ahead of control_fresh on return and robust realized with unsold < 60% NW |
-| spike_2 | regular | 4.93B | -1.45% | 86% | -72.60M | flex probe (12-24): pick_max_spike 2.0 instead of 1.6 (fresh 5B): does the 12-21 spike guard cut good items? judged vs control_fresh ~01-07 on realized, liq, worst position |
+| imports_only | bold | 5.21B | +4.21% | 83% | 210.35M | BOLD (clock restarts 12-04): no Jita station bids at all, so cash stays free for full import contracts. 12-24: extended to 12-31; adopt if still ahead of control_fresh on return and robust realized with unsold < 60% NW |
+| spike_2 | regular | 4.93B | -1.44% | 86% | -72.02M | flex probe (12-24): pick_max_spike 2.0 instead of 1.6 (fresh 5B): does the 12-21 spike guard cut good items? judged vs control_fresh ~01-07 on realized, liq, worst position |
 | start_1b_imports | regular | 1.02B | +2.18% | 100% | 21.80M | probe (12-17): 1B start with imports allowed (import_min_nw 0.5B, hub dodixie): do imports pay at the likely live capital, and settle Q1 there? judged vs start_1b on return, liq, worst position |
 | drop_07 | regular | 4.98B | -0.30% | 92% | -15.25M | audit probe (12-28): pick_min_spike 0.7: no new buys where the 7 d official avg is under 0.7x the 90 d avg (Federal Equilibrium Token 0.59x, Extended Brainfreeze 0.67x were picks); judged vs control_fresh ~01-11 on realized, liq, worst position |
 
@@ -118,47 +118,47 @@ _Market size = ISK spent per day buying from sell orders in that station. Items 
 
 | Hub | Market size/day | Station items | Station profit/day | Import items | Import profit/day |
 |---|---|---|---|---|---|
-| jita | 5.48T | 703 | 245.31M | - | - |
-| amarr | 636.32B | 63 | 94.03M | 63 | 338.17M |
-| dodixie | 192.08B | 8 | 10.51M | 83 | 282.62M |
-| rens | 23.26B | 2 | 3.59M | 9 | 34.09M |
-| hek | 94.43B | 0 | - | 31 | 157.79M |
+| jita | 5.50T | 683 | 240.98M | - | - |
+| amarr | 642.62B | 66 | 93.54M | 66 | 360.89M |
+| dodixie | 192.84B | 5 | 6.95M | 85 | 288.73M |
+| rens | 23.86B | 2 | 3.35M | 12 | 60.87M |
+| hek | 96.20B | 0 | - | 30 | 167.09M |
 
 ## 8. Best items to trade inside Jita
 _Buy at the highest buy price + 1 tick, sell at the lowest sell price − 1 tick. Margin is after all fees. On top = how much of the time between your logins our order would stay the best price before a rival undercuts it (sell side / buy side). Limited by = which resource it eats most: order slots, ISK, or your time._
 
 | Item | Buy → sell price | Margin | Sold per day | On top (sell/buy) | Profit/day | Limited by |
 |---|---|---|---|---|---|---|
-| Monitor | 326.20M → 434.90M | 25.3% | 0.2 | 22% / 18% | 14.60M | ISK |
-| State Hardpoint Booster III | 15.16M → 28.48M | 77.2% | 1.0 | 21% / 16% | 11.10M | time |
-| Mysterious GalNet Crate II | 30.77M → 38.74M | 18.3% | 1.6 | 49% / 18% | 8.81M | time |
-| Compressed Ducinium | 2.99k → 3.99k | 25.7% | 9779.2 | 48% / 70% | 7.37M | time |
-| Imperial Navy 'Atonement' Tracking Enhancer | 20.53M → 26.98M | 23.5% | 1.6 | 49% / 56% | 7.60M | time |
-| Pith B-Type EM Shield Hardener | 54.02M → 71.79M | 24.9% | 0.6 | 47% / 52% | 7.72M | time |
-| Republic Fleet 1MN Afterburner | 31.04M → 51.38M | 56.0% | 0.4 | 57% / 46% | 7.47M | time |
-| Sense-Heuristic Neurolink Enhancer | 364.50k → 478.80k | 23.5% | 102.3 | 24% / 37% | 8.47M | time |
-| Federation Navy Ogre | 1.51M → 1.89M | 17.3% | 33.6 | 26% / 33% | 8.41M | time |
-| Satori-Horigu Combat Scanner Probe | 24.45M → 36.79M | 41.6% | 0.9 | 25% / 16% | 8.47M | time |
-| Republic Fleet Heavy Missile Launcher | 18.79M → 23.37M | 16.8% | 2.2 | 55% / 57% | 6.69M | time |
-| Complex Asteroid Mining Crystal Type B II | 994.20k → 1.20M | 12.9% | 66.2 | 25% / 55% | 8.11M | ISK |
+| Monitor | 326.50M → 434.20M | 25.0% | 0.2 | 22% / 18% | 14.40M | ISK |
+| State Hardpoint Booster III | 15.31M → 28.37M | 74.8% | 0.9 | 21% / 16% | 10.72M | time |
+| Compressed Ducinium | 2.97k → 3.99k | 26.3% | 10508.9 | 48% / 65% | 8.08M | time |
+| Mysterious GalNet Crate II | 30.77M → 38.74M | 18.3% | 1.6 | 49% / 18% | 8.72M | time |
+| Imperial Navy 'Atonement' Tracking Enhancer | 20.53M → 26.98M | 23.5% | 1.6 | 49% / 56% | 7.64M | time |
+| Core A-Type Thermal Armor Hardener | 155.30M → 218.40M | 32.3% | 0.2 | 48% / 36% | 8.21M | time |
+| Republic Fleet Heavy Missile Launcher | 18.80M → 23.92M | 19.5% | 2.1 | 54% / 55% | 7.41M | time |
+| Pith B-Type EM Shield Hardener | 54.02M → 71.78M | 24.9% | 0.6 | 47% / 52% | 7.64M | time |
+| Republic Fleet 1MN Afterburner | 31.04M → 51.38M | 56.0% | 0.4 | 57% / 46% | 7.52M | time |
+| Complex Asteroid Mining Crystal Type B II | 994.20k → 1.20M | 13.1% | 65.7 | 25% / 55% | 8.18M | ISK |
+| Capsuleer Day XVI Praxis & SKIN Crate | 231.10M → 334.90M | 36.4% | 0.2 | 86% / 60% | 13.14M | ISK |
+| Republic Fleet Small Cap Battery | 11.89M → 14.50M | 14.5% | 5.1 | 23% / 17% | 8.25M | time |
 
 ## 9. Best items to import Jita → Amarr
 _Buy from Jita sellers, ship by courier, sell just under the cheapest seller there. Margin is after shipping and fees. m³ = cargo volume per unit._
 
 | Item | Jita price → sell price | m³ | Margin | Sold per day | On top | Profit/day | Limited by |
 |---|---|---|---|---|---|---|---|
-| High-grade Asklepian Epsilon | 614.20M → 845.50M | 1.0 | 26.3% | 0.4 | 62% | 63.55M | ISK |
-| Templar II | 11.24M → 20.25M | 1,000.0 | 61.6% | 2.1 | 26% | 14.25M | time |
-| High-grade Asklepian Beta | 154.50M → 209.00M | 1.0 | 24.1% | 0.4 | 71% | 13.87M | ISK |
-| Talos Navy Issue | 135.80M → 196.90M | 15,000.0 | 25.7% | 0.3 | 51% | 11.14M | time |
-| Caldari Navy Mjolnir Heavy Assault Missile | 1.24k → 1.62k | 0.0 | 19.8% | 59951.1 | 47% | 14.53M | ISK |
-| Stormbringer | 341.90M → 444.40M | 10,000.0 | 19.0% | 0.2 | 22% | 11.29M | ISK |
-| Shadow Serpentis Damage Control | 293.90M → 408.20M | 5.0 | 27.5% | 0.1 | 24% | 9.83M | time |
-| Dominix Navy Issue | 435.00M → 590.40M | 50,000.0 | 16.4% | 0.3 | 54% | 18.81M | ISK |
-| Caldari Navy Mjolnir Heavy Missile | 1.22k → 1.54k | 0.0 | 16.3% | 48580.6 | 25% | 9.44M | ISK |
-| Large Industrial Core I | 21.97M → 32.47M | 3,500.0 | 23.0% | 1.4 | 48% | 6.82M | time |
-| True Sansha Medium Energy Neutralizer | 67.32M → 92.28M | 5.0 | 25.8% | 0.5 | 56% | 8.17M | ISK |
-| Zainou 'Snapshot' Heavy Missiles HM-703 | 17.51M → 37.69M | 1.0 | 100.2% | 0.3 | 62% | 6.07M | time |
+| High-grade Asklepian Epsilon | 614.10M → 845.50M | 1.0 | 26.4% | 0.4 | 63% | 63.05M | ISK |
+| Templar II | 11.20M → 20.25M | 1,000.0 | 62.1% | 2.1 | 26% | 14.29M | time |
+| High-grade Asklepian Beta | 154.50M → 209.00M | 1.0 | 24.1% | 0.4 | 71% | 13.70M | ISK |
+| Talos Navy Issue | 135.90M → 196.90M | 15,000.0 | 25.6% | 0.3 | 51% | 10.99M | time |
+| Cenotaph | 539.70M → 743.50M | 15,000.0 | 26.4% | 0.2 | 48% | 25.69M | ISK |
+| Caldari Navy Mjolnir Heavy Assault Missile | 1.24k → 1.62k | 0.0 | 19.8% | 59435.7 | 47% | 14.41M | ISK |
+| Stormbringer | 343.50M → 444.90M | 10,000.0 | 18.6% | 0.2 | 22% | 12.86M | ISK |
+| Shadow Serpentis Damage Control | 293.20M → 407.90M | 5.0 | 27.7% | 0.1 | 24% | 9.77M | time |
+| Dominix Navy Issue | 434.70M → 590.40M | 50,000.0 | 16.5% | 0.3 | 54% | 18.74M | ISK |
+| Caldari Navy Mjolnir Heavy Missile | 1.22k → 1.54k | 0.0 | 16.1% | 48272.0 | 25% | 9.29M | ISK |
+| Precursor Dreadnought | 108.70M → 137.90M | 0.0 | 16.1% | 0.4 | 100% | 6.99M | time |
+| Large Industrial Core I | 21.97M → 32.46M | 3,500.0 | 23.0% | 1.4 | 48% | 6.88M | time |
 
 ## 10. Cornering watchlist (read-only, nothing is traded)
 _Items where buying out the cheapest few sell orders and relisting higher would pay on paper. We only watch them, to learn whether such prices hold or get undercut._
@@ -166,25 +166,25 @@ _Items where buying out the cheapest few sell orders and relisting higher would 
 | Hub | Item | Cheapest now | Buy out | Cost | Relist at | Paper profit | Return | Days to sell | Rival updates/day |
 |---|---|---|---|---|---|---|---|---|---|
 | jita | Unstable Modulated Deep Core Miner Mutaplasmid | 75.00k | 3 orders / 187 units | 32.57M | 1.45M | 225.18M | 691% | 6.0 | 1.3 |
-| jita | Kronos Aurora Universalis SKIN | 58.00M | 4 orders / 5 units | 317.50M | 88.99M | 105.76M | 33% | 4.2 | 2.9 |
-| jita | Damage Control Mutaplasmid Residue | 115.00k | 3 orders / 2,654 units | 338.44M | 175.90k | 105.64M | 31% | 8.6 | 1.2 |
-| jita | Tungsten Carbide Armor Plate Blueprint | 5.80M | 1 orders / 28 units | 162.40M | 10.00M | 103.90M | 64% | 7.2 | 0.4 |
-| jita | Vigilant Penumbral Shadows SKIN | 28.13M | 5 orders / 5 units | 207.25M | 65.32M | 103.43M | 50% | 7.1 | 1.9 |
-| jita | Vorton Projector Operation | 26.14M | 3 orders / 14 units | 365.97M | 34.97M | 99.74M | 27% | 4.3 | 1.8 |
-| jita | Standard X-Instinct Booster Reaction Formula | 30.00M | 1 orders / 3 units | 90.00M | 65.99M | 98.32M | 109% | 6.1 | 0.1 |
-| jita | Covetor Frostline HazOps SKIN | 69.99M | 3 orders / 3 units | 215.50M | 109.00M | 95.56M | 44% | 2.6 | 2.5 |
-| jita | Drake Navy Issue Penumbral Shadows SKIN | 78.00M | 2 orders / 2 units | 177.00M | 142.70M | 94.49M | 53% | 2.8 | 0.3 |
-| jita | Orca Radioactives Reclamation SKIN | 134.30M | 1 orders / 2 units | 268.60M | 190.60M | 94.02M | 35% | 3.2 | 0.1 |
+| jita | Drake Navy Issue Penumbral Shadows SKIN | 77.99M | 3 orders / 3 units | 254.99M | 142.70M | 152.24M | 60% | 4.3 | 0.4 |
+| jita | Kronos Aurora Universalis SKIN | 58.00M | 5 orders / 6 units | 384.69M | 88.99M | 123.22M | 32% | 5.0 | 2.9 |
+| jita | Bhaalgorn Penumbral Shadows SKIN | 35.00M | 3 orders / 3 units | 158.70M | 95.29M | 113.23M | 71% | 5.4 | 0.4 |
+| jita | Damage Control Mutaplasmid Residue | 115.00k | 3 orders / 2,654 units | 338.44M | 175.90k | 105.64M | 31% | 8.7 | 1.2 |
+| jita | Tungsten Carbide Armor Plate Blueprint | 5.80M | 1 orders / 28 units | 162.40M | 10.00M | 103.90M | 64% | 7.3 | 0.4 |
+| jita | Vigilant Penumbral Shadows SKIN | 28.13M | 5 orders / 5 units | 207.25M | 65.32M | 103.43M | 50% | 7.2 | 1.9 |
+| jita | Vorton Projector Operation | 26.14M | 3 orders / 14 units | 365.97M | 34.97M | 99.74M | 27% | 4.3 | 1.7 |
+| jita | Standard X-Instinct Booster Reaction Formula | 30.00M | 1 orders / 3 units | 90.00M | 65.99M | 98.32M | 109% | 6.2 | 0.1 |
+| jita | Covetor Frostline HazOps SKIN | 69.99M | 3 orders / 3 units | 215.50M | 109.00M | 95.56M | 44% | 2.9 | 2.5 |
 
 ## 11. Data health
 _Is the market data flowing? Orders = orders seen in the station · Hours today = hours of data collected since 00:00 UTC · Trades seen = trades inferred since the last snapshot. Any note means something went wrong._
 
 | Hub | Orders | Hours today | Trades seen | Note |
 |---|---|---|---|---|
-| jita | 384,640 | 20.0 | 1,608 |  |
-| amarr | 136,123 | 20.0 | 274 |  |
-| dodixie | 75,634 | 20.0 | 209 |  |
-| rens | 35,769 | 20.1 | 5 |  |
-| hek | 44,316 | 20.0 | 78 |  |
+| jita | 384,425 | 22.0 | 8,864 |  |
+| amarr | 135,892 | 22.0 | 2,768 |  |
+| dodixie | 75,747 | 22.0 | 1,383 |  |
+| rens | 35,843 | 22.1 | 436 |  |
+| hek | 44,274 | 22.0 | 647 |  |
 
-_This run took 96 s (market data 44 s, stats and character 17 s, experiments 31 s, main portfolio 4 s, cornering scan 0 s, ESI back-off 5 s; 1,461 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._
+_This run took 95 s (market data 45 s, stats and character 25 s, experiments 23 s, main portfolio 3 s, cornering scan 0 s, ESI back-off 1 s; 1,460 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._

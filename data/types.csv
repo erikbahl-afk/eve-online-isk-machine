@@ -67,6 +67,7 @@ type_id,name,volume,group_id
 692,Stabber Blueprint,,
 969,Maller Blueprint,,
 970,Augoror Blueprint,,
+971,,0.01,106
 973,Arbitrator Blueprint,,
 974,Rupture Blueprint,,
 976,Scythe Blueprint,0.01,
@@ -3759,6 +3760,7 @@ type_id,name,volume,group_id
 97899,Gila Penumbral Shadows SKIN,0.01,1950
 97901,Vigilant Penumbral Shadows SKIN,0.01,1950
 97902,Vindicator Penumbral Shadows SKIN,0.01,1950
+97903,Bhaalgorn Penumbral Shadows SKIN,,
 97955,Imperial Navy Stasis Webifier,5,65
 97956,,5,52
 97957,Imperial Navy Warp Disruptor,5,52
