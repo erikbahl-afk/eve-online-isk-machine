@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.136,
- "buy_orders": 5581,
- "buy_orders_reaching_jita": 5495,
+ "ask_ratio_median": 1.1394,
+ "buy_orders": 5561,
+ "buy_orders_reaching_jita": 5474,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5858,
- "sell_orders": 277,
- "share_ask_below_jita": 0.2204,
+ "orders": 5837,
+ "sell_orders": 276,
+ "share_ask_below_jita": 0.2172,
  "structure_id": 1042508032148,
- "t": 1798689666.7575111,
+ "t": 1798696860.15359,
  "top_ask_below_jita": [
   {
    "best_ask": 40000.0,
@@ -115,8 +115,16 @@
    "type_id": 44923
   }
  ],
- "top_bid_over_jita": [],
- "types": 3704,
- "types_also_in_jita": 3704,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 77980000.0,
+   "gap": 0.0056,
+   "name": "Astero",
+   "s_bid_reach": 78420000.0,
+   "type_id": 33468
+  }
+ ],
+ "types": 3696,
+ "types_also_in_jita": 3696,
+ "types_bid_over_jita_reaching": 1
 }

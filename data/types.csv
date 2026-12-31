@@ -2776,7 +2776,9 @@ type_id,name,volume,group_id
 46210,,0.01,1888
 46213,Ferrogel Reaction Formula,,
 46218,,0.01,1888
+46226,Standard X-Instinct Booster Reaction Formula,,
 46237,Improved Drop Booster Reaction Formula,,
+46242,Improved X-Instinct Booster Reaction Formula,,
 46251,Improved Blue Pill Booster Reaction Formula,,
 46325,Standup M-Set Moon Drilling Stability I,10,1913
 46355,Ubiquitous Moon Mining Crystal Type A I,6,482
@@ -3178,6 +3180,7 @@ type_id,name,volume,group_id
 60297,,6,
 60298,,6,482
 60300,Complex Asteroid Mining Crystal Type A II,10,
+60301,,10,482
 60311,Mercoxit Asteroid Mining Crystal Type B II,10,663
 60313,Gas Cloud Harvester I,5,4138
 60314,Gas Cloud Harvester II,5,4138
