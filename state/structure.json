@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1235,
- "buy_orders": 5617,
- "buy_orders_reaching_jita": 5529,
+ "ask_ratio_median": 1.1218,
+ "buy_orders": 5604,
+ "buy_orders_reaching_jita": 5517,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5890,
- "sell_orders": 273,
- "share_ask_below_jita": 0.2479,
+ "orders": 5875,
+ "sell_orders": 271,
+ "share_ask_below_jita": 0.2333,
  "structure_id": 1042508032148,
- "t": 1798725660.7610352,
+ "t": 1798732872.7566884,
  "top_ask_below_jita": [
   {
    "best_ask": 40000.0,
@@ -117,21 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 30060000.0,
-   "gap": 0.0003,
-   "name": "Agency 'Pyrolancea' DB7 Dose III",
-   "s_bid_reach": 30070000.0,
-   "type_id": 46000
+   "best_bid": 2559000.0,
+   "gap": 0.0004,
+   "name": "X-Large Ancillary Shield Booster",
+   "s_bid_reach": 2560000.0,
+   "type_id": 32780
   },
   {
-   "best_bid": 6079.0,
+   "best_bid": 442800.0,
    "gap": 0.0002,
-   "name": "Compressed Fullerite-C50",
-   "s_bid_reach": 6080.0,
-   "type_id": 62399
+   "name": "Gravid Warp Scrambler Mutaplasmid",
+   "s_bid_reach": 442900.0,
+   "type_id": 47731
+  },
+  {
+   "best_bid": 9079000.0,
+   "gap": 0.0001,
+   "name": "Raging Gamma Filament",
+   "s_bid_reach": 9080000.0,
+   "type_id": 47902
   }
  ],
- "types": 3699,
- "types_also_in_jita": 3699,
- "types_bid_over_jita_reaching": 2
+ "types": 3680,
+ "types_also_in_jita": 3680,
+ "types_bid_over_jita_reaching": 3
 }

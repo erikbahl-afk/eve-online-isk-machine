@@ -45,7 +45,7 @@
   "key": "idle_buy:178",
   "severity": "info",
   "since": 1798689631.2718914,
-  "text": "Buy order for Gistum A-Type Medium Remote Shield Booster in jita hasn't filled at all in 5 days (98.30M tied up)."
+  "text": "Buy order for Gistum A-Type Medium Remote Shield Booster in jita hasn't filled at all in 6 days (98.30M tied up)."
  },
  {
   "key": "stale_sell:101",
@@ -57,7 +57,7 @@
   "key": "stale_sell:118",
   "severity": "info",
   "since": 1797609640.4311218,
-  "text": "Sell order for Dual Heavy Pulse Laser II in amarr still has 12 left after 20 days (repriced 5 d ago: step-down working)."
+  "text": "Sell order for Dual Heavy Pulse Laser II in amarr still has 12 left after 20 days (repriced 6 d ago: step-down working)."
  },
  {
   "key": "stale_sell:139",
@@ -75,7 +75,7 @@
   "key": "stale_sell:146",
   "severity": "info",
   "since": 1797955235.5182738,
-  "text": "Sell order for Standup M-Set Basic Small Ship Manufacturing Material Efficiency I in jita still has 1 left after 16 days (repriced 5 d ago: step-down working)."
+  "text": "Sell order for Standup M-Set Basic Small Ship Manufacturing Material Efficiency I in jita still has 1 left after 16 days (repriced 6 d ago: step-down working)."
  },
  {
   "key": "stale_sell:162",
@@ -93,13 +93,13 @@
   "key": "stale_sell:168",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Dread Guristas Rocket Launcher in jita still has 5 left after 10 days (repriced 5 d ago: step-down working)."
+  "text": "Sell order for Dread Guristas Rocket Launcher in jita still has 5 left after 10 days (repriced 6 d ago: step-down working)."
  },
  {
   "key": "stale_sell:17",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 55 days (repriced 1 d ago: step-down working)."
+  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 56 days (repriced 2 d ago: step-down working)."
  },
  {
   "key": "stale_sell:171",
@@ -111,13 +111,13 @@
   "key": "stale_sell:173",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Crystalline Carbonide Armor Plate in amarr still has 23,352 left after 10 days (repriced 5 d ago: step-down working)."
+  "text": "Sell order for Crystalline Carbonide Armor Plate in amarr still has 23,352 left after 10 days (repriced 6 d ago: step-down working)."
  },
  {
   "key": "stale_sell:175",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Loki Defensive - Adaptive Defense Node in amarr still has 1 left after 10 days (repriced 5 d ago: step-down working)."
+  "text": "Sell order for Loki Defensive - Adaptive Defense Node in amarr still has 1 left after 10 days (repriced 6 d ago: step-down working)."
  },
  {
   "key": "stale_sell:50",

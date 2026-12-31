@@ -2299,7 +2299,7 @@ type_id,name,volume,group_id
 33361,Plasmonic Metamaterials,1,429
 33362,Nonlinear Metamaterials,1,429
 33393,Genolution Core Augmentation CA-3,1,1730
-33394,,1,1730
+33394,Genolution Core Augmentation CA-4,1,1730
 33400,,200,515
 33403,,1,744
 33404,,1,744
@@ -3184,7 +3184,7 @@ type_id,name,volume,group_id
 60297,,6,
 60298,,6,482
 60300,Complex Asteroid Mining Crystal Type A II,10,
-60301,,10,482
+60301,Complex Asteroid Mining Crystal Type B II,10,482
 60311,Mercoxit Asteroid Mining Crystal Type B II,10,663
 60313,Gas Cloud Harvester I,5,4138
 60314,Gas Cloud Harvester II,5,4138
@@ -3547,7 +3547,7 @@ type_id,name,volume,group_id
 91247,,0.01,1950
 91248,,0.01,1950
 91251,Pioneer Consortium Issue Aurora Universalis SKIN,,
-91256,,0.01,1950
+91256,Kronos Aurora Universalis SKIN,0.01,1950
 91260,Odysseus Aurora Universalis SKIN,0.01,1950
 91283,Hulk Refined Resourcer SKIN,,
 91619,Golem Media Miasma SKIN,0.01,1950
