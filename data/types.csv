@@ -649,7 +649,7 @@ type_id,name,volume,group_id
 13226,Zainou 'Snapshot' Cruise Missiles CM-603,1,746
 13228,Zainou 'Snapshot' Auto-Targeting Explosion Radius FR-1003,,
 13229,Zainou 'Snapshot' Heavy Missiles HM-703,1,746
-13231,,1,746
+13231,Zainou 'Snapshot' Torpedoes TD-603,1,746
 13233,Zainou 'Gypsy' Long Range Targeting LT-803,1,1228
 13237,Eifyr and Co. 'Rogue' Navigation NN-603,1,747
 13240,Eifyr and Co. 'Rogue' Evasive Maneuvering EM-703,1,747
@@ -2317,7 +2317,7 @@ type_id,name,volume,group_id
 33475,Mobile Tractor Unit,100,1250
 33476,Mobile Cynosural Inhibitor,50,1249
 33513,Leopard,500,31
-33516,,1,300
+33516,High-grade Ascendancy Alpha,1,300
 33522,'Yurt' Mobile Depot,50,1246
 33525,,1,300
 33526,High-grade Ascendancy Delta,1,300
@@ -3497,7 +3497,7 @@ type_id,name,volume,group_id
 89508,Svipul Hrada-Oki Offender SKIN,,
 89607,Odysseus,50000,4902
 89609,Expedition Command Ships,,
-89615,Expedition Command Burst II,60,
+89615,Expedition Command Burst II,60,1770
 89647,Pioneer Consortium Issue,5000,420
 89648,Venture Consortium Issue,2500,25
 89649,Outrider,5000,1534
