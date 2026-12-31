@@ -1798,6 +1798,7 @@ type_id,name,volume,group_id
 26382,,20,
 26394,,20,776
 26402,Large Hybrid Locus Coordinator II,20,
+26404,Large Hybrid Metastasis Adjuster II,,
 26406,,20,779
 26412,Large Warhead Flare Catalyst II,20,779
 26414,Large Warhead Rigor Catalyst II,20,
@@ -3198,6 +3199,7 @@ type_id,name,volume,group_id
 60913,,0.01,1950
 60925,Vedmak Aurora Universalis SKIN,,
 60951,,0.01,1950
+60953,Orca Radioactives Reclamation SKIN,,
 61199,Ubiquitous Moon Mining Crystal Type B II,10,
 62379,,1,4168
 62380,Compressed Celadon Mykoserocin,1,4168
