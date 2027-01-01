@@ -668,7 +668,7 @@ type_id,name,volume,group_id
 13254,Zainou 'Gypsy' Electronics Upgrades EU-603,,
 13255,Inherent Implants 'Squire' Energy Grid Upgrades EU-703,1,741
 13256,Inherent Implants 'Noble' Hull Upgrades HG-1003,1,
-13257,,1,738
+13257,Inherent Implants 'Noble' Mechanic MC-803,1,738
 13258,Inherent Implants 'Noble' Repair Systems RS-603,,
 13259,Inherent Implants 'Squire' Capacitor Management EM-803,1,741
 13260,Inherent Implants 'Squire' Capacitor Systems Operation EO-603,1,741
@@ -1027,6 +1027,7 @@ type_id,name,volume,group_id
 16682,Hypersynaptic Fibers,0.6,429
 16683,Ferrogel,1,429
 17136,Ukomi Superconductors,3,1040
+17174,,4000,439
 17177,,4000,439
 17178,Stasis Webification Battery,,
 17180,Sensor Dampening Battery,,
@@ -3067,6 +3068,7 @@ type_id,name,volume,group_id
 54754,Large Consortium Vorton Projector,50,
 54773,GalvaSurge Condenser Pack M,0.0125,4062
 54775,BlastShot Condenser Pack M,0.0125,4062
+54776,,0.0125,4062
 54779,,0.025,4062
 54781,,0.0025,4061
 54782,,0.025,
@@ -3439,6 +3441,7 @@ type_id,name,volume,group_id
 85400,X-Large Mutaplasmid Residue,0.01,1996
 85401,Engineering Mutaplasmid Residue,0.01,1996
 85447,Glorified Gravid Medium Armor Plate Mutaplasmid,,
+85467,Glorified Gravid 5MN Microwarpdrive Mutaplasmid,,
 85478,Glorified Unstable 100MN Afterburner Mutaplasmid,1,1964
 85514,Glorified Gravid Large Cap Battery Mutaplasmid,1,1964
 85515,Glorified Decayed Large Cap Battery Mutaplasmid,,

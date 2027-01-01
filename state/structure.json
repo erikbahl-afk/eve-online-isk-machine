@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1355,
- "buy_orders": 5611,
- "buy_orders_reaching_jita": 5528,
+ "ask_ratio_median": 1.131,
+ "buy_orders": 5634,
+ "buy_orders_reaching_jita": 5552,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5889,
- "sell_orders": 278,
- "share_ask_below_jita": 0.2333,
+ "orders": 5914,
+ "sell_orders": 280,
+ "share_ask_below_jita": 0.25,
  "structure_id": 1042508032148,
- "t": 1798812077.2492182,
+ "t": 1798819268.124203,
  "top_ask_below_jita": [
   {
    "best_ask": 100.0,
@@ -117,21 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 170700000.0,
-   "gap": 0.007,
-   "name": "ORE Strip Miner",
-   "s_bid_reach": 171900000.0,
-   "type_id": 28754
-  },
-  {
-   "best_bid": 1820.0,
-   "gap": 0.0005,
-   "name": "Megacyte",
-   "s_bid_reach": 1821.0,
-   "type_id": 40
+   "best_bid": 85910000.0,
+   "gap": 0.0001,
+   "name": "Pith X-Type EM Shield Hardener",
+   "s_bid_reach": 85920000.0,
+   "type_id": 19282
   }
  ],
- "types": 3699,
- "types_also_in_jita": 3699,
- "types_bid_over_jita_reaching": 2
+ "types": 3709,
+ "types_also_in_jita": 3709,
+ "types_bid_over_jita_reaching": 1
 }
