@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Fri 01 Jan 05:58 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Fri 01 Jan 06:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 32 · **Est. time:** 21 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -109,7 +109,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 22 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **13,785,000** | 13,785,000 | 7,844,000 |
+| 22 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **13,785,000** | 13,785,000 | 7,843,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -144,28 +144,28 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 ### Block 2 · should do · about 1 min
 
+#### Fix undercut sell orders
+_My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
+
+| # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
+|---|---|---|---|---|---|
+| 30 | ☐ Dual Heavy Pulse Laser II | 3,933,000 | **3,933,000** | 3,933,000 | 3,490,000 |
+
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 30 | ☐ Cryostatic Nullifier | 8 | **11,970,000** | 10,420,000 | 11,980,000 |
+| 31 | ☐ Cryostatic Nullifier | 8 | **11,970,000** | 10,420,000 | 11,980,000 |
+
+### Block 3 · if there's time · about 1 min
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 31 | ☐ Cryostatic Nullifier | 10,010,000 | **9,502,000** | 10,580,000 | 9,501,000 |
-
-### Block 3 · if there's time · about 1 min
-
-#### Fix undercut sell orders
-_My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours is already the lowest, skip._
-
-| # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
-|---|---|---|---|---|---|
-| 32 | ☐ Dual Heavy Pulse Laser II | 3,933,000 | **3,933,000** | 3,933,000 | 3,490,000 |
+| 32 | ☐ Cryostatic Nullifier | 10,010,000 | **9,502,000** | 10,580,000 | 9,501,000 |
 
 ---
 Wallet 471.16M · escrow 1.27B · stock 3.10B · in transit 0.00 · net worth 4.84B (liquidation 3.22B)

@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.1355,
- "buy_orders": 5615,
- "buy_orders_reaching_jita": 5533,
+ "buy_orders": 5611,
+ "buy_orders_reaching_jita": 5528,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5893,
+ "orders": 5889,
  "sell_orders": 278,
  "share_ask_below_jita": 0.2333,
  "structure_id": 1042508032148,
- "t": 1798811923.7921042,
+ "t": 1798812077.2492182,
  "top_ask_below_jita": [
   {
    "best_ask": 100.0,
@@ -117,14 +117,21 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 155600000.0,
-   "gap": 0.0006,
-   "name": "Oracle Navy Issue",
-   "s_bid_reach": 155700000.0,
-   "type_id": 95629
+   "best_bid": 170700000.0,
+   "gap": 0.007,
+   "name": "ORE Strip Miner",
+   "s_bid_reach": 171900000.0,
+   "type_id": 28754
+  },
+  {
+   "best_bid": 1820.0,
+   "gap": 0.0005,
+   "name": "Megacyte",
+   "s_bid_reach": 1821.0,
+   "type_id": 40
   }
  ],
- "types": 3702,
- "types_also_in_jita": 3702,
- "types_bid_over_jita_reaching": 1
+ "types": 3699,
+ "types_also_in_jita": 3699,
+ "types_bid_over_jita_reaching": 2
 }
