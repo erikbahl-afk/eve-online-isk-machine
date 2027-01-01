@@ -1342,7 +1342,7 @@ type_id,name,volume,group_id
 19343,,10,46
 19345,Gistum B-Type 50MN Microwarpdrive,10,46
 19347,Gist B-Type 500MN Microwarpdrive,10,46
-19349,,10,46
+19349,Gistii A-Type 5MN Microwarpdrive,10,46
 19351,Gistum A-Type 50MN Microwarpdrive,10,46
 19353,,10,46
 19359,Gist X-Type 500MN Microwarpdrive,10,46
@@ -2435,7 +2435,7 @@ type_id,name,volume,group_id
 34481,Domination Inertial Stabilizers,5,762
 34483,Shadow Serpentis Inertial Stabilizers,5,762
 34485,ORE Reinforced Bulkheads,5,78
-34487,,5,78
+34487,Syndicate Reinforced Bulkheads,5,78
 34489,,5,765
 34496,Council Diplomatic Shuttle,500,31
 34562,Svipul,5000,1305
