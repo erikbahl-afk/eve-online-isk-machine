@@ -948,6 +948,7 @@ type_id,name,volume,group_id
 16008,Eifyr and Co. 'Rogue' Acceleration Control AC-603,1,747
 16050,Republic Fleet 200mm Autocannon,5,55
 16053,Republic Fleet 280mm Howitzer Artillery,5,55
+16054,,10,55
 16056,Republic Fleet 720mm Howitzer Artillery,10,55
 16057,Republic Fleet 800mm Repeating Cannon,20,55
 16061,Caldari Navy Rapid Light Missile Launcher,10,511
@@ -1431,7 +1432,7 @@ type_id,name,volume,group_id
 20444,Dual Giga Pulse Laser I,1000,53
 20445,Dual Giga Pulse Laser I Blueprint,,
 20446,Dual Giga Beam Laser I,,
-20498,High-grade Halo Alpha,,
+20498,High-grade Halo Alpha,1,300
 20499,,1,300
 20500,High-grade Halo Beta,1,300
 20501,High-grade Amulet Beta,1,300
@@ -1620,6 +1621,7 @@ type_id,name,volume,group_id
 23041,Caldari Navy Plutonium Charge L,0.025,85
 23045,,0.025,85
 23047,Caldari Navy Lead Charge L,,
+23049,,0.025,85
 23053,,0.025,85
 23055,Templar I,1000,1652
 23057,Dragonfly I,1000,1652
@@ -1873,7 +1875,7 @@ type_id,name,volume,group_id
 27256,Zainou 'Snapshot' Torpedoes TD-605,1,746
 27258,Zainou 'Snapshot' Cruise Missiles CM-605,1,746
 27260,Poteque 'Prospector' Environmental Analysis EY-1005,1,1230
-27309,,0.01,
+27309,Station Warehouse Container Blueprint,0.01,
 27321,,0.005,387
 27327,,0.005,387
 27333,Caldari Navy Scourge Rocket,0.005,387

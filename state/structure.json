@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1362,
- "buy_orders": 5605,
- "buy_orders_reaching_jita": 5523,
+ "ask_ratio_median": 1.1355,
+ "buy_orders": 5615,
+ "buy_orders_reaching_jita": 5533,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5879,
- "sell_orders": 274,
- "share_ask_below_jita": 0.2385,
+ "orders": 5893,
+ "sell_orders": 278,
+ "share_ask_below_jita": 0.2333,
  "structure_id": 1042508032148,
- "t": 1798804867.0133946,
+ "t": 1798811923.7921042,
  "top_ask_below_jita": [
   {
    "best_ask": 100.0,
@@ -117,21 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 6603000.0,
-   "gap": 0.0002,
-   "name": "Huntsman SW-600-I",
-   "s_bid_reach": 6604000.0,
-   "type_id": 92034
-  },
-  {
-   "best_bid": 6919000.0,
-   "gap": 0.0001,
-   "name": "Limited Hyperspatial Accelerator",
-   "s_bid_reach": 6920000.0,
-   "type_id": 33981
+   "best_bid": 155600000.0,
+   "gap": 0.0006,
+   "name": "Oracle Navy Issue",
+   "s_bid_reach": 155700000.0,
+   "type_id": 95629
   }
  ],
- "types": 3695,
- "types_also_in_jita": 3695,
- "types_bid_over_jita_reaching": 2
+ "types": 3702,
+ "types_also_in_jita": 3702,
+ "types_bid_over_jita_reaching": 1
 }
