@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.1359,
- "buy_orders": 5585,
- "buy_orders_reaching_jita": 5500,
+ "buy_orders": 5586,
+ "buy_orders_reaching_jita": 5501,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5858,
+ "orders": 5859,
  "sell_orders": 273,
  "share_ask_below_jita": 0.2636,
  "structure_id": 1042508032148,
- "t": 1798776081.1182766,
+ "t": 1798776254.1722085,
  "top_ask_below_jita": [
   {
    "best_ask": 112.9,
@@ -115,8 +115,30 @@
    "type_id": 37515
   }
  ],
- "top_bid_over_jita": [],
+ "top_bid_over_jita": [
+  {
+   "best_bid": 1856000.0,
+   "gap": 0.0005,
+   "name": "Lorentz Fluid",
+   "s_bid_reach": 1857000.0,
+   "type_id": 25610
+  },
+  {
+   "best_bid": 472100000.0,
+   "gap": 0.0002,
+   "name": "Gistum B-Type Multispectrum Shield Hardener",
+   "s_bid_reach": 472200000.0,
+   "type_id": 4345
+  },
+  {
+   "best_bid": 7515000.0,
+   "gap": 0.0001,
+   "name": "Mobile Tractor Unit",
+   "s_bid_reach": 7516000.0,
+   "type_id": 33475
+  }
+ ],
  "types": 3677,
  "types_also_in_jita": 3677,
- "types_bid_over_jita_reaching": 0
+ "types_bid_over_jita_reaching": 3
 }

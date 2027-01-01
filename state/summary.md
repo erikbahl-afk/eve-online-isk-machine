@@ -1,4 +1,4 @@
-# Summary · Thu 31 Dec 20:00 PST
+# Summary · Thu 31 Dec 20:03 PST
 
 Updated every ~2 hours. **Your real character** is the first section; everything after it is the **practice trader** (pretend ISK, real market data). Each section starts with a line on how to read it.
 
@@ -180,10 +180,10 @@ _Is the market data flowing? Orders = orders seen in the station · Hours today 
 
 | Hub | Orders | Hours today | Trades seen | Note |
 |---|---|---|---|---|
-| jita | 381,096 | 4.4 | 6,878 |  |
-| amarr | 135,530 | 4.4 | 1,928 |  |
-| dodixie | 75,890 | 4.4 | 1,012 |  |
-| rens | 35,706 | 4.4 | 381 |  |
-| hek | 43,988 | 4.4 | 593 |  |
+| jita | 381,096 | 4.4 | 0 | no new data since last run |
+| amarr | 135,530 | 4.4 | 0 | no new data since last run |
+| dodixie | 75,890 | 4.4 | 0 | no new data since last run |
+| rens | 35,706 | 4.4 | 0 | no new data since last run |
+| hek | 43,988 | 4.4 | 0 | no new data since last run |
 
-_This run took 59 s (market data 25 s, stats and character 7 s, experiments 25 s, main portfolio 2 s, cornering scan 0 s, ESI back-off 0 s; 1,492 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._
+_This run took 49 s (market data 20 s, stats and character 5 s, experiments 23 s, main portfolio 2 s, cornering scan 0 s, ESI back-off 0 s; 1,486 ESI calls). A slow run usually means ESI rate limits (back-off) or a first-time lookup of many item types._
