@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.136,
- "buy_orders": 5634,
- "buy_orders_reaching_jita": 5552,
+ "ask_ratio_median": 1.1349,
+ "buy_orders": 5619,
+ "buy_orders_reaching_jita": 5537,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5912,
+ "orders": 5897,
  "sell_orders": 278,
- "share_ask_below_jita": 0.2427,
+ "share_ask_below_jita": 0.2343,
  "structure_id": 1042508032148,
- "t": 1798821778.6373417,
+ "t": 1798826489.928258,
  "top_ask_below_jita": [
   {
    "best_ask": 7799000.0,
@@ -87,8 +87,8 @@
    "type_id": 44891
   },
   {
-   "best_ask": 5298000.0,
-   "gap": 0.3635,
+   "best_ask": 5296000.0,
+   "gap": 0.3633,
    "name": "",
    "s_ask": 3372000.0,
    "type_id": 45869
@@ -117,42 +117,42 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 1651000.0,
-   "gap": 0.0018,
-   "name": "True Sansha EM Armor Hardener",
-   "s_bid_reach": 1654000.0,
-   "type_id": 13970
+   "best_bid": 32450000.0,
+   "gap": 0.0046,
+   "name": "Clone Soldier Transporter Tag",
+   "s_bid_reach": 32600000.0,
+   "type_id": 33140
   },
   {
-   "best_bid": 117300000.0,
-   "gap": 0.0009,
-   "name": "Federation Navy Large Plasma Smartbomb",
-   "s_bid_reach": 117400000.0,
-   "type_id": 15955
+   "best_bid": 476000000.0,
+   "gap": 0.0019,
+   "name": "Skill Extractor",
+   "s_bid_reach": 476900000.0,
+   "type_id": 40519
   },
   {
-   "best_bid": 12250000.0,
+   "best_bid": 12480000.0,
    "gap": 0.0008,
-   "name": "'Augmented' Vespa",
-   "s_bid_reach": 12260000.0,
-   "type_id": 28300
+   "name": "Pithum C-Type EM Shield Amplifier",
+   "s_bid_reach": 12490000.0,
+   "type_id": 19215
   },
   {
-   "best_bid": 31950000.0,
-   "gap": 0.0003,
-   "name": "Loki Propulsion - Wake Limiter",
-   "s_bid_reach": 31960000.0,
-   "type_id": 45621
+   "best_bid": 47140.0,
+   "gap": 0.0002,
+   "name": "Auto-Integrity Preservation Seal",
+   "s_bid_reach": 47150.0,
+   "type_id": 57478
   },
   {
-   "best_bid": 861.5,
+   "best_bid": 7595000.0,
    "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 861.6,
-   "type_id": 23013
+   "name": "Mobile Tractor Unit",
+   "s_bid_reach": 7596000.0,
+   "type_id": 33475
   }
  ],
- "types": 3715,
- "types_also_in_jita": 3715,
+ "types": 3705,
+ "types_also_in_jita": 3705,
  "types_bid_over_jita_reaching": 5
 }

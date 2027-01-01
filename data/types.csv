@@ -2089,6 +2089,7 @@ type_id,name,volume,group_id
 30376,Fullerite-C32,5,711
 30377,Fullerite-C320,5,711
 30378,Fullerite-C540,10,711
+30466,Electromechanical Interface Nexus,,
 30470,,5,964
 30486,Sisters Combat Scanner Probe,1,479
 30488,Sisters Core Scanner Probe,0.1,479
@@ -2823,7 +2824,7 @@ type_id,name,volume,group_id
 47269,Damavik,2500,25
 47270,Vedmak,10000,26
 47271,Leshak,50000,27
-47272,,5,1986
+47272,Light Entropic Disintegrator I,5,1986
 47273,,10,1986
 47274,Supratidal Entropic Disintegrator I,,
 47286,,0.1,1088
@@ -3299,6 +3300,7 @@ type_id,name,volume,group_id
 62571,Compressed Arkonor IV-Grade,0.16,450
 62572,Compressed Spodumain,0.16,461
 62573,Compressed Spodumain II-Grade,0.16,
+62581,Compressed Rakovene III-Grade,0.16,4030
 62586,Compressed Mercoxit,0.4,468
 62587,Compressed Mercoxit II-Grade,0.4,468
 62588,,0.4,468
@@ -3727,7 +3729,7 @@ type_id,name,volume,group_id
 96845,Star of Pochven Background,0.1,5082
 97263,Hybrid Drone Specialization,,
 97265,Criterion Cipher,0.1,474
-97422,Vedmak Blood Raiders Crimson Mark SKIN,,
+97422,Vedmak Blood Raiders Crimson Mark SKIN,0.01,1950
 97423,,0.01,1950
 97424,,0.01,
 97431,Leshak Blood Raiders Crimson Mark SKIN,0.01,1950
@@ -3915,4 +3917,4 @@ type_id,name,volume,group_id
 99273,,0.01,1950
 99327,LAD Foundry Background,,
 99328,,0.1,5082
-99468,,1,1194
+99468,Tome of Capital Conjuring,1,1194
