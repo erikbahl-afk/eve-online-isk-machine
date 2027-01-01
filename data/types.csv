@@ -40,7 +40,7 @@ type_id,name,volume,group_id
 622,Stabber,10000,26
 623,,10000,26
 624,Maller,10000,26
-625,,10000,26
+625,Augoror,10000,26
 626,Vexor,10000,26
 627,Thorax,10000,26
 628,,10000,26
@@ -492,6 +492,7 @@ type_id,name,volume,group_id
 11530,Plasma Thruster,1,334
 11531,Ion Thruster,1,334
 11532,,1,334
+11533,,1,334
 11534,Gravimetric Sensor Cluster,1,334
 11535,Magnetometric Sensor Cluster,1,334
 11536,Ladar Sensor Cluster,1,334
@@ -1070,6 +1071,7 @@ type_id,name,volume,group_id
 17634,Caracal Navy Issue,10000,26
 17636,Raven Navy Issue,50000,27
 17648,Antimatter Charge XL,0.125,85
+17666,Depleted Uranium XL,,
 17703,,2500,25
 17709,Omen Navy Issue,10000,26
 17713,Stabber Fleet Issue,10000,26
