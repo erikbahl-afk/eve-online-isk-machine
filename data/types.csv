@@ -1127,7 +1127,7 @@ type_id,name,volume,group_id
 18672,Gistum A-Type 10MN Afterburner,5,46
 18676,Gist X-Type 100MN Afterburner,5,46
 18680,Coreli C-Type 1MN Afterburner,5,46
-18682,,5,46
+18682,Corelum C-Type 10MN Afterburner,5,46
 18684,Core C-Type 100MN Afterburner,5,46
 18686,Coreli B-Type 1MN Afterburner,5,46
 18688,Corelum B-Type 10MN Afterburner,5,46
@@ -2819,7 +2819,7 @@ type_id,name,volume,group_id
 47133,Standup Dromi I,,
 47136,Standup Siren II,6000,4778
 47138,Standup Dragonfly I,2000,4777
-47139,,2000,4777
+47139,Standup Firbolg I,2000,4777
 47141,,2000,4777
 47258,Shadow Serpentis Assault Damage Control,5,60
 47269,Damavik,2500,25
@@ -3025,7 +3025,7 @@ type_id,name,volume,group_id
 53854,Low-grade Nirvana Beta,1,300
 53855,Low-grade Nirvana Gamma,1,300
 53856,Low-grade Nirvana Delta,1,300
-53857,,1,300
+53857,Low-grade Nirvana Epsilon,1,300
 53892,,1,300
 53893,High-grade Savior Delta,1,300
 53894,High-grade Savior Epsilon,,

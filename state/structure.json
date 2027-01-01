@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1134,
- "buy_orders": 5624,
- "buy_orders_reaching_jita": 5542,
+ "ask_ratio_median": 1.115,
+ "buy_orders": 5612,
+ "buy_orders_reaching_jita": 5537,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5911,
+ "orders": 5899,
  "sell_orders": 287,
- "share_ask_below_jita": 0.2623,
+ "share_ask_below_jita": 0.2582,
  "structure_id": 1042508032148,
- "t": 1798840882.1029847,
+ "t": 1798846725.5081408,
  "top_ask_below_jita": [
   {
    "best_ask": 100.0,
@@ -115,37 +115,8 @@
    "type_id": 37515
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 11800000.0,
-   "gap": 0.0008,
-   "name": "Republic Fleet Medium Shield Extender",
-   "s_bid_reach": 11810000.0,
-   "type_id": 31928
-  },
-  {
-   "best_bid": 223800000.0,
-   "gap": 0.0004,
-   "name": "Loki",
-   "s_bid_reach": 223900000.0,
-   "type_id": 29990
-  },
-  {
-   "best_bid": 55130000.0,
-   "gap": 0.0002,
-   "name": "Cataclysmic Electrical Filament",
-   "s_bid_reach": 55140000.0,
-   "type_id": 56139
-  },
-  {
-   "best_bid": 61980000.0,
-   "gap": 0.0002,
-   "name": "Unstable Modulated Strip Miner Mutaplasmid",
-   "s_bid_reach": 61990000.0,
-   "type_id": 90469
-  }
- ],
- "types": 3699,
- "types_also_in_jita": 3699,
- "types_bid_over_jita_reaching": 4
+ "top_bid_over_jita": [],
+ "types": 3696,
+ "types_also_in_jita": 3696,
+ "types_bid_over_jita_reaching": 0
 }
