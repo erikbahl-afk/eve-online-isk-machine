@@ -74,7 +74,9 @@ def compute(cfg, pf, val, plan, health, char, now, names=None):
 
     if char:
         if char.get("queue_empty"):
-            add("char_queue", "high", "Trading character's skill queue is EMPTY: nothing is training.")
+            lf = char.get("queue_last_finish")
+            add("char_queue", "high", "Trading character's skill queue is EMPTY: nothing is training"
+                + (f" (last skill finished {lf[:10]})." if lf else "."))
         if char.get("unallocated_sp", 0) > 0:
             add("char_unallocated", "info", f"{char['unallocated_sp']:,} unallocated SP on the trading character.")
 

@@ -830,3 +830,14 @@ def test_roll_day_backs_up_and_restores_daily(tmp_path, monkeypatch):
     lost.unlink()  # the push failed
     run.roll_day(new, "2026-12-26", 0.0)
     assert lost.exists()
+
+
+def test_active_queue_ignores_finished_and_paused_entries():
+    import datetime as dt
+    from trader.character import active_queue
+    now = dt.datetime(2027, 1, 1, tzinfo=dt.timezone.utc)
+    q = [{"skill": "Trade", "level": 5, "finish": "2026-12-10T13:10:15Z"},   # done, waits for a login
+         {"skill": "Retail", "level": 5, "finish": None}]                  # paused queue: no finish date
+    assert active_queue(q, now) == []
+    q.append({"skill": "Wholesale", "level": 1, "finish": "2027-01-02T00:00:00Z"})
+    assert [e["skill"] for e in active_queue(q, now)] == ["Wholesale"]

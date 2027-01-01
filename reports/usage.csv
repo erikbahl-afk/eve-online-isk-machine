@@ -56,3 +56,4 @@ date,topic,tool_calls,notes
 2026-12-29,competition,27,"bot-book share of new orders 3.8%; Golem 1-tick war under 0.75 floor; workflow checkout ref fix (6 failed runs, 12-25 daily lost) + roll_day cached backup + test"
 2026-12-30,open questions + time,15,"runs green since checkout fix; Q1 no 14-day streak (max 5); block order ~= greedy under early stops (main 0.83 vs 0.85 at 30%), no change; 12-27 partial session never reached the jump"
 2026-12-31,experiments,17,imports_only killed; start_1b_imports reworked (station off, fill 0.3); new bold fast_turn
+2027-01-01,weekly review,26,"memo + step-back; skill queue empty since 12-10 undetected (ESI keeps finished entries) -> active_queue fix + test; week main -3.26%, start_1b +2.8%"

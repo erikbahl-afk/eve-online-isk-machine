@@ -27,6 +27,19 @@ def skill_info(esi, names):
     return cache
 
 
+def active_queue(q, now=None):
+    """Queue entries still training. ESI keeps finished entries in /skillqueue/ until the next login, and a paused
+    queue has no finish dates, so a non-empty list can still mean nothing is training (2027-01-01: the whole queue
+    had finished on 12-10 and the empty-queue alert never fired)."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    out = []
+    for e in q:
+        f = e.get("finish")
+        if f and dt.datetime.fromisoformat(f.replace("Z", "+00:00")) > now:
+            out.append(e)
+    return out
+
+
 def report(cfg, esi, token, cid, path):
     h = {"Authorization": f"Bearer {token}"}
 
@@ -73,7 +86,8 @@ def report(cfg, esi, token, cid, path):
         "plan_done_pct": round(100 * (1 - left_total / total), 1) if total else 100.0,
         "eta_days": round(minutes / 1440, 1),
         "attributes": {k: attrs[k] for k in ATTR.values()}, "bonus_remaps": attrs.get("bonus_remaps", 0),
-        "queue": q, "queue_empty": not q,
+        "queue": q, "queue_active": (act := active_queue(q)), "queue_empty": not act,
+        "queue_last_finish": max((e["finish"] for e in q if e.get("finish")), default=None),
         "standing_caldari_state": fac, "standing_caldari_navy": corp,
         "broker_fee_jita_now": round(max(1.0, 3 - 0.3 * br - 0.03 * fac - 0.02 * corp), 3),
         "jump_clones": len(clones.get("jump_clones", [])),

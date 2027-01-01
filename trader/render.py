@@ -183,8 +183,10 @@ def summary(cfg, pf, val, health, sessions, names, station, imports_by_hub, t, s
     if char:
         nxt = next((r for r in char["plan"] if r["sp_left"] > 0), None)
         a = char["attributes"]
-        qtxt = ("**EMPTY: nothing is training!**" if char["queue_empty"]
-                else ", ".join(f"{e['skill']} {e['level']}" for e in char["queue"][:4]))
+        act = char.get("queue_active", char["queue"])
+        lf = char.get("queue_last_finish")
+        qtxt = (("**EMPTY: nothing is training!**" + (f" (last skill finished {lf[:10]}; log in to apply it)" if lf else ""))
+                if char["queue_empty"] else ", ".join(f"{e['skill']} {e['level']}" for e in act[:4]))
         books = ", ".join(char.get("books_needed", [])) or "none, all injected"
         out += ["## 1. Your trading character",
                 *_why("Read from the game over SSO. Shows how far the skill plan is and what needs your attention."),

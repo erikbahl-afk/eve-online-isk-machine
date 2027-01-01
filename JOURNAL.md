@@ -1074,3 +1074,15 @@
 - Alerts (33): new Gistum A-Type bid idle 6 d (98M, info): on top in a thin book, and buy_idle_days 14 cancels it. Fine. Liq 66% / Typhoon 9.1% / Golem 8.5% / Valdimar 8.4% and the Valdimar (16 d) / Boots (11 d) stale sells are the legacy lot, held at floors that are the user's call (memo 12-25).
   Other stale sells: step-down or dust. Amarr components and Jita ore: dust. 10k SP: user. No push line. Thresholds kept.
 - Next: Fri memo: imports_only lesson (the mix beats either pure approach: no_imports and imports_only are both killed). Sat: Golem price war. Thu 01-07: spike_2 verdict, first fast_turn read.
+
+## 2027-01-01 · weekly review and memo (Friday, first of the month: step-back)
+- **Found: the character has trained nothing since 12-10.** The last queued skill (Trade 5) finished 2026-12-10 13:10 UTC. ESI keeps finished entries in /skillqueue/ until login, so `queue_empty = not q` never fired and the summary kept showing "Training now: Broker Relations 2…" (all finished in Nov).
+  Fixed: `character.active_queue` (only entries finishing in the future count; paused entries have no finish date). `queue_empty` now uses it, and alert and summary show the last finish date. Test added. Memo question 1 asks the user to log in and queue skills.
+- Week (book NW 12-25 → 01-01): main 5.003 → 4.840B (−3.26%, realized −163M: Fri 12-25 Wightstorm exits ~−111M, relist −20M, broker −31M), liq 67%. start_1b +2.8%, start_1b_imports +3.6%, spike_2 −1.3%,
+  control_fresh −2.4% (−125M, young items), imports_only −0.7% (killed Thu). fast_turn untraded: no login since 12-31, next 18:43 PT tonight.
+- Step-back: fees 1.15B vs gross ~+0.99B in main (courier 42%). At liquidation every 5B book is under 5B, and start_1b is at 0.97B. The 1B book beats every 5B book, so the method is capacity-limited.
+  A second character beats more capital (parked until after go-live). Go-live: not ready (queue empty, broker 2.7%).
+- Grades: Sat/Mon/Tue/Thu/Fri changed, Sun marginal, Wed nothing (1st week, no reassignment). Usage week avg 21.0 calls (baseline 22), about 26 today.
+- Alerts (36): same as Thu. Legacy lot liq 67% / Typhoon 9.1% / Golem 8.5% / Valdimar 8.4% plus the Valdimar/Boots stale sells at floors they can't reach (user's call, asked again).
+  New idle bids (Barrage XL, Glorified Entropic Muta, Alchemist BY-805, Amulet Delta, 5 d): info, buy_idle_days 14 handles them. The rest: step-down or dust. 10k SP: user. No push line. Thresholds kept.
+- Memo: reports/2027-01-01-memo.md. Next: confirm the char_queue alert fires on the next run. Sat: Golem war, liq. Thu 01-07: spike_2 verdict, first fast_turn read.
