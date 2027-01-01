@@ -2061,6 +2061,7 @@ type_id,name,volume,group_id
 30252,Thermoelectric Catalysts,0.01,966
 30254,Electromechanical Hull Sheeting,0.01,966
 30259,,0.01,966
+30268,,0.01,966
 30269,Defensive Control Node,0.01,966
 30270,Central System Controller,0.01,966
 30271,,0.01,966
@@ -3143,7 +3144,7 @@ type_id,name,volume,group_id
 57461,,4,4096
 57462,Sense-Heuristic Neurolink Enhancer,4,4096
 57463,,8,4096
-57464,,8,4096
+57464,Isotropic Neofullerene Beta-6,8,4096
 57465,,8,4096
 57466,,10,
 57469,Goal-Orienting Neurolink Stabilizer,,

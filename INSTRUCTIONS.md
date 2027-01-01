@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Thu 31 Dec 18:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Thu 31 Dec 20:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 28 · **Est. time:** 18 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -31,7 +31,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 3 | ☐ Information Command Mindlink | 34,240,000 | **34,260,000** | 39,610,000 | 34,250,000 |
-| 4 | ☐ Malfunctioning Hull Section | 24,080,000 | **25,680,000** | 25,680,000 | 27,050,000 |
+| 4 | ☐ Malfunctioning Hull Section | 24,080,000 | **25,680,000** | 25,680,000 | 27,070,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
@@ -47,7 +47,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 |---|---|---|---|---|---|
 | 6 | ☐ Compressed Ducinium | 8,797 | **2,972** | 3,604 | 2,971 |
 | 7 | ☐ Compressed Scordite IV-Grade | 27 | **26.24** | 45.61 | 26.23 |
-| 8 | ☐ State Security Token | 24 | **5,095,000** | 6,625,000 | 5,094,000 |
+| 8 | ☐ State Security Token | 24 | **5,095,000** | 6,629,000 | 5,094,000 |
 
 ### Block 2 · should do · about 4 min
 _Short on time? Skip to the jump (step 22): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -73,7 +73,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 12 | ☐ Caldari Control Tower Small | 47,940,000 | **97,160,000** | 97,160,000 | 100,000,000 |
-| 13 | ☐ Compact Compounds | 150,400 | **152,200** | 157,900 | 152,100 |
+| 13 | ☐ Compact Compounds | 150,400 | **152,300** | 157,900 | 152,200 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
@@ -93,7 +93,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 18 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **13,785,000** | 13,785,000 | 7,887,000 |
+| 18 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **13,785,000** | 13,785,000 | 7,400,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -107,8 +107,8 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 20 | ☐ Heat Sink II | 712,000 | **713,800** | 713,800 | 716,500 |
-| 21 | ☐ High-grade Halo Beta | 13,800,000 | **13,790,000** | 18,160,000 | 13,780,000 |
+| 20 | ☐ Heat Sink II | 712,000 | **714,100** | 714,100 | 716,500 |
+| 21 | ☐ High-grade Halo Beta | 13,800,000 | **13,790,000** | 18,180,000 | 13,780,000 |
 
 ## 22. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
 _Clone Bay → Jump Clone → Amarr VIII (Oris) - Emperor Family Academy. Needs 19 h since your last jump; if it isn't allowed yet, you're done for this session._
@@ -122,14 +122,14 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 23 | ☐ 'Cartel' Power Diagnostic System I | 65,970,000 | **65,930,000** | 30,280,000 | 65,940,000 |
+| 23 | ☐ Crystalline Carbonide Armor Plate | 9,697 | **9,593** | 8,536 | 9,594 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 24 | ☐ Shadow Serpentis Damage Control | 1 | **220,400,000** | 359,400,000 | 220,300,000 |
+| 24 | ☐ Shadow Serpentis Damage Control | 1 | **220,400,000** | 358,400,000 | 220,300,000 |
 
 ### Block 2 · should do · about 1 min
 
@@ -138,14 +138,14 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 25 | ☐ Crystalline Carbonide Armor Plate | 9,697 | **9,593** | 8,536 | 9,594 |
+| 25 | ☐ 'Cartel' Power Diagnostic System I | 65,970,000 | **65,930,000** | 30,280,000 | 65,940,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 26 | ☐ Cryostatic Nullifier | 7 | **13,980,000** | 10,420,000 | 13,990,000 |
+| 26 | ☐ Cryostatic Nullifier | 7 | **11,990,000** | 10,420,000 | 12,000,000 |
 
 ### Block 3 · if there's time · about 1 min
 
@@ -154,14 +154,14 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 27 | ☐ Dual Heavy Pulse Laser II | 3,933,000 | **3,933,000** | 3,933,000 | 3,490,000 |
+| 27 | ☐ Dual Heavy Pulse Laser II | 3,933,000 | **3,933,000** | 3,933,000 | 3,495,000 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 28 | ☐ Cryostatic Nullifier | 10,010,000 | **9,501,000** | 11,580,000 | 9,500,000 |
+| 28 | ☐ Cryostatic Nullifier | 10,010,000 | **9,501,000** | 10,600,000 | 9,500,000 |
 
 ---
 Wallet 471.16M · escrow 1.28B · stock 3.09B · in transit 0.00 · net worth 4.84B (liquidation 3.22B)
