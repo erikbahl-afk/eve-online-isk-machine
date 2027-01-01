@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1349,
- "buy_orders": 5577,
- "buy_orders_reaching_jita": 5494,
+ "ask_ratio_median": 1.1354,
+ "buy_orders": 5567,
+ "buy_orders_reaching_jita": 5484,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5850,
- "sell_orders": 273,
- "share_ask_below_jita": 0.251,
+ "orders": 5841,
+ "sell_orders": 274,
+ "share_ask_below_jita": 0.2542,
  "structure_id": 1042508032148,
- "t": 1798786563.0179973,
+ "t": 1798790469.1450627,
  "top_ask_below_jita": [
   {
    "best_ask": 7799000.0,
@@ -115,8 +115,23 @@
    "type_id": 44923
   }
  ],
- "top_bid_over_jita": [],
- "types": 3677,
- "types_also_in_jita": 3677,
- "types_bid_over_jita_reaching": 0
+ "top_bid_over_jita": [
+  {
+   "best_bid": 320.8,
+   "gap": 0.0003,
+   "name": "Silicates",
+   "s_bid_reach": 320.9,
+   "type_id": 16636
+  },
+  {
+   "best_bid": 7602000.0,
+   "gap": 0.0001,
+   "name": "Agency 'Pyrolancea' DB5 Dose II",
+   "s_bid_reach": 7603000.0,
+   "type_id": 45999
+  }
+ ],
+ "types": 3681,
+ "types_also_in_jita": 3681,
+ "types_bid_over_jita_reaching": 2
 }
