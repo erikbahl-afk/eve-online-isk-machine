@@ -407,6 +407,7 @@ type_id,name,volume,group_id
 9828,Silicon,0.19,1042
 9830,Rocket Fuel,0.75,1034
 9832,Coolant,0.75,1034
+9834,,3,1040
 9836,Consumer Electronics,0.75,1034
 9838,Superconductors,0.75,1034
 9840,Transmitter,0.75,1034
@@ -492,7 +493,7 @@ type_id,name,volume,group_id
 11530,Plasma Thruster,1,334
 11531,Ion Thruster,1,334
 11532,,1,334
-11533,,1,334
+11533,Magpulse Thruster,1,334
 11534,Gravimetric Sensor Cluster,1,334
 11535,Magnetometric Sensor Cluster,1,334
 11536,Ladar Sensor Cluster,1,334

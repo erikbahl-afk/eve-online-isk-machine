@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1349,
- "buy_orders": 5611,
- "buy_orders_reaching_jita": 5529,
+ "ask_ratio_median": 1.1148,
+ "buy_orders": 5624,
+ "buy_orders_reaching_jita": 5542,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5890,
- "sell_orders": 279,
- "share_ask_below_jita": 0.2301,
+ "orders": 5911,
+ "sell_orders": 287,
+ "share_ask_below_jita": 0.2582,
  "structure_id": 1042508032148,
- "t": 1798833683.3352613,
+ "t": 1798840272.7267733,
  "top_ask_below_jita": [
   {
    "best_ask": 100.0,
@@ -73,18 +73,18 @@
    "type_id": 48232
   },
   {
-   "best_ask": 224800.0,
-   "gap": 0.3995,
-   "name": "",
-   "s_ask": 135000.0,
-   "type_id": 25719
-  },
-  {
    "best_ask": 123600000.0,
    "gap": 0.3932,
    "name": "",
    "s_ask": 75000000.0,
    "type_id": 48223
+  },
+  {
+   "best_ask": 218100.0,
+   "gap": 0.381,
+   "name": "",
+   "s_ask": 135000.0,
+   "type_id": 25719
   },
   {
    "best_ask": 4800000.0,
@@ -115,16 +115,8 @@
    "type_id": 37515
   }
  ],
- "top_bid_over_jita": [
-  {
-   "best_bid": 1846.0,
-   "gap": 0.0005,
-   "name": "Megacyte",
-   "s_bid_reach": 1847.0,
-   "type_id": 40
-  }
- ],
- "types": 3699,
- "types_also_in_jita": 3699,
- "types_bid_over_jita_reaching": 1
+ "top_bid_over_jita": [],
+ "types": 3698,
+ "types_also_in_jita": 3698,
+ "types_bid_over_jita_reaching": 0
 }

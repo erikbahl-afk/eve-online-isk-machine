@@ -33,7 +33,7 @@
   "key": "stale_sell:169",
   "severity": "medium",
   "since": 1798444929.083103,
-  "text": "Sell order for Men's 'Precision' Boots in jita still has 5 left after 11 days."
+  "text": "Sell order for Men's 'Precision' Boots in jita still has 5 left after 12 days."
  },
  {
   "key": "char_unallocated",
@@ -46,6 +46,30 @@
   "severity": "info",
   "since": 1798689631.2718914,
   "text": "Buy order for Gistum A-Type Medium Remote Shield Booster in jita hasn't filled at all in 7 days (98.30M tied up)."
+ },
+ {
+  "key": "idle_buy:188",
+  "severity": "info",
+  "since": 1798840223.219951,
+  "text": "Buy order for Barrage XL in jita hasn't filled at all in 5 days (39.15M tied up)."
+ },
+ {
+  "key": "idle_buy:193",
+  "severity": "info",
+  "since": 1798840223.219951,
+  "text": "Buy order for Glorified Unstable Entropic Radiation Sink Mutaplasmid in jita hasn't filled at all in 5 days (251.00M tied up)."
+ },
+ {
+  "key": "idle_buy:195",
+  "severity": "info",
+  "since": 1798840223.219951,
+  "text": "Buy order for Eifyr and Co. 'Alchemist' Biology BY-805 in jita hasn't filled at all in 5 days (30.74M tied up)."
+ },
+ {
+  "key": "idle_buy:196",
+  "severity": "info",
+  "since": 1798840223.219951,
+  "text": "Buy order for Low-grade Amulet Delta in jita hasn't filled at all in 5 days (85.40M tied up)."
  },
  {
   "key": "stale_sell:101",
@@ -81,19 +105,19 @@
   "key": "stale_sell:162",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Golem Exoplanets Hunter SKIN in jita still has 3 left after 11 days (repriced 5 d ago: step-down working)."
+  "text": "Sell order for Golem Exoplanets Hunter SKIN in jita still has 3 left after 12 days (repriced 5 d ago: step-down working)."
  },
  {
   "key": "stale_sell:163",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Typhoon Fleet Issue Capsuleer Elite XX SKIN in jita still has 1 left after 11 days (repriced 5 d ago: step-down working)."
+  "text": "Sell order for Typhoon Fleet Issue Capsuleer Elite XX SKIN in jita still has 1 left after 12 days (repriced 5 d ago: step-down working)."
  },
  {
   "key": "stale_sell:168",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Dread Guristas Rocket Launcher in jita still has 5 left after 11 days (repriced 7 d ago: step-down working)."
+  "text": "Sell order for Dread Guristas Rocket Launcher in jita still has 5 left after 12 days (repriced 7 d ago: step-down working)."
  },
  {
   "key": "stale_sell:17",
@@ -105,13 +129,13 @@
   "key": "stale_sell:171",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Compact Compounds in jita still has 11 left after 11 days (small: under the dust line)."
+  "text": "Sell order for Compact Compounds in jita still has 11 left after 12 days (small: under the dust line)."
  },
  {
   "key": "stale_sell:173",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Crystalline Carbonide Armor Plate in amarr still has 23,352 left after 11 days (repriced 7 d ago: step-down working)."
+  "text": "Sell order for Crystalline Carbonide Armor Plate in amarr still has 23,352 left after 12 days (repriced 7 d ago: step-down working)."
  },
  {
   "key": "stale_sell:50",
