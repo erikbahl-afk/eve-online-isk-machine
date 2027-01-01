@@ -1,14 +1,21 @@
 {
  "ask_ratio_median": 1.1349,
- "buy_orders": 5619,
- "buy_orders_reaching_jita": 5537,
+ "buy_orders": 5611,
+ "buy_orders_reaching_jita": 5529,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5897,
- "sell_orders": 278,
- "share_ask_below_jita": 0.2343,
+ "orders": 5890,
+ "sell_orders": 279,
+ "share_ask_below_jita": 0.2301,
  "structure_id": 1042508032148,
- "t": 1798826489.928258,
+ "t": 1798833683.3352613,
  "top_ask_below_jita": [
+  {
+   "best_ask": 100.0,
+   "gap": 0.8934,
+   "name": "",
+   "s_ask": 10.66,
+   "type_id": 23165
+  },
   {
    "best_ask": 7799000.0,
    "gap": 0.8218,
@@ -106,53 +113,18 @@
    "name": "",
    "s_ask": 70000000.0,
    "type_id": 37515
-  },
-  {
-   "best_ask": 350.0,
-   "gap": 0.2857,
-   "name": "",
-   "s_ask": 250.0,
-   "type_id": 90480
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 32450000.0,
-   "gap": 0.0046,
-   "name": "Clone Soldier Transporter Tag",
-   "s_bid_reach": 32600000.0,
-   "type_id": 33140
-  },
-  {
-   "best_bid": 476000000.0,
-   "gap": 0.0019,
-   "name": "Skill Extractor",
-   "s_bid_reach": 476900000.0,
-   "type_id": 40519
-  },
-  {
-   "best_bid": 12480000.0,
-   "gap": 0.0008,
-   "name": "Pithum C-Type EM Shield Amplifier",
-   "s_bid_reach": 12490000.0,
-   "type_id": 19215
-  },
-  {
-   "best_bid": 47140.0,
-   "gap": 0.0002,
-   "name": "Auto-Integrity Preservation Seal",
-   "s_bid_reach": 47150.0,
-   "type_id": 57478
-  },
-  {
-   "best_bid": 7595000.0,
-   "gap": 0.0001,
-   "name": "Mobile Tractor Unit",
-   "s_bid_reach": 7596000.0,
-   "type_id": 33475
+   "best_bid": 1846.0,
+   "gap": 0.0005,
+   "name": "Megacyte",
+   "s_bid_reach": 1847.0,
+   "type_id": 40
   }
  ],
- "types": 3705,
- "types_also_in_jita": 3705,
- "types_bid_over_jita_reaching": 5
+ "types": 3699,
+ "types_also_in_jita": 3699,
+ "types_bid_over_jita_reaching": 1
 }
