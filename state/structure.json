@@ -1,21 +1,14 @@
 {
- "ask_ratio_median": 1.131,
+ "ask_ratio_median": 1.136,
  "buy_orders": 5634,
  "buy_orders_reaching_jita": 5552,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5914,
- "sell_orders": 280,
- "share_ask_below_jita": 0.25,
+ "orders": 5912,
+ "sell_orders": 278,
+ "share_ask_below_jita": 0.2427,
  "structure_id": 1042508032148,
- "t": 1798819268.124203,
+ "t": 1798821778.6373417,
  "top_ask_below_jita": [
-  {
-   "best_ask": 100.0,
-   "gap": 0.8934,
-   "name": "",
-   "s_ask": 10.66,
-   "type_id": 23165
-  },
   {
    "best_ask": 7799000.0,
    "gap": 0.8218,
@@ -113,18 +106,53 @@
    "name": "",
    "s_ask": 70000000.0,
    "type_id": 37515
+  },
+  {
+   "best_ask": 350.0,
+   "gap": 0.2857,
+   "name": "",
+   "s_ask": 250.0,
+   "type_id": 90480
   }
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 85910000.0,
+   "best_bid": 1651000.0,
+   "gap": 0.0018,
+   "name": "True Sansha EM Armor Hardener",
+   "s_bid_reach": 1654000.0,
+   "type_id": 13970
+  },
+  {
+   "best_bid": 117300000.0,
+   "gap": 0.0009,
+   "name": "Federation Navy Large Plasma Smartbomb",
+   "s_bid_reach": 117400000.0,
+   "type_id": 15955
+  },
+  {
+   "best_bid": 12250000.0,
+   "gap": 0.0008,
+   "name": "'Augmented' Vespa",
+   "s_bid_reach": 12260000.0,
+   "type_id": 28300
+  },
+  {
+   "best_bid": 31950000.0,
+   "gap": 0.0003,
+   "name": "Loki Propulsion - Wake Limiter",
+   "s_bid_reach": 31960000.0,
+   "type_id": 45621
+  },
+  {
+   "best_bid": 861.5,
    "gap": 0.0001,
-   "name": "Pith X-Type EM Shield Hardener",
-   "s_bid_reach": 85920000.0,
-   "type_id": 19282
+   "name": "",
+   "s_bid_reach": 861.6,
+   "type_id": 23013
   }
  ],
- "types": 3709,
- "types_also_in_jita": 3709,
- "types_bid_over_jita_reaching": 1
+ "types": 3715,
+ "types_also_in_jita": 3715,
+ "types_bid_over_jita_reaching": 5
 }
