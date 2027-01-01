@@ -3874,12 +3874,13 @@ type_id,name,volume,group_id
 98659,,0.01,1950
 98711,Cryonic Missile Guidance Computer,,
 98712,Cryonic Stasis Webifier,5,65
+98714,,10,40
 98715,,25,40
 98716,Cryonic Medium Capacitor Booster,10,76
 98717,Cryonic 10MN Afterburner,5,46
 98718,,50,62
 98720,Cryonic Heavy Capacitor Booster,,
-98721,,5,212
+98721,Cryonic Sensor Booster,5,212
 98722,Cryonic 100MN Afterburner,5,46
 98817,True Sansha Reactive Shield Hardener,25,5272
 98827,True Sansha Medium Shield Extender,,
@@ -3909,3 +3910,4 @@ type_id,name,volume,group_id
 99273,,0.01,1950
 99327,LAD Foundry Background,,
 99328,,0.1,5082
+99468,,1,1194
