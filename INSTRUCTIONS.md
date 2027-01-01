@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Thu 31 Dec 22:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Thu 31 Dec 22:55 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 27 · **Est. time:** 17 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -65,7 +65,7 @@ _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Durati
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
 | 10 | ☐ Compressed Dark Ochre IV-Grade | 854 | **6,694** | 4,998 | 6,695 |
-| 11 | ☐ Domination EMP M | 19 | **244,700** | 181,900 | 244,800 |
+| 11 | ☐ Domination EMP M | 19 | **244,500** | 181,900 | 244,600 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -92,7 +92,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 17 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **13,785,000** | 13,785,000 | 7,000,000 |
+| 17 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **13,785,000** | 13,785,000 | 6,999,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -106,7 +106,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 19 | ☐ Heat Sink II | 712,000 | **714,100** | 714,100 | 716,300 |
+| 19 | ☐ Heat Sink II | 712,000 | **714,100** | 714,100 | 716,400 |
 | 20 | ☐ High-grade Halo Beta | 13,800,000 | **13,790,000** | 18,180,000 | 13,780,000 |
 
 ## 21. ☐ Jump clone to Amarr VIII (Oris) - Emperor Family Academy
