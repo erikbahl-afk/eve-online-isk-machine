@@ -198,6 +198,7 @@ type_id,name,volume,group_id
 2870,Organic Mortar Applicators,,
 2871,Recursive Computing Module,50,1041
 2872,Self-Harmonizing Power Core,50,1041
+2873,,5,55
 2875,Sterile Conduits,50,1041
 2876,,50,1041
 2889,200mm AutoCannon II,5,55
@@ -1198,7 +1199,7 @@ type_id,name,volume,group_id
 18943,Centus X-Type Kinetic Armor Hardener,5,328
 18945,Corpus X-Type Thermal Armor Hardener,5,328
 18947,Centus X-Type Thermal Armor Hardener,5,328
-18949,,5,328
+18949,Core C-Type EM Armor Hardener,5,328
 18951,Core C-Type Explosive Armor Hardener,5,328
 18955,Core C-Type Thermal Armor Hardener,5,328
 18963,Core B-Type Thermal Armor Hardener,5,328
@@ -1246,7 +1247,7 @@ type_id,name,volume,group_id
 19053,Centum C-Type Medium Remote Armor Repairer,10,325
 19055,,10,325
 19057,Centum A-Type Medium Remote Armor Repairer,10,325
-19081,Corpum A-Type Medium Remote Capacitor Transmitter,10,
+19081,Corpum A-Type Medium Remote Capacitor Transmitter,10,67
 19087,Centum A-Type Medium Remote Capacitor Transmitter,10,67
 19101,Corpii C-Type Small Energy Nosferatu,,
 19105,,5,68
@@ -1483,6 +1484,7 @@ type_id,name,volume,group_id
 21027,Capital Cargo Bay,2000,873
 21035,Capital Computer System,,
 21037,Capital Construction Parts,2000,873
+21039,,2000,873
 21041,Capital Launcher Hardpoint,,
 21074,,1,735
 21088,,0.1,528
@@ -1622,7 +1624,7 @@ type_id,name,volume,group_id
 23061,Einherji I,1000,1652
 23071,Imperial Navy Multifrequency S,1,86
 23073,Imperial Navy Gamma S,1,86
-23075,,1,86
+23075,Imperial Navy Xray S,1,86
 23077,,1,86
 23079,Imperial Navy Standard S,1,86
 23085,,1,86
@@ -1737,6 +1739,7 @@ type_id,name,volume,group_id
 25599,Charred Micro Circuit,0.01,754
 25600,Burned Logic Circuit,0.01,754
 25601,Fried Interface Circuit,0.01,754
+25602,,0.01,754
 25603,,0.01,754
 25604,Conductive Polymer,0.01,754
 25605,Armor Plates,0.01,754
@@ -2565,6 +2568,7 @@ type_id,name,volume,group_id
 40662,,1000,71
 40690,Sentient Burst Jammer,5,80
 40696,,2000,842
+40717,,2000,60
 40730,Heavy Warp Disruptor I,100,52
 40734,,100,
 40758,Heavy Warp Scrambler II,100,52
