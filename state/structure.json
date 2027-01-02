@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1071,
- "buy_orders": 5666,
- "buy_orders_reaching_jita": 5589,
+ "ask_ratio_median": 1.1052,
+ "buy_orders": 5687,
+ "buy_orders_reaching_jita": 5609,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5948,
+ "orders": 5969,
  "sell_orders": 282,
- "share_ask_below_jita": 0.2582,
+ "share_ask_below_jita": 0.2531,
  "structure_id": 1042508032148,
- "t": 1798884070.8349607,
+ "t": 1798887159.560898,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -117,21 +117,28 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 285300000.0,
-   "gap": 0.0025,
-   "name": "High-grade Rapture Gamma",
-   "s_bid_reach": 286000000.0,
-   "type_id": 57125
+   "best_bid": 278900000.0,
+   "gap": 0.0014,
+   "name": "Syndicate Damage Control",
+   "s_bid_reach": 279300000.0,
+   "type_id": 41201
   },
   {
-   "best_bid": 1714000.0,
+   "best_bid": 166800000.0,
    "gap": 0.0006,
-   "name": "True Sansha EM Armor Hardener",
-   "s_bid_reach": 1715000.0,
-   "type_id": 13970
+   "name": "Pithum B-Type Medium Shield Booster",
+   "s_bid_reach": 166900000.0,
+   "type_id": 19189
+  },
+  {
+   "best_bid": 8521000.0,
+   "gap": 0.0005,
+   "name": "Potent 'Brainfreeze' Cerebral Accelerator",
+   "s_bid_reach": 8525000.0,
+   "type_id": 98230
   }
  ],
  "types": 3711,
  "types_also_in_jita": 3711,
- "types_bid_over_jita_reaching": 2
+ "types_bid_over_jita_reaching": 3
 }
