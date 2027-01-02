@@ -49,7 +49,7 @@ type_id,name,volume,group_id
 631,Scythe,10000,26
 632,,10000,26
 633,,10000,26
-634,,10000,26
+634,Exequror,10000,26
 638,Raven,50000,27
 639,Tempest,50000,27
 640,Scorpion,50000,27
@@ -216,7 +216,7 @@ type_id,name,volume,group_id
 2998,Noctis,20000,28
 3001,Dual Light Pulse Laser II,5,53
 3017,Gatling Pulse Laser II,5,53
-3025,,10,53
+3025,Heavy Beam Laser II,10,53
 3033,Small Focused Beam Laser II,5,53
 3041,Small Focused Pulse Laser II,5,53
 3049,Mega Beam Laser II,20,53
@@ -1729,6 +1729,7 @@ type_id,name,volume,group_id
 25267,Gas Cloud Scoop I Blueprint,0.01,
 25273,,10,711
 25274,,10,711
+25276,,10,711
 25277,,10,711
 25278,,10,711
 25349,Strong Exile Booster,1,303
@@ -1852,6 +1853,7 @@ type_id,name,volume,group_id
 27143,Zainou 'Gypsy' CPU Management EE-601,1,741
 27147,Eifyr and Co. 'Alchemist' Biology BY-805,1,1231
 27148,Eifyr and Co. 'Alchemist' Biology BY-810,1,1231
+27149,Inherent Implants 'Highwall' Mining Upgrades MU-1003,,
 27167,Zainou 'Beancounter' Industry BX-802,1,743
 27169,Zainou 'Beancounter' Reprocessing RX-802,1,1229
 27171,Zainou 'Beancounter' Industry BX-804,1,743
@@ -3546,7 +3548,7 @@ type_id,name,volume,group_id
 90396,Blood Raider Crate,,
 90411,Curse Shattered Paradigm SKIN,0.01,1950
 90416,Squall Shattered Paradigm SKIN,0.01,1950
-90459,,1,1964
+90459,Unstable Mining Laser Mutaplasmid,1,1964
 90468,Gravid Modulated Strip Miner Mutaplasmid,1,1964
 90469,Unstable Modulated Strip Miner Mutaplasmid,1,1964
 90471,Unstable Modulated Deep Core Miner Mutaplasmid,,
@@ -3577,6 +3579,7 @@ type_id,name,volume,group_id
 91251,Pioneer Consortium Issue Aurora Universalis SKIN,,
 91256,Kronos Aurora Universalis SKIN,0.01,1950
 91257,,0.01,1950
+91258,Machariel Aurora Universalis SKIN,,
 91259,Nightmare Aurora Universalis SKIN,,
 91260,Odysseus Aurora Universalis SKIN,0.01,1950
 91283,Hulk Refined Resourcer SKIN,,

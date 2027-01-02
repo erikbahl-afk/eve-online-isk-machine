@@ -192,6 +192,12 @@
   "text": "1 \u00d7 Compressed Mordunium IV-Grade unsold in the jita hangar for 25 days."
  },
  {
+  "key": "stale_stock:jita:75279",
+  "severity": "info",
+  "since": 1798876828.1289277,
+  "text": "78 \u00d7 Compressed Ytirium unsold in the jita hangar for 7 days."
+ },
+ {
   "key": "stale_stock:jita:82312",
   "severity": "info",
   "since": 1798489274.5036223,
