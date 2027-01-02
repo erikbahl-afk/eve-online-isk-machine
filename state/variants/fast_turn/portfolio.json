@@ -88,10 +88,17 @@
   }
  ],
  "inventory": {
-  "jita": {}
+  "jita": {
+   "20062": {
+    "cost": 48150000.0,
+    "qty": 1,
+    "since": 1798869623.0,
+    "tag": "station"
+   }
+  }
  },
  "last_jump": 1798861386.936245,
- "last_t": 1798862432.7262177,
+ "last_t": 1798869629.4453638,
  "location": "amarr",
  "next_oid": 8,
  "orders": [
@@ -101,7 +108,7 @@
    "oid": 1,
    "price": 48150000.0,
    "qty": 2,
-   "remain": 2,
+   "remain": 1,
    "side": "buy",
    "tag": "station",
    "type_id": 20062,
@@ -188,7 +195,7 @@
    "sales": 0.0
   },
   "station": {
-   "buys": 0.0,
+   "buys": 48150000.0,
    "fees": 15215916.0,
    "realized": -15215916.0,
    "sales": 0.0
@@ -252,8 +259,8 @@
    "sold_units": 0
   },
   "jita:20062": {
-   "bought_isk": 0.0,
-   "bought_units": 0,
+   "bought_isk": 48150000.0,
+   "bought_units": 1,
    "fees": 1444500.0,
    "realized": -1444500.0,
    "sold_net": 0.0,
@@ -350,7 +357,7 @@
  },
  "pnl": {
   "broker": 15215916.0,
-  "buys": 2674120000.0,
+  "buys": 2722270000.0,
   "courier": 138000000.0,
   "realized": -15215916.0,
   "relist": 0.0,

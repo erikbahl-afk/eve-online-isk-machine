@@ -1683,6 +1683,7 @@ type_id,name,volume,group_id
 24427,Drone Link Augmentor II,25,647
 24438,Omnidirectional Tracking Link II,,
 24486,Inferno Rage Heavy Assault Missile,,
+24488,,0.015,654
 24490,Mjolnir Rage Heavy Assault Missile,0.015,654
 24492,,0.015,654
 24495,,0.015,653
@@ -2896,6 +2897,7 @@ type_id,name,volume,group_id
 47845,,1,1964
 47869,Precursor Battleship,,
 47873,Small Disintegrator Specialization,0.01,255
+47874,,0.01,255
 47875,Large Disintegrator Specialization,0.01,255
 47886,Tetryon Exotic Plasma M,0.01,1987
 47887,,0.01,
@@ -3448,6 +3450,7 @@ type_id,name,volume,group_id
 85401,Engineering Mutaplasmid Residue,0.01,1996
 85447,Glorified Gravid Medium Armor Plate Mutaplasmid,,
 85467,Glorified Gravid 5MN Microwarpdrive Mutaplasmid,,
+85473,Glorified Unstable 50MN Microwarpdrive Mutaplasmid,1,1964
 85478,Glorified Unstable 100MN Afterburner Mutaplasmid,1,1964
 85514,Glorified Gravid Large Cap Battery Mutaplasmid,1,1964
 85515,Glorified Decayed Large Cap Battery Mutaplasmid,,
@@ -3886,7 +3889,7 @@ type_id,name,volume,group_id
 98657,Ibis Copper Lightning SKIN,,
 98658,,0.01,1950
 98659,,0.01,1950
-98711,Cryonic Missile Guidance Computer,,
+98711,Cryonic Missile Guidance Computer,5,1396
 98712,Cryonic Stasis Webifier,5,65
 98714,,10,40
 98715,,25,40
