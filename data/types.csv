@@ -1134,7 +1134,7 @@ type_id,name,volume,group_id
 18688,Corelum B-Type 10MN Afterburner,5,46
 18690,,5,46
 18692,Coreli A-Type 1MN Afterburner,5,46
-18696,,5,46
+18696,Core A-Type 100MN Afterburner,5,46
 18698,Core X-Type 100MN Afterburner,5,46
 18700,Corpii C-Type Multispectrum Coating,5,98
 18702,Centii C-Type Multispectrum Coating,5,98
@@ -1211,6 +1211,7 @@ type_id,name,volume,group_id
 18951,Core C-Type Explosive Armor Hardener,5,328
 18955,Core C-Type Thermal Armor Hardener,5,328
 18963,Core B-Type Thermal Armor Hardener,5,328
+18965,,5,328
 18967,,5,328
 18971,Core A-Type Thermal Armor Hardener,5,328
 18973,Core X-Type EM Armor Hardener,5,328
@@ -1285,7 +1286,7 @@ type_id,name,volume,group_id
 19187,Pithum C-Type Medium Shield Booster,10,40
 19189,Pithum B-Type Medium Shield Booster,10,40
 19191,Pithum A-Type Medium Shield Booster,10,40
-19193,Gist C-Type Large Shield Booster,,
+19193,Gist C-Type Large Shield Booster,25,40
 19194,Gist B-Type Large Shield Booster,25,40
 19195,Gist C-Type X-Large Shield Booster,50,40
 19196,Gist B-Type X-Large Shield Booster,50,40
@@ -1604,7 +1605,7 @@ type_id,name,volume,group_id
 22895,,5,212
 22929,,5,
 22933,'Investor' Tracking Disruptor I,5,291
-22945,'Executive' Remote Sensor Dampener,,
+22945,'Executive' Remote Sensor Dampener,5,208
 22947,'Beatnik' Small Remote Armor Repairer,,
 22953,'Cartel' Power Diagnostic System I,5,
 22961,,0.0025,85

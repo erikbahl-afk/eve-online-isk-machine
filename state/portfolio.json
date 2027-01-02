@@ -19,7 +19,7 @@
    },
    "97554": {
     "cost": 34350.0,
-    "qty": 321,
+    "qty": 386,
     "since": 1798886997.0,
     "tag": "station"
    },
@@ -35,6 +35,12 @@
     "cost": 48150000.0,
     "qty": 1,
     "since": 1798869623.0,
+    "tag": "station"
+   },
+   "20500": {
+    "cost": 13800000.0,
+    "qty": 1,
+    "since": 1798897818.0,
     "tag": "station"
    },
    "20783": {
@@ -142,7 +148,7 @@
   }
  },
  "last_jump": 1798861386.936245,
- "last_t": 1798891230.9715586,
+ "last_t": 1798897954.639875,
  "location": "amarr",
  "next_oid": 223,
  "orders": [
@@ -625,18 +631,6 @@
   {
    "created": 1798602303.7997065,
    "hub": "jita",
-   "oid": 204,
-   "price": 13800000.0,
-   "qty": 1,
-   "remain": 1,
-   "side": "buy",
-   "tag": "station",
-   "type_id": 20500,
-   "updated": 1798602303.7997065
-  },
-  {
-   "created": 1798602303.7997065,
-   "hub": "jita",
    "oid": 205,
    "price": 34490000.0,
    "qty": 4,
@@ -778,7 +772,7 @@
    "oid": 221,
    "price": 34350.0,
    "qty": 489,
-   "remain": 168,
+   "remain": 103,
    "side": "buy",
    "tag": "station",
    "type_id": 97554,
@@ -807,7 +801,7 @@
    "sales": 3122813523.0
   },
   "station": {
-   "buys": 2687075216.8199997,
+   "buys": 2703107966.8199997,
    "fees": 214942227.12309992,
    "realized": -273225826.71172506,
    "sales": 2285808716.7
@@ -1159,8 +1153,8 @@
    "sold_units": 54
   },
   "amarr:97554": {
-   "bought_isk": 11026350.0,
-   "bought_units": 321,
+   "bought_isk": 13259100.0,
+   "bought_units": 386,
    "fees": 251957.25,
    "realized": -251957.25,
    "sold_net": 0.0,
@@ -1327,8 +1321,8 @@
    "sold_units": 0
   },
   "jita:20500": {
-   "bought_isk": 0.0,
-   "bought_units": 0,
+   "bought_isk": 13800000.0,
+   "bought_units": 1,
    "fees": 207000.0,
    "realized": -207000.0,
    "sold_net": 0.0,
@@ -2225,7 +2219,7 @@
  },
  "pnl": {
   "broker": 349965981.0663381,
-  "buys": 7542846097.82,
+  "buys": 7558878847.82,
   "courier": 483000000.0,
   "realized": -166300365.75765297,
   "relist": 149573656.8969153,
