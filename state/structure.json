@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1102,
- "buy_orders": 5681,
- "buy_orders_reaching_jita": 5602,
+ "ask_ratio_median": 1.1051,
+ "buy_orders": 5676,
+ "buy_orders_reaching_jita": 5597,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5963,
+ "orders": 5958,
  "sell_orders": 282,
- "share_ask_below_jita": 0.2327,
+ "share_ask_below_jita": 0.2408,
  "structure_id": 1042508032148,
- "t": 1798897970.9040935,
+ "t": 1798898474.4509382,
  "top_ask_below_jita": [
   {
    "best_ask": 136700000.0,
@@ -117,14 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 2420.0,
-   "gap": 0.0004,
-   "name": "Compressed Gneiss",
-   "s_bid_reach": 2421.0,
-   "type_id": 62552
+   "best_bid": 191500.0,
+   "gap": 0.1039,
+   "name": "",
+   "s_bid_reach": 211400.0,
+   "type_id": 48421
   }
  ],
- "types": 3702,
- "types_also_in_jita": 3702,
+ "types": 3703,
+ "types_also_in_jita": 3703,
  "types_bid_over_jita_reaching": 1
 }

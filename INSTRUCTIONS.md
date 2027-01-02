@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Sat 02 Jan 05:52 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
+**Updated:** Sat 02 Jan 06:00 PST · **Start docked at:** Amarr VIII (Oris) - Emperor Family Academy  
 **Steps:** 34 · **Est. time:** 25 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -89,10 +89,10 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 13 | ☐ Caldari Control Tower Small | 2 | **48,170,000** | 99,900,000 | 48,160,000 |
-| 14 | ☐ Compressed Bistot IV-Grade | 1 | **2,710** | 3,905 | 2,709 |
-| 15 | ☐ Core A-Type 100MN Afterburner | 1 | **240,000,000** | 289,600,000 | 239,900,000 |
-| 16 | ☐ Cryonic Medium Capacitor Booster | 5 | **19,210,000** | 26,070,000 | 19,200,000 |
-| 17 | ☐ Imperial Strategic Intel | 261 | **46,240** | 54,760 | 46,230 |
+| 14 | ☐ Caldari Navy Hornet | 3 | **996,800** | 1,126,000 | 996,700 |
+| 15 | ☐ Compressed Gelidus | 292 | **408,100** | 503,400 | 408,000 |
+| 16 | ☐ Imperial Strategic Intel | 3,432 | **46,240** | 54,760 | 46,230 |
+| 17 | ☐ Orbweaver SW-300-I | 2 | **6,624,000** | 7,758,000 | 6,623,000 |
 | 18 | ☐ State Hardpoint Booster III | 5 | **17,120,000** | 26,040,000 | 17,110,000 |
 
 ### Block 2 · should do · about 6 min
@@ -119,16 +119,16 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
 | 23 | ☐ Compact Compounds | 154,700 | **156,800** | 173,200 | 156,700 |
-| 24 | ☐ Malfunctioning Hull Section | 25,670,000 | **25,670,000** | 25,670,000 | 28,000,000 |
+| 24 | ☐ Malfunctioning Hull Section | 25,670,000 | **25,630,000** | 25,630,000 | 28,000,000 |
 
 #### New buy orders
 _Market → search item → Place Buy Order. Range: Station. Duration: 3 months. Skip if the highest buy is already at or above the cap._
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 25 | ☐ Compressed Kylixium | 9 | **247.90** | 289.20 | 247.80 |
-| 26 | ☐ Compressed Rakovene III-Grade | 5 | **6,656** | 8,548 | 6,655 |
-| 27 | ☐ Compressed Scordite IV-Grade | 2 | **26.23** | 38.89 | 26.22 |
+| 25 | ☐ Compressed Bistot IV-Grade | 1 | **2,710** | 3,905 | 2,709 |
+| 26 | ☐ Compressed Rakovene III-Grade | 2 | **6,656** | 8,548 | 6,655 |
+| 27 | ☐ Pith B-Type EM Shield Hardener | 1 | **54,040,000** | 62,760,000 | 54,030,000 |
 
 ### Block 3 · if there's time · about 4 min
 
@@ -139,7 +139,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 |---|---|---|---|---|---|
 | 28 | ☐ Compact Compounds | 196,100 | **195,900** | 156,500 | 196,000 |
 | 29 | ☐ Compressed Dark Ochre IV-Grade | 6,499 | **6,299** | 4,998 | 6,300 |
-| 30 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **13,785,000** | 13,785,000 | 7,811,000 |
+| 30 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **13,785,000** | 13,785,000 | 7,810,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
@@ -154,7 +154,7 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 33 | ☐ Compressed Hezorime | 659.10 | **715.10** | 812.90 | 715.00 |
+| 33 | ☐ Compressed Hezorime | 659.10 | **715.20** | 812.90 | 715.10 |
 | 34 | ☐ Heat Sink II | 707,200 | **715,000** | 715,000 | 717,200 |
 
 ---
