@@ -1,13 +1,13 @@
 {
  "ask_ratio_median": 1.1053,
- "buy_orders": 5608,
- "buy_orders_reaching_jita": 5529,
+ "buy_orders": 5628,
+ "buy_orders_reaching_jita": 5549,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5891,
+ "orders": 5911,
  "sell_orders": 283,
- "share_ask_below_jita": 0.2418,
+ "share_ask_below_jita": 0.25,
  "structure_id": 1042508032148,
- "t": 1798861409.6585705,
+ "t": 1798862480.0697558,
  "top_ask_below_jita": [
   {
    "best_ask": 98.87,
@@ -117,14 +117,14 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 4393000.0,
-   "gap": 0.0016,
-   "name": "Cryonic 10MN Afterburner",
-   "s_bid_reach": 4400000.0,
-   "type_id": 98717
+   "best_bid": 133.2,
+   "gap": 0.0008,
+   "name": "",
+   "s_bid_reach": 133.3,
+   "type_id": 17868
   }
  ],
- "types": 3695,
- "types_also_in_jita": 3695,
+ "types": 3709,
+ "types_also_in_jita": 3709,
  "types_bid_over_jita_reaching": 1
 }

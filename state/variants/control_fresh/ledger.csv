@@ -828,3 +828,4 @@ t,event,hub,type_id,qty,price,cash_delta,note
 1798861386,broker,dodixie,45626,0,0.0,-3905100.0,list o127
 1798861386,broker,dodixie,47935,0,0.0,-2552517.36,list o128
 1798861386,broker,dodixie,17888,0,0.0,-375125.48099999997,list o129
+1798862423,buy_fill,jita,62535,41332,143.9,-5947674.8,o110
