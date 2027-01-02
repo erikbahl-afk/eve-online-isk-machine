@@ -10,5 +10,17 @@
   "secs": 1440,
   "t": 1798599780.0,
   "to": "jita"
+ },
+ {
+  "done": 28,
+  "frac": 1.0,
+  "from": "jita",
+  "local": "Fri 01 Jan 18:43",
+  "merged": 1,
+  "planned": 28,
+  "run_t": 1798861386.936245,
+  "secs": 1470,
+  "t": 1798857780.0,
+  "to": "dodixie"
  }
 ]

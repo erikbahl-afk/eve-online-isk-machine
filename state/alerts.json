@@ -9,7 +9,7 @@
   "key": "liquidation",
   "severity": "medium",
   "since": 1798538441.1021004,
-  "text": "Liquidation value is 66% of net worth (3.21B of 4.84B): much of the stock couldn't be sold quickly without a big loss."
+  "text": "Liquidation value is 66% of net worth (3.20B of 4.83B): much of the stock couldn't be sold quickly without a big loss."
  },
  {
   "key": "position:45856",
@@ -30,10 +30,22 @@
   "text": "Typhoon Fleet Issue Capsuleer Elite XX SKIN is 9.1% of net worth (440.10M)."
  },
  {
+  "key": "stale_sell:118",
+  "severity": "medium",
+  "since": 1797609640.4311218,
+  "text": "Sell order for Dual Heavy Pulse Laser II in amarr still has 12 left after 21 days."
+ },
+ {
   "key": "stale_sell:144",
   "severity": "medium",
   "since": 1797955235.5182738,
   "text": "Sell order for Black Market 'Valdimar' Drone Navigation DN-701 in jita still has 3 left after 17 days."
+ },
+ {
+  "key": "stale_sell:146",
+  "severity": "medium",
+  "since": 1797955235.5182738,
+  "text": "Sell order for Standup M-Set Basic Small Ship Manufacturing Material Efficiency I in jita still has 1 left after 17 days."
  },
  {
   "key": "stale_sell:169",
@@ -48,46 +60,10 @@
   "text": "10,000 unallocated SP on the trading character."
  },
  {
-  "key": "idle_buy:178",
-  "severity": "info",
-  "since": 1798689631.2718914,
-  "text": "Buy order for Gistum A-Type Medium Remote Shield Booster in jita hasn't filled at all in 7 days (98.30M tied up)."
- },
- {
-  "key": "idle_buy:188",
-  "severity": "info",
-  "since": 1798840223.219951,
-  "text": "Buy order for Barrage XL in jita hasn't filled at all in 5 days (39.15M tied up)."
- },
- {
-  "key": "idle_buy:193",
-  "severity": "info",
-  "since": 1798840223.219951,
-  "text": "Buy order for Glorified Unstable Entropic Radiation Sink Mutaplasmid in jita hasn't filled at all in 5 days (251.00M tied up)."
- },
- {
-  "key": "idle_buy:195",
-  "severity": "info",
-  "since": 1798840223.219951,
-  "text": "Buy order for Eifyr and Co. 'Alchemist' Biology BY-805 in jita hasn't filled at all in 5 days (30.74M tied up)."
- },
- {
-  "key": "idle_buy:196",
-  "severity": "info",
-  "since": 1798840223.219951,
-  "text": "Buy order for Low-grade Amulet Delta in jita hasn't filled at all in 5 days (85.40M tied up)."
- },
- {
   "key": "stale_sell:101",
   "severity": "info",
   "since": 1797012036.4043248,
   "text": "Sell order for State Security Token in jita still has 1 left after 28 days (small: under the dust line)."
- },
- {
-  "key": "stale_sell:118",
-  "severity": "info",
-  "since": 1797609640.4311218,
-  "text": "Sell order for Dual Heavy Pulse Laser II in amarr still has 12 left after 21 days (repriced 7 d ago: step-down working)."
  },
  {
   "key": "stale_sell:139",
@@ -100,12 +76,6 @@
   "severity": "info",
   "since": 1797955235.5182738,
   "text": "Sell order for Wightstorm Sunyata Booster IV in jita still has 1 left after 17 days (repriced 5 d ago: step-down working)."
- },
- {
-  "key": "stale_sell:146",
-  "severity": "info",
-  "since": 1797955235.5182738,
-  "text": "Sell order for Standup M-Set Basic Small Ship Manufacturing Material Efficiency I in jita still has 1 left after 17 days (repriced 7 d ago: step-down working)."
  },
  {
   "key": "stale_sell:162",
@@ -123,13 +93,13 @@
   "key": "stale_sell:168",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Dread Guristas Rocket Launcher in jita still has 5 left after 12 days (repriced 7 d ago: step-down working)."
+  "text": "Sell order for Dread Guristas Rocket Launcher in jita still has 5 left after 12 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:17",
   "severity": "info",
   "since": 1794613405.4287903,
-  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 57 days (repriced 3 d ago: step-down working)."
+  "text": "Sell order for 'Cartel' Power Diagnostic System I in amarr still has 7 left after 57 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:171",
@@ -141,7 +111,7 @@
   "key": "stale_sell:173",
   "severity": "info",
   "since": 1798444929.083103,
-  "text": "Sell order for Crystalline Carbonide Armor Plate in amarr still has 23,352 left after 12 days (repriced 7 d ago: step-down working)."
+  "text": "Sell order for Crystalline Carbonide Armor Plate in amarr still has 23,352 left after 12 days (repriced 0 d ago: step-down working)."
  },
  {
   "key": "stale_sell:50",

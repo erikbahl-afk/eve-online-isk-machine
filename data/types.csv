@@ -119,7 +119,7 @@ type_id,name,volume,group_id
 2270,Noble Metals,0.005,1032
 2272,Heavy Metals,0.005,1032
 2281,Multispectrum Shield Hardener II,5,77
-2286,,0.005,
+2286,Planktic Colonies,0.005,
 2287,,0.005,
 2297,Explosive Shield Hardener II,,
 2299,Kinetic Shield Hardener II,,
@@ -1158,7 +1158,7 @@ type_id,name,volume,group_id
 18819,Corelum A-Type Multispectrum Energized Membrane,5,326
 18821,,5,326
 18823,,5,326
-18825,Corelum A-Type EM Energized Membrane,,
+18825,Corelum A-Type EM Energized Membrane,5,326
 18827,Corelum A-Type Thermal Energized Membrane,5,
 18829,Corpum C-Type Multispectrum Energized Membrane,5,326
 18831,Centum C-Type Multispectrum Energized Membrane,5,326
@@ -1882,7 +1882,7 @@ type_id,name,volume,group_id
 27321,,0.005,387
 27327,,0.005,387
 27333,Caldari Navy Scourge Rocket,0.005,387
-27337,,0.05,89
+27337,Guristas Mjolnir Torpedo,0.05,89
 27339,Caldari Navy Mjolnir Torpedo,0.05,89
 27341,Dread Guristas Mjolnir Torpedo,0.05,89
 27345,Caldari Navy Scourge Torpedo,0.05,89
@@ -2497,6 +2497,7 @@ type_id,name,volume,group_id
 37146,Standup M-Set Basic Medium Ship Manufacturing Material Efficiency I,10,
 37154,Standup M-Set Basic Small Ship Manufacturing Material Efficiency I,10,
 37216,Standup M-Set Missile Precision I,,
+37218,Standup M-Set Energy Neutralizer Projection I,,
 37222,Standup M-Set Energy Neutralizer Economy I,,
 37228,Standup M-Set Electronic Warfare Projection I,,
 37230,Standup M-Set Electronic Warfare Economy I,10,1620

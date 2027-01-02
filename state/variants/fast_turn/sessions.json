@@ -1,1 +1,14 @@
-[]
+[
+ {
+  "done": 21,
+  "frac": 1.0,
+  "from": "jita",
+  "local": "Fri 01 Jan 18:43",
+  "merged": 1,
+  "planned": 21,
+  "run_t": 1798861386.936245,
+  "secs": 1500,
+  "t": 1798857780.0,
+  "to": "amarr"
+ }
+]

@@ -1,33 +1,15 @@
 {
- "cash": 41498036.932537705,
+ "cash": 350152920.24213773,
  "created": 1793854970.3735604,
  "import_hub": "amarr",
  "in_transit": [],
  "inventory": {
   "amarr": {},
   "jita": {
-   "12533": {
-    "cost": 1755000.0,
-    "qty": 3,
-    "since": 1798610419.0,
-    "tag": "station"
-   },
    "20779": {
     "cost": 14160.0,
     "qty": 8,
     "since": 1797011881.0,
-    "tag": "station"
-   },
-   "20783": {
-    "cost": 174800.0,
-    "qty": 306,
-    "since": 1798646416.0,
-    "tag": "station"
-   },
-   "21493": {
-    "cost": 18010000.0,
-    "qty": 1,
-    "since": 1798677617.0,
     "tag": "station"
    },
    "2310": {
@@ -54,12 +36,6 @@
     "since": 1798786524.0,
     "tag": "station"
    },
-   "4256": {
-    "cost": 2254000.0,
-    "qty": 3,
-    "since": 1798790425.0,
-    "tag": "station"
-   },
    "62526": {
     "cost": 20.3,
     "qty": 6,
@@ -77,19 +53,13 @@
     "qty": 4,
     "since": 1796690841.0,
     "tag": "station"
-   },
-   "85391": {
-    "cost": 80230.0,
-    "qty": 209,
-    "since": 1798624821.0,
-    "tag": "station"
    }
   }
  },
  "last_jump": 1798407396.3075292,
- "last_t": 1798855224.5836582,
+ "last_t": 1798861386.936245,
  "location": "jita",
- "next_oid": 241,
+ "next_oid": 251,
  "orders": [
   {
    "created": 1794172982.5196922,
@@ -135,13 +105,13 @@
    "created": 1795368289.7112262,
    "hub": "jita",
    "oid": 64,
-   "price": 650.7,
+   "price": 659.1,
    "qty": 40328,
    "remain": 13548,
    "side": "buy",
    "tag": "station",
    "type_id": 82312,
-   "updated": 1795368289.7112262
+   "updated": 1798861386.936245
   },
   {
    "created": 1795495761.9714994,
@@ -159,13 +129,13 @@
    "created": 1796400033.4882982,
    "hub": "jita",
    "oid": 105,
-   "price": 2898000.0,
+   "price": 3206000.0,
    "qty": 24,
    "remain": 11,
    "side": "buy",
    "tag": "station",
    "type_id": 47827,
-   "updated": 1798602303.7997065
+   "updated": 1798861386.936245
   },
   {
    "created": 1796400033.4882982,
@@ -194,18 +164,6 @@
    "type_id": 98447,
    "unit_cost": 950300.0,
    "updated": 1797350432.187008
-  },
-  {
-   "created": 1796688032.8351166,
-   "hub": "jita",
-   "oid": 115,
-   "price": 502.0,
-   "qty": 111565,
-   "remain": 96189,
-   "side": "buy",
-   "tag": "station",
-   "type_id": 3685,
-   "updated": 1797480029.1695554
   },
   {
    "created": 1797004831.621575,
@@ -263,13 +221,13 @@
    "created": 1797192036.376738,
    "hub": "jita",
    "oid": 147,
-   "price": 522.3,
+   "price": 527.5,
    "qty": 23292,
    "remain": 17764,
    "side": "buy",
    "tag": "station",
    "type_id": 21937,
-   "updated": 1798602303.7997065
+   "updated": 1798861386.936245
   },
   {
    "created": 1797192036.376738,
@@ -375,13 +333,13 @@
    "created": 1798255463.497567,
    "hub": "jita",
    "oid": 198,
-   "price": 1755000.0,
+   "price": 1858000.0,
    "qty": 16,
    "remain": 13,
    "side": "buy",
    "tag": "station",
    "type_id": 12533,
-   "updated": 1798602303.7997065
+   "updated": 1798861386.936245
   },
   {
    "created": 1798255463.497567,
@@ -398,74 +356,26 @@
   {
    "created": 1798255463.497567,
    "hub": "jita",
-   "oid": 200,
-   "price": 12530000.0,
-   "qty": 3,
-   "remain": 3,
-   "side": "buy",
-   "tag": "station",
-   "type_id": 85846,
-   "updated": 1798602303.7997065
-  },
-  {
-   "created": 1798255463.497567,
-   "hub": "jita",
    "oid": 201,
-   "price": 2911000.0,
+   "price": 3239000.0,
    "qty": 16,
    "remain": 15,
    "side": "buy",
    "tag": "station",
    "type_id": 17205,
-   "updated": 1798602303.7997065
-  },
-  {
-   "created": 1798255463.497567,
-   "hub": "jita",
-   "oid": 202,
-   "price": 47840000.0,
-   "qty": 1,
-   "remain": 1,
-   "side": "buy",
-   "tag": "station",
-   "type_id": 57111,
-   "updated": 1798255463.497567
+   "updated": 1798861386.936245
   },
   {
    "created": 1798255463.497567,
    "hub": "jita",
    "oid": 203,
-   "price": 13240000.0,
+   "price": 13310000.0,
    "qty": 4,
    "remain": 2,
    "side": "buy",
    "tag": "station",
    "type_id": 13872,
-   "updated": 1798407396.3075292
-  },
-  {
-   "created": 1798255463.497567,
-   "hub": "jita",
-   "oid": 204,
-   "price": 12320000.0,
-   "qty": 1,
-   "remain": 1,
-   "side": "buy",
-   "tag": "station",
-   "type_id": 49733,
-   "updated": 1798602303.7997065
-  },
-  {
-   "created": 1798255463.497567,
-   "hub": "jita",
-   "oid": 205,
-   "price": 8401000.0,
-   "qty": 12,
-   "remain": 12,
-   "side": "buy",
-   "tag": "station",
-   "type_id": 47730,
-   "updated": 1798602303.7997065
+   "updated": 1798861386.936245
   },
   {
    "created": 1798255463.497567,
@@ -478,18 +388,6 @@
    "tag": "station",
    "type_id": 27385,
    "updated": 1798437637.3797202
-  },
-  {
-   "created": 1798255463.497567,
-   "hub": "jita",
-   "oid": 209,
-   "price": 5618000.0,
-   "qty": 1,
-   "remain": 1,
-   "side": "buy",
-   "tag": "station",
-   "type_id": 12203,
-   "updated": 1798407396.3075292
   },
   {
    "created": 1798255463.497567,
@@ -507,7 +405,7 @@
    "created": 1798255463.497567,
    "hub": "jita",
    "oid": 212,
-   "price": 3392000.0,
+   "price": 3324000.0,
    "qty": 3,
    "remain": 3,
    "side": "sell",
@@ -515,7 +413,7 @@
    "tag": "station",
    "type_id": 98439,
    "unit_cost": 3261000.0,
-   "updated": 1798255463.497567
+   "updated": 1798861386.936245
   },
   {
    "created": 1798407396.3075292,
@@ -532,18 +430,6 @@
   {
    "created": 1798407396.3075292,
    "hub": "jita",
-   "oid": 218,
-   "price": 938.0,
-   "qty": 41742,
-   "remain": 41742,
-   "side": "buy",
-   "tag": "station",
-   "type_id": 41316,
-   "updated": 1798602303.7997065
-  },
-  {
-   "created": 1798407396.3075292,
-   "hub": "jita",
    "oid": 219,
    "price": 2876.0,
    "qty": 1,
@@ -554,40 +440,28 @@
    "updated": 1798407396.3075292
   },
   {
-   "created": 1798407396.3075292,
-   "hub": "jita",
-   "oid": 220,
-   "price": 42700000.0,
-   "qty": 1,
-   "remain": 1,
-   "side": "buy",
-   "tag": "station",
-   "type_id": 33955,
-   "updated": 1798602303.7997065
-  },
-  {
    "created": 1798602303.7997065,
    "hub": "jita",
    "oid": 230,
-   "price": 6613000.0,
+   "price": 6718000.0,
    "qty": 1,
    "remain": 1,
    "side": "buy",
    "tag": "station",
    "type_id": 21733,
-   "updated": 1798602303.7997065
+   "updated": 1798861386.936245
   },
   {
    "created": 1798602303.7997065,
    "hub": "jita",
    "oid": 231,
-   "price": 47940000.0,
+   "price": 48150000.0,
    "qty": 1,
    "remain": 1,
    "side": "buy",
    "tag": "station",
    "type_id": 20062,
-   "updated": 1798602303.7997065
+   "updated": 1798861386.936245
   },
   {
    "created": 1798602303.7997065,
@@ -617,19 +491,19 @@
    "created": 1798602303.7997065,
    "hub": "jita",
    "oid": 234,
-   "price": 352300.0,
+   "price": 414000.0,
    "qty": 13,
    "remain": 13,
    "side": "buy",
    "tag": "station",
    "type_id": 28576,
-   "updated": 1798602303.7997065
+   "updated": 1798861386.936245
   },
   {
    "created": 1798602303.7997065,
    "hub": "jita",
    "oid": 236,
-   "price": 5402000.0,
+   "price": 4979000.0,
    "qty": 2,
    "remain": 2,
    "side": "sell",
@@ -637,13 +511,13 @@
    "tag": "station",
    "type_id": 47827,
    "unit_cost": 2758000.0,
-   "updated": 1798602303.7997065
+   "updated": 1798861386.936245
   },
   {
    "created": 1798602303.7997065,
    "hub": "jita",
    "oid": 239,
-   "price": 87480.0,
+   "price": 87450.0,
    "qty": 128,
    "remain": 104,
    "side": "sell",
@@ -651,7 +525,7 @@
    "tag": "station",
    "type_id": 27385,
    "unit_cost": 51200.0,
-   "updated": 1798602303.7997065
+   "updated": 1798861386.936245
   },
   {
    "created": 1798602303.7997065,
@@ -666,13 +540,143 @@
    "type_id": 13872,
    "unit_cost": 13240000.0,
    "updated": 1798602303.7997065
+  },
+  {
+   "created": 1798861386.936245,
+   "hub": "jita",
+   "oid": 241,
+   "price": 112100.0,
+   "qty": 209,
+   "remain": 209,
+   "side": "sell",
+   "since": 1798624821.0,
+   "tag": "station",
+   "type_id": 85391,
+   "unit_cost": 80230.0,
+   "updated": 1798861386.936245
+  },
+  {
+   "created": 1798861386.936245,
+   "hub": "jita",
+   "oid": 242,
+   "price": 920.4,
+   "qty": 1,
+   "remain": 1,
+   "side": "buy",
+   "tag": "station",
+   "type_id": 27337,
+   "updated": 1798861386.936245
+  },
+  {
+   "created": 1798861386.936245,
+   "hub": "jita",
+   "oid": 243,
+   "price": 2700.0,
+   "qty": 25,
+   "remain": 25,
+   "side": "buy",
+   "tag": "station",
+   "type_id": 62567,
+   "updated": 1798861386.936245
+  },
+  {
+   "created": 1798861386.936245,
+   "hub": "jita",
+   "oid": 244,
+   "price": 26.96,
+   "qty": 29,
+   "remain": 29,
+   "side": "buy",
+   "tag": "station",
+   "type_id": 62519,
+   "updated": 1798861386.936245
+  },
+  {
+   "created": 1798861386.936245,
+   "hub": "jita",
+   "oid": 245,
+   "price": 217600.0,
+   "qty": 53,
+   "remain": 53,
+   "side": "buy",
+   "tag": "station",
+   "type_id": 27355,
+   "updated": 1798861386.936245
+  },
+  {
+   "created": 1798861386.936245,
+   "hub": "jita",
+   "oid": 246,
+   "price": 2855000.0,
+   "qty": 3,
+   "remain": 3,
+   "side": "sell",
+   "since": 1798610419.0,
+   "tag": "station",
+   "type_id": 12533,
+   "unit_cost": 1755000.0,
+   "updated": 1798861386.936245
+  },
+  {
+   "created": 1798861386.936245,
+   "hub": "jita",
+   "oid": 247,
+   "price": 198200.0,
+   "qty": 306,
+   "remain": 306,
+   "side": "sell",
+   "since": 1798646416.0,
+   "tag": "station",
+   "type_id": 20783,
+   "unit_cost": 174800.0,
+   "updated": 1798861386.936245
+  },
+  {
+   "created": 1798861386.936245,
+   "hub": "jita",
+   "oid": 248,
+   "price": 24430000.0,
+   "qty": 1,
+   "remain": 1,
+   "side": "sell",
+   "since": 1798677617.0,
+   "tag": "station",
+   "type_id": 21493,
+   "unit_cost": 18010000.0,
+   "updated": 1798861386.936245
+  },
+  {
+   "created": 1798861386.936245,
+   "hub": "jita",
+   "oid": 249,
+   "price": 3.96,
+   "qty": 2,
+   "remain": 2,
+   "side": "buy",
+   "tag": "station",
+   "type_id": 2270,
+   "updated": 1798861386.936245
+  },
+  {
+   "created": 1798861386.936245,
+   "hub": "jita",
+   "oid": 250,
+   "price": 2890000.0,
+   "qty": 3,
+   "remain": 3,
+   "side": "sell",
+   "since": 1798790425.0,
+   "tag": "station",
+   "type_id": 4256,
+   "unit_cost": 2254000.0,
+   "updated": 1798861386.936245
   }
  ],
  "per_strategy": {
   "station": {
    "buys": 1431882969.8500006,
-   "fees": 112328320.45189992,
-   "realized": 165846970.95253757,
+   "fees": 115282024.98229991,
+   "realized": 162893266.42213756,
    "sales": 1398887801.3500001
   }
  },
@@ -744,8 +748,8 @@
   "jita:12533": {
    "bought_isk": 5265000.0,
    "bought_units": 3,
-   "fees": 505440.0,
-   "realized": -505440.0,
+   "fees": 726462.0,
+   "realized": -726462.0,
    "sold_net": 0.0,
    "sold_units": 0
   },
@@ -784,8 +788,8 @@
   "jita:13872": {
    "bought_isk": 26480000.0,
    "bought_units": 2,
-   "fees": 1705980.0,
-   "realized": 6263207.5,
+   "fees": 1787940.0,
+   "realized": 6181247.5,
    "sold_net": 21209187.5,
    "sold_units": 1
   },
@@ -840,8 +844,8 @@
   "jita:17205": {
    "bought_isk": 2806000.0,
    "bought_units": 1,
-   "fees": 1022343.0,
-   "realized": 10568.25,
+   "fees": 1241898.0,
+   "realized": -208986.74999999997,
    "sold_net": 3838911.25,
    "sold_units": 1
   },
@@ -896,8 +900,8 @@
   "jita:20062": {
    "bought_isk": 0.0,
    "bought_units": 0,
-   "fees": 719100.0,
-   "realized": -719100.0,
+   "fees": 866700.0,
+   "realized": -866700.0,
    "sold_net": 0.0,
    "sold_units": 0
   },
@@ -912,34 +916,42 @@
   "jita:20783": {
    "bought_isk": 53488800.0,
    "bought_units": 306,
-   "fees": 2115312.0,
-   "realized": -2115312.0,
+   "fees": 3025050.0,
+   "realized": -3025050.0,
    "sold_net": 0.0,
    "sold_units": 0
   },
   "jita:21493": {
    "bought_isk": 18010000.0,
    "bought_units": 1,
-   "fees": 1084860.0,
-   "realized": -1084860.0,
+   "fees": 1451310.0,
+   "realized": -1451310.0,
    "sold_net": 0.0,
    "sold_units": 0
   },
   "jita:21733": {
    "bought_isk": 0.0,
    "bought_units": 0,
-   "fees": 99195.0,
-   "realized": -99195.0,
+   "fees": 120924.0,
+   "realized": -120924.0,
    "sold_net": 0.0,
    "sold_units": 0
   },
   "jita:21937": {
    "bought_isk": 2204658.3,
    "bought_units": 5557,
-   "fees": 408723.8282999999,
-   "realized": 1086515.8937000001,
+   "fees": 438220.9502999999,
+   "realized": 1057018.7717000002,
    "sold_net": 3699898.022,
    "sold_units": 5557
+  },
+  "jita:2270": {
+   "bought_isk": 0.0,
+   "bought_units": 0,
+   "fees": 100.0,
+   "realized": -100.0,
+   "sold_net": 0.0,
+   "sold_units": 0
   },
   "jita:22993": {
    "bought_isk": 0.0,
@@ -1021,11 +1033,27 @@
    "sold_net": 29878382.5,
    "sold_units": 28
   },
+  "jita:27337": {
+   "bought_isk": 0.0,
+   "bought_units": 0,
+   "fees": 100.0,
+   "realized": -100.0,
+   "sold_net": 0.0,
+   "sold_units": 0
+  },
   "jita:27347": {
    "bought_isk": 51960.0,
    "bought_units": 2,
    "fees": 779.4,
    "realized": -779.4,
+   "sold_net": 0.0,
+   "sold_units": 0
+  },
+  "jita:27355": {
+   "bought_isk": 0.0,
+   "bought_units": 0,
+   "fees": 172992.0,
+   "realized": -172992.0,
    "sold_net": 0.0,
    "sold_units": 0
   },
@@ -1048,8 +1076,8 @@
   "jita:27385": {
    "bought_isk": 9368070.0,
    "bought_units": 183,
-   "fees": 1190104.29,
-   "realized": 1312963.1100000003,
+   "fees": 1217388.69,
+   "realized": 1285678.7100000004,
    "sold_net": 6341537.4,
    "sold_units": 75
   },
@@ -1088,8 +1116,8 @@
   "jita:28576": {
    "bought_isk": 0.0,
    "bought_units": 0,
-   "fees": 68698.5,
-   "realized": -68698.5,
+   "fees": 96876.0,
+   "realized": -96876.0,
    "sold_net": 0.0,
    "sold_units": 0
   },
@@ -1224,8 +1252,8 @@
   "jita:4256": {
    "bought_isk": 40572000.0,
    "bought_units": 18,
-   "fees": 1514880.0,
-   "realized": 6277013.75,
+   "fees": 1644930.0,
+   "realized": 6146963.75,
    "sold_net": 41601893.75,
    "sold_units": 15
   },
@@ -1272,8 +1300,8 @@
   "jita:47827": {
    "bought_isk": 29761000.0,
    "bought_units": 13,
-   "fees": 3084342.0,
-   "realized": 15138311.75,
+   "fees": 3270834.0,
+   "realized": 14951819.75,
    "sold_net": 42467653.75,
    "sold_units": 11
   },
@@ -1373,6 +1401,14 @@
    "sold_net": 1871474.1139375,
    "sold_units": 157595
   },
+  "jita:62519": {
+   "bought_isk": 0.0,
+   "bought_units": 0,
+   "fees": 100.0,
+   "realized": -100.0,
+   "sold_net": 0.0,
+   "sold_units": 0
+  },
   "jita:62526": {
    "bought_isk": 121.80000000000001,
    "bought_units": 6,
@@ -1394,6 +1430,14 @@
    "bought_units": 0,
    "fees": 100.0,
    "realized": -100.0,
+   "sold_net": 0.0,
+   "sold_units": 0
+  },
+  "jita:62567": {
+   "bought_isk": 0.0,
+   "bought_units": 0,
+   "fees": 1012.5,
+   "realized": -1012.5,
    "sold_net": 0.0,
    "sold_units": 0
   },
@@ -1432,8 +1476,8 @@
   "jita:82312": {
    "bought_isk": 17425746.0,
    "bought_units": 26780,
-   "fees": 858749.8683,
-   "realized": 5275960.226825,
+   "fees": 887245.3766999999,
+   "realized": 5247464.718425,
    "sold_net": 23560456.095124997,
    "sold_units": 26780
   },
@@ -1472,8 +1516,8 @@
   "jita:85391": {
    "bought_isk": 60960470.0,
    "bought_units": 983,
-   "fees": 3583804.2,
-   "realized": 11394501.1875,
+   "fees": 3935237.7,
+   "realized": 11043067.6875,
    "sold_net": 59170705.3875,
    "sold_units": 774
   },
@@ -1600,8 +1644,8 @@
   "jita:98439": {
    "bought_isk": 75003000.0,
    "bought_units": 23,
-   "fees": 3686409.0,
-   "realized": -3783906.5,
+   "fees": 3716325.0,
+   "realized": -3813822.5,
    "sold_net": 3163502.5,
    "sold_units": 1
   },
@@ -1655,11 +1699,11 @@
   }
  },
  "pnl": {
-  "broker": 83020959.86749999,
+  "broker": 85081410.86749999,
   "buys": 1431882969.8500006,
   "courier": 0.0,
-  "realized": 165846970.95253757,
-  "relist": 29307360.58439999,
+  "realized": 162893266.42213756,
+  "relist": 30200614.11479999,
   "sales": 1398887801.3500001,
   "tax": 47212463.29556248
  },
@@ -1667,6 +1711,6 @@
  "version": 2,
  "visits": {
   "amarr": 1798407396.3075292,
-  "jita": 1798602303.7997065
+  "jita": 1798861386.936245
  }
 }
