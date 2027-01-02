@@ -3,7 +3,7 @@
 
 # Session checklist
 
-**Updated:** Fri 01 Jan 16:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
+**Updated:** Fri 01 Jan 18:00 PST · **Start docked at:** Jita IV - Moon 4 - Caldari Navy Assembly Plant  
 **Steps:** 34 · **Est. time:** 23 min. Work top to bottom; stop any time.  
 **When you log off, tell Claude:** `done` or `stopped after step N`.
 
@@ -29,8 +29,8 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 2 | ☐ Caldari Control Tower Small | 47,940,000 | **48,150,000** | 100,400,000 | 48,140,000 |
-| 3 | ☐ Information Command Mindlink | 34,240,000 | **34,480,000** | 39,600,000 | 34,470,000 |
+| 2 | ☐ Caldari Control Tower Small | 47,940,000 | **48,150,000** | 100,200,000 | 48,140,000 |
+| 3 | ☐ Information Command Mindlink | 34,240,000 | **34,490,000** | 39,610,000 | 34,480,000 |
 
 #### Cancel orders
 _My Orders → Buying (or Selling, where marked). Right-click → Cancel Order._
@@ -44,12 +44,12 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 5 | ☐ Compressed Bistot IV-Grade | 1 | **2,700** | 3,907 | 2,699 |
-| 6 | ☐ Compressed Plagioclase III-Grade | 10 | **37.21** | 37.31 | 37.20 |
-| 7 | ☐ Compressed Scordite IV-Grade | 1,549,209 | **26.23** | 46.94 | 26.22 |
-| 8 | ☐ Imperial Navy 'Atonement' Tracking Enhancer | 6 | **18,020,000** | 23,170,000 | 18,010,000 |
-| 9 | ☐ Republic Fleet Missile Guidance Computer | 3 | **70,500,000** | 85,680,000 | 70,490,000 |
-| 10 | ☐ Scorched Microgravimeter | 1 | **14,230** | 19,050 | 14,220 |
+| 5 | ☐ Aberrant Polycrase | 47 | **94.22** | 103.80 | 94.21 |
+| 6 | ☐ Imperial Navy 'Atonement' Tracking Enhancer | 6 | **18,020,000** | 23,170,000 | 18,010,000 |
+| 7 | ☐ Republic Fleet Missile Guidance Computer | 1 | **73,010,000** | 85,690,000 | 73,000,000 |
+| 8 | ☐ Shadow Serpentis 250mm Railgun | 4 | **13,310,000** | 22,970,000 | 13,300,000 |
+| 9 | ☐ Trinary State Processor | 1 | **23,800** | 25,570 | 23,790 |
+| 10 | ☐ Zainou 'Snapshot' Torpedoes TD-603 | 9 | **13,070,000** | 16,270,000 | 13,060,000 |
 
 ### Block 2 · should do · about 5 min
 _Short on time? Skip to the jump (step 29): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -81,9 +81,9 @@ _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is
 
 | # | Item | Yours | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 15 | ☐ Compact Compounds | 150,400 | **154,500** | 173,200 | 154,400 |
-| 16 | ☐ Compressed Hezorime | 650.70 | **658.30** | 812.70 | 658.20 |
-| 17 | ☐ Compressed Omber IV-Grade | 139.50 | **143.70** | 161.10 | 143.60 |
+| 15 | ☐ Compact Compounds | 150,400 | **154,700** | 173,300 | 154,600 |
+| 16 | ☐ Compressed Hezorime | 650.70 | **659.10** | 812.90 | 659.00 |
+| 17 | ☐ Compressed Omber IV-Grade | 139.50 | **143.90** | 161.10 | 143.80 |
 | 18 | ☐ Malfunctioning Hull Section | 24,080,000 | **25,670,000** | 25,670,000 | 28,000,000 |
 
 #### Cancel orders
@@ -99,7 +99,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 21 | ☐ Compressed Rakovene III-Grade | 1 | **6,656** | 8,548 | 6,655 |
+| 21 | ☐ Noble Metals | 3 | **3.95** | 4.34 | 3.94 |
 
 ### Block 3 · if there's time · about 3 min
 _Short on time? Skip to the jump (step 29): the next hub's Block 1 is worth more per minute than the rest of this hub._
@@ -109,15 +109,15 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 22 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **13,785,000** | 13,785,000 | 7,700,000 |
+| 22 | ☐ Wightstorm Sunyata Booster IV | 13,785,000 | **13,785,000** | 13,785,000 | 7,699,000 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 23 | ☐ Compact Compounds | 17 | **196,000** | 156,500 | 196,100 |
-| 24 | ☐ Compressed Dark Ochre IV-Grade | 854 | **6,689** | 4,998 | 6,690 |
+| 23 | ☐ Compact Compounds | 17 | **196,100** | 156,500 | 196,200 |
+| 24 | ☐ Compressed Dark Ochre IV-Grade | 854 | **6,499** | 4,998 | 6,500 |
 
 #### Fix outbid buy orders
 _My Orders → Buying, sorted by Type. Right-click → Modify Order. If yours is already the highest, skip._
@@ -154,7 +154,7 @@ _Market → search item → Place Buy Order. Range: Station. Duration: 3 months.
 
 | # | Item | Qty | Type this | Rule: highest + 1 tick, never above | Highest when written |
 |---|---|---|---|---|---|
-| 31 | ☐ Pulse-Mimic Circuitry | 249 | **34,320** | 44,180 | 34,310 |
+| 31 | ☐ Pulse-Mimic Circuitry | 489 | **34,350** | 44,170 | 34,340 |
 
 ### Block 2 · should do · about 1 min
 
@@ -163,14 +163,14 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 32 | ☐ Crystalline Carbonide Armor Plate | 9,697 | **9,297** | 8,536 | 9,298 |
+| 32 | ☐ Crystalline Carbonide Armor Plate | 9,697 | **9,099** | 8,536 | 9,100 |
 
 #### List new stock
 _Item hangar sorted by Name. Right-click → Sell This Item → Advanced. Duration 3 months._
 
 | # | Item | Qty | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 33 | ☐ Cryostatic Nullifier | 9 | **11,240,000** | 10,420,000 | 11,250,000 |
+| 33 | ☐ Cryostatic Nullifier | 9 | **10,420,000** | 10,420,000 | 10,000,000 |
 
 ### Block 3 · if there's time · about 1 min
 
@@ -179,7 +179,7 @@ _My Orders → Selling, sorted by Type. Right-click → Modify Order. If yours i
 
 | # | Item | Yours | Type this | Rule: lowest − 1 tick, never below | Lowest when written |
 |---|---|---|---|---|---|
-| 34 | ☐ Dual Heavy Pulse Laser II | 3,933,000 | **3,933,000** | 3,933,000 | 3,481,000 |
+| 34 | ☐ Dual Heavy Pulse Laser II | 3,933,000 | **3,933,000** | 3,933,000 | 3,489,000 |
 
 ---
 Wallet 471.16M · escrow 1.25B · stock 3.11B · in transit 0.00 · net worth 4.84B (liquidation 3.21B)
