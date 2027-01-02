@@ -676,6 +676,7 @@ type_id,name,volume,group_id
 13261,Inherent Implants 'Squire' Power Grid Management EG-603,1,741
 13263,Zainou 'Gnome' Shield Operation SP-903,1,749
 13265,Inherent Implants 'Squire' Capacitor Emission Systems ES-703,1,741
+13777,,5,55
 13782,Domination 425mm Autocannon,10,55
 13783,,10,
 13784,Domination 720mm Howitzer Artillery,,
@@ -3347,6 +3348,7 @@ type_id,name,volume,group_id
 75287,Compressed Ducinium,0.16,4516
 75908,Barghest Red Stargazer SKIN,,
 76178,Hurricane Fleet Issue Versus Blueforce SKIN,,
+76485,Jackdaw GalNet StreamCast Unit SKIN,,
 76492,,0.01,1950
 76954,Ishkur Zydrine Burn SKIN,,
 77114,Metamorphosis,2500,25
@@ -3558,8 +3560,10 @@ type_id,name,volume,group_id
 90734,Mining Laser Efficiency Charge Blueprint,0.01,1810
 90739,Historic Yoiul Festival SKIN Crate,1,1194
 91105,,0.1,4843
+91116,Celestial Crest - Unlimited,,
 91121,Icelink Reflection - Unlimited,,
 91125,Permafrost Stream - Unlimited,,
+91136,Permafrost Interrupted - Unlimited,0.1,4726
 91174,Perseverance,5000,420
 91233,Perseverance Blueprint Crate,1,1194
 91238,Paladin Aurora Universalis SKIN,,

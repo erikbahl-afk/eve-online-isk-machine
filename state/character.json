@@ -199,10 +199,12 @@
    "skill": "Trade"
   }
  ],
- "queue_empty": false,
+ "queue_active": [],
+ "queue_empty": true,
+ "queue_last_finish": "2026-12-10T13:10:15Z",
  "standing_caldari_navy": 0.0,
  "standing_caldari_state": 0.0,
  "total_sp": 420335,
  "unallocated_sp": 10000,
- "updated": "2027-01-01T23:38+00:00"
+ "updated": "2027-01-02T00:01+00:00"
 }

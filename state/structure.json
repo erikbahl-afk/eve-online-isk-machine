@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.115,
- "buy_orders": 5612,
- "buy_orders_reaching_jita": 5537,
+ "ask_ratio_median": 1.1077,
+ "buy_orders": 5614,
+ "buy_orders_reaching_jita": 5538,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5899,
+ "orders": 5901,
  "sell_orders": 287,
  "share_ask_below_jita": 0.2582,
  "structure_id": 1042508032148,
- "t": 1798846725.5081408,
+ "t": 1798848076.5099173,
  "top_ask_below_jita": [
   {
    "best_ask": 100.0,
@@ -115,8 +115,23 @@
    "type_id": 37515
   }
  ],
- "top_bid_over_jita": [],
+ "top_bid_over_jita": [
+  {
+   "best_bid": 6810000.0,
+   "gap": 0.0034,
+   "name": "Proximity-5 'Extraction' Filament",
+   "s_bid_reach": 6833000.0,
+   "type_id": 56068
+  },
+  {
+   "best_bid": 38070000.0,
+   "gap": 0.0016,
+   "name": "Unstable 50MN Microwarpdrive Mutaplasmid",
+   "s_bid_reach": 38130000.0,
+   "type_id": 47297
+  }
+ ],
  "types": 3696,
  "types_also_in_jita": 3696,
- "types_bid_over_jita_reaching": 0
+ "types_bid_over_jita_reaching": 2
 }

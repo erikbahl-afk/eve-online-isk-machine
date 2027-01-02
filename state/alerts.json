@@ -1,5 +1,11 @@
 [
  {
+  "key": "char_queue",
+  "severity": "high",
+  "since": 1798848028.1915474,
+  "text": "Trading character's skill queue is EMPTY: nothing is training (last skill finished 2026-12-10)."
+ },
+ {
   "key": "liquidation",
   "severity": "medium",
   "since": 1798538441.1021004,
