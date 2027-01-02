@@ -1,21 +1,14 @@
 {
  "ask_ratio_median": 1.1052,
- "buy_orders": 5687,
- "buy_orders_reaching_jita": 5609,
+ "buy_orders": 5679,
+ "buy_orders_reaching_jita": 5600,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5969,
+ "orders": 5961,
  "sell_orders": 282,
  "share_ask_below_jita": 0.2531,
  "structure_id": 1042508032148,
- "t": 1798887159.560898,
+ "t": 1798891263.0289202,
  "top_ask_below_jita": [
-  {
-   "best_ask": 9897.0,
-   "gap": 0.899,
-   "name": "",
-   "s_ask": 999.9,
-   "type_id": 84402
-  },
   {
    "best_ask": 100.0,
    "gap": 0.8934,
@@ -50,6 +43,13 @@
    "name": "",
    "s_ask": 1400000.0,
    "type_id": 45877
+  },
+  {
+   "best_ask": 1343000.0,
+   "gap": 0.4788,
+   "name": "",
+   "s_ask": 700000.0,
+   "type_id": 46940
   },
   {
    "best_ask": 18710000.0,
@@ -117,28 +117,21 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 278900000.0,
-   "gap": 0.0014,
-   "name": "Syndicate Damage Control",
-   "s_bid_reach": 279300000.0,
-   "type_id": 41201
+   "best_bid": 40920000.0,
+   "gap": 0.0002,
+   "name": "",
+   "s_bid_reach": 40930000.0,
+   "type_id": 19416
   },
   {
-   "best_bid": 166800000.0,
-   "gap": 0.0006,
-   "name": "Pithum B-Type Medium Shield Booster",
-   "s_bid_reach": 166900000.0,
-   "type_id": 19189
-  },
-  {
-   "best_bid": 8521000.0,
-   "gap": 0.0005,
-   "name": "Potent 'Brainfreeze' Cerebral Accelerator",
-   "s_bid_reach": 8525000.0,
-   "type_id": 98230
+   "best_bid": 75030000.0,
+   "gap": 0.0001,
+   "name": "",
+   "s_bid_reach": 75040000.0,
+   "type_id": 19419
   }
  ],
- "types": 3711,
- "types_also_in_jita": 3711,
- "types_bid_over_jita_reaching": 3
+ "types": 3709,
+ "types_also_in_jita": 3709,
+ "types_bid_over_jita_reaching": 2
 }
