@@ -91,7 +91,7 @@
   "amarr": {
    "97554": {
     "cost": 34350.0,
-    "qty": 385,
+    "qty": 928,
     "since": 1798886997.0,
     "tag": "station"
    }
@@ -106,7 +106,7 @@
   }
  },
  "last_jump": 1798861386.936245,
- "last_t": 1798898429.1797073,
+ "last_t": 1798905625.7368386,
  "location": "amarr",
  "next_oid": 8,
  "orders": [
@@ -176,7 +176,7 @@
    "oid": 6,
    "price": 34350.0,
    "qty": 3224,
-   "remain": 2839,
+   "remain": 2296,
    "side": "buy",
    "tag": "station",
    "type_id": 97554,
@@ -203,7 +203,7 @@
    "sales": 0.0
   },
   "station": {
-   "buys": 61374750.0,
+   "buys": 80026800.0,
    "fees": 15215916.0,
    "realized": -15215916.0,
    "sales": 0.0
@@ -219,8 +219,8 @@
    "sold_units": 0
   },
   "amarr:97554": {
-   "bought_isk": 13224750.0,
-   "bought_units": 385,
+   "bought_isk": 31876800.0,
+   "bought_units": 928,
    "fees": 1661166.0,
    "realized": -1661166.0,
    "sold_net": 0.0,
@@ -365,7 +365,7 @@
  },
  "pnl": {
   "broker": 15215916.0,
-  "buys": 2735494750.0,
+  "buys": 2754146800.0,
   "courier": 138000000.0,
   "realized": -15215916.0,
   "relist": 0.0,

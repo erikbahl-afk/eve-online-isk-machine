@@ -1093,7 +1093,7 @@ type_id,name,volume,group_id
 17769,Fluxed Condensates,0.2,428
 17772,Small AutoCannon Battery,,
 17794,,0.1,314
-17812,,2500,25
+17812,Republic Fleet Firetail,2500,25
 17838,Federation Navy Thermal Armor Hardener,,
 17841,,2500,25
 17843,Vexor Navy Issue,10000,26
@@ -1623,6 +1623,7 @@ type_id,name,volume,group_id
 23031,,0.0125,85
 23033,Caldari Navy Lead Charge M,,
 23035,,0.0125,85
+23039,,0.0125,85
 23041,Caldari Navy Plutonium Charge L,0.025,85
 23045,,0.025,85
 23047,Caldari Navy Lead Charge L,,
@@ -1731,7 +1732,7 @@ type_id,name,volume,group_id
 25267,Gas Cloud Scoop I Blueprint,0.01,
 25273,,10,711
 25274,,10,711
-25276,,10,711
+25276,Malachite Cytoserocin,10,711
 25277,,10,711
 25278,,10,711
 25349,Strong Exile Booster,1,303
@@ -2591,6 +2592,7 @@ type_id,name,volume,group_id
 40758,Heavy Warp Scrambler II,100,52
 41030,'Excavator' Mining Drone,1100,101
 41038,Republic Fleet Stasis Webifier,5,65
+41055,Heavy Karelin Scoped Stasis Grappler,50,1672
 41057,Heavy Stasis Grappler II,50,
 41058,Shadow Serpentis Heavy Stasis Grappler,50,1672
 41059,Domination Heavy Stasis Grappler,50,1672

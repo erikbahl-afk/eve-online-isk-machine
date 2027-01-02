@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1051,
- "buy_orders": 5676,
- "buy_orders_reaching_jita": 5597,
+ "ask_ratio_median": 1.1277,
+ "buy_orders": 5612,
+ "buy_orders_reaching_jita": 5533,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5958,
+ "orders": 5894,
  "sell_orders": 282,
- "share_ask_below_jita": 0.2408,
+ "share_ask_below_jita": 0.249,
  "structure_id": 1042508032148,
- "t": 1798898474.4509382,
+ "t": 1798905682.2136729,
  "top_ask_below_jita": [
   {
    "best_ask": 136700000.0,
@@ -117,14 +117,63 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 191500.0,
-   "gap": 0.1039,
-   "name": "",
-   "s_bid_reach": 211400.0,
-   "type_id": 48421
+   "best_bid": 4904000.0,
+   "gap": 0.0198,
+   "name": "'Dunk' Salvage Drone",
+   "s_bid_reach": 5001000.0,
+   "type_id": 55761
+  },
+  {
+   "best_bid": 25430000.0,
+   "gap": 0.0012,
+   "name": "Cataclysmic Gamma Filament",
+   "s_bid_reach": 25460000.0,
+   "type_id": 56143
+  },
+  {
+   "best_bid": 195800000.0,
+   "gap": 0.0005,
+   "name": "Mid-grade Amulet Epsilon",
+   "s_bid_reach": 195900000.0,
+   "type_id": 22122
+  },
+  {
+   "best_bid": 21230000.0,
+   "gap": 0.0005,
+   "name": "Chaotic Exotic Filament",
+   "s_bid_reach": 21240000.0,
+   "type_id": 47891
+  },
+  {
+   "best_bid": 2146000.0,
+   "gap": 0.0005,
+   "name": "Synth Mindflood Booster",
+   "s_bid_reach": 2147000.0,
+   "type_id": 28680
+  },
+  {
+   "best_bid": 2560000.0,
+   "gap": 0.0004,
+   "name": "Synth Frentix Booster",
+   "s_bid_reach": 2561000.0,
+   "type_id": 28678
+  },
+  {
+   "best_bid": 51170000.0,
+   "gap": 0.0002,
+   "name": "Thukker Large Cap Battery",
+   "s_bid_reach": 51180000.0,
+   "type_id": 41220
+  },
+  {
+   "best_bid": 65100000.0,
+   "gap": 0.0002,
+   "name": "Veles Heavy Entropic Disintegrator",
+   "s_bid_reach": 65110000.0,
+   "type_id": 47919
   }
  ],
- "types": 3703,
- "types_also_in_jita": 3703,
- "types_bid_over_jita_reaching": 1
+ "types": 3685,
+ "types_also_in_jita": 3685,
+ "types_bid_over_jita_reaching": 8
 }
