@@ -1,13 +1,13 @@
 {
- "ask_ratio_median": 1.1019,
- "buy_orders": 5627,
- "buy_orders_reaching_jita": 5550,
+ "ask_ratio_median": 1.1071,
+ "buy_orders": 5666,
+ "buy_orders_reaching_jita": 5589,
  "name": "Perimeter - Tranquility Trading Tower",
- "orders": 5910,
- "sell_orders": 283,
- "share_ask_below_jita": 0.2653,
+ "orders": 5948,
+ "sell_orders": 282,
+ "share_ask_below_jita": 0.2582,
  "structure_id": 1042508032148,
- "t": 1798876867.6239357,
+ "t": 1798884070.8349607,
  "top_ask_below_jita": [
   {
    "best_ask": 9897.0,
@@ -117,14 +117,21 @@
  ],
  "top_bid_over_jita": [
   {
-   "best_bid": 709700000.0,
-   "gap": 0.0001,
-   "name": "",
-   "s_bid_reach": 709800000.0,
-   "type_id": 98823
+   "best_bid": 285300000.0,
+   "gap": 0.0025,
+   "name": "High-grade Rapture Gamma",
+   "s_bid_reach": 286000000.0,
+   "type_id": 57125
+  },
+  {
+   "best_bid": 1714000.0,
+   "gap": 0.0006,
+   "name": "True Sansha EM Armor Hardener",
+   "s_bid_reach": 1715000.0,
+   "type_id": 13970
   }
  ],
- "types": 3705,
- "types_also_in_jita": 3705,
- "types_bid_over_jita_reaching": 1
+ "types": 3711,
+ "types_also_in_jita": 3711,
+ "types_bid_over_jita_reaching": 2
 }

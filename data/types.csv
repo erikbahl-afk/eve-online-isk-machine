@@ -1191,6 +1191,7 @@ type_id,name,volume,group_id
 18899,Centus C-Type Thermal Armor Hardener,5,328
 18901,Corpus B-Type EM Armor Hardener,5,328
 18905,Corpus B-Type Explosive Armor Hardener,5,328
+18907,Centus B-Type Explosive Armor Hardener,,
 18909,Corpus B-Type Kinetic Armor Hardener,,
 18913,Corpus B-Type Thermal Armor Hardener,5,328
 18915,Centus B-Type Thermal Armor Hardener,5,328
@@ -3899,6 +3900,7 @@ type_id,name,volume,group_id
 98716,Cryonic Medium Capacitor Booster,10,76
 98717,Cryonic 10MN Afterburner,5,46
 98718,,50,62
+98719,Cryonic X-Large Shield Booster,50,40
 98720,Cryonic Heavy Capacitor Booster,,
 98721,Cryonic Sensor Booster,5,212
 98722,Cryonic 100MN Afterburner,5,46
